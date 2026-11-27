@@ -1400,6 +1400,566 @@
    "answer": 1,
    "explanation": "Paragraf dilin kültürün düşünme biçimini taşıdığını söylüyor.",
    "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "tr-102",
+   "q": "Aşağıdakilerden hangisi birleşik sözcüktür?",
+   "choices": [
+    "Kitaplık",
+    "Güzellik",
+    "Karabiber",
+    "Okuyucu",
+    "Gözlük"
+   ],
+   "answer": 2,
+   "explanation": "Karabiber, \"kara\" ve \"biber\" sözcüklerinin birleşmesiyle oluşmuştur. Diğerleri yapım eki almış türemiş sözcüklerdir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-103",
+   "q": "Aşağıdakilerden hangisi basit yapılı bir sözcüktür?",
+   "choices": [
+    "Denizaltı",
+    "Denizci",
+    "Deniz",
+    "Denizli",
+    "Denizlik"
+   ],
+   "answer": 2,
+   "explanation": "Deniz kök durumundadır; ek almamıştır ve birleşik değildir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-104",
+   "q": "Aşağıdaki sözcüklerden hangisinde çekim eki vardır?",
+   "choices": [
+    "Kalemsiz",
+    "Kalemlik",
+    "Kalemler",
+    "Kalemci",
+    "Kalemli"
+   ],
+   "answer": 2,
+   "explanation": "Kalemler sözcüğündeki -ler çoğul ekidir ve çekim ekidir. Diğerlerindeki -lik, -ci, -siz, -li yapım ekidir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-105",
+   "q": "'Küçük çocuk bahçede oynuyor.' cümlesinde sıfat hangisidir?",
+   "choices": [
+    "Bahçede",
+    "Çocuk",
+    "Cümlede sıfat yoktur",
+    "Küçük",
+    "Oynuyor"
+   ],
+   "answer": 3,
+   "explanation": "Küçük, çocuk adını niteler; bu nedenle sıfattır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-106",
+   "q": "'Bu, benim için önemli.' cümlesinde 'bu' sözcüğü hangi türdedir?",
+   "choices": [
+    "Bağlaç",
+    "Zarf",
+    "Sıfat",
+    "Zamir",
+    "Edat"
+   ],
+   "answer": 3,
+   "explanation": "Bu sözcüğü bir adın yerini tuttuğu ve ad önünde bulunmadığı için işaret zamiridir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-107",
+   "q": "'Ayşe, Ali kadar çalışkan.' cümlesinde 'kadar' sözcüğü hangi türdedir?",
+   "choices": [
+    "Zamir",
+    "Sıfat",
+    "Edat",
+    "Ünlem",
+    "Fiil"
+   ],
+   "answer": 2,
+   "explanation": "Kadar, kendinden önceki sözcükle birlikte karşılaştırma ilgisi kurduğu için edattır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-108",
+   "q": "'Eyvah! Treni kaçırdık.' cümlesinde ünlem hangisidir?",
+   "choices": [
+    "Cümlede ünlem yoktur",
+    "Treni",
+    "Eyvah",
+    "Treni kaçırdık",
+    "Kaçırdık"
+   ],
+   "answer": 2,
+   "explanation": "Eyvah, duygu bildiren bir ünlemdir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-109",
+   "q": "Aşağıdakilerden hangisi belirtili isim tamlamasıdır?",
+   "choices": [
+    "Güzel ev",
+    "Okul çantası",
+    "Kırmızı elma",
+    "Çocuğun kitabı",
+    "Yeşil yaprak"
+   ],
+   "answer": 3,
+   "explanation": "Belirtili isim tamlamasında hem tamlayan hem tamlanan ek alır: çocuğun kitabı.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-110",
+   "q": "Aşağıdakilerden hangisi belirtisiz isim tamlamasıdır?",
+   "choices": [
+    "Ali'nin kalemi",
+    "Büyük ev",
+    "Okul çantası",
+    "Mavi gök",
+    "Güzel kız"
+   ],
+   "answer": 2,
+   "explanation": "Belirtisiz isim tamlamasında tamlayan ek almaz, tamlanan -ı eki alır: okul çantası.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-111",
+   "q": "'Çocuk hızlı koştu.' cümlesinde 'hızlı' sözcüğü hangi türdedir?",
+   "choices": [
+    "İsim",
+    "Zamir",
+    "Edat",
+    "Sıfat",
+    "Zarf"
+   ],
+   "answer": 4,
+   "explanation": "Hızlı, koştu fiilini niteler; bu nedenle zarftır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-112",
+   "q": "'Gelmişsiniz' fiili hangi kişidedir?",
+   "choices": [
+    "2. çoğul kişi",
+    "1. tekil kişi",
+    "2. tekil kişi",
+    "1. çoğul kişi",
+    "3. tekil kişi"
+   ],
+   "answer": 0,
+   "explanation": "-siniz eki 2. çoğul kişi ekidir: sen-siz.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-113",
+   "q": "'Gelmeyecekmiş' fiilindeki olumsuzluk eki hangisidir?",
+   "choices": [
+    "-me",
+    "-ecek",
+    "-miş",
+    "-k",
+    "-y"
+   ],
+   "answer": 0,
+   "explanation": "gel-me-yecek-miş: -me olumsuzluk ekidir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-114",
+   "q": "'Okuyordu' fiili hangi zamandadır?",
+   "choices": [
+    "Şimdiki zamanın hikâyesi",
+    "Gelecek zamanın hikâyesi",
+    "Şimdiki zaman",
+    "Görülen geçmiş zaman",
+    "Geniş zamanın rivayeti"
+   ],
+   "answer": 0,
+   "explanation": "-yor şimdiki zaman, -du hikâye ekidir: okuyor-du.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-115",
+   "q": "Aşağıdakilerden hangisi devrik cümledir?",
+   "choices": [
+    "Kitabı masaya koydu.",
+    "Yarın sabah erkenden kalkacağım.",
+    "Gitti arkadaşım uzaklara.",
+    "Çocuklar bahçede oynuyor.",
+    "Arkadaşım uzaklara gitti."
+   ],
+   "answer": 2,
+   "explanation": "Yüklem cümlenin başına geçtiği için devrik cümledir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-116",
+   "q": "Aşağıdakilerden hangisi soru cümlesi değildir?",
+   "choices": [
+    "Saat kaç?",
+    "Yarın gelecek misin?",
+    "Nereye gidiyorsun?",
+    "Ne güzel bir gün!",
+    "Kim geldi?"
+   ],
+   "answer": 3,
+   "explanation": "Ne güzel bir gün! cümlesi duygu bildirir; ünlem cümlesidir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-117",
+   "q": "Aşağıdakilerden hangisinde virgül sıralı sözcükleri ayırmak için kullanılmıştır?",
+   "choices": [
+    "Hayır, bunu hiç bilmiyorum.",
+    "Pazardan elma, armut, portakal aldım.",
+    "Ali, bana kitabı ver.",
+    "Evet, ben de geleceğim.",
+    "Ayşe, bunu sen mi yaptın?"
+   ],
+   "answer": 1,
+   "explanation": "Elma, armut, portakal sıralı sözcüklerdir. Diğerlerinde virgül hitap veya cevap sözcüğünden sonra kullanılmıştır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-118",
+   "q": "Aşağıdakilerden hangisi yanlış yazılmıştır?",
+   "choices": [
+    "Birçok",
+    "Biraz",
+    "Herhangi",
+    "Hiçbir",
+    "Hiç bir"
+   ],
+   "answer": 4,
+   "explanation": "Doğru yazımı \"hiçbir\"dir ve bitişik yazılır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-119",
+   "q": "Aşağıdaki cümlelerin hangisinde 'ya da' yanlış yazılmıştır?",
+   "choices": [
+    "Bugün ya da yarın gelirim.",
+    "Yarın ya da öbür gün uğrarım.",
+    "Sen ya da ben gideriz.",
+    "Çay ya da kahve içerim.",
+    "Çay yada kahve içerim."
+   ],
+   "answer": 4,
+   "explanation": "Bağlaç olan \"ya da\" ayrı yazılır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-120",
+   "q": "Aşağıdaki cümlelerin hangisinde büyük harf yanlış kullanılmıştır?",
+   "choices": [
+    "Yarın Pazartesi, okula gideceğim.",
+    "Mehmet bugün okula erken geldi.",
+    "Ben Türkçe öğrenmeyi seviyorum.",
+    "Ayşe'yi dün okulda gördüm.",
+    "Atatürk, Ankara'da uzun yıllar yaşadı."
+   ],
+   "answer": 0,
+   "explanation": "Haftanın günleri özel ad olmadığı için küçük harfle yazılır: pazartesi.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-121",
+   "q": "'Öğretmendir' sözcüğündeki '-dir' hangi görevdedir?",
+   "choices": [
+    "Çoğul eki",
+    "İyelik eki",
+    "Hâl eki",
+    "Yapım eki",
+    "Ek fiil"
+   ],
+   "answer": 4,
+   "explanation": "Öğretmendir sözcüğünde -dir eki isme yüklemlik görevi kazandıran ek fiildir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-122",
+   "q": "'Cömert' sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
+   "choices": [
+    "Sakin",
+    "Dürüst",
+    "Yoksul",
+    "Cimri",
+    "Kibar"
+   ],
+   "answer": 3,
+   "explanation": "Cömert ile cimri zıt anlamlıdır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-123",
+   "q": "'Kabiliyet' sözcüğünün eş anlamlısı aşağıdakilerden hangisidir?",
+   "choices": [
+    "Çalışkanlık",
+    "Sabır",
+    "Yetenek",
+    "Tembellik",
+    "Dürüstlük"
+   ],
+   "answer": 2,
+   "explanation": "Kabiliyet ve yetenek aynı anlama gelir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-124",
+   "q": "'Masanın ayağı' ve 'ayağı kırıldı' ifadelerinde 'ayak' sözcüğü hangi özelliği gösterir?",
+   "choices": [
+    "Terim anlamlılık",
+    "Eş anlamlılık",
+    "Çok anlamlılık",
+    "Eş seslilik",
+    "Zıt anlamlılık"
+   ],
+   "answer": 2,
+   "explanation": "Ayak sözcüğü aynı kökten, benzetmeye dayalı birden çok anlam kazanmıştır; bu çok anlamlılıktır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-125",
+   "q": "'Çok çalıştı ........ sınavı kazanamadı.' cümlesindeki boşluğa hangi sözcük getirilmelidir?",
+   "choices": [
+    "hatta",
+    "yani",
+    "çünkü",
+    "ve",
+    "ama"
+   ],
+   "answer": 4,
+   "explanation": "İki yargı birbirine karşıt olduğu için karşıtlık bağlacı ama uygundur.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-126",
+   "q": "'Kitap okumak, insanın ufkunu genişletir.' cümlesinde yüklem hangisidir?",
+   "choices": [
+    "İnsanın",
+    "Genişletir",
+    "Ufkunu",
+    "Kitap",
+    "Okumak"
+   ],
+   "answer": 1,
+   "explanation": "İş bildiren ve cümlenin sonunda çekimli olan sözcük genişletir'dir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-127",
+   "q": "'Bahçeye çiçek ekti.' cümlesinde dolaylı tümleç hangisidir?",
+   "choices": [
+    "Bahçeye çiçek",
+    "Ekti",
+    "Çiçek",
+    "Bahçeye",
+    "Cümlede dolaylı tümleç yoktur"
+   ],
+   "answer": 3,
+   "explanation": "Kime/neye? sorusuna cevap veren, yönelme hâli eki almış bahçeye dolaylı tümleçtir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-128",
+   "q": "'Annem pazardan taze sebze aldı.' cümlesinde nesne hangisidir?",
+   "choices": [
+    "Annem",
+    "Aldı",
+    "Taze sebze",
+    "Pazardan",
+    "Taze"
+   ],
+   "answer": 2,
+   "explanation": "Ne aldı? sorusunun cevabı nesnedir: taze sebze.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-130",
+   "q": "'Çalışmayan başarılı olamaz.' cümlesinde 'çalışmayan' sözcüğü hangi görevdedir?",
+   "choices": [
+    "Nesne",
+    "Dolaylı tümleç",
+    "Zarf tümleci",
+    "Yüklem",
+    "Özne"
+   ],
+   "answer": 4,
+   "explanation": "Çalışmayan, sıfat-fiil olarak adlaşmış ve özne görevinde kullanılmıştır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-131",
+   "q": "Aşağıdakilerden hangisinde yapım eki -lik, sözcüğe yer anlamı katmıştır?",
+   "choices": [
+    "Güzellik",
+    "Kitaplık",
+    "Arkadaşlık",
+    "Çocukluk",
+    "Mutluluk"
+   ],
+   "answer": 1,
+   "explanation": "Kitaplık, kitapların konulduğu yeri bildirir; diğerleri durum veya nitelik adı türetir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-132",
+   "q": "Aşağıdakilerden hangisinde 'bakmak' fiili mecaz anlamıyla kullanılmıştır?",
+   "choices": [
+    "Pencereden dışarı baktı.",
+    "Saatine baktı.",
+    "Aynaya baktı.",
+    "Hastaya iyi baktılar.",
+    "Haritaya dikkatle baktı."
+   ],
+   "answer": 3,
+   "explanation": "Hastaya bakmak, \"onunla ilgilenmek, tedavi etmek\" anlamında kullanılmıştır; diğerleri göz yönlendirmektir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-133",
+   "q": "'Anne, baba ve kardeşim geldi.' cümlesindeki 've' hangi görevdedir?",
+   "choices": [
+    "İki cümleyi birbirine bağlar",
+    "Eş görevli sözcükleri bağlar",
+    "Cümleye neden anlamı katar",
+    "İki yargı arasında karşıtlık kurar",
+    "Cümleye koşul anlamı katar"
+   ],
+   "answer": 1,
+   "explanation": "Ve bağlacı bu cümlede anne, baba ve kardeşim gibi eş görevli sözcükleri bağlamıştır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-134",
+   "q": "Aşağıdaki sözcüklerden hangisi ünsüz benzeşmesine uğramıştır?",
+   "choices": [
+    "Kitabı",
+    "Evde",
+    "Gözlük",
+    "Okulu",
+    "Kitapçı"
+   ],
+   "answer": 4,
+   "explanation": "Kitap + cı → kitapçı: c ünsüzü p'den sonra ç'ye dönüşür (benzeşme).",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-135",
+   "q": "Aşağıdaki cümlelerin hangisinde sebep-sonuç ilişkisi vardır?",
+   "choices": [
+    "Dün çok güzel bir kitap okudum.",
+    "Yarın akşam sinemaya gideceğiz.",
+    "Çocuk salonda resim yapıyor.",
+    "Hem Ali hem Ayşe toplantıya geldi.",
+    "Soğuk olduğu için montumu giydim."
+   ],
+   "answer": 4,
+   "explanation": "Soğuk olması neden, montu giymek sonuçtur.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-136",
+   "q": "Aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi vardır?",
+   "choices": [
+    "Ali eve geldi, Ayşe ise işe gitti.",
+    "Sağlıklı olmak için spor yapıyorum.",
+    "Dün akşam arkadaşlarımla sinemaya gittik.",
+    "Hava çok soğuk olduğu için üşüdüm.",
+    "Yağmur yağınca bütün yollar ıslandı."
+   ],
+   "answer": 1,
+   "explanation": "Spor yapmak eylemi, sağlıklı olma amacıyla yapılmıştır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-137",
+   "q": "'Gitmek' sözcüğüne getirilen hangi ek, onu isim yapar?",
+   "choices": [
+    "-ecek",
+    "-sin",
+    "-mek",
+    "-iyor",
+    "-di"
+   ],
+   "answer": 2,
+   "explanation": "-mek mastar ekidir; fiili isim-fiil yapar.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-138",
+   "q": "Bazı bitkiler yapraklarındaki tüyler sayesinde havadaki nemi tutar. Bu sayede kurak bölgelerde de yaşayabilirler.\n\nBu paragrafa göre kurak bölgelerde yaşayan bazı bitkiler hangi özellikleri sayesinde hayatta kalır?",
+   "choices": [
+    "Yapraklarındaki tüylerle nemi tutmaları",
+    "Sık sık ve bol yağmur almaları",
+    "Çok hızlı büyüyüp çoğalmaları",
+    "Yapraklarını mevsimine göre dökmeleri",
+    "Kökleriyle çok derindeki suya ulaşmaları"
+   ],
+   "answer": 0,
+   "explanation": "Paragraf, yapraklardaki tüylerin nemi tuttuğunu ve bu sayede kurak bölgelerde yaşanabildiğini söyler.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-139",
+   "q": "Spor yapmak yalnızca bedeni güçlendirmez. Düzenli hareket eden insanlar daha iyi uyur ve stresle daha kolay başa çıkar.\n\nBu paragrafın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Herkesin aynı sporu yapması gerektiği",
+    "Uykunun sporun yerini tutabildiği",
+    "Spor yapmanın çok zaman alıp yorduğu",
+    "Stresin yalnızca sporla geçebildiği",
+    "Spor hem beden hem ruh sağlığına yarar."
+   ],
+   "answer": 4,
+   "explanation": "Paragraf, sporun bedene olduğu kadar uyku ve stres gibi ruhsal alanlara da yararını anlatır.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-140",
+   "q": "Bir ülkenin gelişmişliği yalnızca ürettiği mal miktarıyla ölçülmez. Eğitim düzeyi, sağlık hizmetleri ve adalet de en az üretim kadar önemlidir.\n\nBu paragraftan aşağıdakilerden hangisi çıkarılabilir?",
+   "choices": [
+    "Gelişmişliğin birden çok ölçütle değerlendirildiği",
+    "Üretimin gelişmişliği hiç etkilemediği",
+    "Eğitimin yalnızca zengin kesimin hakkı olduğu",
+    "Adalet duygusunun yalnızca üretimle sağlandığı",
+    "Sağlık hizmetlerinin gelişmişlikte gereksiz kaldığı"
+   ],
+   "answer": 0,
+   "explanation": "Paragraf, üretim dışında eğitim, sağlık ve adaleti de ölçüt olarak sayar.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-141",
+   "q": "Hızlı okumak her zaman iyi anlamak demek değildir. Çoğu zaman anlam, acele edilmeyen satırlarda saklıdır.\n\nYazar aşağıdakilerden hangisini savunmaktadır?",
+   "choices": [
+    "Kitapların mutlaka kısa olması gerektiği",
+    "Okumanın tamamen vakit kaybı olduğu",
+    "Anlamak için okurken acele edilmemesi gerektiği",
+    "Anlamın satırlarda bulunmadığı",
+    "Hızlı okuyan herkesin iyi anladığı"
+   ],
+   "answer": 2,
+   "explanation": "Yazar, hızlı okumanın anlamayı garanti etmediğini, acele edilmeyen okumanın anlama yardım ettiğini söyler.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-142",
+   "q": "Müzeler yalnızca eski eşyaların saklandığı yerler değildir. Çocuklar için merakı uyandıran, büyükler için geçmişle bağ kuran öğrenme alanlarıdır.\n\nBu paragrafta müzelerle ilgili aşağıdakilerden hangisine değinilmemiştir?",
+   "choices": [
+    "Geçmişle bağ kurduğuna",
+    "Çocukların merakını uyandırdığına",
+    "Yalnızca eski eşya saklanmadığına",
+    "Öğrenme alanı olduğuna",
+    "Giriş ücretlerinin yüksekliğine"
+   ],
+   "answer": 4,
+   "explanation": "Paragrafta müzelerin giriş ücretinden söz edilmemiştir.",
+   "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   }
  ]
 }
