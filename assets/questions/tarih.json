@@ -2170,6 +2170,118 @@
    "answer": 3,
    "explanation": "Çaldıran Muharebesi 23 Ağustos 1514'te Çaldıran Ovası'nda yapılmış, Osmanlı'nın kesin zaferiyle sonuçlanmıştır.",
    "source": "Vikipedi: Çaldıran Muharebesi · tr.wikipedia.org/wiki/Çaldıran_Muharebesi"
+  },
+  {
+   "id": "th-157",
+   "q": "Malazgirt Meydan Muharebesi hangi tarihte yapılmıştır?",
+   "choices": [
+    "23 Ağustos 1514",
+    "26 Ağustos 1071",
+    "29 Mayıs 1453",
+    "30 Ağustos 1922",
+    "28 Temmuz 1402"
+   ],
+   "answer": 1,
+   "explanation": "Malazgirt Muharebesi 26 Ağustos 1071'de Büyük Selçuklu Sultanı Alp Arslan ile Bizans İmparatoru Romen Diyojen arasında yapılmıştır.",
+   "source": "Vikipedi: Malazgirt Muharebesi · tr.wikipedia.org/wiki/Malazgirt_Muharebesi"
+  },
+  {
+   "id": "th-158",
+   "q": "İstanbul hangi padişah döneminde fethedilmiştir?",
+   "choices": [
+    "II. Mehmed",
+    "Yavuz Sultan Selim",
+    "I. Murad",
+    "Kanuni Sultan Süleyman",
+    "I. Bayezid"
+   ],
+   "answer": 0,
+   "explanation": "İstanbul, 29 Mayıs 1453'te II. Mehmed (Fatih) tarafından fethedilmiştir.",
+   "source": "Vikipedi: İstanbul'un Fethi · tr.wikipedia.org/wiki/İstanbul'un_Fethi"
+  },
+  {
+   "id": "th-159",
+   "q": "Kanuni Sultan Süleyman döneminde Macar Kralı II. Lajos'un yenildiği Mohaç Meydan Muharebesi hangi yıl yapılmıştır?",
+   "choices": [
+    "1571",
+    "1514",
+    "1538",
+    "1517",
+    "1526"
+   ],
+   "answer": 4,
+   "explanation": "Mohaç Muharebesi 29 Ağustos 1526'da yapılmış, Osmanlı zaferiyle sonuçlanmıştır.",
+   "source": "Vikipedi: Mohaç Muharebesi (1526) · tr.wikipedia.org/wiki/Mohaç_Muharebesi_(1526)"
+  },
+  {
+   "id": "th-160",
+   "q": "Lozan Barış Antlaşması hangi tarihte imzalanmıştır?",
+   "choices": [
+    "29 Ekim 1923",
+    "11 Ekim 1922",
+    "10 Ağustos 1920",
+    "24 Temmuz 1923",
+    "30 Ekim 1918"
+   ],
+   "answer": 3,
+   "explanation": "Lozan Antlaşması 24 Temmuz 1923'te imzalanmıştır.",
+   "source": "Vikipedi: Lozan Antlaşması · tr.wikipedia.org/wiki/Lozan_Antlaşması"
+  },
+  {
+   "id": "th-161",
+   "q": "Mudanya Ateşkes Antlaşması hangi tarihte imzalanmıştır?",
+   "choices": [
+    "9 Eylül 1922",
+    "30 Ekim 1918",
+    "11 Ekim 1922",
+    "24 Temmuz 1923",
+    "30 Ağustos 1922"
+   ],
+   "answer": 2,
+   "explanation": "Mudanya Mütarekesi 11 Ekim 1922'de imzalanmıştır.",
+   "source": "Vikipedi: Mudanya Mütarekesi · tr.wikipedia.org/wiki/Mudanya_Mütarekesi"
+  },
+  {
+   "id": "th-162",
+   "q": "Osmanlı Devleti'nin Sevr Antlaşması'nı imzaladığı tarih hangisidir?",
+   "choices": [
+    "10 Ağustos 1920",
+    "24 Temmuz 1923",
+    "11 Ekim 1922",
+    "23 Nisan 1920",
+    "30 Ekim 1918"
+   ],
+   "answer": 0,
+   "explanation": "Sevr Antlaşması 10 Ağustos 1920'de imzalanmıştır.",
+   "source": "Vikipedi: Sevr Antlaşması · tr.wikipedia.org/wiki/Sevr_Antlaşması"
+  },
+  {
+   "id": "th-163",
+   "q": "Osmanlı Devleti I. Dünya Savaşı'nda hangi ateşkes antlaşmasıyla savaştan çekilmiştir?",
+   "choices": [
+    "Lozan Antlaşması",
+    "Sevr Antlaşması",
+    "Mudanya Mütarekesi",
+    "Ankara Antlaşması",
+    "Mondros Ateşkes Antlaşması"
+   ],
+   "answer": 4,
+   "explanation": "Mondros Ateşkes Antlaşması 30 Ekim 1918'de imzalanmıştır.",
+   "source": "Vikipedi: Mondros Ateşkes Antlaşması · tr.wikipedia.org/wiki/Mondros_Ateşkes_Antlaşması"
+  },
+  {
+   "id": "th-164",
+   "q": "Birinci İnönü Muharebesi hangi yıl yapılmıştır?",
+   "choices": [
+    "1922",
+    "1920",
+    "1919",
+    "1923",
+    "1921"
+   ],
+   "answer": 4,
+   "explanation": "Birinci İnönü Muharebesi Ocak 1921'de yapılmıştır.",
+   "source": "Vikipedi: Birinci İnönü Muharebesi · tr.wikipedia.org/wiki/Birinci_İnönü_Muharebesi"
   }
  ]
 }

@@ -1260,6 +1260,104 @@
    "answer": 1,
    "explanation": "3917 m'lik Erciyes Dağı, İç Anadolu Bölgesi'nin en yüksek dağıdır.",
    "source": "Vikipedi: Erciyes Dağı · tr.wikipedia.org/wiki/Erciyes_Dağı"
+  },
+  {
+   "id": "cg-098",
+   "q": "Marmara Denizi hangi iki boğaz arasında yer alır?",
+   "choices": [
+    "Çanakkale Boğazı ve Cebelitarık",
+    "İstanbul ve Çanakkale boğazları",
+    "Kerç ve Basra",
+    "İstanbul Boğazı ve Süveyş Kanalı",
+    "Bering ve Hürmüz"
+   ],
+   "answer": 1,
+   "explanation": "Marmara Denizi, İstanbul Boğazı ile Çanakkale Boğazı arasında yer alır.",
+   "source": "Vikipedi: Marmara Denizi · tr.wikipedia.org/wiki/Marmara_Denizi"
+  },
+  {
+   "id": "cg-099",
+   "q": "Türkiye'nin sınırları içinde doğup denize dökülen en uzun akarsu hangisidir?",
+   "choices": [
+    "Yeşilırmak",
+    "Gediz",
+    "Sakarya",
+    "Kızılırmak",
+    "Fırat"
+   ],
+   "answer": 3,
+   "explanation": "Kızılırmak, Türkiye sınırları içinde doğup yine Türkiye'de denize dökülen en uzun akarsudur.",
+   "source": "Vikipedi: Kızılırmak · tr.wikipedia.org/wiki/Kızılırmak"
+  },
+  {
+   "id": "cg-100",
+   "q": "Türkiye'nin en büyük gölü hangisidir?",
+   "choices": [
+    "Tuz Gölü",
+    "Atatürk Barajı Gölü",
+    "Beyşehir Gölü",
+    "Eğirdir Gölü",
+    "Van Gölü"
+   ],
+   "answer": 4,
+   "explanation": "Van Gölü, Türkiye'nin en büyük gölüdür.",
+   "source": "Vikipedi: Van Gölü · tr.wikipedia.org/wiki/Van_Gölü"
+  },
+  {
+   "id": "cg-101",
+   "q": "Uludağ hangi ilimizin sınırları içindedir?",
+   "choices": [
+    "Sakarya",
+    "Balıkesir",
+    "Kütahya",
+    "Bursa",
+    "Bilecik"
+   ],
+   "answer": 3,
+   "explanation": "Uludağ Bursa ilinde yer alır.",
+   "source": "Vikipedi: Uludağ · tr.wikipedia.org/wiki/Uludağ"
+  },
+  {
+   "id": "cg-102",
+   "q": "Kaçkar Dağları hangi bölgemizde yer alır?",
+   "choices": [
+    "Karadeniz Bölgesi",
+    "İç Anadolu Bölgesi",
+    "Akdeniz Bölgesi",
+    "Ege Bölgesi",
+    "Marmara Bölgesi"
+   ],
+   "answer": 0,
+   "explanation": "Kaçkar Dağları Doğu Karadeniz Dağları'nın bir parçasıdır.",
+   "source": "Vikipedi: Kaçkar Dağları · tr.wikipedia.org/wiki/Kaçkar_Dağları"
+  },
+  {
+   "id": "cg-103",
+   "q": "Atatürk Barajı hangi akarsu üzerindedir?",
+   "choices": [
+    "Sakarya",
+    "Fırat",
+    "Seyhan",
+    "Dicle",
+    "Kızılırmak"
+   ],
+   "answer": 1,
+   "explanation": "Atatürk Barajı Fırat Nehri üzerindedir.",
+   "source": "Vikipedi: Atatürk Barajı · tr.wikipedia.org/wiki/Atatürk_Barajı"
+  },
+  {
+   "id": "cg-104",
+   "q": "Meriç Nehri Türkiye'nin hangi bölgesinde yer alır?",
+   "choices": [
+    "Karadeniz Bölgesi",
+    "İç Anadolu Bölgesi",
+    "Ege Bölgesi",
+    "Akdeniz Bölgesi",
+    "Marmara Bölgesi (Trakya)"
+   ],
+   "answer": 4,
+   "explanation": "Meriç Nehri Trakya'da, Türkiye-Bulgaristan-Yunanistan sınırında akar ve Ege Denizi'ne dökülür.",
+   "source": "Vikipedi: Meriç Nehri · tr.wikipedia.org/wiki/Meriç_Nehri"
   }
  ]
 }
