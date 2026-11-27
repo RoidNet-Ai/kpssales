@@ -1,0 +1,23 @@
+# Fact verification ledger (KPSS ALES Deneme ve Soru)
+
+Only items listed as verified below were checked against a source that was opened. Everything else is unverified and must not be described as verified.
+
+## Verified against opened official sources
+- T.C. Anayasası full text (TBMM Basımevi, Ağustos 2020 edition PDF, https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/0e96a18f-24e8-41dd-ae87-18e19e3f4eb9.pdf): every "Anayasa m. N" question in the vatandaşlık bank was compared with the article text (m. 1-10, 13, 17, 20, 21, 25, 33, 35, 42, 48, 56, 60, 66, 67, 73-77, 83, 87-89, 94, 101, 104, 106, 117-119, 146-148, 150, 154, 155, 159, 160, 175).
+- Türk Medeni Kanunu (TBMM publication of Law 4721, https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc086/kanuntbmmc086/kanuntbmmc08604721.pdf): m. 11, 28, 124. Note: this is the enactment-era text, not a current consolidated version.
+- MEB Atatürk chronology (https://meb.gov.tr/ataturk/Hayati/Kronoloji): Samsun, Havza, Amasya, Erzurum, Sivas, TBMM 23 Nisan 1920, Misak-ı Millî, Büyük Taarruz, Mudanya, saltanat, Lozan, Cumhuriyet, halifelik, şapka, Medeni Kanun, harf, kadın hakları 1934, soyadı, TDK, Montrö, Atatürk's death.
+- T.C. Dışişleri Bakanlığı: BM (https://www.mfa.gov.tr/birlesmis-milletler-teskilati-ve-turkiye.tr.mfa), AİHS bireysel başvuru 1987 (https://www.mfa.gov.tr/insan-haklari-ve-avrupa-konseyi.tr.mfa), NATO 1952 (https://www.mfa.gov.tr/nato.tr.mfa).
+- TBMM speech page for Hatay 1939 and Kıbrıs 20 Temmuz 1974 (https://www.tbmm.gov.tr/milletvekili/UyeGenelKurulKonusmalariDetay?eid=126358).
+- TDV İslâm Ansiklopedisi: Mohaç 1526, Küçük Kaynarca 1774, Ankara 1402, Preveze 1538, Karlofça 1699, Çaldıran 1514, Dandanakan 1040, Miryokefalon 1176, Kösedağ 1243, Yaya ve Müsellem under Orhan Bey. Edirne's conquest date is disputed there (1361-1369).
+- TDK Yazım Kuralları pages (de/da, ki, mi, bitişik ve ayrı birleşik kelimeler) and the TDK sözlük (herkes, şoför, her şey, hiçbir).
+
+## Corrections made in this pass
+- TMK m. 124: marriage age is 17 (16 only by court permission). The bank said 18. Fixed.
+- Başkomutanlık: Anayasa m. 117, not m. 104. Fixed.
+- İptal davası (m. 150): Cumhurbaşkanı, the two largest party groups in TBMM, and one fifth of members. Fixed.
+- CBK limits (m. 104) and Sayıştay scope (m. 160) wording corrected to match the text.
+
+## Not verified
+- Türkçe items "yalnız", "bir şey" (sözlük lookup failed).
+- Most other tarih items (early Turkish states, many Osmanlı items, many Atatürk-era items not in the chronology), coğrafya items, ALES Sözel reasoning items, general Türkçe grammar items. They are written from general knowledge.
+- Maths and ALES Sayısal answers are computed by code and recomputed by gen/verify.py. That checks arithmetic, not the wording of the question.
