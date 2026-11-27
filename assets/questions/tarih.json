@@ -1862,6 +1862,314 @@
    "answer": 0,
    "explanation": "27 Mayıs 1960'ta askerî müdahale yapılmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-134",
+   "q": "Göktürklerde hükümdara ne ad verilirdi?",
+   "choices": [
+    "Kağan (Han)",
+    "Sultan",
+    "Şah",
+    "Bey",
+    "Emir"
+   ],
+   "answer": 0,
+   "explanation": "Göktürk hükümdarına kağan (kağan/han) denirdi.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-135",
+   "q": "Orhun Yazıtları hangi yılda Vilhelm Thomsen tarafından okunmuştur?",
+   "choices": [
+    "1893",
+    "1693",
+    "1993",
+    "1793",
+    "1593"
+   ],
+   "answer": 0,
+   "explanation": "Yazıtlar 1893'te Danimarkalı Thomsen tarafından çözülmüştür.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-136",
+   "q": "Türklerin kullandığı ilk yazı sistemi hangisidir?",
+   "choices": [
+    "Göktürk (Orhun) alfabesi",
+    "Latin alfabesi",
+    "Arap alfabesi",
+    "Kiril alfabesi",
+    "Yunan alfabesi"
+   ],
+   "answer": 0,
+   "explanation": "Bilinen ilk Türk yazısı Göktürk (Orhun) alfabesidir.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-137",
+   "q": "Hunlarda ordu hangi sisteme göre örgütlenmiştir?",
+   "choices": [
+    "Onlu sistem",
+    "Tımar",
+    "Devşirme",
+    "Ocak",
+    "Vakıf"
+   ],
+   "answer": 0,
+   "explanation": "Hun ordusu onlu sistemle düzenlenmiştir; bu sistem sonraki Türk devletlerinde de kullanılmıştır.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-138",
+   "q": "Selçukluların Anadolu'daki ilk büyük başarısı olan Malazgirt'ten sonra kurulan ilk Türk beyliklerinden biri hangisidir?",
+   "choices": [
+    "Danişmendliler",
+    "Karamanoğulları",
+    "Osmanlılar",
+    "Dulkadiroğulları",
+    "Ramazanoğulları"
+   ],
+   "answer": 0,
+   "explanation": "Danişmendliler, Anadolu'nun ilk Türk beyliklerindendir.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-139",
+   "q": "Selçuklu Devleti'nin kurucu hükümdarı kimdir?",
+   "choices": [
+    "Tuğrul Bey",
+    "Alparslan",
+    "Melikşah",
+    "Sencer",
+    "Barkyaruk"
+   ],
+   "answer": 0,
+   "explanation": "Büyük Selçuklu Devleti'nin kurucusu Tuğrul Bey'dir.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-140",
+   "q": "Büyük Selçuklu Devleti'nin en geniş sınırlarına ulaştığı dönem hangi hükümdarınındır?",
+   "choices": [
+    "Melikşah",
+    "Alparslan",
+    "Tuğrul",
+    "Sencer",
+    "Çağrı"
+   ],
+   "answer": 0,
+   "explanation": "Selçuklu en geniş sınırlarına Melikşah döneminde ulaşmıştır.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-141",
+   "q": "Osmanlı Devleti'nde 'şeyhülislam' hangi alanın başındaki kişidir?",
+   "choices": [
+    "İlmiye (din ve hukuk)",
+    "Seyfiye",
+    "Kalemiye",
+    "Askerî",
+    "Maliye"
+   ],
+   "answer": 0,
+   "explanation": "Şeyhülislam, ilmiye sınıfının başıdır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-142",
+   "q": "Osmanlı'da maliyenin başındaki kişiye ne denir?",
+   "choices": [
+    "Defterdar",
+    "Nişancı",
+    "Kazasker",
+    "Reisülküttap",
+    "Kaptan-ı Derya"
+   ],
+   "answer": 0,
+   "explanation": "Defterdar, maliyenin başındaki yöneticidir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-143",
+   "q": "Osmanlı donanmasının başındaki komutan kimdir?",
+   "choices": [
+    "Kaptan-ı Derya",
+    "Yeniçeri Ağası",
+    "Sadrazam",
+    "Beylerbeyi",
+    "Vali"
+   ],
+   "answer": 0,
+   "explanation": "Kaptan-ı Derya, donanma komutanıdır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-144",
+   "q": "Osmanlı'da 'Divan-ı Hümayun' ne işe yarardı?",
+   "choices": [
+    "Devletin en üst yönetim ve yargı kurulu",
+    "Askerî okul",
+    "Vergi toplama",
+    "Vakıf yönetimi",
+    "Medrese"
+   ],
+   "answer": 0,
+   "explanation": "Divan-ı Hümayun, devlet işlerinin görüşüldüğü en önemli kuruldur.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-145",
+   "q": "Osmanlı Devleti'nde II. Mahmud döneminde kurulan ordu hangisidir?",
+   "choices": [
+    "Asakir-i Mansure-i Muhammediye",
+    "Yeniçeri",
+    "Nizam-ı Cedit",
+    "Timarlı Sipahi",
+    "Akıncı"
+   ],
+   "answer": 0,
+   "explanation": "Yeniçeri Ocağı'nın kaldırılmasından sonra Asakir-i Mansure-i Muhammediye kurulmuştur.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-146",
+   "q": "III. Selim döneminde kurulan yeni ordu hangisidir?",
+   "choices": [
+    "Nizam-ı Cedit",
+    "Asakir-i Mansure",
+    "Yeniçeri",
+    "Kuva-yi Milliye",
+    "Redif"
+   ],
+   "answer": 0,
+   "explanation": "III. Selim yeni bir ordu olarak Nizam-ı Cedit'i kurmuştur.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-147",
+   "q": "Osmanlı'da ilk anayasa hangisidir?",
+   "choices": [
+    "Kanun-i Esasi (1876)",
+    "Sened-i İttifak",
+    "Tanzimat Fermanı",
+    "Islahat Fermanı",
+    "1921 Anayasası"
+   ],
+   "answer": 0,
+   "explanation": "Osmanlı'nın ilk anayasası Kanun-i Esasi'dir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-148",
+   "q": "Sened-i İttifak hangi padişah döneminde imzalanmıştır?",
+   "choices": [
+    "II. Mahmud",
+    "III. Selim",
+    "Abdülmecid",
+    "Abdülaziz",
+    "II. Abdülhamid"
+   ],
+   "answer": 0,
+   "explanation": "Sened-i İttifak 1808'de II. Mahmud döneminde imzalanmıştır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-149",
+   "q": "Balkan Savaşları hangi yıllarda yaşanmıştır?",
+   "choices": [
+    "1912-1913",
+    "1914-1918",
+    "1919-1922",
+    "1877-1878",
+    "1897"
+   ],
+   "answer": 0,
+   "explanation": "Balkan Savaşları 1912-1913 yıllarındadır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-150",
+   "q": "93 Harbi olarak bilinen Osmanlı-Rus Savaşı hangi yıllarda yapılmıştır?",
+   "choices": [
+    "1877-1878",
+    "1912-1913",
+    "1914-1918",
+    "1897",
+    "1853-1856"
+   ],
+   "answer": 0,
+   "explanation": "93 Harbi (1877-1878) Rus savaşıdır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-151",
+   "q": "Kırım Savaşı hangi yıllarda olmuştur?",
+   "choices": [
+    "1853-1856",
+    "1877-1878",
+    "1912-1913",
+    "1768-1774",
+    "1683-1699"
+   ],
+   "answer": 0,
+   "explanation": "Kırım Savaşı 1853-1856 arasındadır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-152",
+   "q": "Küçük Kaynarca Antlaşması hangi yılda imzalanmıştır?",
+   "choices": [
+    "1774",
+    "1699",
+    "1856",
+    "1878",
+    "1913"
+   ],
+   "answer": 0,
+   "explanation": "Küçük Kaynarca (1774) Osmanlı-Rus Antlaşması'dır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-153",
+   "q": "Mudros'tan sonra İzmir'in işgali hangi tarihte başlamıştır?",
+   "choices": [
+    "15 Mayıs 1919",
+    "19 Mayıs 1919",
+    "30 Ekim 1918",
+    "23 Nisan 1920",
+    "26 Ağustos 1922"
+   ],
+   "answer": 0,
+   "explanation": "Yunanlar 15 Mayıs 1919'da İzmir'e çıkmışlardır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-154",
+   "q": "Kuva-yi Milliye ne demektir?",
+   "choices": [
+    "Millî Kuvvetler (halk direniş birlikleri)",
+    "Düzenli ordu",
+    "Donanma",
+    "Yeniçeriler",
+    "Saray muhafızları"
+   ],
+   "answer": 0,
+   "explanation": "Kuva-yi Milliye, Millî Mücadele'nin başında yerel direniş birlikleridir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-155",
+   "q": "Ankara'nın başkent yapılması hangi yılda olmuştur?",
+   "choices": [
+    "1923",
+    "1920",
+    "1924",
+    "1919",
+    "1926"
+   ],
+   "answer": 0,
+   "explanation": "Ankara 13 Ekim 1923'te başkent ilan edilmiştir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
   }
  ]
 }

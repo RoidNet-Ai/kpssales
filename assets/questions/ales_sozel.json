@@ -812,6 +812,202 @@
    "answer": 0,
    "explanation": "Sıra Ali, Veli, Selim'dir; en arkada Selim bulunur.",
    "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-059",
+   "q": "Üç kardeşten Ahmet, Mehmet'ten büyük; Mehmet, Ali'den büyüktür. Buna göre en küçük kimdir?",
+   "choices": [
+    "Ali",
+    "Ahmet",
+    "Mehmet",
+    "Ahmet ve Ali",
+    "Belirlenemez"
+   ],
+   "answer": 0,
+   "explanation": "Ahmet > Mehmet > Ali olduğundan en küçük Ali'dir.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-060",
+   "q": "Bir sınıftaki öğrencilerin tamamı gözlüklüdür. Aslı bu sınıfın öğrencisidir. Buna göre Aslı hakkında kesin olarak ne söylenebilir?",
+   "choices": [
+    "Gözlüklüdür.",
+    "Gözlüksüzdür.",
+    "Başarılıdır.",
+    "Uzundur.",
+    "Öğretmendir."
+   ],
+   "answer": 0,
+   "explanation": "Sınıftaki herkes gözlüklü olduğundan Aslı gözlüklüdür.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-061",
+   "q": "'Bazı öğrenciler çalışkandır.' önermesi doğruysa aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "En az bir çalışkan öğrenci vardır.",
+    "Bütün öğrenciler çalışkandır.",
+    "Hiçbir öğrenci çalışkan değildir.",
+    "Bütün çalışkanlar öğrencidir.",
+    "Çalışkan olmayan öğrenci yoktur."
+   ],
+   "answer": 0,
+   "explanation": "'Bazı' en az bir anlamına gelir.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-062",
+   "q": "Bir bahçede yalnızca elma ve armut ağaçları vardır. 12 ağaçtan 5'i elma ise kaçı armuttur?",
+   "choices": [
+    "7",
+    "5",
+    "12",
+    "17",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "12 − 5 = 7.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-063",
+   "q": "Bir sayı dizisi 2, 4, 8, 16, ... şeklinde devam ediyorsa sonraki terim kaçtır?",
+   "choices": [
+    "32",
+    "24",
+    "20",
+    "30",
+    "18"
+   ],
+   "answer": 0,
+   "explanation": "Her terim 2 ile çarpılıyor: 16 × 2 = 32.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-064",
+   "q": "1, 4, 9, 16, ... dizisinde sonraki terim kaçtır?",
+   "choices": [
+    "25",
+    "20",
+    "24",
+    "30",
+    "32"
+   ],
+   "answer": 0,
+   "explanation": "Dizi kareler: 1², 2², 3², 4², 5² = 25.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-065",
+   "q": "A, C, E, G, ... harf dizisinde sonraki harf hangisidir?",
+   "choices": [
+    "I",
+    "H",
+    "J",
+    "K",
+    "F"
+   ],
+   "answer": 0,
+   "explanation": "Harfler birer atlayarak ilerler: G'den sonra I gelir.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-066",
+   "q": "Ali, Veli'den iki yaş büyüktür. Veli 10 yaşındaysa Ali kaç yaşındadır?",
+   "choices": [
+    "12",
+    "8",
+    "10",
+    "14",
+    "11"
+   ],
+   "answer": 0,
+   "explanation": "10 + 2 = 12.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-067",
+   "q": "'Yalnızca çalışanlar başarılı olur.' önermesine göre hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Başarılı olan çalışmıştır.",
+    "Çalışan başarılı olur.",
+    "Başarılı olan çalışmamıştır.",
+    "Çalışmayan başarılı olabilir.",
+    "Herkes çalışır."
+   ],
+   "answer": 0,
+   "explanation": "Başarı için çalışmak gerekli olduğundan, başarılı olan çalışmıştır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-068",
+   "q": "Hiçbir kedi köpek değildir. Tekir kedidir. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Tekir köpek değildir.",
+    "Tekir köpektir.",
+    "Tekir hayvan değildir.",
+    "Tüm köpekler kedidir.",
+    "Tekir uzundur."
+   ],
+   "answer": 0,
+   "explanation": "Hiçbir kedi köpek olmadığından kedi olan Tekir de köpek değildir.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-069",
+   "q": "Bir bidonun yarısı doludur. 5 litre daha eklenince dörtte üçü dolu oluyor. Bidonun hacmi kaç litredir?",
+   "choices": [
+    "20",
+    "10",
+    "15",
+    "25",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "3/4 − 1/2 = 1/4 hacim = 5 L ⇒ hacim = 20 L.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-070",
+   "q": "Kitap fiyatı 80 TL iken %25 indirim yapılırsa yeni fiyat nedir?",
+   "choices": [
+    "60 TL",
+    "55 TL",
+    "65 TL",
+    "70 TL",
+    "50 TL"
+   ],
+   "answer": 0,
+   "explanation": "80 × 0,75 = 60 TL.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-071",
+   "q": "Bir gün 3 saat çalışan bir işçi, 5 günde kaç saat çalışır?",
+   "choices": [
+    "15",
+    "8",
+    "10",
+    "12",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "3 × 5 = 15 saat.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-072",
+   "q": "'Dilimizi güzel kullanmak, onu korumanın en kolay yoludur.' cümlesinde asıl vurgulanan nedir?",
+   "choices": [
+    "Dili doğru ve özenle kullanmanın önemi",
+    "Dilin tarihi",
+    "Başka dillerin zorluğu",
+    "Yazım kurallarının gereksizliği",
+    "Dilin değişmezliği"
+   ],
+   "answer": 0,
+   "explanation": "Cümle, dili güzel kullanmayı dili korumanın yolu olarak gösterir.",
+   "source": "Paragraf anlama ve sözel mantık"
   }
  ]
 }
