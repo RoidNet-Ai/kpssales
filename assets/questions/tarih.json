@@ -1666,6 +1666,202 @@
    "answer": 2,
    "explanation": "Saltanat 1 Kasım 1922'de kaldırılmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-120",
+   "q": "Osmanlı'nın başkenti sırasıyla hangisidir?",
+   "choices": [
+    "Bursa, Edirne, İstanbul",
+    "Edirne, Bursa, İstanbul",
+    "İstanbul, Bursa, Edirne",
+    "Ankara, Bursa, İstanbul",
+    "Bursa, İstanbul, Edirne"
+   ],
+   "answer": 0,
+   "explanation": "Osmanlı başkentleri: Bursa, Edirne, İstanbul.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-121",
+   "q": "Edirne hangi Osmanlı padişahı döneminde fethedilmiştir (başkent yapılmıştır)?",
+   "choices": [
+    "I. Murad",
+    "Orhan Bey",
+    "II. Murad",
+    "Fatih",
+    "Yıldırım Bayezid"
+   ],
+   "answer": 0,
+   "explanation": "Edirne I. Murad döneminde fethedilmiş ve başkent yapılmıştır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-122",
+   "q": "Çaldıran Savaşı (1514) hangi devlete karşı yapılmıştır?",
+   "choices": [
+    "Safeviler",
+    "Memlükler",
+    "Bizans",
+    "Macarlar",
+    "Venedik"
+   ],
+   "answer": 0,
+   "explanation": "Yavuz Sultan Selim, Çaldıran'da Safevi Devleti'ni yenmiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-123",
+   "q": "Mohaç Savaşı (1526) hangi padişah döneminde kazanılmıştır?",
+   "choices": [
+    "Kanuni Sultan Süleyman",
+    "Yavuz Sultan Selim",
+    "II. Selim",
+    "III. Murad",
+    "Fatih"
+   ],
+   "answer": 0,
+   "explanation": "Mohaç Meydan Muharebesi Kanuni döneminde 1526'da kazanılmıştır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-124",
+   "q": "I. Kosova Savaşı (1389) hangi Osmanlı hükümdarının döneminde yapılmıştır?",
+   "choices": [
+    "I. Murad",
+    "Yıldırım Bayezid",
+    "II. Murad",
+    "Fatih",
+    "Orhan"
+   ],
+   "answer": 0,
+   "explanation": "Savaş I. Murad döneminde yapılmıştır; I. Murad bu savaşta şehit olmuştur.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-125",
+   "q": "Ankara Savaşı (1402) hangi iki hükümdar arasında yapılmıştır?",
+   "choices": [
+    "Yıldırım Bayezid ve Timur",
+    "Fatih ve Uzun Hasan",
+    "Kanuni ve Şah Tahmasp",
+    "Orhan ve Bizans",
+    "Mete ve Çin"
+   ],
+   "answer": 0,
+   "explanation": "Ankara Savaşı'nda Yıldırım Bayezid, Timur'a yenilmiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-126",
+   "q": "Osmanlı'da 'Fetret Devri' hangi savaştan sonra başlamıştır?",
+   "choices": [
+    "Ankara Savaşı",
+    "Mohaç Savaşı",
+    "Kosova Savaşı",
+    "Niğbolu Savaşı",
+    "Çaldıran Savaşı"
+   ],
+   "answer": 0,
+   "explanation": "1402 Ankara Savaşı'ndan sonra şehzadeler arasında taht mücadeleleri yaşanmıştır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-127",
+   "q": "Selçuklu'nun ilk hükümdarı Tuğrul Bey hangi savaşla Gazneliler'e karşı büyük başarı kazanmıştır?",
+   "choices": [
+    "Dandanakan Savaşı",
+    "Malazgirt",
+    "Pasinler",
+    "Miryokefalon",
+    "Kösedağ"
+   ],
+   "answer": 0,
+   "explanation": "Dandanakan Savaşı (1040) ile Selçuklular kuruluşlarını tamamlamıştır.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-128",
+   "q": "Miryokefalon Savaşı (1176) hangi Anadolu Selçuklu Sultanı döneminde yapılmıştır?",
+   "choices": [
+    "II. Kılıç Arslan",
+    "I. Kılıç Arslan",
+    "Alaeddin Keykubad",
+    "Gıyaseddin Keyhüsrev",
+    "Alparslan"
+   ],
+   "answer": 0,
+   "explanation": "Miryokefalon'da II. Kılıç Arslan, Bizans'ı yenmiştir.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-129",
+   "q": "Atatürk'ün 'Egemenlik kayıtsız şartsız milletindir' sözü hangi kurumla özdeşleşmiştir?",
+   "choices": [
+    "TBMM",
+    "Saltanat",
+    "Halifelik",
+    "Divan",
+    "Şeyhülislamlık"
+   ],
+   "answer": 0,
+   "explanation": "Bu ifade Millî Egemenlik ilkesini ve TBMM'yi vurgular.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-130",
+   "q": "Türkiye Cumhuriyeti'nin ilk anayasası hangisidir?",
+   "choices": [
+    "1921 Teşkilat-ı Esasiye Kanunu",
+    "1876 Kanun-i Esasi",
+    "1924 Anayasası",
+    "1961 Anayasası",
+    "1982 Anayasası"
+   ],
+   "answer": 0,
+   "explanation": "1921 Teşkilat-ı Esasiye Kanunu, TBMM'nin ilk anayasasıdır; ardından 1924 Anayasası kabul edilmiştir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-131",
+   "q": "Türkiye'de Latin harflerine geçişte kurulan okullar hangileridir?",
+   "choices": [
+    "Millet Mektepleri",
+    "Medreseler",
+    "Sıbyan Mektepleri",
+    "Enderun",
+    "Darülfünun"
+   ],
+   "answer": 0,
+   "explanation": "Millet Mektepleri 1928'de açılmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-132",
+   "q": "Türkiye'nin Birleşmiş Milletler'e üye olduğu yıl hangisidir?",
+   "choices": [
+    "1945",
+    "1949",
+    "1952",
+    "1960",
+    "1974"
+   ],
+   "answer": 0,
+   "explanation": "Türkiye BM kurucu üyelerindendir; 1945'te üye olmuştur.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-133",
+   "q": "27 Mayıs 1960 olayı Türkiye'de neyi ifade eder?",
+   "choices": [
+    "Askerî müdahale",
+    "Yeni parti kuruluşu",
+    "Seçim",
+    "Barış anlaşması",
+    "Anayasa referandumu"
+   ],
+   "answer": 0,
+   "explanation": "27 Mayıs 1960'ta askerî müdahale yapılmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
   }
  ]
 }

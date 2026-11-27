@@ -994,6 +994,174 @@
    "answer": 0,
    "explanation": "İstanbul Boğazı Karadeniz ile Marmara Denizi arasındadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-072",
+   "q": "Aşağıdakilerden hangisi Türkiye'nin akarsularından biridir?",
+   "choices": [
+    "Meriç",
+    "Ren",
+    "Ganj",
+    "Volga",
+    "Seine"
+   ],
+   "answer": 0,
+   "explanation": "Meriç, Trakya'da Türkiye ile Yunanistan sınırında akar.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-073",
+   "q": "Aşağıdakilerden hangisi Türkiye'de bir gölün adıdır?",
+   "choices": [
+    "Beyşehir",
+    "Titicaca",
+    "Victoria",
+    "Baykal",
+    "Ontario"
+   ],
+   "answer": 0,
+   "explanation": "Beyşehir Gölü, Türkiye'nin tatlı su gölleri arasındadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-074",
+   "q": "Aşağıdakilerden hangisi Türkiye'de Akdeniz Bölgesi'nde yer alır?",
+   "choices": [
+    "Antalya",
+    "Samsun",
+    "Erzurum",
+    "Denizli",
+    "Bursa"
+   ],
+   "answer": 0,
+   "explanation": "Antalya Akdeniz Bölgesi'ndedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-075",
+   "q": "Aşağıdakilerden hangisi Marmara Bölgesi'nde yer alır?",
+   "choices": [
+    "Tekirdağ",
+    "Rize",
+    "Mersin",
+    "Aydın",
+    "Erzurum"
+   ],
+   "answer": 0,
+   "explanation": "Tekirdağ Marmara Bölgesi'ndedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-076",
+   "q": "Aşağıdakilerden hangisi Güneydoğu Anadolu Bölgesi'nde yer alır?",
+   "choices": [
+    "Gaziantep",
+    "Samsun",
+    "Sinop",
+    "Bolu",
+    "Çorum"
+   ],
+   "answer": 0,
+   "explanation": "Gaziantep Güneydoğu Anadolu Bölgesi'ndedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-077",
+   "q": "Aşağıdakilerden hangisi İç Anadolu Bölgesi'nde yer alır?",
+   "choices": [
+    "Kayseri",
+    "Trabzon",
+    "Hatay",
+    "Manisa",
+    "Van"
+   ],
+   "answer": 0,
+   "explanation": "Kayseri İç Anadolu Bölgesi'ndedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-078",
+   "q": "Aşağıdakilerden hangisi Doğu Anadolu Bölgesi'nde yer alır?",
+   "choices": [
+    "Erzurum",
+    "Konya",
+    "Antalya",
+    "İzmir",
+    "Edirne"
+   ],
+   "answer": 0,
+   "explanation": "Erzurum Doğu Anadolu Bölgesi'ndedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-079",
+   "q": "Dünyada en çok nüfusa sahip kıta hangisidir?",
+   "choices": [
+    "Asya",
+    "Avrupa",
+    "Afrika",
+    "Amerika",
+    "Okyanusya"
+   ],
+   "answer": 0,
+   "explanation": "Asya en kalabalık kıtadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-080",
+   "q": "Dünyanın en büyük kıtası hangisidir?",
+   "choices": [
+    "Asya",
+    "Afrika",
+    "Avrupa",
+    "Antarktika",
+    "Okyanusya"
+   ],
+   "answer": 0,
+   "explanation": "Asya yüzölçümü bakımından en büyük kıtadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-081",
+   "q": "Aşağıdakilerden hangisi dünyanın en küçük kıtasıdır?",
+   "choices": [
+    "Okyanusya (Avustralya)",
+    "Avrupa",
+    "Antarktika",
+    "Güney Amerika",
+    "Afrika"
+   ],
+   "answer": 0,
+   "explanation": "Avustralya/Okyanusya yüzölçümü bakımından en küçük kıtadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-082",
+   "q": "Aşağıdaki ülkelerden hangisi Asya kıtasındadır?",
+   "choices": [
+    "Japonya",
+    "Fransa",
+    "Brezilya",
+    "Mısır",
+    "Kanada"
+   ],
+   "answer": 0,
+   "explanation": "Japonya Asya'dadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-083",
+   "q": "Aşağıdaki ülkelerden hangisi Avrupa'dadır?",
+   "choices": [
+    "Almanya",
+    "Hindistan",
+    "Çin",
+    "Peru",
+    "Kenya"
+   ],
+   "answer": 0,
+   "explanation": "Almanya Avrupa'dadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   }
  ]
 }

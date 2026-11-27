@@ -1162,6 +1162,104 @@
    "answer": 0,
    "explanation": "Anayasa m. 74: Dilekçe, bilgi edinme ve kamu denetçisine başvuru hakkı.",
    "source": "T.C. Anayasası (1982) m. 74"
+  },
+  {
+   "id": "vt-084",
+   "q": "Anayasa'da 'Devletin bütünlüğü' ilkesi hangi maddede yer alır?",
+   "choices": [
+    "m. 3",
+    "m. 5",
+    "m. 10",
+    "m. 20",
+    "m. 90"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 3: Devletin bütünlüğü, resmî dili, bayrağı, millî marşı ve başkenti.",
+   "source": "T.C. Anayasası (1982) m. 3"
+  },
+  {
+   "id": "vt-085",
+   "q": "Türkiye Cumhuriyeti'nin millî marşı nedir?",
+   "choices": [
+    "İstiklal Marşı",
+    "Gençlik Marşı",
+    "Onuncu Yıl Marşı",
+    "Çanakkale Türküsü",
+    "Ordu Marşı"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 3: Millî marş İstiklal Marşı'dır.",
+   "source": "T.C. Anayasası (1982) m. 3"
+  },
+  {
+   "id": "vt-086",
+   "q": "Anayasa'ya göre 'olağanüstü hâl' kim tarafından ilan edilir?",
+   "choices": [
+    "Cumhurbaşkanı",
+    "TBMM Başkanı",
+    "Anayasa Mahkemesi",
+    "Başbakan",
+    "Genelkurmay"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 119: Cumhurbaşkanı olağanüstü hâl ilan edebilir.",
+   "source": "T.C. Anayasası (1982) m. 119"
+  },
+  {
+   "id": "vt-087",
+   "q": "Bakanları kim atar?",
+   "choices": [
+    "Cumhurbaşkanı",
+    "TBMM",
+    "Cumhurbaşkanı yardımcısı",
+    "Anayasa Mahkemesi",
+    "HSK"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 106: Bakanlar Cumhurbaşkanı tarafından atanır.",
+   "source": "T.C. Anayasası (1982) m. 106"
+  },
+  {
+   "id": "vt-088",
+   "q": "Kanun teklif etme yetkisi kime aittir?",
+   "choices": [
+    "Milletvekillerine",
+    "Yargıtay",
+    "Cumhurbaşkanı",
+    "Bakanlar",
+    "Belediyelere"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 88: Kanun teklif etme yetkisi milletvekillerine aittir.",
+   "source": "T.C. Anayasası (1982) m. 88"
+  },
+  {
+   "id": "vt-089",
+   "q": "Kanunların Resmî Gazete'de yayımlanma süresi kaç gündür?",
+   "choices": [
+    "15",
+    "7",
+    "30",
+    "45",
+    "60"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 89: Cumhurbaşkanı, kabul tarihinden itibaren on beş gün içinde kanunu yayımlar.",
+   "source": "T.C. Anayasası (1982) m. 89"
+  },
+  {
+   "id": "vt-090",
+   "q": "TBMM'nin görev ve yetkilerinden biri hangisidir?",
+   "choices": [
+    "Kanun yapmak",
+    "Dava görmek",
+    "Fermanlar çıkarmak",
+    "Anayasayı iptal etmek",
+    "Hükümeti kurmak"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 87: TBMM'nin görevleri arasında kanun yapmak, değiştirmek ve kaldırmak vardır.",
+   "source": "T.C. Anayasası (1982) m. 87"
   }
  ]
 }
