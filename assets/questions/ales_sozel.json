@@ -170,34 +170,6 @@
    "source": "Sözel mantık (özgün)"
   },
   {
-   "id": "sz-013",
-   "q": "\"Eğer yağmur yağarsa maç ertelenir.\" Maç ertelenmediğine göre aşağıdakilerden hangisi kesinlikle doğrudur?",
-   "choices": [
-    "Maç erkendir.",
-    "Yağmur yağmıştır.",
-    "Maç oynanmıştır ve yağmur yağmıştır.",
-    "Yağmur yağmamıştır.",
-    "Hava soğuktur."
-   ],
-   "answer": 3,
-   "explanation": "Koşullu önermede sonuç gerçekleşmediyse (ertelenmedi), koşul da gerçekleşmemiştir (yağmur yağmamıştır).",
-   "source": "Sözel mantık (özgün)"
-  },
-  {
-   "id": "sz-014",
-   "q": "Bir adada herkes ya doğru ya da yalan söyler. Selim: \"Ben yalancıyım.\" demiştir. Bu durumda Selim'le ilgili aşağıdakilerden hangisi söylenebilir?",
-   "choices": [
-    "Böyle bir ifade çelişkili olduğundan adada geçerli olamaz.",
-    "Selim yalan söylüyordur.",
-    "Selim doğru söylüyordur.",
-    "Selim sessizdir.",
-    "Selim yalancı değildir."
-   ],
-   "answer": 0,
-   "explanation": "İfade doğruysa Selim yalancıdır, yani yalan söylemiş olur; yalansa doğru söylemiş olur. Bu çelişki nedeniyle ifade tutarsızdır.",
-   "source": "Sözel mantık (özgün)"
-  },
-  {
    "id": "sz-015",
    "q": "A, B ve C üç kardeştir. A, B'den büyük; C, A'dan küçük; B, C'den büyüktür. Yaş sıralaması büyükten küçüğe nasıldır?",
    "choices": [
@@ -660,20 +632,6 @@
    "source": "Paragraf anlama ve sözel mantık"
   },
   {
-   "id": "sz-048",
-   "q": "Bir dizide her terim bir öncekinin 2 katıdır. İlk terim 3 ise dördüncü terim kaçtır?",
-   "choices": [
-    "12",
-    "24",
-    "48",
-    "18",
-    "30"
-   ],
-   "answer": 1,
-   "explanation": "3, 6, 12, 24. Dördüncü terim 24'tür.",
-   "source": "Paragraf anlama ve sözel mantık"
-  },
-  {
    "id": "sz-049",
    "q": "Pazartesi günü başlayan bir hafta için 3 gün sonrası hangi gündür?",
    "choices": [
@@ -881,34 +839,6 @@
    ],
    "answer": 4,
    "explanation": "Her terim 2 ile çarpılıyor: 16 × 2 = 32.",
-   "source": "Paragraf anlama ve sözel mantık"
-  },
-  {
-   "id": "sz-064",
-   "q": "1, 4, 9, 16, ... dizisinde sonraki terim kaçtır?",
-   "choices": [
-    "20",
-    "25",
-    "24",
-    "30",
-    "32"
-   ],
-   "answer": 1,
-   "explanation": "Dizi kareler: 1², 2², 3², 4², 5² = 25.",
-   "source": "Paragraf anlama ve sözel mantık"
-  },
-  {
-   "id": "sz-065",
-   "q": "A, C, E, G, ... harf dizisinde sonraki harf hangisidir?",
-   "choices": [
-    "I",
-    "H",
-    "J",
-    "K",
-    "F"
-   ],
-   "answer": 0,
-   "explanation": "Harfler birer atlayarak ilerler: G'den sonra I gelir.",
    "source": "Paragraf anlama ve sözel mantık"
   },
   {

@@ -26,7 +26,7 @@
     "Evde de huzur bulamadı."
    ],
    "answer": 3,
-   "explanation": "Bağlaç olan \"de/da\" ayrı yazılır. Üçüncü cümlede bağlaç anlamı olduğu için \"Çocuklar da\" şeklinde ayrı yazılmalıdır.",
+   "explanation": "Bağlaç olan \"de/da\" ayrı yazılır. \"Çocuklarda bizimle geldi\" cümlesinde bağlaç anlamı vardır; doğrusu \"Çocuklar da\" biçimindedir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
   {
@@ -110,7 +110,7 @@
     "sarımsı"
    ],
    "answer": 3,
-   "explanation": "Pekiştirme, sıfatın başındaki ses veya heceyle yeniden oluşturulur: kırmızı → kıpkırmızı. \"-ça\" ve \"-ımsı\" küçültme eki, \"büyükçe\" ise yine küçültmedir.",
+   "explanation": "Pekiştirme, sıfatın başına ses veya hece getirilerek yapılır: kırmızı → kıpkırmızı. \"Büyükçe\" ve \"sarımsı\" ise sıfatın anlamını azaltan eklerle türemiştir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
   {
@@ -217,7 +217,7 @@
    "choices": [
     "Kitabı okuyup bitirdim.",
     "Hepimiz birlikte beraber gittik.",
-    "Yarın sabah erkenden kalkıp işe gideceğim.",
+    "Yarın sabah kalkıp işe gideceğim.",
     "Toplantı saat onda başlayacak.",
     "Çocuklar bahçede oynuyor."
    ],
@@ -481,14 +481,14 @@
    "id": "tr-035",
    "q": "Aşağıdaki sözcüklerin hangisinde ünsüz yumuşaması vardır?",
    "choices": [
-    "Ağaç - ağaca",
+    "Saç - saçı",
     "Kuş - kuşu",
     "Ev - evi",
     "Göz - gözü",
     "Kitap - kitabı"
    ],
    "answer": 4,
-   "explanation": "'Kitap' sözcüğündeki sondaki 'p', ünlüyle başlayan ek gelince 'b' olur: kitabı.",
+   "explanation": "'Kitap' sözcüğündeki sondaki 'p', ünlüyle başlayan ek gelince 'b' olur: kitabı. 'Saç - saçı', 'kuş - kuşu' gibi örneklerde ise ünsüz değişmez (saçı).",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
@@ -661,12 +661,12 @@
   },
   {
    "id": "tr-048",
-   "q": "'Dün akşam arkadaşlarımla sinemaya gittim.' cümlesinde zarf tümleci hangisidir?",
+   "q": "'Dün akşam sinemaya gittim.' cümlesinde zarf tümleci hangisidir?",
    "choices": [
-    "Arkadaşlarımla",
     "Sinemaya",
-    "Dün akşam",
     "Gittim",
+    "Dün akşam",
+    "Sinemaya gittim",
     "Hiçbiri"
    ],
    "answer": 2,
@@ -1146,7 +1146,7 @@
     "Bağlaç"
    ],
    "answer": 1,
-   "explanation": "Burada 'bu' bir adın önünde onu niteler; belgeç sıfatıdır.",
+   "explanation": "Burada 'bu' bir adın önünde durup onu işaret ederek niteler; işaret sıfatıdır. Cümle 'Bu kitap benim' biçiminde olduğu için 'bu' kitabı belirtir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
