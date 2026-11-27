@@ -81,19 +81,19 @@ void main() {
     final today = DateTime.now().toIso8601String().substring(0, 10);
     final demoAttempts = <String, int>{
       for (var i = 1; i <= 22; i++)
-        'gk-${i.toString().padLeft(3, '0')}': 1,
-      'ab-001': 1, 'ab-002': 1, 'ab-003': 1, 'ab-004': 1,
+        'mt-${i.toString().padLeft(3, '0')}': 1,
+      'th-001': 1, 'th-002': 1, 'th-003': 1, 'th-004': 1,
     };
     final demoCorrect = <String, int>{
       for (var i = 1; i <= 18; i++)
-        'gk-${i.toString().padLeft(3, '0')}': 1,
-      'ab-001': 1, 'ab-002': 1,
+        'mt-${i.toString().padLeft(3, '0')}': 1,
+      'th-001': 1, 'th-002': 1,
     };
     SharedPreferences.setMockInitialValues({
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
-        'missedStreak': {'gk-020': 0, 'gk-021': 0},
+        'missedStreak': {'mt-020': 0, 'mt-021': 0},
         'bookmarks': <String>[],
         'exams': <dynamic>[
           {
@@ -109,10 +109,9 @@ void main() {
         'themeCode': 'system',
         'dailyGoal': 20,
         'onboarded': true,
-        'targetClass': 'A',
-        'endorsements': <String>[],
+        'targetExam': 'lisans',
         'disclaimerAccepted': true,
-        'lastCategory': 'general',
+        'lastCategory': 'matematik',
       }),
     });
     final prefs = await SharedPreferences.getInstance();
@@ -120,13 +119,13 @@ void main() {
     await _snap(tester, const HomePage(), prefs, '01_home');
 
     final repo = QuestionRepository();
-    final general = await repo.questionsFor('general');
+    final general = await repo.questionsFor('matematik');
     final qs = general.take(5).toList();
     final quiz = QuizConfig(
-      title: 'General Knowledge',
+      title: 'Matematik',
       questions: qs,
       mode: QuizMode.practice,
-      categoryId: 'general',
+      categoryId: 'matematik',
     );
 
     // Answered state: pick a wrong choice, check, green/red + explanation.

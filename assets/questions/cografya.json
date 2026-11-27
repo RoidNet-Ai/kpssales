@@ -574,6 +574,188 @@
    "answer": 0,
    "explanation": "Doğu-batı yönünde boylam farkı, Dünya'nın dönüşünden dolayı yerel saat farkı yaratır. Türkiye doğu-batı arasında yaklaşık 19° boylam kadar uzandığı için yerel saat farkı yaklaşık 76 dakikadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-042",
+   "q": "Türkiye'nin en yüksek dağı hangisidir?",
+   "choices": [
+    "Erciyes",
+    "Ağrı Dağı",
+    "Uludağ",
+    "Kaçkar",
+    "Süphan"
+   ],
+   "answer": 1,
+   "explanation": "Türkiye'nin en yüksek dağı yaklaşık 5137 m ile Ağrı Dağı'dır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-043",
+   "q": "Türkiye'nin en uzun akarsuyu hangisidir?",
+   "choices": [
+    "Fırat",
+    "Kızılırmak",
+    "Sakarya",
+    "Dicle",
+    "Yeşilırmak"
+   ],
+   "answer": 1,
+   "explanation": "Tamamı Türkiye sınırları içinde akan en uzun akarsu Kızılırmak'tır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-044",
+   "q": "Türkiye'nin yüzölçümü bakımından en büyük gölü hangisidir?",
+   "choices": [
+    "Tuz Gölü",
+    "Beyşehir Gölü",
+    "Van Gölü",
+    "Eğirdir Gölü",
+    "İznik Gölü"
+   ],
+   "answer": 2,
+   "explanation": "Van Gölü, Türkiye'nin en büyük gölüdür.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-045",
+   "q": "Türkiye hangi iki yarımküre ve kıtalar arasında yer alır?",
+   "choices": [
+    "Yalnızca Asya",
+    "Asya ve Avrupa",
+    "Avrupa ve Afrika",
+    "Asya ve Afrika",
+    "Yalnızca Avrupa"
+   ],
+   "answer": 1,
+   "explanation": "Türkiye'nin büyük bölümü Asya'da, Trakya kısmı Avrupa'dadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-046",
+   "q": "Türkiye'de Karadeniz kıyılarında en çok yetiştirilen ürün aşağıdakilerden hangisidir?",
+   "choices": [
+    "Pamuk",
+    "Çay",
+    "Zeytin",
+    "Muz",
+    "Antep fıstığı"
+   ],
+   "answer": 1,
+   "explanation": "Çay, Doğu Karadeniz'in nemli ve ılık iklimi nedeniyle yetiştirilir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-047",
+   "q": "Türkiye'de pamuk yetiştiriciliği en çok hangi bölgede yapılır (Çukurova ve Güneydoğu Anadolu birlikte)?",
+   "choices": [
+    "Karadeniz",
+    "Akdeniz ve Güneydoğu Anadolu",
+    "İç Anadolu",
+    "Doğu Anadolu",
+    "Marmara"
+   ],
+   "answer": 1,
+   "explanation": "Pamuk, sıcak ve sulanabilen Çukurova ile Güneydoğu Anadolu'da yoğun yetiştirilir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-048",
+   "q": "Aşağıdakilerden hangisi Türkiye'nin komşusu değildir?",
+   "choices": [
+    "Gürcistan",
+    "Bulgaristan",
+    "Ürdün",
+    "Irak",
+    "Suriye"
+   ],
+   "answer": 2,
+   "explanation": "Türkiye'nin komşuları: Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Nahçıvan, İran, Irak ve Suriye'dir. Ürdün komşu değildir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-049",
+   "q": "Dünya'nın en büyük okyanusu hangisidir?",
+   "choices": [
+    "Atlas",
+    "Hint",
+    "Pasifik",
+    "Arktik",
+    "Güney"
+   ],
+   "answer": 2,
+   "explanation": "Pasifik (Büyük Okyanus) en büyük okyanustur.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-050",
+   "q": "Ekvator'un enlem değeri kaçtır?",
+   "choices": [
+    "0°",
+    "23° 27'",
+    "45°",
+    "66° 33'",
+    "90°"
+   ],
+   "answer": 0,
+   "explanation": "Ekvator 0° enlem dairesidir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-051",
+   "q": "Başlangıç meridyeni olarak kabul edilen 0° boylamı hangi şehirden geçer?",
+   "choices": [
+    "Paris",
+    "Greenwich (Londra)",
+    "Roma",
+    "Berlin",
+    "Madrid"
+   ],
+   "answer": 1,
+   "explanation": "Başlangıç meridyeni Londra'daki Greenwich'ten geçer.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-052",
+   "q": "Türkiye'de Akdeniz iklimi yazları nasıldır?",
+   "choices": [
+    "Sıcak ve kurak",
+    "Serin ve yağışlı",
+    "Soğuk ve kurak",
+    "Ilık ve nemli",
+    "Sıcak ve çok yağışlı"
+   ],
+   "answer": 0,
+   "explanation": "Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-053",
+   "q": "Türkiye'nin en kalabalık ili hangisidir?",
+   "choices": [
+    "Ankara",
+    "İzmir",
+    "İstanbul",
+    "Bursa",
+    "Konya"
+   ],
+   "answer": 2,
+   "explanation": "İstanbul, Türkiye'nin en fazla nüfuslu ilidir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-054",
+   "q": "Türkiye'nin yüzölçümü en büyük ili hangisidir?",
+   "choices": [
+    "Sivas",
+    "Konya",
+    "Erzurum",
+    "Van",
+    "Ankara"
+   ],
+   "answer": 1,
+   "explanation": "Yüzölçümü bakımından en büyük il Konya'dır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   }
  ]
 }

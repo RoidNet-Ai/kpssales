@@ -672,6 +672,384 @@
    "answer": 0,
    "explanation": "Ağustos 1921'de TBMM, Mustafa Kemal'e Başkomutanlık yetkisi vermiş; ardından halktan silah, giyecek, yiyecek gibi ihtiyaçları karşılamayı öngören Tekâlif-i Milliye Emirleri yayımlanmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-049",
+   "q": "İstanbul'un fethi (1453) hangi Osmanlı padişahı döneminde gerçekleşmiştir?",
+   "choices": [
+    "I. Murad",
+    "Yıldırım Bayezid",
+    "II. Mehmed",
+    "Yavuz Sultan Selim",
+    "Kanuni Sultan Süleyman"
+   ],
+   "answer": 2,
+   "explanation": "İstanbul, 29 Mayıs 1453'te II. Mehmed (Fatih) tarafından fethedilmiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-050",
+   "q": "Malazgirt Savaşı hangi yılda yapılmıştır?",
+   "choices": [
+    "1048",
+    "1071",
+    "1176",
+    "1243",
+    "1299"
+   ],
+   "answer": 1,
+   "explanation": "Büyük Selçuklu Sultanı Alparslan, 1071'de Malazgirt'te Bizans İmparatoru Romen Diyojen'i yenmiştir.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-051",
+   "q": "Osmanlı Devleti'nde ilk Divan-ı Hümayun düzenlemeleri ve kanunname çalışmalarıyla 'Kanuni' unvanıyla anılan padişah kimdir?",
+   "choices": [
+    "II. Selim",
+    "I. Süleyman",
+    "III. Murad",
+    "IV. Murad",
+    "I. Ahmed"
+   ],
+   "answer": 1,
+   "explanation": "I. Süleyman, yaptığı hukuki düzenlemeler nedeniyle 'Kanuni' olarak anılır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-052",
+   "q": "Mustafa Kemal'in Samsun'a çıkışı hangi tarihte olmuştur?",
+   "choices": [
+    "23 Nisan 1920",
+    "19 Mayıs 1919",
+    "29 Ekim 1923",
+    "30 Ağustos 1922",
+    "9 Eylül 1922"
+   ],
+   "answer": 1,
+   "explanation": "Mustafa Kemal 19 Mayıs 1919'da Samsun'a çıkarak Millî Mücadele'yi başlatmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-053",
+   "q": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+   "choices": [
+    "19 Mayıs 1919",
+    "23 Nisan 1920",
+    "30 Ekim 1918",
+    "29 Ekim 1923",
+    "3 Mart 1924"
+   ],
+   "answer": 1,
+   "explanation": "TBMM 23 Nisan 1920'de Ankara'da açılmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-054",
+   "q": "Cumhuriyet hangi tarihte ilan edilmiştir?",
+   "choices": [
+    "23 Nisan 1920",
+    "30 Ağustos 1922",
+    "29 Ekim 1923",
+    "3 Mart 1924",
+    "24 Temmuz 1923"
+   ],
+   "answer": 2,
+   "explanation": "Türkiye Cumhuriyeti 29 Ekim 1923'te ilan edilmiştir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-055",
+   "q": "Lozan Barış Antlaşması hangi yılda imzalanmıştır?",
+   "choices": [
+    "1920",
+    "1921",
+    "1922",
+    "1923",
+    "1924"
+   ],
+   "answer": 3,
+   "explanation": "Lozan Barış Antlaşması 24 Temmuz 1923'te imzalanmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-056",
+   "q": "Halifeliğin kaldırılması hangi tarihte gerçekleşmiştir?",
+   "choices": [
+    "1922",
+    "1923",
+    "1924",
+    "1925",
+    "1926"
+   ],
+   "answer": 2,
+   "explanation": "Halifelik 3 Mart 1924'te kaldırılmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-057",
+   "q": "Harf İnkılabı ile Latin harflerine dayalı yeni Türk alfabesi hangi yıl kabul edilmiştir?",
+   "choices": [
+    "1925",
+    "1926",
+    "1928",
+    "1930",
+    "1934"
+   ],
+   "answer": 2,
+   "explanation": "Yeni Türk harfleri 1 Kasım 1928'de kabul edilmiştir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-058",
+   "q": "Kadınlara milletvekili seçme ve seçilme hakkı hangi yıl verilmiştir?",
+   "choices": [
+    "1926",
+    "1930",
+    "1934",
+    "1937",
+    "1946"
+   ],
+   "answer": 2,
+   "explanation": "Kadınlara milletvekili seçme ve seçilme hakkı 1934'te tanınmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-059",
+   "q": "Soyadı Kanunu hangi yıl kabul edilmiştir?",
+   "choices": [
+    "1928",
+    "1930",
+    "1934",
+    "1938",
+    "1945"
+   ],
+   "answer": 2,
+   "explanation": "Soyadı Kanunu 1934'te kabul edilmiştir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-060",
+   "q": "Osmanlı Devleti'nin kurucusu kabul edilen kişi kimdir?",
+   "choices": [
+    "Ertuğrul Gazi",
+    "Osman Bey",
+    "Orhan Bey",
+    "I. Murad",
+    "Şeyh Edebali"
+   ],
+   "answer": 1,
+   "explanation": "Osmanlı Devleti'nin kurucusu Osman Bey kabul edilir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-061",
+   "q": "Osmanlı'da ilk düzenli (maaşlı) ordu olan Yaya ve Müsellem birlikleri hangi padişah döneminde kurulmuştur?",
+   "choices": [
+    "Osman Bey",
+    "Orhan Bey",
+    "I. Murad",
+    "Yıldırım Bayezid",
+    "I. Mehmed"
+   ],
+   "answer": 1,
+   "explanation": "Yaya ve Müsellem birlikleri Orhan Bey döneminde kurulmuştur.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-062",
+   "q": "Tanzimat Fermanı hangi padişah döneminde ilan edilmiştir?",
+   "choices": [
+    "II. Mahmud",
+    "Abdülmecid",
+    "Abdülaziz",
+    "II. Abdülhamid",
+    "III. Selim"
+   ],
+   "answer": 1,
+   "explanation": "Tanzimat Fermanı 1839'da Abdülmecid döneminde Mustafa Reşit Paşa tarafından okunmuştur.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-063",
+   "q": "Birinci Meşrutiyet hangi yıl ilan edilmiştir?",
+   "choices": [
+    "1839",
+    "1856",
+    "1876",
+    "1908",
+    "1920"
+   ],
+   "answer": 2,
+   "explanation": "Kanun-i Esasi ve Birinci Meşrutiyet 1876'da II. Abdülhamid döneminde ilan edilmiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-064",
+   "q": "Sakarya Meydan Muharebesi'nin ardından Mustafa Kemal'e hangi unvan verilmiştir?",
+   "choices": [
+    "Mareşal ve Gazi",
+    "Paşa",
+    "Ata",
+    "Başkomutan",
+    "Reis"
+   ],
+   "answer": 0,
+   "explanation": "Sakarya Zaferi'nden sonra Mustafa Kemal'e Mareşal rütbesi ve Gazi unvanı verilmiştir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-065",
+   "q": "Büyük Taarruz hangi tarihte başlamıştır?",
+   "choices": [
+    "26 Ağustos 1922",
+    "30 Ağustos 1922",
+    "9 Eylül 1922",
+    "11 Ekim 1922",
+    "24 Temmuz 1923"
+   ],
+   "answer": 0,
+   "explanation": "Büyük Taarruz 26 Ağustos 1922'de başlamış, 30 Ağustos'ta Başkomutan Meydan Muharebesi kazanılmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-066",
+   "q": "Mudanya Ateşkes Antlaşması hangi yıl imzalanmıştır?",
+   "choices": [
+    "1921",
+    "1922",
+    "1923",
+    "1924",
+    "1925"
+   ],
+   "answer": 1,
+   "explanation": "Mudanya Ateşkes Antlaşması 11 Ekim 1922'de imzalanmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-067",
+   "q": "Karahanlı Devleti'nde Türk dilinin devlet dili olarak benimsenmesinde ve İslamiyet'in kabulünde rol oynayan hükümdar kimdir?",
+   "choices": [
+    "Satuk Buğra Han",
+    "Mete",
+    "Bumin",
+    "Alp Arslan",
+    "Timur"
+   ],
+   "answer": 0,
+   "explanation": "Karahanlılarda İslamiyet'i devlet dini olarak kabul eden hükümdar Satuk Buğra Han'dır.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-068",
+   "q": "Kutadgu Bilig adlı eseri yazan Karahanlı bilgini kimdir?",
+   "choices": [
+    "Kaşgarlı Mahmud",
+    "Yusuf Has Hacib",
+    "Ahmet Yesevi",
+    "Yunus Emre",
+    "Ali Şir Nevai"
+   ],
+   "answer": 1,
+   "explanation": "Kutadgu Bilig, Yusuf Has Hacib tarafından yazılmıştır.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-069",
+   "q": "Divanü Lügati't-Türk adlı sözlüğün yazarı kimdir?",
+   "choices": [
+    "Yusuf Has Hacib",
+    "Kaşgarlı Mahmud",
+    "Edip Ahmet",
+    "Ahmet Yesevi",
+    "Barthold"
+   ],
+   "answer": 1,
+   "explanation": "Divanü Lügati't-Türk, Kaşgarlı Mahmud'un eseridir.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-070",
+   "q": "Anadolu Selçuklu Devleti'nin kurucusu kimdir?",
+   "choices": [
+    "Kutalmışoğlu Süleyman Şah",
+    "Alparslan",
+    "Melikşah",
+    "Tuğrul Bey",
+    "Çağrı Bey"
+   ],
+   "answer": 0,
+   "explanation": "Anadolu Selçuklu Devleti'nin kurucusu Kutalmışoğlu Süleyman Şah'tır.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-071",
+   "q": "Kösedağ Savaşı hangi devletle Moğollar arasında yapılmıştır?",
+   "choices": [
+    "Anadolu Selçuklu",
+    "Harezmşahlar",
+    "Memlükler",
+    "Bizans",
+    "Eyyubiler"
+   ],
+   "answer": 0,
+   "explanation": "Kösedağ Savaşı (1243) Anadolu Selçuklu Devleti ile Moğollar arasında yapılmıştır.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-072",
+   "q": "Preveze Deniz Savaşı (1538) hangi Osmanlı denizcisinin komutasında kazanılmıştır?",
+   "choices": [
+    "Piri Reis",
+    "Barbaros Hayreddin Paşa",
+    "Turgut Reis",
+    "Kemal Reis",
+    "Seydi Ali Reis"
+   ],
+   "answer": 1,
+   "explanation": "Preveze Deniz Savaşı'nda Osmanlı donanmasına Barbaros Hayreddin Paşa komuta etmiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-073",
+   "q": "Karlofça Antlaşması hangi yıl imzalanmıştır?",
+   "choices": [
+    "1571",
+    "1699",
+    "1774",
+    "1856",
+    "1878"
+   ],
+   "answer": 1,
+   "explanation": "Karlofça Antlaşması 1699'da imzalanmış, Osmanlı ilk kez büyük toprak kaybetmiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-074",
+   "q": "Sevr Antlaşması hangi yıl imzalanmıştır ve TBMM tarafından tanınmamıştır?",
+   "choices": [
+    "1918",
+    "1920",
+    "1921",
+    "1922",
+    "1923"
+   ],
+   "answer": 1,
+   "explanation": "Sevr Antlaşması 10 Ağustos 1920'de İstanbul Hükümeti tarafından imzalanmış, TBMM tanımamıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-075",
+   "q": "Misak-ı Milli son Osmanlı Mebusan Meclisi tarafından hangi yıl kabul edilmiştir?",
+   "choices": [
+    "1918",
+    "1919",
+    "1920",
+    "1921",
+    "1922"
+   ],
+   "answer": 2,
+   "explanation": "Misak-ı Millî, 28 Ocak 1920'de Mebusan Meclisi'nde kabul edilmiştir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
   }
  ]
 }

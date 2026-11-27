@@ -602,6 +602,160 @@
    "answer": 0,
    "explanation": "Madde 73: Herkes, kamu giderlerini karşılamak üzere, mali gücüne göre, vergi ödemekle yükümlüdür. Vergi, resim, harç ve benzeri mali yükümlülükler ancak kanunla konulur, değiştirilir veya kaldırılır.",
    "source": "1982 Anayasası m. 73"
+  },
+  {
+   "id": "vt-044",
+   "q": "Türkiye Cumhuriyeti'nin başkenti neresidir? (Anayasa m. 3)",
+   "choices": [
+    "İstanbul",
+    "İzmir",
+    "Ankara",
+    "Bursa",
+    "Eskişehir"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa'nın 3. maddesine göre başkent Ankara'dır.",
+   "source": "T.C. Anayasası (1982) m. 3"
+  },
+  {
+   "id": "vt-045",
+   "q": "Anayasa'ya göre Türkiye Devleti'nin resmî dili nedir?",
+   "choices": [
+    "Osmanlıca",
+    "Türkçe",
+    "İngilizce",
+    "Arapça",
+    "Farsça"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 3: Devletin dili Türkçedir.",
+   "source": "T.C. Anayasası (1982) m. 3"
+  },
+  {
+   "id": "vt-046",
+   "q": "Anayasa'nın değiştirilemez hükümleri arasında yer alan madde sayısı kaç maddedir?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "1., 2. ve 3. maddeler değiştirilemez ve değiştirilmesi teklif edilemez.",
+   "source": "T.C. Anayasası (1982) m. 4"
+  },
+  {
+   "id": "vt-047",
+   "q": "Türkiye Büyük Millet Meclisi kaç milletvekilinden oluşur?",
+   "choices": [
+    "450",
+    "550",
+    "600",
+    "650",
+    "400"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 75: TBMM 600 milletvekilinden oluşur.",
+   "source": "T.C. Anayasası (1982) m. 75"
+  },
+  {
+   "id": "vt-048",
+   "q": "Milletvekili seçilebilmek için gereken asgari yaş kaçtır?",
+   "choices": [
+    "18",
+    "21",
+    "25",
+    "30",
+    "40"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 76: Seçilme yaşı on sekizdir.",
+   "source": "T.C. Anayasası (1982) m. 76"
+  },
+  {
+   "id": "vt-049",
+   "q": "TBMM seçimleri kaç yılda bir yapılır?",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 77: TBMM ve Cumhurbaşkanlığı seçimleri beş yılda bir yapılır.",
+   "source": "T.C. Anayasası (1982) m. 77"
+  },
+  {
+   "id": "vt-050",
+   "q": "Cumhurbaşkanı'nın görev süresi kaç yıldır?",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 101: Cumhurbaşkanının görev süresi beş yıldır.",
+   "source": "T.C. Anayasası (1982) m. 101"
+  },
+  {
+   "id": "vt-051",
+   "q": "Anayasa Mahkemesi kaç üyeden oluşur?",
+   "choices": [
+    "11",
+    "13",
+    "15",
+    "17",
+    "19"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 146: Anayasa Mahkemesi on beş üyeden oluşur.",
+   "source": "T.C. Anayasası (1982) m. 146"
+  },
+  {
+   "id": "vt-052",
+   "q": "Anayasa'ya göre Türkiye Devleti'nin yönetim biçimi nedir?",
+   "choices": [
+    "Monarşi",
+    "Cumhuriyet",
+    "Federasyon",
+    "Meşrutiyet",
+    "Konfederasyon"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 1: Türkiye Devleti bir Cumhuriyettir.",
+   "source": "T.C. Anayasası (1982) m. 1"
+  },
+  {
+   "id": "vt-053",
+   "q": "Anayasa'nın 2. maddesinde Cumhuriyet'in nitelikleri arasında aşağıdakilerden hangisi yer almaz?",
+   "choices": [
+    "Demokratik",
+    "Laik",
+    "Sosyal hukuk devleti",
+    "Federal",
+    "Atatürk milliyetçiliğine bağlı"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 2: demokratik, laik ve sosyal bir hukuk devleti. Federal olması yer almaz.",
+   "source": "T.C. Anayasası (1982) m. 2"
+  },
+  {
+   "id": "vt-054",
+   "q": "Anayasa'ya göre egemenlik kayıtsız şartsız kime aittir?",
+   "choices": [
+    "Cumhurbaşkanına",
+    "TBMM'ye",
+    "Milletindir",
+    "Bakanlar Kuruluna",
+    "Yargıya"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 6: Egemenlik kayıtsız şartsız Milletindir.",
+   "source": "T.C. Anayasası (1982) m. 6"
   }
  ]
 }
