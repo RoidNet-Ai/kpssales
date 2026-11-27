@@ -1,9 +1,9 @@
 # KPSS ALES Deneme ve Soru: store visuals and AI prompts
 
-Model stack: Nano Banana (Google Flow) for stills. Language of on-image text: Turkish. The app UI must come only from the real renders in `test/screenshots` (regenerate with the screenshot test). The model may only place the real image inside a device frame and add headline text. It must not redraw, restyle or invent UI. No rating stars, no "best" claims, no badges, no pass-rate or score claims.
+Model stack: Nano Banana (Google Flow) for stills. Language of on-image text: Turkish. The app UI must come only from the real renders in `store/screenshots` (running app, see tools/screenshots/README.md). The old test goldens are not used. The model may only place the real image inside a device frame and add headline text. It must not redraw, restyle or invent UI. No rating stars, no "best" claims, no badges, no pass-rate or score claims.
 
 ## Inputs to prepare
-- [ ] `Screenshot_01.png` to `Screenshot_05.png`: real renders (home, quiz answered, explanation, exam, stats), status bar and navigation bar already absent.
+- [ ] `Screenshot_01.png` to `Screenshot_05.png`: real renders from store/screenshots (home, quiz answered, explanation, exam, stats), status bar and navigation bar already absent.
 - [ ] `Ref_Icon.png`: the app icon (assets/icon/icon.png).
 
 ## Brand tokens
