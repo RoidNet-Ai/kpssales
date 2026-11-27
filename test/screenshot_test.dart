@@ -21,19 +21,18 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<void> _loadFonts() async {
-  final files = {
-    'Roboto': 'test/fonts/Roboto-Regular.ttf',
-    // Bundled with the Flutter SDK so icons render in goldens.
-    'MaterialIcons':
-        '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf',
-  };
-  for (final e in files.entries) {
-    final f = File(e.value);
-    if (!f.existsSync()) continue;
-    final loader = FontLoader(e.key)
-      ..addFont(Future.value(f.readAsBytesSync().buffer.asByteData()));
-    await loader.load();
-  }
+  // Fonts bundled with the Flutter SDK, so renders are valid offline.
+  final dir = '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts';
+  Future<ByteData> bytes(String n) async =>
+      File('$dir/$n').readAsBytesSync().buffer.asByteData();
+  final roboto = FontLoader('Roboto')
+    ..addFont(bytes('Roboto-Regular.ttf'))
+    ..addFont(bytes('Roboto-Medium.ttf'))
+    ..addFont(bytes('Roboto-Bold.ttf'));
+  await roboto.load();
+  final icons = FontLoader('MaterialIcons')
+    ..addFont(bytes('MaterialIcons-Regular.otf'));
+  await icons.load();
 }
 
 Future<void> _pumpScreen(
@@ -56,6 +55,10 @@ Future<void> _pumpScreen(
       ),
     ),
   );
+  // Asset loading is real async IO; give it time before settling.
+  await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 2)));
+  await tester.pumpAndSettle();
+  await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 2)));
   await tester.pumpAndSettle();
 }
 
