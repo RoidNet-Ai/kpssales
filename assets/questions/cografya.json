@@ -1333,34 +1333,6 @@
   },
   {
    "id": "cg-096",
-   "q": "Türkiye'nin yağış bakımından en az yağış alan bölgesi hangisidir?",
-   "choices": [
-    "İç Anadolu",
-    "Doğu Karadeniz",
-    "Marmara",
-    "Ege",
-    "Akdeniz"
-   ],
-   "answer": 0,
-   "explanation": "İç Anadolu'nun özellikle Konya-Tuz Gölü çevresi Türkiye'nin en az yağış alan yeridir.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
-  },
-  {
-   "id": "cg-097",
-   "q": "Türkiye'nin en çok yağış alan bölgesi hangisidir?",
-   "choices": [
-    "Doğu Karadeniz",
-    "İç Anadolu",
-    "Güneydoğu Anadolu",
-    "Ege",
-    "Marmara"
-   ],
-   "answer": 0,
-   "explanation": "Doğu Karadeniz kıyıları Türkiye'nin en çok yağış alan bölgesidir.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
-  },
-  {
-   "id": "cg-098",
    "q": "Karasal iklim özelliği hangisidir?",
    "choices": [
     "Yazlar sıcak, kışlar soğuk ve kar yağışlı",

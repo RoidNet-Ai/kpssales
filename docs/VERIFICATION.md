@@ -32,3 +32,9 @@ Opened and confirmed: Talas 751 (islamansiklopedisi.org.tr/talas-savasi), Sened-
 Changed: kapitülasyon sorusu "1535" kesin tarihi kaldırıldı (kaynaklar 1535/1536 veriyor); "ilk yazı sistemi" sorusu "bilinen en eski Türk yazı sistemi" olarak yumuşatıldı.
 ALES Sözel: mantık/sıralama/dizi maddeleri yerelde çözüm denetiminden geçti (oturma düzeni üreteci permütasyonla doğrulanır); metin maddeleri yazar kurgusu.
 Hâlâ resmi kaynakla açılmamış: tarih maddelerinin çoğu (Lale Devri sayfası ve Müteferrika sayfası tarih satırı okunamadı), coğrafya'nın ~90 maddesi, Türkçe dil bilgisi maddeleri (kural bilgisi TDK sayfalarıyla uyumlu, tek tek açılmadı).
+
+## Pass 3
+Confirmed (opened): Küçük Kaynarca 26 Temmuz 1774, Lale Devri 1718-1730, ilk Türk matbaası 1727, Yeniçeri Ocağı'nın kaldırılması 17 Haziran 1826, Tevhid-i Tedrisat/1924 (all islamansiklopedisi.org.tr); I. Kosova 1389 (islamansiklopedisi.org.tr/kosova-savaslari); 93 Harbi (islamansiklopedisi.org.tr/93-harbi); Türkiye 36°-42° K ve yerel saat farkı 76 dk (orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf); fındıkta Türkiye birinci (turktarim.gov.tr/Haber/98); Atatürk Barajı Fırat üzerinde (suski.gov.tr/sayfa/ataturk-baraji).
+Removed: "en az yağış alan bölge" ve "en çok yağış alan bölge" soruları (kaynakla doğrulanamadı).
+Opened but not matched in text: Edirne'nin fethi (kaynak 1361 civarı, tartışmalı; soru bu belirsizliğe dayanıyorsa gözden geçirilmeli), TÜİK il nüfus sıralaması (2025 bülteni açıldı, il sırası satırı okunamadı).
+Hâlâ tek tek açılmamış: kalan coğrafya ve tarih maddeleri, Türkçe dil bilgisi maddeleri (TDK kural sayfalarıyla uyumlu).
