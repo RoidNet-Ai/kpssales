@@ -17,7 +17,7 @@
   },
   {
    "id": "cg-002",
-   "q": "Türkiye'nin en uzun akarsuyu hangisidir?",
+   "q": "Tamamı Türkiye sınırları içinde akan en uzun akarsu hangisidir?",
    "choices": [
     "Fırat",
     "Kızılırmak",
@@ -591,7 +591,21 @@
   },
   {
    "id": "cg-043",
-   "q": "Türkiye hangi iki yarımküre ve kıtalar arasında yer alır?",
+   "q": "Türkiye'nin en uzun akarsuyu hangisidir?",
+   "choices": [
+    "Fırat",
+    "Kızılırmak",
+    "Sakarya",
+    "Dicle",
+    "Yeşilırmak"
+   ],
+   "answer": 1,
+   "explanation": "Tamamı Türkiye sınırları içinde akan en uzun akarsu Kızılırmak'tır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-044",
+   "q": "Türkiye hangi iki kıtada toprağa sahiptir?",
    "choices": [
     "Yalnızca Asya",
     "Asya ve Avrupa",
@@ -604,7 +618,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-044",
+   "id": "cg-045",
    "q": "Türkiye'de Karadeniz kıyılarında en çok yetiştirilen ürün aşağıdakilerden hangisidir?",
    "choices": [
     "Pamuk",
@@ -618,7 +632,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-045",
+   "id": "cg-046",
    "q": "Türkiye'de pamuk yetiştiriciliği en çok hangi bölgede yapılır (Çukurova ve Güneydoğu Anadolu birlikte)?",
    "choices": [
     "Karadeniz",
@@ -632,7 +646,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-046",
+   "id": "cg-047",
    "q": "Aşağıdakilerden hangisi Türkiye'nin komşusu değildir?",
    "choices": [
     "Gürcistan",
@@ -646,7 +660,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-047",
+   "id": "cg-048",
    "q": "Dünya'nın en büyük okyanusu hangisidir?",
    "choices": [
     "Atlas",
@@ -660,7 +674,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-048",
+   "id": "cg-049",
    "q": "Ekvator'un enlem değeri kaçtır?",
    "choices": [
     "0°",
@@ -674,7 +688,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-049",
+   "id": "cg-050",
    "q": "Türkiye'de Akdeniz iklimi yazları nasıldır?",
    "choices": [
     "Sıcak ve kurak",
@@ -688,7 +702,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-050",
+   "id": "cg-051",
    "q": "Türkiye'nin en kalabalık ili hangisidir?",
    "choices": [
     "Ankara",
@@ -702,7 +716,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-051",
+   "id": "cg-052",
    "q": "Türkiye'nin yüzölçümü en büyük ili hangisidir?",
    "choices": [
     "Sivas",
@@ -716,7 +730,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-052",
+   "id": "cg-053",
    "q": "Türkiye'de nüfus yoğunluğu en fazla olan bölge aşağıdakilerden hangisidir?",
    "choices": [
     "Marmara",
@@ -730,35 +744,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-053",
-   "q": "Türkiye'nin yüzölçümü en büyük bölgesi hangisidir?",
-   "choices": [
-    "Marmara",
-    "Doğu Anadolu",
-    "İç Anadolu",
-    "Karadeniz",
-    "Akdeniz"
-   ],
-   "answer": 1,
-   "explanation": "Doğu Anadolu Bölgesi, yüzölçümü bakımından en büyük bölgedir.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
-  },
-  {
    "id": "cg-054",
-   "q": "Türkiye'nin yüzölçümü en küçük bölgesi hangisidir?",
-   "choices": [
-    "Marmara",
-    "Ege",
-    "Güneydoğu Anadolu",
-    "Akdeniz",
-    "Karadeniz"
-   ],
-   "answer": 0,
-   "explanation": "Marmara Bölgesi yüzölçümü bakımından en küçük bölgedir.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
-  },
-  {
-   "id": "cg-055",
    "q": "Türkiye'de tuz üretiminin en çok yapıldığı göl hangisidir?",
    "choices": [
     "Van Gölü",
@@ -772,7 +758,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-056",
+   "id": "cg-055",
    "q": "Aşağıdakilerden hangisi bir iç denizdir?",
    "choices": [
     "Karadeniz",
@@ -786,7 +772,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-057",
+   "id": "cg-056",
    "q": "Türkiye'de Doğu Karadeniz'de yetiştirilen fındığın üretimde dünyada Türkiye'nin sırası nedir?",
    "choices": [
     "Birinci",
@@ -800,7 +786,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-058",
+   "id": "cg-057",
    "q": "Hangi yarımküre Ekvator'un kuzeyinde kalır?",
    "choices": [
     "Kuzey Yarımküre",
@@ -814,7 +800,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-059",
+   "id": "cg-058",
    "q": "Yengeç Dönencesi'nin enlem değeri nedir?",
    "choices": [
     "0°",
@@ -828,7 +814,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-060",
+   "id": "cg-059",
    "q": "Dünya'nın en yüksek dağı hangisidir?",
    "choices": [
     "K2",
@@ -842,21 +828,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-061",
-   "q": "Türkiye'de depremlerin en yoğun yaşandığı fay hattı hangisidir?",
-   "choices": [
-    "Kuzey Anadolu Fay Hattı",
-    "Güney Amerika Fay Hattı",
-    "Ekvator Fayı",
-    "Sibirya Fayı",
-    "Ege Çukuru"
-   ],
-   "answer": 0,
-   "explanation": "Kuzey Anadolu Fay Hattı Türkiye'nin en önemli fay hatlarından biridir.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
-  },
-  {
-   "id": "cg-062",
+   "id": "cg-060",
    "q": "Türkiye'nin kuzey komşusu denizi hangisidir?",
    "choices": [
     "Akdeniz",
@@ -870,7 +842,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-063",
+   "id": "cg-061",
    "q": "Türkiye'nin en batı ucu hangi ildedir?",
    "choices": [
     "Edirne",
@@ -884,7 +856,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-064",
+   "id": "cg-062",
    "q": "Aşağıdakilerden hangisi Türkiye'nin yenilenebilir enerji kaynaklarından biridir?",
    "choices": [
     "Güneş",
@@ -898,7 +870,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-065",
+   "id": "cg-063",
    "q": "Türkiye'nin en büyük barajı olarak bilinen Atatürk Barajı hangi nehir üzerindedir?",
    "choices": [
     "Fırat",
@@ -912,7 +884,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-066",
+   "id": "cg-064",
    "q": "Aşağıdakilerden hangisi Karadeniz Bölgesi'nde yer alan bir ildir?",
    "choices": [
     "Samsun",
@@ -926,7 +898,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-067",
+   "id": "cg-065",
    "q": "Aşağıdakilerden hangisi Ege Bölgesi'nde yer alan bir ildir?",
    "choices": [
     "Aydın",
@@ -940,7 +912,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-068",
+   "id": "cg-066",
    "q": "Zeytin yetiştiriciliği en yoğun hangi bölgede yapılır?",
    "choices": [
     "Ege",
@@ -954,7 +926,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-069",
+   "id": "cg-067",
    "q": "İç Anadolu Bölgesi'nde en çok yetiştirilen tarım ürünü hangisidir?",
    "choices": [
     "Buğday",
@@ -968,7 +940,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-070",
+   "id": "cg-068",
    "q": "Türkiye'nin en kalabalık ikinci ili hangisidir?",
    "choices": [
     "Ankara",
@@ -982,7 +954,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-071",
+   "id": "cg-069",
    "q": "İstanbul Boğazı hangi iki denizi birbirine bağlar?",
    "choices": [
     "Karadeniz ve Marmara",
@@ -996,7 +968,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-072",
+   "id": "cg-070",
    "q": "Aşağıdakilerden hangisi Türkiye'nin akarsularından biridir?",
    "choices": [
     "Meriç",
@@ -1010,7 +982,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-073",
+   "id": "cg-071",
    "q": "Aşağıdakilerden hangisi Türkiye'de bir gölün adıdır?",
    "choices": [
     "Beyşehir",
@@ -1024,7 +996,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-074",
+   "id": "cg-072",
    "q": "Aşağıdakilerden hangisi Türkiye'de Akdeniz Bölgesi'nde yer alır?",
    "choices": [
     "Antalya",
@@ -1038,7 +1010,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-075",
+   "id": "cg-073",
    "q": "Aşağıdakilerden hangisi Marmara Bölgesi'nde yer alır?",
    "choices": [
     "Tekirdağ",
@@ -1052,7 +1024,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-076",
+   "id": "cg-074",
    "q": "Aşağıdakilerden hangisi Güneydoğu Anadolu Bölgesi'nde yer alır?",
    "choices": [
     "Gaziantep",
@@ -1066,7 +1038,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-077",
+   "id": "cg-075",
    "q": "Aşağıdakilerden hangisi İç Anadolu Bölgesi'nde yer alır?",
    "choices": [
     "Kayseri",
@@ -1080,7 +1052,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-078",
+   "id": "cg-076",
    "q": "Aşağıdakilerden hangisi Doğu Anadolu Bölgesi'nde yer alır?",
    "choices": [
     "Erzurum",
@@ -1094,7 +1066,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-079",
+   "id": "cg-077",
    "q": "Dünyada en çok nüfusa sahip kıta hangisidir?",
    "choices": [
     "Asya",
@@ -1108,7 +1080,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-080",
+   "id": "cg-078",
    "q": "Dünyanın en büyük kıtası hangisidir?",
    "choices": [
     "Asya",
@@ -1122,7 +1094,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-081",
+   "id": "cg-079",
    "q": "Aşağıdakilerden hangisi dünyanın en küçük kıtasıdır?",
    "choices": [
     "Okyanusya (Avustralya)",
@@ -1136,7 +1108,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-082",
+   "id": "cg-080",
    "q": "Aşağıdaki ülkelerden hangisi Asya kıtasındadır?",
    "choices": [
     "Japonya",
@@ -1150,7 +1122,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-083",
+   "id": "cg-081",
    "q": "Aşağıdaki ülkelerden hangisi Avrupa'dadır?",
    "choices": [
     "Almanya",
@@ -1164,7 +1136,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-084",
+   "id": "cg-082",
    "q": "Dünya'nın kendi ekseni etrafında dönmesinin sonucu hangisidir?",
    "choices": [
     "Gece ve gündüzün oluşması",
@@ -1178,7 +1150,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-085",
+   "id": "cg-083",
    "q": "Mevsimlerin oluşmasının temel nedeni nedir?",
    "choices": [
     "Dünya'nın Güneş çevresindeki hareketi ve eksen eğikliği",
@@ -1192,7 +1164,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-086",
+   "id": "cg-084",
    "q": "Dünya, Güneş çevresindeki bir turunu yaklaşık kaç günde tamamlar?",
    "choices": [
     "365",
@@ -1206,7 +1178,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-087",
+   "id": "cg-085",
    "q": "Dünya'nın kendi çevresindeki bir turu yaklaşık ne kadar sürer?",
    "choices": [
     "24 saat",
@@ -1220,7 +1192,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-088",
+   "id": "cg-086",
    "q": "Türkiye hangi enlem ve boylamlar arasında yer alır (yaklaşık)?",
    "choices": [
     "36°–42° Kuzey, 26°–45° Doğu",
@@ -1234,7 +1206,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-089",
+   "id": "cg-087",
    "q": "Türkiye'nin yerel saat farkı doğu-batı arasında yaklaşık kaç dakikadır?",
    "choices": [
     "76",
@@ -1248,7 +1220,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-090",
+   "id": "cg-088",
    "q": "Aynı boylam üzerindeki iki yer arasında hangi fark yoktur?",
    "choices": [
     "Yerel saat farkı",
@@ -1262,7 +1234,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-091",
+   "id": "cg-089",
    "q": "Haritalarda ölçek 1/100.000 ise 1 cm gerçekte kaç km'dir?",
    "choices": [
     "1",
@@ -1276,7 +1248,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-092",
+   "id": "cg-090",
    "q": "Bir haritada iki şehir arası 5 cm, ölçek 1/1.000.000 ise gerçek mesafe kaç km'dir?",
    "choices": [
     "50",
@@ -1290,7 +1262,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-093",
+   "id": "cg-091",
    "q": "Harita ölçeği küçüldükçe (payda büyüdükçe) ne olur?",
    "choices": [
     "Gösterilen alan genişler, ayrıntı azalır",
@@ -1304,7 +1276,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-094",
+   "id": "cg-092",
    "q": "İzohips eğrileri neyi gösterir?",
    "choices": [
     "Eşit yükselti noktalarını",
@@ -1318,7 +1290,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-095",
+   "id": "cg-093",
    "q": "İzoterm eğrileri neyi gösterir?",
    "choices": [
     "Eşit sıcaklık noktalarını",
@@ -1332,7 +1304,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-096",
+   "id": "cg-094",
    "q": "İzobar eğrileri neyi gösterir?",
    "choices": [
     "Eşit basınç noktalarını",
@@ -1346,7 +1318,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-097",
+   "id": "cg-095",
    "q": "Aşağıdakilerden hangisi Türkiye'de volkanik dağlardan biridir?",
    "choices": [
     "Erciyes",
@@ -1360,7 +1332,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-098",
+   "id": "cg-096",
    "q": "Türkiye'nin yağış bakımından en az yağış alan bölgesi hangisidir?",
    "choices": [
     "İç Anadolu",
@@ -1374,7 +1346,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-099",
+   "id": "cg-097",
    "q": "Türkiye'nin en çok yağış alan bölgesi hangisidir?",
    "choices": [
     "Doğu Karadeniz",
@@ -1388,7 +1360,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-100",
+   "id": "cg-098",
    "q": "Karasal iklim özelliği hangisidir?",
    "choices": [
     "Yazlar sıcak, kışlar soğuk ve kar yağışlı",

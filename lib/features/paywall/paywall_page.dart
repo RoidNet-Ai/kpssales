@@ -296,7 +296,7 @@ class _PlanCard extends StatelessWidget {
                             child: Text(badge!,
                                 style: TextStyle(
                                     color: cs.onPrimary,
-                                    fontSize: 12,
+                                    fontSize: 13,
                                     fontWeight: FontWeight.bold)),
                           ),
                         ],

@@ -41,9 +41,32 @@ class AppTheme {
       seedColor: AppColors.seed,
       brightness: brightness,
     );
+    final base = ThemeData(brightness: brightness).textTheme;
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
+      fontFamily: 'Inter',
+      // Large, clear type for long study sessions: question text 22,
+      // choices and body 17, minimum label size 13.
+      textTheme: base
+          .apply(fontFamily: 'Inter')
+          .copyWith(
+            titleLarge: const TextStyle(
+                fontSize: 22, height: 1.4, fontWeight: FontWeight.w600),
+            titleMedium: const TextStyle(
+                fontSize: 18, height: 1.35, fontWeight: FontWeight.w600),
+            bodyLarge: const TextStyle(fontSize: 18, height: 1.45),
+            bodyMedium: const TextStyle(fontSize: 17, height: 1.45),
+            bodySmall: const TextStyle(fontSize: 14, height: 1.4),
+            labelLarge: const TextStyle(
+                fontSize: 16, height: 1.3, fontWeight: FontWeight.w600),
+            labelMedium: const TextStyle(fontSize: 14, height: 1.3),
+            labelSmall: const TextStyle(fontSize: 13, height: 1.3),
+          )
+          .apply(
+            bodyColor: scheme.onSurface,
+            displayColor: scheme.onSurface,
+          ),
       cardTheme: CardThemeData(
         elevation: 0,
         margin: EdgeInsets.zero,

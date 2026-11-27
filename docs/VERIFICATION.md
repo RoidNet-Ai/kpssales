@@ -11,13 +11,18 @@ Only items listed as verified below were checked against a source that was opene
 - TDV İslâm Ansiklopedisi: Mohaç 1526, Küçük Kaynarca 1774, Ankara 1402, Preveze 1538, Karlofça 1699, Çaldıran 1514, Dandanakan 1040, Miryokefalon 1176, Kösedağ 1243, Yaya ve Müsellem under Orhan Bey. Edirne's conquest date is disputed there (1361-1369).
 - TDK Yazım Kuralları pages (de/da, ki, mi, bitişik ve ayrı birleşik kelimeler) and the TDK sözlük (herkes, şoför, her şey, hiçbir).
 
+- Coğrafya, opened official pages: Van Gölü as largest lake and 3712 km2 (MEB OGM Coğrafya 10 ders kitabı page, https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page76.html); Beyşehir as largest freshwater lake (Kültür Portalı, https://www.kulturportali.gov.tr/turkiye/konya/gezilecekyer/beysehir-golu); Ağrı Dağı 5137 m highest mountain (Kültür Portalı, https://www.kulturportali.gov.tr/turkiye/agri/gezilecekyer/agri-dagi); Gökçeada largest island, about 290 km2 (Gökçeada Kaymakamlığı, https://www.gokceada.gov.tr/turkiyenin-en-buyuk-adasi); Türkiye area 780,043 km2 (Harita Genel Müdürlüğü, https://www.harita.gov.tr/il-ve-ilce-yuzolcumleri).
+
 ## Corrections made in this pass
 - TMK m. 124: marriage age is 17 (16 only by court permission). The bank said 18. Fixed.
 - Başkomutanlık: Anayasa m. 117, not m. 104. Fixed.
 - İptal davası (m. 150): Cumhurbaşkanı, the two largest party groups in TBMM, and one fifth of members. Fixed.
 - CBK limits (m. 104) and Sayıştay scope (m. 160) wording corrected to match the text.
 
+- Coğrafya removed because no opened source backed it: "yüzölçümü en büyük bölge", "yüzölçümü en küçük bölge" (the stored answer, Marmara, looked wrong: Güneydoğu Anadolu is usually given as the smallest), and "depremlerin en yoğun yaşandığı fay hattı". One question reworded (Kızılırmak: now "tamamı Türkiye sınırları içinde akan en uzun akarsu"; kıta question).
+
 ## Not verified
 - Türkçe items "yalnız", "bir şey" (sözlük lookup failed).
+- The remaining coğrafya items (about 90: climate, vegetation, agriculture, mining, regions, provinces, maps, coordinates) are written from general knowledge and not source-checked.
 - Most other tarih items (early Turkish states, many Osmanlı items, many Atatürk-era items not in the chronology), coğrafya items, ALES Sözel reasoning items, general Türkçe grammar items. They are written from general knowledge.
 - Maths and ALES Sayısal answers are computed by code and recomputed by gen/verify.py. That checks arithmetic, not the wording of the question.

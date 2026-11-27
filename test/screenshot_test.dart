@@ -25,11 +25,10 @@ Future<void> _loadFonts() async {
   final dir = '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts';
   Future<ByteData> bytes(String n) async =>
       File('$dir/$n').readAsBytesSync().buffer.asByteData();
-  final roboto = FontLoader('Roboto')
-    ..addFont(bytes('Roboto-Regular.ttf'))
-    ..addFont(bytes('Roboto-Medium.ttf'))
-    ..addFont(bytes('Roboto-Bold.ttf'));
-  await roboto.load();
+  final inter = FontLoader('Inter')
+    ..addFont(Future.value(
+        File('assets/fonts/Inter.ttf').readAsBytesSync().buffer.asByteData()));
+  await inter.load();
   final icons = FontLoader('MaterialIcons')
     ..addFont(bytes('MaterialIcons-Regular.otf'));
   await icons.load();
