@@ -38,3 +38,6 @@ Confirmed (opened): Küçük Kaynarca 26 Temmuz 1774, Lale Devri 1718-1730, ilk 
 Removed: "en az yağış alan bölge" ve "en çok yağış alan bölge" soruları (kaynakla doğrulanamadı).
 Opened but not matched in text: Edirne'nin fethi (kaynak 1361 civarı, tartışmalı; soru bu belirsizliğe dayanıyorsa gözden geçirilmeli), TÜİK il nüfus sıralaması (2025 bülteni açıldı, il sırası satırı okunamadı).
 Hâlâ tek tek açılmamış: kalan coğrafya ve tarih maddeleri, Türkçe dil bilgisi maddeleri (TDK kural sayfalarıyla uyumlu).
+
+## Release gate: not source-checked
+Removed: "en kalabalık ikinci il" (TÜİK sıralama satırı okunamadı). Softened: Edirne açıklaması (kesin yıl tartışmalı). Hâlâ kaynakla tek tek açılmamış ve yayın öncesi kapıda duran gruplar: kalan tarih maddeleri, kalan coğrafya maddeleri, Türkçe dil bilgisi maddeleri, ALES Sözel metin maddeleri. Yayın bu liste kapanana kadar açılmaz.
