@@ -1162,6 +1162,118 @@
    "answer": 3,
    "explanation": "Anayasa m. 150: İptal davası açma hakkı Cumhurbaşkanına, TBMM'de en fazla üyeye sahip iki siyasi parti grubuna ve üye tamsayısının en az beşte biri tutarındaki üyelere aittir.",
    "source": "T.C. Anayasası (1982) m. 150"
+  },
+  {
+   "id": "vt-094",
+   "q": "Anayasa hükümleri aşağıdakilerden hangisini bağlayan temel hukuk kurallarıdır?",
+   "choices": [
+    "Yalnızca Türkiye Büyük Millet Meclisini",
+    "Yalnızca vatandaşları",
+    "Yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri",
+    "Yalnızca yargı organlarını",
+    "Yalnızca idare makamlarını"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 11: Anayasa hükümleri yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır.",
+   "source": "T.C. Anayasası m. 11 (TBMM metni)"
+  },
+  {
+   "id": "vt-095",
+   "q": "Anayasa'ya göre temel hak ve hürriyetler hangi nitelikleri taşır?",
+   "choices": [
+    "Yalnızca belirli bir süre için tanınır",
+    "Kişiliğe bağlı, dokunulmaz, devredilmez ve vazgeçilmezdir",
+    "Devredilebilir ve gerektiğinde vazgeçilebilir",
+    "Yalnızca yurt içinde yaşayanlara aittir",
+    "Yalnızca olağanüstü hâlde geçerlidir"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 12: Herkes, kişiliğine bağlı, dokunulmaz, devredilmez, vazgeçilmez temel hak ve hürriyetlere sahiptir.",
+   "source": "T.C. Anayasası m. 12 (TBMM metni)"
+  },
+  {
+   "id": "vt-096",
+   "q": "Savaş, seferberlik veya olağanüstü hâllerde Anayasa'ya göre temel hak ve hürriyetlerin kullanılması hangi ölçüde durdurulabilir?",
+   "choices": [
+    "Yalnızca bir yıl süreyle tamamen",
+    "Yalnızca seçim hakları için",
+    "Hiçbir koşulda durdurulamaz",
+    "Durumun gerektirdiği ölçüde, kısmen veya tamamen",
+    "Yalnızca yabancılar için"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 15: Milletlerarası hukuktan doğan yükümlülükler ihlal edilmemek kaydıyla, durumun gerektirdiği ölçüde temel hak ve hürriyetlerin kullanılması kısmen veya tamamen durdurulabilir.",
+   "source": "T.C. Anayasası m. 15 (TBMM metni)"
+  },
+  {
+   "id": "vt-097",
+   "q": "Anayasa'ya göre işlendiği zaman yürürlükteki kanunun suç saymadığı bir fiilden dolayı kimse cezalandırılamaz. Bu ilke hangisidir?",
+   "choices": [
+    "Konut dokunulmazlığı",
+    "Hak arama hürriyeti",
+    "Suç ve cezaların kanuniliği",
+    "Dernek kurma hürriyeti",
+    "Kanun önünde eşitlik"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 38: Kimse, işlendiği zaman yürürlükte bulunan kanunun suç saymadığı bir fiilden dolayı cezalandırılamaz.",
+   "source": "T.C. Anayasası m. 38 (TBMM metni)"
+  },
+  {
+   "id": "vt-098",
+   "q": "Anayasa'ya göre toplu iş sözleşmesi sırasında uyuşmazlık çıkması hâlinde işçilerin sahip olduğu hak hangisidir?",
+   "choices": [
+    "Dernek kurma hakkı",
+    "Seçme hakkı",
+    "Dilekçe hakkı",
+    "Grev hakkı",
+    "Lokavt hakkı"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 54: Toplu iş sözleşmesinin yapılması sırasında, uyuşmazlık çıkması halinde işçiler grev hakkına sahiptirler.",
+   "source": "T.C. Anayasası m. 54 (TBMM metni)"
+  },
+  {
+   "id": "vt-099",
+   "q": "Anayasa'ya göre ücret neyin karşılığıdır?",
+   "choices": [
+    "Mülkiyetin",
+    "Sermayenin",
+    "Kazancın",
+    "Vergilerin",
+    "Emeğin"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 55: Ücret emeğin karşılığıdır.",
+   "source": "T.C. Anayasası m. 55 (TBMM metni)"
+  },
+  {
+   "id": "vt-100",
+   "q": "Anayasa'ya göre Türk Devletine vatandaşlık bağı ile bağlı olan herkes nedir?",
+   "choices": [
+    "Yalnızca Türkiye'de doğandır",
+    "Yalnızca belli bir dine mensuptur",
+    "Yalnızca seçme hakkı olandır",
+    "Yalnızca Türkçe konuşandır",
+    "Türktür"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 66: Türk Devletine vatandaşlık bağı ile bağlı olan herkes Türktür.",
+   "source": "T.C. Anayasası m. 66 (TBMM metni)"
+  },
+  {
+   "id": "vt-101",
+   "q": "Anayasa'ya göre konut ihtiyacını karşılayacak tedbirleri alacak olan kimdir?",
+   "choices": [
+    "Yalnızca yabancı yatırımcılar",
+    "Yalnızca özel kuruluşlar",
+    "Yalnızca sendikalar",
+    "Yalnızca bireyler",
+    "Devlet"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 57: Devlet, şehirlerin özelliklerini ve çevre şartlarını gözeten bir planlama çerçevesinde, konut ihtiyacını karşılayacak tedbirleri alır.",
+   "source": "T.C. Anayasası m. 57 (TBMM metni)"
   }
  ]
 }
