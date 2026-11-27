@@ -22,6 +22,10 @@ dependencies:
   google_mobile_ads: ^9.2.0
   flutter_localizations:
     sdk: flutter
+  app_tracking_transparency: ^2.0.7
+  flutter_local_notifications: ^23.0.4
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
 
 dev_dependencies:
   flutter_test:

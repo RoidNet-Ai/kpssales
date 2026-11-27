@@ -1,4 +1,7 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:app_tracking_transparency/app_tracking_transparency.dart';
 import 'package:flutter/foundation.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:in_app_review/in_app_review.dart';
@@ -28,23 +31,43 @@ Future<void> main() async {
   }
 
   if (AdConfig.enabled && !kIsWeb) {
-    // Ask for consent where required (EEA/UK), then start the ads SDK.
-    // Never block app start on it.
-    ConsentInformation.instance.requestConsentInfoUpdate(
-      ConsentRequestParameters(),
-      () async {
-        await ConsentForm.loadAndShowConsentFormIfRequired((_) {});
-        if (await ConsentInformation.instance.canRequestAds()) {
-          await MobileAds.instance.initialize();
-          AdConfig.adsReady.value = true;
-        }
-      },
-      (_) {},
-    );
+    // Tracking prompt, then consent (EEA/UK), then the ads SDK. Never block
+    // app start on it.
+    unawaited(_startAds());
   }
 
   runApp(ProviderScope(
     overrides: [prefsProvider.overrideWithValue(prefs)],
     child: const KpssAlesApp(),
   ));
+}
+
+/// iOS only: ask for tracking permission at least 1.2 seconds after launch,
+/// once the app is active, before any ad request.
+Future<void> _askTrackingPermission() async {
+  if (defaultTargetPlatform != TargetPlatform.iOS) return;
+  try {
+    await Future<void>.delayed(const Duration(milliseconds: 1500));
+    if (await AppTrackingTransparency.trackingAuthorizationStatus ==
+        TrackingStatus.notDetermined) {
+      await AppTrackingTransparency.requestTrackingAuthorization();
+    }
+  } catch (_) {
+    // Ads continue without tracking consent.
+  }
+}
+
+Future<void> _startAds() async {
+  await _askTrackingPermission();
+  ConsentInformation.instance.requestConsentInfoUpdate(
+    ConsentRequestParameters(),
+    () async {
+      await ConsentForm.loadAndShowConsentFormIfRequired((_) {});
+      if (await ConsentInformation.instance.canRequestAds()) {
+        await MobileAds.instance.initialize();
+        AdConfig.adsReady.value = true;
+      }
+    },
+    (_) {},
+  );
 }

@@ -10,6 +10,7 @@ import '../../core/config/app_config.dart';
 import '../../core/billing/billing.dart';
 import '../../core/l10n/strings.dart';
 import '../paywall/paywall_page.dart';
+import '../../core/notifications/reminder_service.dart';
 import '../../core/state/app_state.dart';
 
 class SettingsPage extends ConsumerWidget {
@@ -49,6 +50,7 @@ class SettingsPage extends ConsumerWidget {
                     ));
                   },
                 ),
+                if (ReminderService.instance.supported) const _ReminderTile(),
                 ListTile(
                   leading: const Icon(Icons.star_outline),
                   title: Text(context.tr('settingsRate')),
@@ -98,19 +100,27 @@ class SettingsPage extends ConsumerWidget {
                 ListTile(
                   leading: const Icon(Icons.lock_outline),
                   title: Text(context.tr('settingsPrivacy')),
-                  onTap: () => showDialog<void>(
-                    context: context,
-                    builder: (ctx) => AlertDialog(
-                      title: Text(ctx.tr('settingsPrivacy')),
-                      content: Text(ctx.tr('settingsPrivacyBody')),
-                      actions: [
-                        TextButton(
-                            onPressed: () => Navigator.pop(ctx),
-                            child: Text(ctx.tr('ok'))),
-                      ],
-                    ),
-                  ),
+                  onTap: AppConfig.privacyUrl.isNotEmpty
+                      ? () => _openUrl(AppConfig.privacyUrl)
+                      : () => showDialog<void>(
+                            context: context,
+                            builder: (ctx) => AlertDialog(
+                              title: Text(ctx.tr('settingsPrivacy')),
+                              content: Text(ctx.tr('settingsPrivacyBody')),
+                              actions: [
+                                TextButton(
+                                    onPressed: () => Navigator.pop(ctx),
+                                    child: Text(ctx.tr('ok'))),
+                              ],
+                            ),
+                          ),
                 ),
+                if (AppConfig.termsUrl.isNotEmpty)
+                  ListTile(
+                    leading: const Icon(Icons.description_outlined),
+                    title: Text(context.tr('settingsTerms')),
+                    onTap: () => _openUrl(AppConfig.termsUrl),
+                  ),
               ],
             ),
           ),
@@ -181,6 +191,88 @@ class SettingsPage extends ConsumerWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// Switch plus time picker for the daily study reminder.
+class _ReminderTile extends ConsumerStatefulWidget {
+  const _ReminderTile();
+
+  @override
+  ConsumerState<_ReminderTile> createState() => _ReminderTileState();
+}
+
+class _ReminderTileState extends ConsumerState<_ReminderTile> {
+  static const _kOn = 'reminder_on';
+  static const _kHour = 'reminder_hour';
+  static const _kMinute = 'reminder_minute';
+
+  late bool _on;
+  late TimeOfDay _time;
+
+  @override
+  void initState() {
+    super.initState();
+    final p = ref.read(prefsProvider);
+    _on = p.getBool(_kOn) ?? false;
+    _time = TimeOfDay(
+        hour: p.getInt(_kHour) ?? 20, minute: p.getInt(_kMinute) ?? 0);
+  }
+
+  Future<void> _apply() async {
+    final p = ref.read(prefsProvider);
+    final svc = ReminderService.instance;
+    if (!_on) {
+      await svc.disable();
+      await p.setBool(_kOn, false);
+      return;
+    }
+    final ok = await svc.enable(
+      hour: _time.hour,
+      minute: _time.minute,
+      title: context.tr('reminderNotifTitle'),
+      body: context.tr('reminderNotifBody'),
+      channelName: context.tr('reminderChannel'),
+    );
+    if (!mounted) return;
+    if (!ok) {
+      setState(() => _on = false);
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(context.tr('reminderDenied'))));
+    }
+    await p.setBool(_kOn, ok);
+    await p.setInt(_kHour, _time.hour);
+    await p.setInt(_kMinute, _time.minute);
+  }
+
+  Future<void> _pickTime() async {
+    final t = await showTimePicker(context: context, initialTime: _time);
+    if (t == null || !mounted) return;
+    setState(() => _time = t);
+    final p = ref.read(prefsProvider);
+    await p.setInt(_kHour, t.hour);
+    await p.setInt(_kMinute, t.minute);
+    if (_on) await _apply();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final label = _time.format(context);
+    return ListTile(
+      leading: const Icon(Icons.notifications_active_outlined),
+      title: Text(context.tr('reminderTitle')),
+      subtitle: Text(_on
+          ? context.tr('reminderSub', {'t': label})
+          : context.tr('reminderOff')),
+      onTap: _pickTime,
+      trailing: Switch(
+        value: _on,
+        onChanged: (v) {
+          setState(() => _on = v);
+          _apply();
+        },
       ),
     );
   }

@@ -23,6 +23,17 @@ class AppConfig {
       'https://roidnet.com/?utm_source=$packageSuffix';
   static const String whatsapp =
       'https://wa.me/905417121571?utm_source=$packageSuffix';
+  /// Legal pages. Passed at build time (`--dart-define=PRIVACY_URL=...`,
+  /// `--dart-define=TERMS_URL=...`); when empty the in-app text is shown.
+  static const String _privacyRaw = String.fromEnvironment('PRIVACY_URL');
+  static const String _termsRaw = String.fromEnvironment('TERMS_URL');
+  static String get privacyUrl => _withUtm(_privacyRaw);
+  static String get termsUrl => _withUtm(_termsRaw);
+
+  static String _withUtm(String url) => url.isEmpty
+      ? ''
+      : '$url${url.contains('?') ? '&' : '?'}utm_source=$packageSuffix';
+
   static const String playStoreUrl =
       'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
 
