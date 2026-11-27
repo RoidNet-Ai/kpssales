@@ -18,6 +18,34 @@
     {
      "title": "Anlatım bozuklukları",
      "body": "En sık sorulanlar: gereksiz sözcük (birlikte beraber), anlam çelişkisi, özne-yüklem uyumsuzluğu, mantık hatası, yanlış sözcük seçimi."
+    },
+    {
+     "title": "Sözcük türleri",
+     "body": "İsim, sıfat, zamir, zarf, fiil, edat (ilgeç), bağlaç ve ünlem sekiz sözcük türüdür. Sözcüğün türü cümledeki göreviyle belirlenir: \"Güzel resim\" (sıfat), \"Güzel çizdi\" (zarf). Bir sözcük adın önünde onu niteliyorsa sıfat, fiili niteliyorsa zarftır."
+    },
+    {
+     "title": "Cümlenin ögeleri",
+     "body": "Yüklem cümlenin temelidir. Özne \"kim/ne?\", belirtili nesne \"kimi/neyi?\", belirtisiz nesne \"ne?\" sorusuyla bulunur. Yönelme (-e), bulunma (-de) ve ayrılma (-den) hâli ekli sözcükler dolaylı tümleçtir. \"Ne zaman? Nasıl? Nerede?\" sorularına cevap veren sözcükler zarf tümleci olabilir."
+    },
+    {
+     "title": "Fiil çatısı",
+     "body": "Etken: iş özne tarafından yapılır (Kapıyı açtı). Edilgen: iş nesnenin üzerinde olur, -l/-n ekiyle kurulur (Kapı açıldı). Dönüşlü: iş öznenin kendi üzerindedir (yıkandı). İşteş: -ş eki, birlikte yapma (görüştük). Ettirgen: -dır, -t gibi ekler (yazdırdı)."
+    },
+    {
+     "title": "Fiil kipleri",
+     "body": "Haber kipleri: görülen geçmiş (-dı), duyulan geçmiş (-mış), şimdiki (-yor), gelecek (-acak), geniş zaman (-r). Dilek kipleri: emir, istek (-e), dilek-şart (-se), gereklilik (-meli)."
+    },
+    {
+     "title": "Fiilimsiler",
+     "body": "İsim-fiil (-mek, -ma, -ış), sıfat-fiil (-an, -dık, -acak) ve zarf-fiil (-ip, -erek, -ınca) fiilden türeyen ama fiil gibi çekimlenmeyen sözcüklerdir. Sıfat-fiil bir adı niteler (gelen misafir); zarf-fiil fiili niteler (yürüyerek geldi)."
+    },
+    {
+     "title": "Anlam bilgisi",
+     "body": "Eş anlamlı: cesur-yürekli. Zıt anlamlı: büyük-küçük. Eş sesli (sesteş): yüz (sayı, yüz, yüzmek). Atasözü kalıplaşmış öğüt verir; deyim kalıplaşmış ve gerçek anlamından ayrılmış bir sözdür. Deyimler cümleye yeni anlam katar, atasözleri genel bir yargı bildirir."
+    },
+    {
+     "title": "Paragraf çalışma yolu",
+     "body": "Önce son cümleye ve giriş cümlesine bakın. Ana düşünce paragrafın tamamını kapsar; yardımcı düşünce ayrıntıdır. \"Paragraftan çıkarılamaz\" sorularında metinde olmayan ya da metinle çelişen seçenek doğru cevaptır. Konu ile ana düşünceyi karıştırmayın: konu \"ne hakkında\", ana düşünce \"ne söylüyor\" sorusunun cevabıdır."
     }
    ]
   },
@@ -39,6 +67,30 @@
     {
      "title": "Sayma ve olasılık",
      "body": "n! = 1 × 2 × ... × n. C(n, k) = n! / (k! (n − k)!). Olasılık = istenen durum sayısı / tüm durum sayısı."
+    },
+    {
+     "title": "Asal sayılar ve bölünebilme",
+     "body": "2'ye: son rakam çift. 3'e: rakamlar toplamı 3'ün katı. 4'e: son iki basamak 4'ün katı. 5'e: son rakam 0 veya 5. 9'a: rakamlar toplamı 9'un katı. 10'a: son rakam 0. 2 tek çift asal sayıdır. İlk asallar: 2, 3, 5, 7, 11, 13, 17, 19, 23."
+    },
+    {
+     "title": "Kareler ve özdeşlikler",
+     "body": "(a+b)² = a² + 2ab + b². (a−b)² = a² − 2ab + b². a² − b² = (a−b)(a+b). Kareler: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100. Küpler: 1, 8, 27, 64, 125."
+    },
+    {
+     "title": "Üslü ve köklü sayılar",
+     "body": "aᵐ × aⁿ = aᵐ⁺ⁿ. aᵐ / aⁿ = aᵐ⁻ⁿ. (aᵐ)ⁿ = aᵐⁿ. a⁰ = 1 (a ≠ 0). a⁻ⁿ = 1 / aⁿ. √(a·b) = √a · √b. Karekök negatif olamaz."
+    },
+    {
+     "title": "Oran ve orantı",
+     "body": "a/b = c/d ise a·d = b·c. Doğru orantıda oran sabittir (daha çok işçi, daha çok iş). Ters orantıda çarpım sabittir (daha çok işçi, daha az gün). Karışım ve yüzde problemlerinde önce toplam miktarı yazın."
+    },
+    {
+     "title": "Yaş, hareket ve işçi problemleri",
+     "body": "Yaş: iki kişinin yaş farkı hiç değişmez. Hareket: yol = hız × zaman. Aynı yönde hareket eden iki cismin yaklaşma hızı farktır, zıt yönde toplamdır. İşçi: bir işi A tek başına a günde, B b günde yaparsa birlikte ab/(a+b) günde yapar."
+    },
+    {
+     "title": "Üçgen ve alan",
+     "body": "Üçgenin iç açıları toplamı 180°'dir. Dik üçgende a² + b² = c². Üçgen alanı = taban × yükseklik / 2. Dikdörtgen alanı = en × boy. Çember çevresi = 2πr, daire alanı = πr². Dikdörtgenin çevresi = 2(en + boy)."
     }
    ]
   },
@@ -60,6 +112,30 @@
     {
      "title": "Osmanlı kilometre taşları",
      "body": "1453 İstanbul'un fethi. 1514 Çaldıran. 1517 Ridaniye. 1526 Mohaç. 1699 Karlofça. 1839 Tanzimat. 1876 Kanun-i Esasi. 1908 II. Meşrutiyet."
+    },
+    {
+     "title": "İlk Türk devletleri",
+     "body": "Büyük Hun Devleti (Mete), Göktürkler (Orhun Yazıtları, 8. yüzyıl; Kül Tigin yazıtı 732, Bilge Kağan 735), Uygurlar (yerleşik hayat, Mani dini), Karahanlılar (ilk Müslüman Türk devleti). Orhun Yazıtları Türkçenin bilinen en eski yazılı belgeleridir."
+    },
+    {
+     "title": "Selçuklular ve Anadolu",
+     "body": "Malazgirt Meydan Muharebesi 26 Ağustos 1071: Büyük Selçuklu Sultanı Alp Arslan, Bizans İmparatoru Romen Diyojen'i yenmiştir. Bu zaferle Anadolu'nun kapıları Türklere açılmıştır. Anadolu Selçuklu Devleti 1077'de kurulmuş, Miryokefalon (1176) ve Kösedağ (1243) önemli savaşlardır."
+    },
+    {
+     "title": "Osmanlı kuruluş ve yükselme",
+     "body": "Osmanlı Devleti 1299 civarında kuruldu. Kosova (1389), Niğbolu (1396), Ankara (1402), İstanbul'un fethi (1453), Mercidabık (1516), Ridaniye (1517), Mohaç (1526), Preveze (1538). Yavuz Sultan Selim halifeliği Osmanlı'ya geçirmiştir (geleneksel anlatım)."
+    },
+    {
+     "title": "Osmanlı'da yenileşme",
+     "body": "Islahat Fermanı 1856, Gülhane Hattı Hümayunu 1839 (Tanzimat), Kanun-ı Esasi 1876 (I. Meşrutiyet), II. Meşrutiyet 1908. Yeniçeri Ocağı 1826'da II. Mahmud döneminde kaldırılmıştır. Lale Devri (1718-1730) yenileşmenin ilk adımlarının atıldığı dönemdir."
+    },
+    {
+     "title": "Birinci Dünya Savaşı ve Mondros",
+     "body": "Osmanlı Devleti I. Dünya Savaşı'na 1914'te Almanya yanında girmiştir. Çanakkale Savaşları 1915-1916'dır. Mondros Ateşkes Antlaşması 30 Ekim 1918'de imzalanmıştır. Sevr Antlaşması 10 Ağustos 1920'de imzalanmış, TBMM tarafından tanınmamıştır."
+    },
+    {
+     "title": "Lozan ve inkılaplar",
+     "body": "Mudanya Ateşkesi 11 Ekim 1922. Lozan Barış Antlaşması 24 Temmuz 1923. Ankara 13 Ekim 1923'te başkent olmuştur. Cumhuriyet 29 Ekim 1923'te ilan edilmiştir. Tevhid-i Tedrisat Kanunu 3 Mart 1924'tür. Soyadı Kanunu 1934'tür."
     }
    ]
   },
@@ -81,6 +157,30 @@
     {
      "title": "Eğriler",
      "body": "İzohips eş yükselti, izoterm eş sıcaklık, izobar eş basınç, izohiyet eş yağış, izobat eş derinlik eğrisidir."
+    },
+    {
+     "title": "Türkiye'nin konumu",
+     "body": "Türkiye 36°-42° kuzey enlemleri ile 26°-45° doğu boylamları arasındadır. Enlem farkı 6°, boylam farkı 19°dur. Boylam farkı 19° olduğundan doğu ve batı arasında yerel saat farkı yaklaşık 76 dakikadır. Ortalama yükseklik yaklaşık 1130 metredir."
+    },
+    {
+     "title": "İklim tipleri",
+     "body": "Akdeniz iklimi: yazlar sıcak ve kurak, kışlar ılık ve yağışlı. Karadeniz iklimi: her mevsim yağışlı. Karasal iklim: yazlar sıcak, kışlar soğuk; yağış az. Doğu Anadolu'da kışlar sert geçer. Marmara geçiş iklimine sahiptir."
+    },
+    {
+     "title": "Yer şekilleri",
+     "body": "Dağlar oluşumlarına göre kıvrım, kırık ve volkanik dağlar diye ayrılır. Ağrı, Erciyes ve Süphan volkanik dağlardır. Toroslar kıvrım dağlarıdır. Graben ovaları: Gediz ve Büyük Menderes ovaları. Karstik şekiller kireçtaşı arazilerinde oluşur."
+    },
+    {
+     "title": "Nüfus ve yerleşme",
+     "body": "Nüfus dağılımı doğal şartlara bağlıdır. Kıyı bölgeleri ve verimli ovalar yoğun nüfusludur. Nüfus yoğunluğu = nüfus / yüzölçümü. Göç, nüfusun yer değiştirmesidir; kırdan kente göç, şehirleşmeyi hızlandırır."
+    },
+    {
+     "title": "Dünya'nın hareketleri",
+     "body": "Dönme hareketi 24 saat sürer ve gece-gündüzü oluşturur. Dolanma hareketi 365 gün 6 saatte tamamlanır ve mevsimleri oluşturur; Dünya'nın eksen eğikliğine bağlıdır. 4 yılda bir şubat 29 gün olur."
+    },
+    {
+     "title": "Doğal kaynaklar",
+     "body": "Türkiye bor madeni açısından dünyada en zengin ülkelerdendir. Hidroelektrik enerji akarsu potansiyeline bağlıdır. Yenilenebilir enerji: güneş, rüzgâr, jeotermal. Jeotermal enerji açısından Ege Bölgesi öne çıkar."
     }
    ]
   },
@@ -102,6 +202,18 @@
     {
      "title": "Erkler",
      "body": "Yasama (m. 7) TBMM, yürütme (m. 8) Cumhurbaşkanı, yargı (m. 9) bağımsız mahkemeler tarafından kullanılır."
+    },
+    {
+     "title": "Temel hak ve ödevler",
+     "body": "Anayasa'nın ikinci kısmı temel hak ve ödevleri düzenler. Kişinin dokunulmazlığı, düşünce ve kanaat hürriyeti, mülkiyet hakkı, çalışma ve sözleşme hürriyeti başlıca haklardandır. Vatandaşlık ödevleri vergi vermek ve vatan hizmetidir."
+    },
+    {
+     "title": "Yargı organları",
+     "body": "Yargıtay ve Danıştay yüksek mahkemelerdir. Anayasa Mahkemesi bireysel başvuruyu karara bağlar. Sayıştay kamu kaynaklarının denetiminden sorumludur. Hâkimler ve Savcılar Kurulu hâkim ve savcıların mesleki durumlarını düzenler."
+    },
+    {
+     "title": "Cumhurbaşkanlığı hükümet sistemi",
+     "body": "Cumhurbaşkanı hem devletin başı hem yürütmenin başıdır. Cumhurbaşkanı beş yıl için seçilir ve en fazla iki dönem görev yapabilir. Cumhurbaşkanı yardımcıları ve bakanları Cumhurbaşkanı atar. Cumhurbaşkanlığı kararnameleri çıkarılabilir."
     }
    ]
   },
@@ -119,6 +231,18 @@
     {
      "title": "Sayı dizileri",
      "body": "Önce ardışık terimlerin farkına, sonra oranına, ardından karelere ve küplere bakın. Farkların farkı sabitse ikinci derece dizidir."
+    },
+    {
+     "title": "Kümeler ve Venn şeması",
+     "body": "İki kümenin birleşimi: A ∪ B = A + B − (A ∩ B). \"Her ikisini de sevenler\" kesişimdir. En az birini seven kişi sayısı birleşimdir. Hiçbirini sevmeyenler evrensel kümeden birleşimin çıkarılmasıyla bulunur."
+    },
+    {
+     "title": "Permütasyon ve kombinasyon",
+     "body": "Sıra önemliyse permütasyon: P(n, k) = n! / (n − k)!. Sıra önemli değilse kombinasyon: C(n, k) = n! / (k! (n − k)!). n kişi bir sıraya n! farklı şekilde dizilir. Yuvarlak masada n kişi (n − 1)! şekilde oturur."
+    },
+    {
+     "title": "Grafik ve tablo soruları",
+     "body": "Önce eksenleri ve birimleri okuyun. Yüzde artış = (yeni − eski) / eski × 100. Ortalama, ortanca ve tepe değeri karıştırılmamalıdır. Tablodaki toplamları ayrı ayrı hesaplamak yerine oranları karşılaştırın."
     }
    ]
   },
@@ -136,6 +260,14 @@
     {
      "title": "Mantık soruları",
      "body": "\"Bütün A, B'dir\" yargısından \"bazı B, A'dır\" çıkarılmaz ancak \"bazı A, B'dir\" çıkarılır. Sıralamada kesin bilgilerle başlayıp tek bir diziliş kalana kadar elemeyin."
+    },
+    {
+     "title": "Cümle tamamlama ve anlam",
+     "body": "Cümlede boşluğa gelen sözcük cümlenin yönünü korumalıdır. \"Ama, fakat, oysa\" gibi sözcükler karşıtlık, \"çünkü, bu yüzden\" gibi sözcükler neden-sonuç ilişkisi kurar. Boşluktan önce ve sonra gelen yan cümleleri birlikte okuyun."
+    },
+    {
+     "title": "Sözel mantık: eleme yöntemi",
+     "body": "Her ipucunu ayrı ayrı yazın; kesin bilgiden başlayın. Belirsiz bilgiyi tabloya taşıyın. Seçenekleri tek tek yerine koyarak deneyin; ipuçlarından biriyle çelişen seçenek elenir. Tek bir çözüm kalmalıdır."
     }
    ]
   }
