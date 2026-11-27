@@ -1,0 +1,5 @@
+KPSS ALES Deneme ve Soru ilk sürüm
+- Konu bazlı sorular ve kısa ders notları
+- Süreli KPSS ve ALES denemeleri, net hesabı
+- Hata defteri ve aralıklı tekrar
+- Beğendiysen uygulamayı puanlayabilirsin
