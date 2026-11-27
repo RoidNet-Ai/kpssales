@@ -871,6 +871,216 @@
   },
   {
    "id": "tr-063",
+   "q": "'Kitaplar, insanın en sadık arkadaşıdır. Hiçbir zaman yüzünüze karşı çıkmaz, size yalnızca bilgi ve huzur verir.' parçasının ana düşüncesi nedir?",
+   "choices": [
+    "Kitaplar insana bilgi ve huzur veren sadık dostlardır.",
+    "Kitaplar pahalıdır.",
+    "İnsanlar kitap okumaz.",
+    "Arkadaşlık gereksizdir.",
+    "Kitaplar eskir."
+   ],
+   "answer": 0,
+   "explanation": "Parça kitapları sadık bir dost olarak tanımlar.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-064",
+   "q": "'Su, hayatın kaynağıdır. Ancak israf edildiğinde yakın gelecekte kıtlık yaşanabilir.' parçasında hangi uyarı vardır?",
+   "choices": [
+    "Suyun israf edilmemesi gerektiği",
+    "Suyun pahalı olduğu",
+    "Suyun tatsız olduğu",
+    "Suyun kirli olduğu",
+    "Suyun az içilmesi gerektiği"
+   ],
+   "answer": 0,
+   "explanation": "Parça, su israfının kıtlığa yol açabileceğini söyleyerek israfa karşı uyarır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-065",
+   "q": "'Zaman, bir nehir gibi akar; geçen su bir daha geri gelmez.' cümlesinde zaman hangi özelliğiyle ele alınmıştır?",
+   "choices": [
+    "Geri gelmemesi",
+    "Çok olması",
+    "Durağanlığı",
+    "Pahalılığı",
+    "Soğukluğu"
+   ],
+   "answer": 0,
+   "explanation": "Benzetmeyle zamanın geri dönmeyen akışı vurgulanır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-066",
+   "q": "'Ormanlar yok edildikçe iklim bozulur.' cümlesinde hangi ilişki vardır?",
+   "choices": [
+    "Neden-sonuç",
+    "Karşılaştırma",
+    "Örnekleme",
+    "Tanımlama",
+    "Benzetme"
+   ],
+   "answer": 0,
+   "explanation": "Ormanların yok edilmesi neden, iklimin bozulması sonuçtur.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-067",
+   "q": "'Türkiye, üç tarafı denizlerle çevrili bir yarımadadır.' cümlesi ne tür bir cümledir?",
+   "choices": [
+    "Bilgi veren",
+    "Öğüt",
+    "Soru",
+    "Emir",
+    "Dilek"
+   ],
+   "answer": 0,
+   "explanation": "Cümle, coğrafi bir bilgiyi aktarır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-068",
+   "q": "'Bir fincan kahvenin kırk yıl hatırı vardır.' atasözü hangi değeri vurgular?",
+   "choices": [
+    "Gösterilen iyiliğin unutulmaması",
+    "Kahvenin lezzeti",
+    "Kahve içmenin zararı",
+    "Kırk yıl beklemenin gerekliliği",
+    "Misafirin gitmesi"
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, yapılan iyiliğin uzun süre hatırlanacağını anlatır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-069",
+   "q": "'Ağaç yaşken eğilir.' atasözü ne anlatır?",
+   "choices": [
+    "Eğitimin küçük yaşta verilmesi gerektiğini",
+    "Ağaçların eğik olduğunu",
+    "Dalların kırıldığını",
+    "Bahçıvanlığı",
+    "Yağmuru"
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, eğitimin ve terbiyenin küçük yaşta verilmesinin önemini vurgular.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-070",
+   "q": "'Tatlı dil yılanı deliğinden çıkarır.' atasözü ne anlatır?",
+   "choices": [
+    "Güzel sözle zor işlerin başarılabileceğini",
+    "Yılanların tatlı sevdiğini",
+    "Dilin zararlı olduğunu",
+    "Konuşmanın gereksiz olduğunu",
+    "Sert konuşmanın yararını"
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, güler yüzlü ve nazik sözün zor durumları çözdüğünü anlatır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-071",
+   "q": "'Sakla samanı, gelir zamanı.' atasözü ne anlatır?",
+   "choices": [
+    "Tutumlu olmanın bir gün işe yarayacağını",
+    "Samanın değerli olduğunu",
+    "Çiftçiliğin zorluğunu",
+    "Hayvanların beslenmesini",
+    "Zamanın hızlı geçtiğini"
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, tasarruf ve birikim yapmanın önemini anlatır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-072",
+   "q": "'Bir elin nesi var, iki elin sesi var.' atasözü hangi değeri vurgular?",
+   "choices": [
+    "Birlikte çalışmanın gücü",
+    "Tek başına başarının önemi",
+    "Alkışın güzelliği",
+    "El yıkamanın gerekliliği",
+    "Ses çıkarmanın zararı"
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, iş birliğinin ve dayanışmanın değerini vurgular.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-073",
+   "q": "'Ağlamayan çocuğa meme vermezler.' atasözünün anlamı hangisidir?",
+   "choices": [
+    "İsteğini dile getirmeyen hakkını alamaz",
+    "Çocuklar ağlamaz",
+    "Bebeklerin bakımı zordur",
+    "Süt önemlidir",
+    "Ağlamak zararlıdır"
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, isteğini ifade etmenin gerekliliğini söyler.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-074",
+   "q": "'Üzüm üzüme baka baka kararır.' atasözü hangi kavramı anlatır?",
+   "choices": [
+    "Çevrenin insan üzerindeki etkisi",
+    "Üzümün yetişmesi",
+    "Bağcılığın zorluğu",
+    "Renklerin önemi",
+    "Meyvelerin tadı"
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, insanların çevrelerinden etkilendiğini anlatır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-075",
+   "q": "'Taşıma su ile değirmen dönmez.' atasözünün anlamı nedir?",
+   "choices": [
+    "Dışarıdan sağlanan geçici yardımla kalıcı iş yürümez",
+    "Su taşımak kolaydır",
+    "Değirmenler eskidir",
+    "Su çok değerlidir",
+    "Taş ağırdır"
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, kalıcı çözümün kendi kaynaklarla sağlanması gerektiğini anlatır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-076",
+   "q": "'Komşu komşunun külüne muhtaçtır.' atasözünün vurguladığı değer hangisidir?",
+   "choices": [
+    "Komşuluk ve yardımlaşma",
+    "Temizlik",
+    "Ateşin önemi",
+    "Misafirperverlik",
+    "Cömertlik"
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, insanların birbirine ihtiyaç duyduğunu ve komşuluğun önemini anlatır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-077",
+   "q": "'Ayağını yorganına göre uzat.' sözü ne anlatır?",
+   "choices": [
+    "Gücüne ve imkânına göre harcama yapmayı",
+    "Uyumayı",
+    "Yorgan almayı",
+    "Soğuk havada dışarı çıkmamayı",
+    "Ayakları sıcak tutmayı"
+   ],
+   "answer": 0,
+   "explanation": "Söz, gelirine göre davranmayı öğütler.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "tr-078",
    "q": "'Sevgi' sözcüğü hangi türdendir?",
    "choices": [
     "Soyut ad",
@@ -884,7 +1094,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-064",
+   "id": "tr-079",
    "q": "'Masa' sözcüğü hangi türdendir?",
    "choices": [
     "Somut ad",
@@ -898,7 +1108,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-065",
+   "id": "tr-080",
    "q": "Aşağıdaki sözcüklerden hangisi özel addır?",
    "choices": [
     "İzmir",
@@ -912,7 +1122,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-066",
+   "id": "tr-081",
    "q": "Aşağıdaki cümlelerin hangisinde nesne vardır?",
    "choices": [
     "Ali kitabı okudu.",
@@ -926,7 +1136,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-067",
+   "id": "tr-082",
    "q": "'Bu kitap benim.' cümlesinde 'bu' sözcüğü hangi türdendir?",
    "choices": [
     "Sıfat",
@@ -940,7 +1150,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-068",
+   "id": "tr-083",
    "q": "'O geldi.' cümlesinde 'o' sözcüğü hangi türdendir?",
    "choices": [
     "Zamir",
@@ -954,7 +1164,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-069",
+   "id": "tr-084",
    "q": "'Aferin!' sözcüğü hangi türdendir?",
    "choices": [
     "Ünlem",
@@ -968,7 +1178,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-070",
+   "id": "tr-085",
    "q": "'İçin' sözcüğü hangi türdendir?",
    "choices": [
     "Edat",
@@ -982,7 +1192,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-071",
+   "id": "tr-086",
    "q": "'Çok güzel bir ev gördük.' cümlesinde 'çok' sözcüğü hangi görevdedir?",
    "choices": [
     "Zarf",
@@ -996,7 +1206,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-072",
+   "id": "tr-087",
    "q": "'Okuldan eve yürüyerek geldi.' cümlesinde 'yürüyerek' sözcüğü hangi türdendir?",
    "choices": [
     "Zarf-fiil",
@@ -1010,7 +1220,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-073",
+   "id": "tr-088",
    "q": "'Gelen misafirler yemek yedi.' cümlesinde 'gelen' sözcüğü hangi türdendir?",
    "choices": [
     "Sıfat-fiil",
@@ -1024,7 +1234,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-074",
+   "id": "tr-089",
    "q": "'Gitmek' sözcüğü hangi fiil biçimindedir?",
    "choices": [
     "Mastar",
@@ -1038,7 +1248,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-075",
+   "id": "tr-090",
    "q": "Aşağıdaki cümlelerin hangisinde fiil geniş zaman kipindedir?",
    "choices": [
     "Her sabah erkenden kalkar.",
@@ -1052,7 +1262,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-076",
+   "id": "tr-091",
    "q": "'Okuyacağım' fiili hangi zaman kipindedir?",
    "choices": [
     "Gelecek zaman",
@@ -1066,7 +1276,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-077",
+   "id": "tr-092",
    "q": "'Okudu' fiili hangi zaman kipindedir?",
    "choices": [
     "Görülen geçmiş zaman",
@@ -1080,7 +1290,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-078",
+   "id": "tr-093",
    "q": "'Gelsin' fiili hangi kiptedir?",
    "choices": [
     "Emir kipi",
@@ -1094,7 +1304,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-079",
+   "id": "tr-094",
    "q": "'Gelirse' fiili hangi kiptedir?",
    "choices": [
     "Dilek-şart",
@@ -1108,7 +1318,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-080",
+   "id": "tr-095",
    "q": "'Gelmeli' fiili hangi kiptedir?",
    "choices": [
     "Gereklilik",
@@ -1122,7 +1332,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-081",
+   "id": "tr-096",
    "q": "Aşağıdaki cümlelerin hangisinde yüklem isim cümlesidir?",
    "choices": [
     "Ali öğretmendir.",
@@ -1136,7 +1346,7 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-082",
+   "id": "tr-097",
    "q": "Kitap okumak yalnızca bilgi edinmek değildir. Okurken hayal gücümüz çalışır, kelime dağarcığımız genişler ve farklı hayatları yaşama fırsatı buluruz. Bu yüzden düzenli okuyan insanlar, düşüncelerini daha açık ifade edebilir.\n\nBu paragrafın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "Kitap okumak çok zaman alan bir etkinliktir.",
@@ -1150,7 +1360,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-083",
+   "id": "tr-098",
    "q": "Su, canlılar için vazgeçilmez bir kaynaktır. Ne var ki dünyadaki suyun yalnızca çok küçük bir bölümü içilebilir tatlı sudur. Üstelik bu kaynaklar hızla kirlenmekte ve tükenmektedir. Bu nedenle suyun korunması, gelecek kuşaklara karşı sorumluluğumuzdur.\n\nBu paragraftan aşağıdakilerden hangisi çıkarılabilir?",
    "choices": [
     "İçilebilir su kaynakları sınırsızdır.",
@@ -1164,7 +1374,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-084",
+   "id": "tr-099",
    "q": "Başarılı insanlar çoğu kez yetenekleriyle anılır. Oysa yeteneğin tek başına yetmediği, düzenli çalışma ve sabırla birleştiğinde anlam kazandığı gözlenmiştir.\n\nBu paragrafta asıl vurgulanmak istenen aşağıdakilerden hangisidir?",
    "choices": [
     "Yetenekli olmayanlar başarılı olamaz.",
@@ -1178,7 +1388,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-085",
+   "id": "tr-100",
    "q": "Kentlerde yaşayanlar günlük koşuşturmanın içinde doğayla bağlarını kaybetme riski taşır. Hafta sonu kısa bir yürüyüş bile hem bedene hem zihne iyi gelir.\n\nBu paragrafın konusu aşağıdakilerden hangisidir?",
    "choices": [
     "Kent yaşamının yararları",
@@ -1192,7 +1402,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-086",
+   "id": "tr-101",
    "q": "Dil, yalnızca iletişim aracı değil, aynı zamanda bir kültürün düşünme biçimini taşıyan yapıdır. Bir dil unutulduğunda onunla birlikte o toplumun duyuş ve düşünüş tarzı da kaybolur.\n\nBu paragraftan aşağıdaki yargılardan hangisine ulaşılabilir?",
    "choices": [
     "Her toplumun yalnızca bir dili olur.",
