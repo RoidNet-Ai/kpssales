@@ -604,20 +604,6 @@
    "source": "1982 Anayasası m. 73"
   },
   {
-   "id": "vt-044",
-   "q": "Türkiye Cumhuriyeti'nin başkenti neresidir? (Anayasa m. 3)",
-   "choices": [
-    "İstanbul",
-    "İzmir",
-    "Bursa",
-    "Ankara",
-    "Eskişehir"
-   ],
-   "answer": 3,
-   "explanation": "Anayasa'nın 3. maddesine göre başkent Ankara'dır.",
-   "source": "T.C. Anayasası (1982) m. 3"
-  },
-  {
    "id": "vt-045",
    "q": "Anayasa'ya göre Türkiye Devleti'nin resmî dili nedir?",
    "choices": [
@@ -630,20 +616,6 @@
    "answer": 2,
    "explanation": "Anayasa m. 3: Devletin dili Türkçedir.",
    "source": "T.C. Anayasası (1982) m. 3"
-  },
-  {
-   "id": "vt-046",
-   "q": "Anayasa'nın değiştirilemez hükümleri arasında yer alan madde sayısı kaç maddedir?",
-   "choices": [
-    "1",
-    "2",
-    "3",
-    "4",
-    "5"
-   ],
-   "answer": 2,
-   "explanation": "1., 2. ve 3. maddeler değiştirilemez ve değiştirilmesi teklif edilemez.",
-   "source": "T.C. Anayasası (1982) m. 4"
   },
   {
    "id": "vt-047",
@@ -660,20 +632,6 @@
    "source": "T.C. Anayasası (1982) m. 75"
   },
   {
-   "id": "vt-048",
-   "q": "Milletvekili seçilebilmek için gereken asgari yaş kaçtır?",
-   "choices": [
-    "18",
-    "21",
-    "25",
-    "30",
-    "40"
-   ],
-   "answer": 0,
-   "explanation": "Anayasa m. 76: Seçilme yaşı on sekizdir.",
-   "source": "T.C. Anayasası (1982) m. 76"
-  },
-  {
    "id": "vt-049",
    "q": "Cumhurbaşkanı'nın görev süresi kaç yıldır?",
    "choices": [
@@ -688,48 +646,6 @@
    "source": "T.C. Anayasası (1982) m. 101"
   },
   {
-   "id": "vt-050",
-   "q": "Anayasa'ya göre Türkiye Devleti'nin yönetim biçimi nedir?",
-   "choices": [
-    "Monarşi",
-    "Federasyon",
-    "Cumhuriyet",
-    "Meşrutiyet",
-    "Konfederasyon"
-   ],
-   "answer": 2,
-   "explanation": "Anayasa m. 1: Türkiye Devleti bir Cumhuriyettir.",
-   "source": "T.C. Anayasası (1982) m. 1"
-  },
-  {
-   "id": "vt-051",
-   "q": "Anayasa'nın 2. maddesinde Cumhuriyet'in nitelikleri arasında aşağıdakilerden hangisi yer almaz?",
-   "choices": [
-    "Demokratik",
-    "Laik",
-    "Sosyal hukuk devleti",
-    "Atatürk milliyetçiliğine bağlı",
-    "Federal"
-   ],
-   "answer": 4,
-   "explanation": "Anayasa m. 2: demokratik, laik ve sosyal bir hukuk devleti. Federal olması yer almaz.",
-   "source": "T.C. Anayasası (1982) m. 2"
-  },
-  {
-   "id": "vt-052",
-   "q": "Anayasa'ya göre egemenlik kayıtsız şartsız kime aittir?",
-   "choices": [
-    "Cumhurbaşkanına",
-    "TBMM'ye",
-    "Bakanlar Kuruluna",
-    "Milletindir",
-    "Yargıya"
-   ],
-   "answer": 3,
-   "explanation": "Anayasa m. 6: Egemenlik kayıtsız şartsız Milletindir.",
-   "source": "T.C. Anayasası (1982) m. 6"
-  },
-  {
    "id": "vt-053",
    "q": "Anayasa'ya göre yasama yetkisi kimindir?",
    "choices": [
@@ -742,20 +658,6 @@
    "answer": 4,
    "explanation": "Anayasa m. 7: Yasama yetkisi Türk Milleti adına TBMM'nindir.",
    "source": "T.C. Anayasası (1982) m. 7"
-  },
-  {
-   "id": "vt-054",
-   "q": "Yürütme yetkisi Anayasa'ya göre kime aittir?",
-   "choices": [
-    "TBMM",
-    "Yargıtay",
-    "Danıştay",
-    "Cumhurbaşkanı",
-    "Sayıştay"
-   ],
-   "answer": 3,
-   "explanation": "Anayasa m. 8: Yürütme yetkisi ve görevi Cumhurbaşkanı tarafından Anayasa ve kanunlara uygun olarak kullanılır.",
-   "source": "T.C. Anayasası (1982) m. 8"
   },
   {
    "id": "vt-055",
@@ -784,20 +686,6 @@
    "answer": 4,
    "explanation": "Anayasa m. 117: Başkomutanlık, TBMM'nin manevi varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil olunur.",
    "source": "T.C. Anayasası (1982) m. 117"
-  },
-  {
-   "id": "vt-057",
-   "q": "Anayasa'ya göre Cumhurbaşkanı seçilebilmek için en az kaç yaşını doldurmuş olmak gerekir?",
-   "choices": [
-    "30",
-    "35",
-    "40",
-    "45",
-    "50"
-   ],
-   "answer": 2,
-   "explanation": "Anayasa m. 101: Cumhurbaşkanı adayı kırk yaşını doldurmuş olmalıdır.",
-   "source": "T.C. Anayasası (1982) m. 101"
   },
   {
    "id": "vt-058",
@@ -854,20 +742,6 @@
    "answer": 4,
    "explanation": "Anayasa m. 66: Vatandaşlığın kazanılması ve kaybedilmesi kanunla düzenlenir.",
    "source": "T.C. Anayasası (1982) m. 66"
-  },
-  {
-   "id": "vt-062",
-   "q": "Hakimler ve Savcılar Kurulu kaç üyeden oluşur?",
-   "choices": [
-    "11",
-    "17",
-    "15",
-    "13",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "Anayasa m. 159: HSK on üç üyeden oluşur.",
-   "source": "T.C. Anayasası (1982) m. 159"
   },
   {
    "id": "vt-063",
@@ -1008,20 +882,6 @@
    "answer": 0,
    "explanation": "2017 değişikliğiyle Cumhurbaşkanlığı hükümet sistemine geçilmiştir.",
    "source": "T.C. Anayasası (1982)"
-  },
-  {
-   "id": "vt-073",
-   "q": "Anayasa'da eğitim hakkı hangi maddede düzenlenmiştir?",
-   "choices": [
-    "m. 90",
-    "m. 10",
-    "m. 17",
-    "m. 42",
-    "m. 100"
-   ],
-   "answer": 3,
-   "explanation": "Anayasa m. 42: Kimse eğitim ve öğrenim hakkından yoksun bırakılamaz.",
-   "source": "T.C. Anayasası (1982) m. 42"
   },
   {
    "id": "vt-074",

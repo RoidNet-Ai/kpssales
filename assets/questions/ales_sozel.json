@@ -548,20 +548,6 @@
    "source": "Sözel mantık (özgün)"
   },
   {
-   "id": "sz-042",
-   "q": "Ali, Berk'ten uzundur. Berk, Can'dan uzundur. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
-   "choices": [
-    "Berk en kısadır.",
-    "Can, Ali'den uzundur.",
-    "Ali, Can'dan uzundur.",
-    "Ali ve Can aynı boydadır.",
-    "Can, Berk'ten uzundur."
-   ],
-   "answer": 2,
-   "explanation": "Ali > Berk > Can sıralaması çıkar; dolayısıyla Ali, Can'dan uzundur.",
-   "source": "Paragraf anlama ve sözel mantık"
-  },
-  {
    "id": "sz-043",
    "q": "Bir sınıfta Ayşe, Zeynep'ten daha hızlı koşar. Zeynep, Elif'ten daha hızlı koşar. Buna göre en yavaş koşan kimdir?",
    "choices": [

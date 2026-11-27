@@ -464,20 +464,6 @@
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/373/Mudanya_Mütarekesi"
   },
   {
-   "id": "th-034",
-   "q": "Saltanatın kaldırılması hangi tarihte gerçekleşmiştir?",
-   "choices": [
-    "10 Kasım 1938",
-    "29 Ekim 1923",
-    "3 Mart 1924",
-    "1 Kasım 1922",
-    "30 Ekim 1918"
-   ],
-   "answer": 3,
-   "explanation": "1 Kasım 1922'de TBMM saltanatı kaldırmıştır; böylece Osmanlı Devleti hukuken sona ermiştir.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/222/Saltanatın-Kaldırılması"
-  },
-  {
    "id": "th-035",
    "q": "Lozan Barış Antlaşması hangi yıl imzalanmıştır ve aşağıdakilerden hangisi bu antlaşmayla gerçekleşmiştir?",
    "choices": [
@@ -531,20 +517,6 @@
    ],
    "answer": 4,
    "explanation": "1930'da belediye seçimleri, 1933'te muhtar seçimleri ve 1934'te milletvekili seçme ve seçilme hakkı verilmiştir.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
-  },
-  {
-   "id": "th-039",
-   "q": "Türk Medeni Kanunu hangi yıl kabul edilmiştir?",
-   "choices": [
-    "1924",
-    "1926",
-    "1928",
-    "1934",
-    "1937"
-   ],
-   "answer": 1,
-   "explanation": "1926'da kabul edilen Türk Medeni Kanunu ile çok eşlilik kaldırılmış, kadın ve erkek hukuki eşitliğine adım atılmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
   {
@@ -730,48 +702,6 @@
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
   {
-   "id": "th-054",
-   "q": "Cumhuriyet hangi tarihte ilan edilmiştir?",
-   "choices": [
-    "23 Nisan 1920",
-    "29 Ekim 1923",
-    "30 Ağustos 1922",
-    "3 Mart 1924",
-    "24 Temmuz 1923"
-   ],
-   "answer": 1,
-   "explanation": "Türkiye Cumhuriyeti 29 Ekim 1923'te ilan edilmiştir.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
-  },
-  {
-   "id": "th-055",
-   "q": "Lozan Barış Antlaşması hangi yılda imzalanmıştır?",
-   "choices": [
-    "1920",
-    "1921",
-    "1922",
-    "1923",
-    "1924"
-   ],
-   "answer": 3,
-   "explanation": "Lozan Barış Antlaşması 24 Temmuz 1923'te imzalanmıştır.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
-  },
-  {
-   "id": "th-056",
-   "q": "Halifeliğin kaldırılması hangi tarihte gerçekleşmiştir?",
-   "choices": [
-    "1922",
-    "1923",
-    "1924",
-    "1925",
-    "1926"
-   ],
-   "answer": 2,
-   "explanation": "Halifelik 3 Mart 1924'te kaldırılmıştır.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
-  },
-  {
    "id": "th-057",
    "q": "Harf İnkılabı ile Latin harflerine dayalı yeni Türk alfabesi hangi yıl kabul edilmiştir?",
    "choices": [
@@ -783,20 +713,6 @@
    ],
    "answer": 2,
    "explanation": "Yeni Türk harfleri 1 Kasım 1928'de kabul edilmiştir.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
-  },
-  {
-   "id": "th-058",
-   "q": "Kadınlara milletvekili seçme ve seçilme hakkı hangi yıl verilmiştir?",
-   "choices": [
-    "1926",
-    "1930",
-    "1934",
-    "1937",
-    "1946"
-   ],
-   "answer": 2,
-   "explanation": "Kadınlara milletvekili seçme ve seçilme hakkı 1934'te tanınmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
   {
@@ -812,20 +728,6 @@
    "answer": 2,
    "explanation": "Soyadı Kanunu 1934'te kabul edilmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
-  },
-  {
-   "id": "th-060",
-   "q": "Osmanlı Devleti'nin kurucusu kabul edilen kişi kimdir?",
-   "choices": [
-    "Ertuğrul Gazi",
-    "Osman Bey",
-    "Orhan Bey",
-    "I. Murad",
-    "Şeyh Edebali"
-   ],
-   "answer": 1,
-   "explanation": "Osmanlı Devleti'nin kurucusu Osman Bey kabul edilir.",
-   "source": "Tarih müfredatı (Osmanlı Devleti) · ttk.gov.tr/osmanli-padisahlari"
   },
   {
    "id": "th-061",
@@ -884,34 +786,6 @@
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr"
   },
   {
-   "id": "th-065",
-   "q": "Büyük Taarruz hangi tarihte başlamıştır?",
-   "choices": [
-    "24 Temmuz 1923",
-    "30 Ağustos 1922",
-    "9 Eylül 1922",
-    "11 Ekim 1922",
-    "26 Ağustos 1922"
-   ],
-   "answer": 4,
-   "explanation": "Büyük Taarruz 26 Ağustos 1922'de başlamış, 30 Ağustos'ta Başkomutan Meydan Muharebesi kazanılmıştır.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
-  },
-  {
-   "id": "th-066",
-   "q": "Mudanya Ateşkes Antlaşması hangi yıl imzalanmıştır?",
-   "choices": [
-    "1921",
-    "1922",
-    "1923",
-    "1924",
-    "1925"
-   ],
-   "answer": 1,
-   "explanation": "Mudanya Ateşkes Antlaşması 11 Ekim 1922'de imzalanmıştır.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/373/Mudanya_Mütarekesi"
-  },
-  {
    "id": "th-067",
    "q": "Karahanlı Devleti'nde Türk dilinin devlet dili olarak benimsenmesinde ve İslamiyet'in kabulünde rol oynayan hükümdar kimdir?",
    "choices": [
@@ -924,20 +798,6 @@
    "answer": 0,
    "explanation": "Karahanlılarda İslamiyet'i devlet dini olarak kabul eden hükümdar Satuk Buğra Han'dır.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/satuk-bugra-han"
-  },
-  {
-   "id": "th-068",
-   "q": "Kutadgu Bilig adlı eseri yazan Karahanlı bilgini kimdir?",
-   "choices": [
-    "Yusuf Has Hacib",
-    "Kaşgarlı Mahmud",
-    "Ahmet Yesevi",
-    "Yunus Emre",
-    "Ali Şir Nevai"
-   ],
-   "answer": 0,
-   "explanation": "Kutadgu Bilig, Yusuf Has Hacib tarafından yazılmıştır.",
-   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/kutadgu-bilig"
   },
   {
    "id": "th-069",
@@ -982,20 +842,6 @@
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/kosedag-savasi"
   },
   {
-   "id": "th-072",
-   "q": "Preveze Deniz Savaşı (1538) hangi Osmanlı denizcisinin komutasında kazanılmıştır?",
-   "choices": [
-    "Piri Reis",
-    "Kemal Reis",
-    "Turgut Reis",
-    "Barbaros Hayreddin Paşa",
-    "Seydi Ali Reis"
-   ],
-   "answer": 3,
-   "explanation": "Preveze Deniz Savaşı'nda Osmanlı donanmasına Barbaros Hayreddin Paşa komuta etmiştir.",
-   "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/preveze-deniz-muharebesi"
-  },
-  {
    "id": "th-073",
    "q": "Karlofça Antlaşması hangi yıl imzalanmıştır?",
    "choices": [
@@ -1022,20 +868,6 @@
    "answer": 1,
    "explanation": "Sevr Antlaşması 10 Ağustos 1920'de İstanbul Hükümeti tarafından imzalanmış, TBMM tanımamıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ttk.gov.tr/kamuoyuna-duyuru"
-  },
-  {
-   "id": "th-075",
-   "q": "Misak-ı Milli son Osmanlı Mebusan Meclisi tarafından hangi yıl kabul edilmiştir?",
-   "choices": [
-    "1918",
-    "1919",
-    "1920",
-    "1921",
-    "1922"
-   ],
-   "answer": 2,
-   "explanation": "Misak-ı Millî, 28 Ocak 1920'de Mebusan Meclisi'nde kabul edilmiştir.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
   {
    "id": "th-076",
@@ -1150,20 +982,6 @@
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/islahat-fermani"
   },
   {
-   "id": "th-084",
-   "q": "İkinci Meşrutiyet hangi yılda ilan edilmiştir?",
-   "choices": [
-    "1876",
-    "1878",
-    "1908",
-    "1913",
-    "1918"
-   ],
-   "answer": 2,
-   "explanation": "İkinci Meşrutiyet 1908'de İttihat ve Terakki Cemiyeti'nin baskısıyla ilan edilmiştir.",
-   "source": "Tarih müfredatı (Osmanlı Devleti) · cdn.tbmm.gov.tr"
-  },
-  {
    "id": "th-085",
    "q": "Osmanlı Devleti Birinci Dünya Savaşı'na hangi devletlerin yanında katılmıştır?",
    "choices": [
@@ -1176,20 +994,6 @@
    "answer": 4,
    "explanation": "Osmanlı Devleti, Almanya ve Avusturya-Macaristan'ın yanında İttifak Devletleri safında yer almıştır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · ttk.gov.tr"
-  },
-  {
-   "id": "th-086",
-   "q": "Mondros Ateşkes Antlaşması hangi yılda imzalanmıştır?",
-   "choices": [
-    "1914",
-    "1916",
-    "1918",
-    "1919",
-    "1920"
-   ],
-   "answer": 2,
-   "explanation": "Mondros Ateşkes Antlaşması 30 Ekim 1918'de imzalanmıştır.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · islamansiklopedisi.org.tr/mondros-mutarekesi"
   },
   {
    "id": "th-087",
@@ -1217,34 +1021,6 @@
    ],
    "answer": 1,
    "explanation": "Amasya Genelgesi 22 Haziran 1919'da yayımlanmıştır; 'Vatanın bütünlüğü, milletin istiklali tehlikededir' ifadesini içerir.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
-  },
-  {
-   "id": "th-089",
-   "q": "Erzurum Kongresi hangi yılda toplanmıştır?",
-   "choices": [
-    "1918",
-    "1919",
-    "1920",
-    "1921",
-    "1922"
-   ],
-   "answer": 1,
-   "explanation": "Erzurum Kongresi 23 Temmuz - 7 Ağustos 1919'da toplanmıştır.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
-  },
-  {
-   "id": "th-090",
-   "q": "Sivas Kongresi hangi yılda toplanmıştır?",
-   "choices": [
-    "1918",
-    "1919",
-    "1920",
-    "1921",
-    "1922"
-   ],
-   "answer": 1,
-   "explanation": "Sivas Kongresi Eylül 1919'da toplanmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
   {
@@ -1330,34 +1106,6 @@
    "answer": 2,
    "explanation": "Montrö Boğazlar Sözleşmesi 1936'da imzalanmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
-  },
-  {
-   "id": "th-097",
-   "q": "Hatay'ın Türkiye'ye katılması hangi yıl gerçekleşmiştir?",
-   "choices": [
-    "1936",
-    "1938",
-    "1939",
-    "1945",
-    "1950"
-   ],
-   "answer": 2,
-   "explanation": "Hatay 1939'da Türkiye'ye katılmıştır.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · tbmm.gov.tr (Hatay, UyeGenelKurulKonusmalariDetay)"
-  },
-  {
-   "id": "th-098",
-   "q": "Türkiye hangi yıl NATO'ya üye olmuştur?",
-   "choices": [
-    "1945",
-    "1949",
-    "1952",
-    "1960",
-    "1974"
-   ],
-   "answer": 2,
-   "explanation": "Türkiye 1952'de NATO'ya üye olmuştur.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · mfa.gov.tr/nato.tr.mfa"
   },
   {
    "id": "th-099",
@@ -1584,20 +1332,6 @@
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/1272/Seçimler-(1939-1950)"
   },
   {
-   "id": "th-115",
-   "q": "Kıbrıs Barış Harekâtı hangi yıl yapılmıştır?",
-   "choices": [
-    "1963",
-    "1971",
-    "1974",
-    "1980",
-    "1990"
-   ],
-   "answer": 2,
-   "explanation": "Kıbrıs Barış Harekâtı Temmuz 1974'te yapılmıştır.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · mfa.gov.tr"
-  },
-  {
    "id": "th-116",
    "q": "Türkiye hangi yıl Avrupa Konseyi'ne üye olmuştur?",
    "choices": [
@@ -1638,20 +1372,6 @@
    "answer": 2,
    "explanation": "Son padişah VI. Mehmed Vahdettin'dir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · ataturkansiklopedisi.gov.tr"
-  },
-  {
-   "id": "th-119",
-   "q": "Saltanat hangi yıl kaldırılmıştır?",
-   "choices": [
-    "1920",
-    "1921",
-    "1922",
-    "1923",
-    "1924"
-   ],
-   "answer": 2,
-   "explanation": "Saltanat 1 Kasım 1922'de kaldırılmıştır.",
-   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/222/Saltanatın-Kaldırılması"
   },
   {
    "id": "th-120",
@@ -2032,20 +1752,6 @@
    "source": "Tarih müfredatı (Osmanlı Devleti) · turkdunyasiansiklopedisi.gov.tr/detay/968/III.-Selim"
   },
   {
-   "id": "th-147",
-   "q": "Osmanlı'da ilk anayasa hangisidir?",
-   "choices": [
-    "Islahat Fermanı",
-    "Sened-i İttifak",
-    "Tanzimat Fermanı",
-    "Kanun-i Esasi (1876)",
-    "1921 Anayasası"
-   ],
-   "answer": 3,
-   "explanation": "Osmanlı'nın ilk anayasası Kanun-i Esasi'dir.",
-   "source": "Tarih müfredatı (Osmanlı Devleti) · tbmm.gov.tr/anayasa/yetmis-alti-kanuni-esasi"
-  },
-  {
    "id": "th-148",
    "q": "Sened-i İttifak hangi padişah döneminde imzalanmıştır?",
    "choices": [
@@ -2172,34 +1878,6 @@
    "source": "Resmi kurum sayfası · islamansiklopedisi.org.tr/caldiran-savasi"
   },
   {
-   "id": "th-157",
-   "q": "Malazgirt Meydan Muharebesi hangi tarihte yapılmıştır?",
-   "choices": [
-    "26 Ağustos 1071",
-    "23 Ağustos 1514",
-    "29 Mayıs 1453",
-    "30 Ağustos 1922",
-    "28 Temmuz 1402"
-   ],
-   "answer": 0,
-   "explanation": "Malazgirt Muharebesi 26 Ağustos 1071'de Büyük Selçuklu Sultanı Alp Arslan ile Bizans İmparatoru Romen Diyojen arasında yapılmıştır.",
-   "source": "Resmi kurum sayfası · bulanik.meb.gov.tr/www/26-agustos-malazgirt-zaferimiz/icerik/5866"
-  },
-  {
-   "id": "th-158",
-   "q": "İstanbul hangi padişah döneminde fethedilmiştir?",
-   "choices": [
-    "Yavuz Sultan Selim",
-    "II. Mehmed",
-    "I. Murad",
-    "Kanuni Sultan Süleyman",
-    "I. Bayezid"
-   ],
-   "answer": 1,
-   "explanation": "İstanbul, 29 Mayıs 1453'te II. Mehmed (Fatih) tarafından fethedilmiştir.",
-   "source": "Resmi kurum sayfası · ttk.gov.tr/istanbulun-fethi/"
-  },
-  {
    "id": "th-159",
    "q": "Kanuni Sultan Süleyman döneminde Macar Kralı II. Lajos'un yenildiği Mohaç Meydan Muharebesi hangi yıl yapılmıştır?",
    "choices": [
@@ -2282,6 +1960,132 @@
    "answer": 2,
    "explanation": "Birinci İnönü Muharebesi Ocak 1921'de yapılmıştır.",
    "source": "Resmi kurum sayfası · inonu.gov.tr/inonu-zaferleri"
+  },
+  {
+   "id": "th-165",
+   "q": "Başkomutanlık Meydan Muharebesi hangi tarihte sona ermiştir?",
+   "choices": [
+    "9 Eylül 1922",
+    "29 Ekim 1923",
+    "26 Ağustos 1922",
+    "30 Ağustos 1922",
+    "11 Ekim 1922"
+   ],
+   "answer": 3,
+   "explanation": "Başkomutanlık Meydan Muharebesi 30 Ağustos 1922'de Dumlupınar'da kazanılmıştır.",
+   "source": "Resmi kurum sayfası · buyuktaarruz.hacettepe.edu.tr/PolatliSempozyumKitabi_2022.pdf"
+  },
+  {
+   "id": "th-166",
+   "q": "Sakarya Meydan Muharebesi hangi yılda yapılmıştır?",
+   "choices": [
+    "1923",
+    "1919",
+    "1921",
+    "1920",
+    "1922"
+   ],
+   "answer": 2,
+   "explanation": "Sakarya Meydan Muharebesi 23 Ağustos - 13 Eylül 1921 arasında yapılmıştır.",
+   "source": "Resmi kurum sayfası · ttk.gov.tr/istiklal-harbi/"
+  },
+  {
+   "id": "th-169",
+   "q": "Erzurum Kongresi hangi tarihte toplanmıştır?",
+   "choices": [
+    "23 Nisan 1920",
+    "23 Temmuz 1919",
+    "4 Eylül 1919",
+    "19 Mayıs 1919",
+    "22 Haziran 1919"
+   ],
+   "answer": 1,
+   "explanation": "Erzurum Kongresi 23 Temmuz 1919'da toplanmıştır.",
+   "source": "Resmi kurum sayfası · ataturkansiklopedisi.gov.tr/detay/673/Erzurum-Kongresi"
+  },
+  {
+   "id": "th-170",
+   "q": "Sivas Kongresi hangi tarihte toplanmıştır?",
+   "choices": [
+    "4 Eylül 1919",
+    "22 Haziran 1919",
+    "19 Mayıs 1919",
+    "23 Temmuz 1919",
+    "23 Nisan 1920"
+   ],
+   "answer": 0,
+   "explanation": "Sivas Kongresi 4 Eylül 1919'da toplanmıştır.",
+   "source": "Resmi kurum sayfası · ataturkansiklopedisi.gov.tr/detay/294/Sivas-Kongresi"
+  },
+  {
+   "id": "th-173",
+   "q": "Saltanat hangi tarihte kaldırılmıştır?",
+   "choices": [
+    "3 Mart 1924",
+    "29 Ekim 1923",
+    "11 Ekim 1922",
+    "23 Nisan 1920",
+    "1 Kasım 1922"
+   ],
+   "answer": 4,
+   "explanation": "Saltanat 1 Kasım 1922'de kaldırılmıştır.",
+   "source": "Resmi kurum sayfası · ataturkansiklopedisi.gov.tr/detay/222/Saltanat%C4%B1n-Kald%C4%B1r%C4%B1lmas%C4%B1"
+  },
+  {
+   "id": "th-174",
+   "q": "Halifelik hangi tarihte kaldırılmıştır?",
+   "choices": [
+    "3 Mart 1924",
+    "13 Ekim 1923",
+    "24 Temmuz 1923",
+    "29 Ekim 1923",
+    "1 Kasım 1922"
+   ],
+   "answer": 0,
+   "explanation": "Halifelik 3 Mart 1924'te kaldırılmıştır.",
+   "source": "Resmi kurum sayfası · ataturkansiklopedisi.gov.tr/detay/940/Halifeli%C4%9Fin-Kald%C4%B1r%C4%B1lmas%C4%B1-(3-Mart-1924)"
+  },
+  {
+   "id": "th-178",
+   "q": "Kıbrıs Barış Harekâtı hangi tarihte yapılmıştır?",
+   "choices": [
+    "1 Ocak 1996",
+    "20 Temmuz 1974",
+    "27 Mayıs 1960",
+    "12 Eylül 1980",
+    "15 Temmuz 2016"
+   ],
+   "answer": 1,
+   "explanation": "Kıbrıs Barış Harekâtı 20 Temmuz 1974'te başlamıştır.",
+   "source": "Resmi kurum sayfası · mfa.gov.tr/kibris-meselesinin-tarihcesi_-bm-muzakerelerinin-baslangici.tr.mfa"
+  },
+  {
+   "id": "th-179",
+   "q": "İstanbul'un fethi hangi tarihte gerçekleşmiştir?",
+   "choices": [
+    "17 Haziran 1826",
+    "23 Ağustos 1514",
+    "29 Mayıs 1453",
+    "26 Ağustos 1071",
+    "28 Temmuz 1402"
+   ],
+   "answer": 2,
+   "explanation": "İstanbul 29 Mayıs 1453'te fethedilmiş ve Orta Çağ sona erip Yeni Çağ başlamıştır.",
+   "source": "Resmi kurum sayfası · ttk.gov.tr/istanbulun-fethi/"
+  },
+  {
+   "id": "th-180",
+   "q": "Anadolu Selçuklu Devleti'nin ilk başkenti neresidir?",
+   "choices": [
+    "Sivas",
+    "Ankara",
+    "Kayseri",
+    "İznik",
+    "Konya"
+   ],
+   "answer": 3,
+   "explanation": "Anadolu Selçuklu Devleti ilk olarak İznik'te kurulmuş, sonra başkent Konya olmuştur.",
+   "source": "Resmi kurum sayfası · konya.gov.tr/konya-tarihi"
   }
  ]
 }

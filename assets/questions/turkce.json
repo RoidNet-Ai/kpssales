@@ -842,20 +842,6 @@
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
   {
-   "id": "tr-061",
-   "q": "Aşağıdaki sözcüklerden hangisi ünlü düşmesine uğramıştır?",
-   "choices": [
-    "Burun - burnu",
-    "Kitap - kitabı",
-    "Ağaç - ağacı",
-    "Çocuk - çocuğu",
-    "Yurt - yurdu"
-   ],
-   "answer": 0,
-   "explanation": "'Burun' ünlü düşmesine uğrar: burnu.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
-  },
-  {
    "id": "tr-062",
    "q": "Aşağıdaki sözcüklerden hangisinin yazımı yanlıştır?",
    "choices": [

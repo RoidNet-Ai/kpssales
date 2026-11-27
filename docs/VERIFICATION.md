@@ -122,3 +122,7 @@ kizil: bulundu https://bilimcocuk.tubitak.gov.tr/wp-content/uploads/sites/157/20
 van: bulundu https://www.tatvan.gov.tr/turkiyenin-en-buyuk-golu-van-golu
 
 Vatandaşlık soruları (vt-001..vt-093) denetimi: Anayasa metni TBMM ve anayasa.gov.tr kopyalarında m.1-68, 73, 75-77, 87, 101, 104, 106, 119 açıkça okundu. Kalan maddeler (m.74, 83, 88, 89, 94, 101 ilk tur, 117, 118, 127, 146, 147, 150, 154, 155, 159, 160, 175) için resmi alan adlarında anahtar ifade taraması yapıldı (TBMM, anayasa.gov.tr, tccb.gov.tr, hsk.gov.tr, TÜBİTAK Ansiklopedi, Atatürk Ansiklopedisi); tam madde metni açılamadı (sayfa 55 bin karakterde kesiliyor), bu yüzden bu maddeler ders kitabı düzeyinde doğrulanmış sayılır, cümle düzeyinde değil.
+
+## Pass 5d (yinelenen soruların temizliği, yeni resmi kaynaklı sorular)
+Aynı cevaplı ve benzer sorulu madde çiftleri tarandı. Soru metni farklı yazılmış ama aynı bilgiyi soran 40 madde bulundu ve çıkarıldı (tarih 31, coğrafya 4, Türkçe 1, vatandaşlık 8, ALES Sözel 1 dahil önceki turlar). Kalan her çiftte kaynaklı/tarihli olan sürüm tutuldu. Oturma düzeni bulmacaları farklı bulmaca olduğu için yinelenen sayılmadı.
+Yeni eklenen 13 tarih ve coğrafya sorusu (Büyük Taarruz, Başkomutanlık, Sakarya, Erzurum/Sivas Kongresi, Harf Devrimi vb.) resmi kurum sayfalarına dayanır; her sorunun source alanında sayfa adresi vardır. Doğrulama anahtar ifade eşleşmesidir.

@@ -534,34 +534,6 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · orgm.meb.gov.tr"
   },
   {
-   "id": "cg-042",
-   "q": "Türkiye'nin en yüksek dağı hangisidir?",
-   "choices": [
-    "Erciyes",
-    "Kaçkar",
-    "Uludağ",
-    "Ağrı Dağı",
-    "Süphan"
-   ],
-   "answer": 3,
-   "explanation": "Türkiye'nin en yüksek dağı yaklaşık 5137 m ile Ağrı Dağı'dır.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · igdir.ktb.gov.tr/TR-55717/agri-dagi.html"
-  },
-  {
-   "id": "cg-043",
-   "q": "Türkiye'nin en uzun akarsuyu hangisidir?",
-   "choices": [
-    "Fırat",
-    "Yeşilırmak",
-    "Sakarya",
-    "Dicle",
-    "Kızılırmak"
-   ],
-   "answer": 4,
-   "explanation": "Tamamı Türkiye sınırları içinde akan en uzun akarsu Kızılırmak'tır.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
-  },
-  {
    "id": "cg-044",
    "q": "Türkiye hangi iki kıtada toprağa sahiptir?",
    "choices": [
@@ -660,20 +632,6 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · konyadayatirim.gov.tr/konya/cografi-durum-ve-ulasim"
   },
   {
-   "id": "cg-053",
-   "q": "Türkiye'de nüfus yoğunluğu en fazla olan bölge aşağıdakilerden hangisidir?",
-   "choices": [
-    "Karadeniz",
-    "Marmara",
-    "İç Anadolu",
-    "Doğu Anadolu",
-    "Güneydoğu Anadolu"
-   ],
-   "answer": 1,
-   "explanation": "Marmara Bölgesi sanayi ve ticaret nedeniyle nüfusun en yoğun olduğu bölgedir.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · icisleri.gov.tr/turkiyenin-nufus-haritasi-10072021"
-  },
-  {
    "id": "cg-054",
    "q": "Türkiye'nin tuz ihtiyacının yaklaşık %40'ının karşılandığı göl hangisidir?",
    "choices": [
@@ -727,20 +685,6 @@
    ],
    "answer": 2,
    "explanation": "Ekvator'un kuzeyi Kuzey Yarımküre'dir.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · sozluk.gov.tr/kelime/yengeç dönencesi"
-  },
-  {
-   "id": "cg-058",
-   "q": "Yengeç Dönencesi'nin enlem değeri nedir?",
-   "choices": [
-    "0°",
-    "23° 27' K",
-    "23° 27' G",
-    "66° 33' K",
-    "90° K"
-   ],
-   "answer": 1,
-   "explanation": "Yengeç Dönencesi 23° 27' kuzey enlemindedir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · sozluk.gov.tr/kelime/yengeç dönencesi"
   },
   {
@@ -1276,34 +1220,6 @@
    "source": "Resmi kurum sayfası · ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page75.html"
   },
   {
-   "id": "cg-099",
-   "q": "Türkiye'nin sınırları içinde doğup denize dökülen en uzun akarsu hangisidir?",
-   "choices": [
-    "Yeşilırmak",
-    "Kızılırmak",
-    "Sakarya",
-    "Gediz",
-    "Fırat"
-   ],
-   "answer": 1,
-   "explanation": "Kızılırmak, Türkiye sınırları içinde doğup yine Türkiye'de denize dökülen en uzun akarsudur.",
-   "source": "Resmi kurum sayfası · bilimcocuk.tubitak.gov.tr/wp-content/uploads/sites/157/2026/03/24-27_akarsu_mart_2026.pdf"
-  },
-  {
-   "id": "cg-100",
-   "q": "Türkiye'nin en büyük gölü hangisidir?",
-   "choices": [
-    "Tuz Gölü",
-    "Atatürk Barajı Gölü",
-    "Beyşehir Gölü",
-    "Van Gölü",
-    "Eğirdir Gölü"
-   ],
-   "answer": 3,
-   "explanation": "Van Gölü, Türkiye'nin en büyük gölüdür.",
-   "source": "Resmi kurum sayfası · tatvan.gov.tr/turkiyenin-en-buyuk-golu-van-golu"
-  },
-  {
    "id": "cg-101",
    "q": "Uludağ hangi ilimizin sınırları içindedir?",
    "choices": [
@@ -1358,6 +1274,48 @@
    "answer": 0,
    "explanation": "Meriç Nehri Trakya'da, Türkiye-Bulgaristan-Yunanistan sınırında akar ve Ege Denizi'ne dökülür.",
    "source": "Resmi kurum sayfası · meric.gov.tr/meric-nehri"
+  },
+  {
+   "id": "cg-105",
+   "q": "Süphan Dağı hangi ilimizdedir?",
+   "choices": [
+    "Bitlis",
+    "Ağrı",
+    "Van",
+    "Muş",
+    "Erzurum"
+   ],
+   "answer": 0,
+   "explanation": "Süphan Dağı Bitlis ilinde yer alan volkanik bir dağdır.",
+   "source": "Resmi kurum sayfası · adilcevaz.gov.tr/adilcevazin-cografi-yapisi"
+  },
+  {
+   "id": "cg-106",
+   "q": "Aşağıdakilerden hangisi Türkiye'den doğup başka ülkelere akan akarsulardan biridir?",
+   "choices": [
+    "Yeşilırmak",
+    "Sakarya",
+    "Kızılırmak",
+    "Gediz",
+    "Fırat"
+   ],
+   "answer": 4,
+   "explanation": "Fırat Türkiye'den doğar ve Suriye ile Irak üzerinden Basra Körfezi'ne ulaşır.",
+   "source": "Resmi kurum sayfası · islamansiklopedisi.org.tr/firat"
+  },
+  {
+   "id": "cg-108",
+   "q": "Van Gölü'nden sonra Türkiye'nin en büyük ikinci gölü hangisidir?",
+   "choices": [
+    "Tuz Gölü",
+    "Burdur Gölü",
+    "Eğirdir Gölü",
+    "İznik Gölü",
+    "Beyşehir Gölü"
+   ],
+   "answer": 0,
+   "explanation": "Tuz Gölü, Van Gölü'nden sonra ikinci büyük göldür.",
+   "source": "Resmi kurum sayfası · kvmgm.ktb.gov.tr/TR-51375/tuz-golu-ozel-cevre-koruma-alani.html"
   }
  ]
 }
