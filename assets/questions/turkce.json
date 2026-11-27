@@ -465,6 +465,244 @@
   },
   {
    "id": "tr-034",
+   "q": "Aşağıdakilerden hangisinde sesli harf düşmesi vardır?",
+   "choices": [
+    "Gönül - gönlüm",
+    "Kitap - kitabı",
+    "Çocuk - çocuğu",
+    "Ev - evde",
+    "Okul - okula"
+   ],
+   "answer": 0,
+   "explanation": "'Gönül' sözcüğü ek alınca ikinci hecedeki 'ü' düşer: gönlüm. Diğerlerinde ünsüz yumuşaması ya da ek ekleme vardır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-035",
+   "q": "Aşağıdaki sözcüklerin hangisinde ünsüz yumuşaması vardır?",
+   "choices": [
+    "Ağaç - ağaca",
+    "Kitap - kitabı",
+    "Ev - evi",
+    "Göz - gözü",
+    "Kuş - kuşu"
+   ],
+   "answer": 1,
+   "explanation": "'Kitap' sözcüğündeki sondaki 'p', ünlüyle başlayan ek gelince 'b' olur: kitabı.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-036",
+   "q": "'Gözlük' sözcüğü hangi yolla türemiştir?",
+   "choices": [
+    "Ad'dan ad",
+    "Ad'dan fiil",
+    "Fiilden ad",
+    "Fiilden fiil",
+    "Bileşik"
+   ],
+   "answer": 0,
+   "explanation": "'Göz' adına '-lük' yapım eki gelerek yeni bir ad (gözlük) türetilmiştir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-037",
+   "q": "Aşağıdaki cümlelerin hangisinde özne yoktur (örtülü özne)?",
+   "choices": [
+    "Çocuklar bahçede oynuyor.",
+    "Okula geç kaldım.",
+    "Hava çok soğuktu.",
+    "Kitap masada duruyor.",
+    "Annem yemek yaptı."
+   ],
+   "answer": 1,
+   "explanation": "'Okula geç kaldım' cümlesinde özne ('ben') fiilin kişi ekinden anlaşılır, cümlede ayrıca bulunmaz.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-038",
+   "q": "'Sınav kâğıtları öğretmen tarafından okundu.' cümlesinin yüklemi hangi çatıdadır?",
+   "choices": [
+    "Etken",
+    "Edilgen",
+    "Dönüşlü",
+    "İşteş",
+    "Oluş"
+   ],
+   "answer": 1,
+   "explanation": "'Okundu' fiili edilgendir; iş yapan 'tarafından' ile belirtilmiştir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-039",
+   "q": "'Yürek' sözcüğünün eş anlamlısı aşağıdakilerden hangisidir?",
+   "choices": [
+    "Kalp",
+    "Zihin",
+    "Göğüs",
+    "Can",
+    "Ruh"
+   ],
+   "answer": 0,
+   "explanation": "'Yürek' ve 'kalp' eş anlamlı sözcüklerdir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-040",
+   "q": "'Büyük' sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
+   "choices": [
+    "Geniş",
+    "Ağır",
+    "Küçük",
+    "Uzun",
+    "Yüksek"
+   ],
+   "answer": 2,
+   "explanation": "'Büyük' ile 'küçük' zıt anlamlıdır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-041",
+   "q": "Aşağıdaki cümlelerin hangisinde 'yüz' sözcüğü sayı anlamında kullanılmıştır?",
+   "choices": [
+    "Yüzü güneşten yanmıştı.",
+    "Denizde yüzmeyi seviyor.",
+    "Yüz kişi toplantıya katıldı.",
+    "Kitabın yüzü kirlenmişti.",
+    "Yüzünü yıkadı."
+   ],
+   "answer": 2,
+   "explanation": "'Yüz kişi' ifadesinde 'yüz' sayı adıdır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-042",
+   "q": "Aşağıdaki cümlelerin hangisinde deyim yoktur?",
+   "choices": [
+    "Bu işe elimi sürmem.",
+    "Gözden düşmüştü.",
+    "Kitabı masaya koydu.",
+    "Dilinin ucunda bir şey vardı ama söyleyemedi.",
+    "Burnundan kıl aldırmıyordu."
+   ],
+   "answer": 2,
+   "explanation": "'Kitabı masaya koydu' cümlesi düz anlamlıdır, deyim içermez.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-043",
+   "q": "'Gelmeyeceğini düşünüyordum.' cümlesinde kaç sözcük vardır?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "'Gelmeyeceğini' ve 'düşünüyordum' olmak üzere iki sözcük vardır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-044",
+   "q": "'Okuyucu' sözcüğü kaç hecelidir?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "O-ku-yu-cu: dört hecelidir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-045",
+   "q": "'Kalem' sözcüğüne getirilen hangi ek çoğul eki görevindedir?",
+   "choices": [
+    "-lik",
+    "-ci",
+    "-ler",
+    "-siz",
+    "-li"
+   ],
+   "answer": 2,
+   "explanation": "'-ler' çoğul ekidir: kalemler.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-046",
+   "q": "'Çiçekçi' sözcüğündeki '-ci' eki hangi tür ektir?",
+   "choices": [
+    "Çekim eki",
+    "Yapım eki",
+    "Durum eki",
+    "Çoğul eki",
+    "İyelik eki"
+   ],
+   "answer": 1,
+   "explanation": "'-ci' yapım ekidir, ad kökünden meslek bildiren yeni bir ad türetir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-047",
+   "q": "Aşağıdaki cümlelerin hangisinde 'mi' soru eki yanlış yazılmıştır?",
+   "choices": [
+    "Geldin mi?",
+    "Okula gidiyor musun?",
+    "Hazır mısınız?",
+    "Evde misin?",
+    "Buraya gelirmi?"
+   ],
+   "answer": 4,
+   "explanation": "Soru eki 'mi' ayrı yazılır: 'gelir mi?'.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-048",
+   "q": "'Dün akşam arkadaşlarımla sinemaya gittim.' cümlesinde zarf tümleci hangisidir?",
+   "choices": [
+    "Arkadaşlarımla",
+    "Sinemaya",
+    "Dün akşam",
+    "Gittim",
+    "Hiçbiri"
+   ],
+   "answer": 2,
+   "explanation": "'Ne zaman?' sorusuna cevap veren 'dün akşam' zaman zarf tümlecidir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-049",
+   "q": "Aşağıdaki sözcüklerden hangisi türemiş sözcüktür?",
+   "choices": [
+    "Sınıf",
+    "Kitaplık",
+    "Kalem",
+    "Masa",
+    "Yol"
+   ],
+   "answer": 1,
+   "explanation": "'Kitaplık', 'kitap' köküne '-lık' yapım ekinin gelmesiyle türemiştir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-050",
+   "q": "'İşçi' sözcüğünün kökü aşağıdakilerden hangisidir?",
+   "choices": [
+    "İş",
+    "İşç",
+    "Çi",
+    "İşçi",
+    "Ç"
+   ],
+   "answer": 0,
+   "explanation": "'İş' köküne '-çi' yapım eki gelmiştir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-051",
    "q": "Kitap okumak yalnızca bilgi edinmek değildir. Okurken hayal gücümüz çalışır, kelime dağarcığımız genişler ve farklı hayatları yaşama fırsatı buluruz. Bu yüzden düzenli okuyan insanlar, düşüncelerini daha açık ifade edebilir.\n\nBu paragrafın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "Kitap okumak çok zaman alan bir etkinliktir.",
@@ -478,7 +716,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-035",
+   "id": "tr-052",
    "q": "Su, canlılar için vazgeçilmez bir kaynaktır. Ne var ki dünyadaki suyun yalnızca çok küçük bir bölümü içilebilir tatlı sudur. Üstelik bu kaynaklar hızla kirlenmekte ve tükenmektedir. Bu nedenle suyun korunması, gelecek kuşaklara karşı sorumluluğumuzdur.\n\nBu paragraftan aşağıdakilerden hangisi çıkarılabilir?",
    "choices": [
     "İçilebilir su kaynakları sınırsızdır.",
@@ -492,7 +730,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-036",
+   "id": "tr-053",
    "q": "Başarılı insanlar çoğu kez yetenekleriyle anılır. Oysa yeteneğin tek başına yetmediği, düzenli çalışma ve sabırla birleştiğinde anlam kazandığı gözlenmiştir.\n\nBu paragrafta asıl vurgulanmak istenen aşağıdakilerden hangisidir?",
    "choices": [
     "Yetenekli olmayanlar başarılı olamaz.",
@@ -506,7 +744,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-037",
+   "id": "tr-054",
    "q": "Kentlerde yaşayanlar günlük koşuşturmanın içinde doğayla bağlarını kaybetme riski taşır. Hafta sonu kısa bir yürüyüş bile hem bedene hem zihne iyi gelir.\n\nBu paragrafın konusu aşağıdakilerden hangisidir?",
    "choices": [
     "Kent yaşamının yararları",
@@ -520,7 +758,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-038",
+   "id": "tr-055",
    "q": "Dil, yalnızca iletişim aracı değil, aynı zamanda bir kültürün düşünme biçimini taşıyan yapıdır. Bir dil unutulduğunda onunla birlikte o toplumun duyuş ve düşünüş tarzı da kaybolur.\n\nBu paragraftan aşağıdaki yargılardan hangisine ulaşılabilir?",
    "choices": [
     "Her toplumun yalnızca bir dili olur.",

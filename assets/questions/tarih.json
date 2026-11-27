@@ -1050,6 +1050,356 @@
    "answer": 2,
    "explanation": "Misak-ı Millî, 28 Ocak 1920'de Mebusan Meclisi'nde kabul edilmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-076",
+   "q": "Osmanlı Devleti'nde 'Devşirme' sistemi aşağıdakilerden hangisini yetiştirmek amacıyla kullanılmıştır?",
+   "choices": [
+    "Yeniçeri ve devlet adamları",
+    "Tüccarlar",
+    "Sanatkârlar",
+    "Din adamları",
+    "Çiftçiler"
+   ],
+   "answer": 0,
+   "explanation": "Devşirme sistemiyle gayrimüslim çocuklardan Yeniçeri Ocağı'na asker ve saray bürokrasisi için yönetici yetiştirilmiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-077",
+   "q": "Fatih Sultan Mehmed döneminde Anadolu'nun fethedilmesiyle sona erdirilen Rum devleti hangisidir?",
+   "choices": [
+    "Trabzon Rum İmparatorluğu",
+    "Bulgar Çarlığı",
+    "Venedik Cumhuriyeti",
+    "Macar Krallığı",
+    "Eyyubiler"
+   ],
+   "answer": 0,
+   "explanation": "Fatih, 1461'de Trabzon Rum İmparatorluğu'na son vermiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-078",
+   "q": "Mercidabık (1516) ve Ridaniye (1517) savaşlarını kazanan Osmanlı padişahı kimdir?",
+   "choices": [
+    "Kanuni",
+    "Yavuz Sultan Selim",
+    "II. Bayezid",
+    "II. Mehmed",
+    "III. Murad"
+   ],
+   "answer": 1,
+   "explanation": "Yavuz Sultan Selim, Memlük Devleti'ni yenerek Suriye ve Mısır'ı Osmanlı topraklarına katmıştır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-079",
+   "q": "Osmanlı'da 'Kapitülasyonlar' ilk kez hangi devlete verilmiştir (Kanuni dönemi, 1535)?",
+   "choices": [
+    "İngiltere",
+    "Fransa",
+    "Hollanda",
+    "Rusya",
+    "Avusturya"
+   ],
+   "answer": 1,
+   "explanation": "1535'te Kanuni döneminde Fransa'ya kapitülasyon verilmiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-080",
+   "q": "Osmanlı'da Lale Devri hangi padişah döneminde yaşanmıştır?",
+   "choices": [
+    "III. Ahmed",
+    "I. Mahmud",
+    "III. Osman",
+    "II. Mustafa",
+    "IV. Mehmed"
+   ],
+   "answer": 0,
+   "explanation": "Lale Devri III. Ahmed döneminde (1718-1730) yaşanmıştır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-081",
+   "q": "Osmanlı Devleti'nin ilk matbaası olan İbrahim Müteferrika Matbaası hangi dönemde kurulmuştur?",
+   "choices": [
+    "II. Mehmed",
+    "III. Ahmed",
+    "I. Abdülhamid",
+    "II. Mahmud",
+    "Abdülaziz"
+   ],
+   "answer": 1,
+   "explanation": "İbrahim Müteferrika Matbaası 1727'de III. Ahmed döneminde kurulmuştur.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-082",
+   "q": "Yeniçeri Ocağı hangi padişah tarafından kaldırılmıştır (Vaka-i Hayriye)?",
+   "choices": [
+    "III. Selim",
+    "II. Mahmud",
+    "Abdülmecid",
+    "Abdülaziz",
+    "I. Mahmud"
+   ],
+   "answer": 1,
+   "explanation": "Yeniçeri Ocağı 1826'da II. Mahmud tarafından kaldırılmıştır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-083",
+   "q": "Islahat Fermanı hangi yıl ilan edilmiştir?",
+   "choices": [
+    "1839",
+    "1856",
+    "1876",
+    "1878",
+    "1908"
+   ],
+   "answer": 1,
+   "explanation": "Islahat Fermanı 1856'da Abdülmecid döneminde ilan edilmiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-084",
+   "q": "İkinci Meşrutiyet hangi yılda ilan edilmiştir?",
+   "choices": [
+    "1876",
+    "1878",
+    "1908",
+    "1913",
+    "1918"
+   ],
+   "answer": 2,
+   "explanation": "İkinci Meşrutiyet 1908'de İttihat ve Terakki Cemiyeti'nin baskısıyla ilan edilmiştir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-085",
+   "q": "Osmanlı Devleti Birinci Dünya Savaşı'na hangi devletlerin yanında katılmıştır?",
+   "choices": [
+    "İtilaf Devletleri",
+    "İttifak Devletleri",
+    "Tarafsız kalmıştır",
+    "Rusya ve İngiltere",
+    "Sadece Almanya'nın karşısında"
+   ],
+   "answer": 1,
+   "explanation": "Osmanlı Devleti, Almanya ve Avusturya-Macaristan'ın yanında İttifak Devletleri safında yer almıştır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-086",
+   "q": "Mondros Ateşkes Antlaşması hangi yılda imzalanmıştır?",
+   "choices": [
+    "1914",
+    "1916",
+    "1918",
+    "1919",
+    "1920"
+   ],
+   "answer": 2,
+   "explanation": "Mondros Ateşkes Antlaşması 30 Ekim 1918'de imzalanmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-087",
+   "q": "Havza Genelgesi hangi yılda yayımlanmıştır?",
+   "choices": [
+    "1918",
+    "1919",
+    "1920",
+    "1921",
+    "1922"
+   ],
+   "answer": 1,
+   "explanation": "Havza Genelgesi Mayıs 1919'da yayımlanmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-088",
+   "q": "Amasya Genelgesi'nin yayımlandığı yıl hangisidir?",
+   "choices": [
+    "1918",
+    "1919",
+    "1920",
+    "1921",
+    "1922"
+   ],
+   "answer": 1,
+   "explanation": "Amasya Genelgesi 22 Haziran 1919'da yayımlanmıştır; 'Vatanın bütünlüğü, milletin istiklali tehlikededir' ifadesini içerir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-089",
+   "q": "Erzurum Kongresi hangi yılda toplanmıştır?",
+   "choices": [
+    "1918",
+    "1919",
+    "1920",
+    "1921",
+    "1922"
+   ],
+   "answer": 1,
+   "explanation": "Erzurum Kongresi 23 Temmuz - 7 Ağustos 1919'da toplanmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-090",
+   "q": "Sivas Kongresi hangi yılda toplanmıştır?",
+   "choices": [
+    "1918",
+    "1919",
+    "1920",
+    "1921",
+    "1922"
+   ],
+   "answer": 1,
+   "explanation": "Sivas Kongresi Eylül 1919'da toplanmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-091",
+   "q": "İsmet Paşa komutasında yapılan I. ve II. İnönü savaşları hangi cephede gerçekleşmiştir?",
+   "choices": [
+    "Güney Cephesi",
+    "Doğu Cephesi",
+    "Batı Cephesi",
+    "Kafkas Cephesi",
+    "Irak Cephesi"
+   ],
+   "answer": 2,
+   "explanation": "İnönü savaşları Yunanlara karşı Batı Cephesi'nde yapılmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-092",
+   "q": "Medeni Kanun hangi yılda kabul edilmiştir?",
+   "choices": [
+    "1923",
+    "1924",
+    "1926",
+    "1928",
+    "1934"
+   ],
+   "answer": 2,
+   "explanation": "Türk Medeni Kanunu 1926'da kabul edilmiştir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-093",
+   "q": "Tevhid-i Tedrisat Kanunu hangi yıl çıkarılmıştır?",
+   "choices": [
+    "1923",
+    "1924",
+    "1926",
+    "1928",
+    "1931"
+   ],
+   "answer": 1,
+   "explanation": "Tevhid-i Tedrisat (Öğretimin Birleştirilmesi) Kanunu 3 Mart 1924'te çıkarılmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-094",
+   "q": "Şapka Kanunu hangi yıl kabul edilmiştir?",
+   "choices": [
+    "1923",
+    "1925",
+    "1928",
+    "1931",
+    "1934"
+   ],
+   "answer": 1,
+   "explanation": "Şapka Kanunu 1925'te kabul edilmiştir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-095",
+   "q": "Türk Dil Kurumu hangi yıl kurulmuştur?",
+   "choices": [
+    "1928",
+    "1930",
+    "1931",
+    "1932",
+    "1934"
+   ],
+   "answer": 3,
+   "explanation": "Türk Dil Kurumu 1932'de kurulmuştur (Türk Tarih Kurumu 1931'de).",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-096",
+   "q": "Montrö Boğazlar Sözleşmesi hangi yıl imzalanmıştır?",
+   "choices": [
+    "1923",
+    "1930",
+    "1936",
+    "1939",
+    "1945"
+   ],
+   "answer": 2,
+   "explanation": "Montrö Boğazlar Sözleşmesi 1936'da imzalanmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-097",
+   "q": "Hatay'ın Türkiye'ye katılması hangi yıl gerçekleşmiştir?",
+   "choices": [
+    "1936",
+    "1938",
+    "1939",
+    "1945",
+    "1950"
+   ],
+   "answer": 2,
+   "explanation": "Hatay 1939'da Türkiye'ye katılmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-098",
+   "q": "Türkiye hangi yıl NATO'ya üye olmuştur?",
+   "choices": [
+    "1945",
+    "1949",
+    "1952",
+    "1960",
+    "1974"
+   ],
+   "answer": 2,
+   "explanation": "Türkiye 1952'de NATO'ya üye olmuştur.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-099",
+   "q": "Selçuklularda Nizamiye Medreselerini kuran vezir kimdir?",
+   "choices": [
+    "Nizamülmülk",
+    "Alparslan",
+    "Kutalmış",
+    "Piri Reis",
+    "Gazali"
+   ],
+   "answer": 0,
+   "explanation": "Nizamiye Medreseleri, Alparslan ve Melikşah'ın veziri Nizamülmülk tarafından kurulmuştur.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-100",
+   "q": "İlk Türk devletlerinde 'Kurultay' ne işe yarayan bir kurumdur?",
+   "choices": [
+    "Hükümdar seçimi ve devlet işlerinin görüşülmesi",
+    "Vergi toplama",
+    "Askerî eğitim",
+    "Din işleri",
+    "Ticaret"
+   ],
+   "answer": 0,
+   "explanation": "Kurultay (Toy), devlet işlerinin görüşüldüğü meclistir.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
   }
  ]
 }

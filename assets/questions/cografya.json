@@ -591,34 +591,6 @@
   },
   {
    "id": "cg-043",
-   "q": "Türkiye'nin en uzun akarsuyu hangisidir?",
-   "choices": [
-    "Fırat",
-    "Kızılırmak",
-    "Sakarya",
-    "Dicle",
-    "Yeşilırmak"
-   ],
-   "answer": 1,
-   "explanation": "Tamamı Türkiye sınırları içinde akan en uzun akarsu Kızılırmak'tır.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
-  },
-  {
-   "id": "cg-044",
-   "q": "Türkiye'nin yüzölçümü bakımından en büyük gölü hangisidir?",
-   "choices": [
-    "Tuz Gölü",
-    "Beyşehir Gölü",
-    "Van Gölü",
-    "Eğirdir Gölü",
-    "İznik Gölü"
-   ],
-   "answer": 2,
-   "explanation": "Van Gölü, Türkiye'nin en büyük gölüdür.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
-  },
-  {
-   "id": "cg-045",
    "q": "Türkiye hangi iki yarımküre ve kıtalar arasında yer alır?",
    "choices": [
     "Yalnızca Asya",
@@ -632,7 +604,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-046",
+   "id": "cg-044",
    "q": "Türkiye'de Karadeniz kıyılarında en çok yetiştirilen ürün aşağıdakilerden hangisidir?",
    "choices": [
     "Pamuk",
@@ -646,7 +618,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-047",
+   "id": "cg-045",
    "q": "Türkiye'de pamuk yetiştiriciliği en çok hangi bölgede yapılır (Çukurova ve Güneydoğu Anadolu birlikte)?",
    "choices": [
     "Karadeniz",
@@ -660,7 +632,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-048",
+   "id": "cg-046",
    "q": "Aşağıdakilerden hangisi Türkiye'nin komşusu değildir?",
    "choices": [
     "Gürcistan",
@@ -674,7 +646,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-049",
+   "id": "cg-047",
    "q": "Dünya'nın en büyük okyanusu hangisidir?",
    "choices": [
     "Atlas",
@@ -688,7 +660,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-050",
+   "id": "cg-048",
    "q": "Ekvator'un enlem değeri kaçtır?",
    "choices": [
     "0°",
@@ -702,21 +674,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-051",
-   "q": "Başlangıç meridyeni olarak kabul edilen 0° boylamı hangi şehirden geçer?",
-   "choices": [
-    "Paris",
-    "Greenwich (Londra)",
-    "Roma",
-    "Berlin",
-    "Madrid"
-   ],
-   "answer": 1,
-   "explanation": "Başlangıç meridyeni Londra'daki Greenwich'ten geçer.",
-   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
-  },
-  {
-   "id": "cg-052",
+   "id": "cg-049",
    "q": "Türkiye'de Akdeniz iklimi yazları nasıldır?",
    "choices": [
     "Sıcak ve kurak",
@@ -730,7 +688,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-053",
+   "id": "cg-050",
    "q": "Türkiye'nin en kalabalık ili hangisidir?",
    "choices": [
     "Ankara",
@@ -744,7 +702,7 @@
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   },
   {
-   "id": "cg-054",
+   "id": "cg-051",
    "q": "Türkiye'nin yüzölçümü en büyük ili hangisidir?",
    "choices": [
     "Sivas",
@@ -755,6 +713,174 @@
    ],
    "answer": 1,
    "explanation": "Yüzölçümü bakımından en büyük il Konya'dır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-052",
+   "q": "Türkiye'de nüfus yoğunluğu en fazla olan bölge aşağıdakilerden hangisidir?",
+   "choices": [
+    "Marmara",
+    "Karadeniz",
+    "İç Anadolu",
+    "Doğu Anadolu",
+    "Güneydoğu Anadolu"
+   ],
+   "answer": 0,
+   "explanation": "Marmara Bölgesi sanayi ve ticaret nedeniyle nüfusun en yoğun olduğu bölgedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-053",
+   "q": "Türkiye'nin yüzölçümü en büyük bölgesi hangisidir?",
+   "choices": [
+    "Marmara",
+    "Doğu Anadolu",
+    "İç Anadolu",
+    "Karadeniz",
+    "Akdeniz"
+   ],
+   "answer": 1,
+   "explanation": "Doğu Anadolu Bölgesi, yüzölçümü bakımından en büyük bölgedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-054",
+   "q": "Türkiye'nin yüzölçümü en küçük bölgesi hangisidir?",
+   "choices": [
+    "Marmara",
+    "Ege",
+    "Güneydoğu Anadolu",
+    "Akdeniz",
+    "Karadeniz"
+   ],
+   "answer": 0,
+   "explanation": "Marmara Bölgesi yüzölçümü bakımından en küçük bölgedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-055",
+   "q": "Türkiye'de tuz üretiminin en çok yapıldığı göl hangisidir?",
+   "choices": [
+    "Van Gölü",
+    "Tuz Gölü",
+    "Beyşehir Gölü",
+    "Eğirdir Gölü",
+    "Burdur Gölü"
+   ],
+   "answer": 1,
+   "explanation": "Türkiye'nin tuz ihtiyacının büyük bölümü Tuz Gölü'nden karşılanır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-056",
+   "q": "Aşağıdakilerden hangisi bir iç denizdir?",
+   "choices": [
+    "Karadeniz",
+    "Marmara Denizi",
+    "Atlas Okyanusu",
+    "Hint Okyanusu",
+    "Pasifik"
+   ],
+   "answer": 1,
+   "explanation": "Marmara Denizi, Türkiye sınırları içinde kalan bir iç denizdir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-057",
+   "q": "Türkiye'de Doğu Karadeniz'de yetiştirilen fındığın üretimde dünyada Türkiye'nin sırası nedir?",
+   "choices": [
+    "Birinci",
+    "Üçüncü",
+    "Beşinci",
+    "Onuncu",
+    "Yirminci"
+   ],
+   "answer": 0,
+   "explanation": "Türkiye, dünya fındık üretiminin büyük bölümünü karşılayarak birinci sıradadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-058",
+   "q": "Hangi yarımküre Ekvator'un kuzeyinde kalır?",
+   "choices": [
+    "Kuzey Yarımküre",
+    "Güney Yarımküre",
+    "Doğu Yarımküre",
+    "Batı Yarımküre",
+    "Orta Yarımküre"
+   ],
+   "answer": 0,
+   "explanation": "Ekvator'un kuzeyi Kuzey Yarımküre'dir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-059",
+   "q": "Yengeç Dönencesi'nin enlem değeri nedir?",
+   "choices": [
+    "0°",
+    "23° 27' K",
+    "23° 27' G",
+    "66° 33' K",
+    "90° K"
+   ],
+   "answer": 1,
+   "explanation": "Yengeç Dönencesi 23° 27' kuzey enlemindedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-060",
+   "q": "Dünya'nın en yüksek dağı hangisidir?",
+   "choices": [
+    "K2",
+    "Everest",
+    "Kilimanjaro",
+    "Elbruz",
+    "Mont Blanc"
+   ],
+   "answer": 1,
+   "explanation": "Everest Dağı (yaklaşık 8849 m) dünyanın en yüksek dağıdır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-061",
+   "q": "Türkiye'de depremlerin en yoğun yaşandığı fay hattı hangisidir?",
+   "choices": [
+    "Kuzey Anadolu Fay Hattı",
+    "Güney Amerika Fay Hattı",
+    "Ekvator Fayı",
+    "Sibirya Fayı",
+    "Ege Çukuru"
+   ],
+   "answer": 0,
+   "explanation": "Kuzey Anadolu Fay Hattı Türkiye'nin en önemli fay hatlarından biridir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-062",
+   "q": "Türkiye'nin kuzey komşusu denizi hangisidir?",
+   "choices": [
+    "Akdeniz",
+    "Ege Denizi",
+    "Karadeniz",
+    "Marmara",
+    "Kızıldeniz"
+   ],
+   "answer": 2,
+   "explanation": "Karadeniz Türkiye'nin kuzeyinde yer alır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-063",
+   "q": "Türkiye'nin en batı ucu hangi ildedir?",
+   "choices": [
+    "Edirne",
+    "Çanakkale",
+    "Muğla",
+    "İzmir",
+    "Hatay"
+   ],
+   "answer": 1,
+   "explanation": "Türkiye'nin en batı noktası Çanakkale'nin Gökçeada'sındadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   }
  ]
