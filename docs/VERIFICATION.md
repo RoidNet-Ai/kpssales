@@ -54,3 +54,8 @@ Bulunamadı ama tutuldu: tr-076 "Komşu komşunun külüne muhtaçtır" TDK söz
 ALES Sözel: tüm oturma düzeni maddeleri (4-5 kişi) yerelde izin verilen tüm sıralamalar denenerek çözüldü: her biri tek çözüme sahip, doğru seçenek ve açıklamadaki dizilim eşleşiyor. Paragraf ve mantık maddeleri özgün yazı; harici bir gerçek iddiası yok. ÖSYM'nin güncel kılavuz metni sayfası okunamadı (sayfa JavaScript ile yükleniyor), bu yüzden ALES Sözel için resmi bölüm dağılımı doğrulanmadı.
 
 Hâlâ kaynakla açılmamış: Türkçe'de anlam/paragraf/cümle maddeleri (özgün yazı, harici iddia yok), tr-029/041/082-086/013/032 gibi sözcük türü maddeleri (sınıf kitabı sayfası eşleşmesi zayıf), coğrafya'dan yalnızca MEB ders kitabı düzeyinde taranmış maddeler.
+
+## Pass 5 (kendi kendine denetim, 27 Kasım gecesi)
+Otomatik denetim (1526 soru): yinelenen kimlik 0, yinelenen soru metni 0, 5 seçenek dışı 0, yinelenen seçenek 0, geçersiz cevap indeksi 0, boş açıklama/kaynak 0. "Hiçbiri/Belirlenemez" içeren sz-008 ve tr-048 tek savunulabilir cevaba sahip, değişiklik gerekmedi.
+Cevap konumu dengesi: el yazımı gruplarda (tarih, coğrafya, Türkçe, ALES Sözel, vatandaşlık) doğru cevap %54 oranında A şıkkındaydı. Sıralı sayı/tarih seçenekleri, "hiçbiri/hepsi/belirlenemez" ve I-II türü seçenekler hariç 366 sorunun doğru seçeneği tohumlu rastgele ile yer değiştirildi (79 soru olduğu gibi bırakıldı). Yeni dağılım A 106, B 104, C 120, D 92, E 104.
+Eklenen sorular (th-156, cg-096, cg-097 ve 16 soru daha): sayfa Vikipedi'den açıldı, anahtar ifadeler sayfada tarandı; kaynak alanında "Vikipedi" yazıyor (resmi kaynak değil).

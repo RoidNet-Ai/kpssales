@@ -6,12 +6,12 @@
    "q": "1982 Anayasası'na göre Türkiye Devleti'nin şekli aşağıdakilerden hangisidir?",
    "choices": [
     "Monarşi",
-    "Cumhuriyet",
+    "Konfederasyon",
     "Federasyon",
     "Meşruti krallık",
-    "Konfederasyon"
+    "Cumhuriyet"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Anayasa'nın 1. maddesine göre Türkiye Devleti bir Cumhuriyettir.",
    "source": "1982 Anayasası m. 1"
   },
@@ -21,11 +21,11 @@
    "choices": [
     "Demokratik",
     "Laik",
-    "Sosyal hukuk devleti",
+    "Federal",
     "Atatürk milliyetçiliği",
-    "Federal"
+    "Sosyal hukuk devleti"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "Madde 2: Türkiye Cumhuriyeti, toplumun huzuru, milli dayanışma ve adalet anlayışı içinde, insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, başlangıçta belirtilen temel ilkelere dayanan, demokratik, laik ve sosyal bir hukuk Devletidir. Federal değildir; Devlet tek bir bütündür.",
    "source": "1982 Anayasası m. 2"
   },
@@ -33,13 +33,13 @@
    "id": "vt-003",
    "q": "Anayasa'nın değiştirilemeyeceği ve değiştirilmesi teklif edilemeyeceği hükümleri hangi maddelerdir?",
    "choices": [
-    "1., 2. ve 3. maddeler",
-    "1., 2. ve 4. maddeler",
     "2., 3. ve 4. maddeler",
+    "1., 2. ve 4. maddeler",
+    "1., 2. ve 3. maddeler",
     "1., 3. ve 5. maddeler",
     "1. ve 2. maddeler"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Madde 4: Anayasa'nın 1. maddesindeki Devletin şekli Cumhuriyettir hükmü, 2. maddedeki Cumhuriyetin nitelikleri ve 3. maddedeki hükümler değiştirilemez ve değiştirilmesi teklif edilemez.",
    "source": "1982 Anayasası m. 4"
   },
@@ -47,13 +47,13 @@
    "id": "vt-004",
    "q": "Türkiye Cumhuriyeti'nin başkenti neresidir ve bu hüküm Anayasa'nın kaçıncı maddesinde yer alır?",
    "choices": [
-    "Ankara - 3. madde",
+    "Ankara - 5. madde",
     "İstanbul - 2. madde",
     "Ankara - 4. madde",
-    "Ankara - 5. madde",
+    "Ankara - 3. madde",
     "İzmir - 3. madde"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Madde 3: Türkiye Devleti, ülkesi ve milletiyle bölünmez bir bütündür. Dili Türkçedir. Bayrağı, şekli kanununda belirtilen, beyaz ay yıldızlı al bayraktır. Milli marşı \"İstiklal Marşı\"dır. Başkenti Ankara'dır.",
    "source": "1982 Anayasası m. 3"
   },
@@ -63,11 +63,11 @@
    "choices": [
     "Cumhurbaşkanı",
     "TBMM",
-    "Millet",
     "Anayasa Mahkemesi",
+    "Millet",
     "Bakanlar"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Madde 6: Egemenlik, kayıtsız şartsız Milletindir. Türk Milleti egemenliğini, Anayasanın koyduğu esaslara göre, yetkili organları eliyle kullanır. Egemenliğin kullanılması hiçbir surette hiçbir kişiye, zümreye veya sınıfa bırakılamaz.",
    "source": "1982 Anayasası m. 6"
   },
@@ -76,12 +76,12 @@
    "q": "Yasama yetkisi kime aittir?",
    "choices": [
     "Cumhurbaşkanı",
-    "Türkiye Büyük Millet Meclisi",
     "Anayasa Mahkemesi",
+    "Türkiye Büyük Millet Meclisi",
     "Bakanlar Kurulu",
     "Danıştay"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Madde 7: Yasama yetkisi Türk Milleti adına Türkiye Büyük Millet Meclisinindir. Bu yetki devredilemez.",
    "source": "1982 Anayasası m. 7"
   },
@@ -104,12 +104,12 @@
    "q": "Yargı yetkisi Anayasa'ya göre kimin adına kullanılır?",
    "choices": [
     "Cumhurbaşkanı adına",
-    "Türk Milleti adına bağımsız ve tarafsız mahkemelerce",
     "Meclis adına",
+    "Türk Milleti adına bağımsız ve tarafsız mahkemelerce",
     "Hükümet adına",
     "Adalet Bakanlığı adına"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Madde 9: Yargı yetkisi, Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılır.",
    "source": "1982 Anayasası m. 9"
   },
@@ -132,12 +132,12 @@
    "q": "Anayasa'ya göre TBMM üye sayısı kaçtır?",
    "choices": [
     "550",
-    "600",
     "450",
+    "600",
     "400",
     "650"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Madde 75: Türkiye Büyük Millet Meclisi, milleti temsil etmek üzere seçilen altı yüz milletvekilinden oluşur.",
    "source": "1982 Anayasası m. 75"
   },
@@ -146,12 +146,12 @@
    "q": "TBMM seçimleri kaç yılda bir yapılır?",
    "choices": [
     "4",
-    "5",
+    "3",
     "6",
     "7",
-    "3"
+    "5"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Madde 77: Türkiye Büyük Millet Meclisi ve Cumhurbaşkanlığı seçimleri beş yılda bir aynı günde yapılır.",
    "source": "1982 Anayasası m. 77"
   },
@@ -187,13 +187,13 @@
    "id": "vt-014",
    "q": "Bir kişi en fazla kaç kez Cumhurbaşkanı seçilebilir?",
    "choices": [
-    "1",
     "2",
+    "1",
     "3",
     "4",
     "Sınırsız"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Madde 101: Bir kimse en fazla iki defa Cumhurbaşkanı seçilebilir. Cumhurbaşkanının görev süresi beş yıldır.",
    "source": "1982 Anayasası m. 101"
   },
@@ -216,12 +216,12 @@
    "q": "Cumhurbaşkanı yardımcılarını kim atar?",
    "choices": [
     "TBMM",
-    "Cumhurbaşkanı",
+    "Başbakan",
     "Anayasa Mahkemesi",
     "Hükümet",
-    "Başbakan"
+    "Cumhurbaşkanı"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Madde 106: Cumhurbaşkanı yardımcıları ve bakanlar Cumhurbaşkanı tarafından atanır ve görevden alınır.",
    "source": "1982 Anayasası m. 106"
   },
@@ -229,13 +229,13 @@
    "id": "vt-017",
    "q": "Cumhurbaşkanlığı kararnamesi hangi alanlarda çıkarılabilir?",
    "choices": [
-    "Yürütme yetkisine ilişkin konularda",
+    "Her konuda sınırsız şekilde",
     "Temel haklar ve kişi hürriyeti konularında",
     "Kanunla açıkça düzenlenen konularda",
     "Anayasa değişikliği için",
-    "Her konuda sınırsız şekilde"
+    "Yürütme yetkisine ilişkin konularda"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Madde 104: Cumhurbaşkanı, yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarabilir. İkinci Kısmın birinci ve ikinci bölümlerindeki temel haklar, kişi hakları ve ödevleri ile dördüncü bölümdeki siyasi haklar ve ödevler, ayrıca Anayasada münhasıran kanunla düzenlenmesi öngörülen konular kararnameyle düzenlenemez.",
    "source": "1982 Anayasası m. 104"
   },
@@ -243,13 +243,13 @@
    "id": "vt-018",
    "q": "Anayasa Mahkemesi kaç üyeden oluşur?",
    "choices": [
-    "11",
     "15",
+    "11",
     "17",
     "13",
     "9"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Madde 146: Anayasa Mahkemesi on beş üyeden oluşur.",
    "source": "1982 Anayasası m. 146"
   },
@@ -257,13 +257,13 @@
    "id": "vt-019",
    "q": "Hakimler ve Savcılar Kurulu (HSK) kaç üyeden oluşur?",
    "choices": [
-    "13",
     "15",
+    "13",
     "11",
     "17",
     "9"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Madde 159: Hakimler ve Savcılar Kurulu, on üç üyeden oluşur. Kurulun Başkanı Adalet Bakanıdır.",
    "source": "1982 Anayasası m. 159"
   },
@@ -285,13 +285,13 @@
    "id": "vt-021",
    "q": "Anayasa'ya göre temel hak ve hürriyetlerin sınırlanması hangi yolla yapılır?",
    "choices": [
-    "Yalnızca kanunla",
+    "Mahkeme kararıyla",
     "Yönetmelikle",
     "Genelgeyle",
     "Cumhurbaşkanlığı genelgesiyle",
-    "Mahkeme kararıyla"
+    "Yalnızca kanunla"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Madde 13: Temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir.",
    "source": "1982 Anayasası m. 13"
   },
@@ -299,13 +299,13 @@
    "id": "vt-022",
    "q": "\"Herkes, yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkına sahiptir.\" ifadesi Anayasa'nın hangi maddesindedir?",
    "choices": [
-    "m. 17",
+    "m. 66",
     "m. 15",
     "m. 35",
     "m. 42",
-    "m. 66"
+    "m. 17"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Madde 17, kişinin dokunulmazlığı, maddi ve manevi varlığı hükümlerini içerir. Kimse işkenceye veya eziyete tabi tutulamaz.",
    "source": "1982 Anayasası m. 17"
   },
@@ -327,13 +327,13 @@
    "id": "vt-024",
    "q": "Anayasa'ya göre eğitim ve öğrenim hakkıyla ilgili madde hangisidir?",
    "choices": [
-    "m. 42",
+    "m. 70",
     "m. 35",
     "m. 49",
     "m. 56",
-    "m. 70"
+    "m. 42"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Madde 42: Kimse, eğitim ve öğrenim hakkından yoksun bırakılamaz. İlköğretim, kız ve erkek bütün vatandaşlar için zorunludur ve Devlet okullarında parasızdır.",
    "source": "1982 Anayasası m. 42"
   },
@@ -341,13 +341,13 @@
    "id": "vt-025",
    "q": "Türk vatandaşlığı Anayasa'ya göre hangi maddede düzenlenmiştir?",
    "choices": [
-    "m. 66",
-    "m. 10",
     "m. 17",
+    "m. 10",
+    "m. 66",
     "m. 75",
     "m. 101"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Madde 66: Türk Devletine vatandaşlık bağı ile bağlı olan herkes Türktür. Türk babanın veya Türk ananın çocuğu Türktür.",
    "source": "1982 Anayasası m. 66"
   },
@@ -369,13 +369,13 @@
    "id": "vt-027",
    "q": "Aşağıdakilerden hangisi Anayasa'da düzenlenen sosyal ve ekonomik haklardan biridir?",
    "choices": [
-    "Çalışma ve sözleşme hürriyeti",
+    "Haberleşme hürriyeti",
     "Din ve vicdan hürriyeti",
     "Konut dokunulmazlığı",
     "Kişi hürriyeti ve güvenliği",
-    "Haberleşme hürriyeti"
+    "Çalışma ve sözleşme hürriyeti"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Çalışma ve sözleşme hürriyeti (m. 48) ekonomik ve sosyal haklara girer. Diğerleri kişinin hakları ve ödevleri bölümündedir.",
    "source": "1982 Anayasası m. 48"
   },
@@ -399,11 +399,11 @@
    "choices": [
     "Ülke",
     "Millet (insan topluluğu)",
-    "Egemenlik",
     "Siyasi parti",
+    "Egemenlik",
     "Hükümet / örgütlü iktidar"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Devletin unsurları: ülke, insan topluluğu, egemenlik (bağımsızlık) ve hükümet/örgütlü iktidardır. Siyasi parti devletin unsuru değil, demokratik bir oluşumdur.",
    "source": "Genel kamu hukuku"
   },
@@ -411,13 +411,13 @@
    "id": "vt-030",
    "q": "Hukuk kurallarının uygulanmasında normlar hiyerarşisinin en üstünde hangisi yer alır?",
    "choices": [
-    "Anayasa",
-    "Kanun",
     "Cumhurbaşkanlığı kararnamesi",
+    "Kanun",
+    "Anayasa",
     "Yönetmelik",
     "Uluslararası antlaşma"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Normlar hiyerarşisi: Anayasa, kanun (ve uluslararası antlaşma/CB kararnamesi), yönetmelik, diğer düzenleyici işlemler biçiminde sıralanır. Anayasa en üsttedir.",
    "source": "Genel hukuk bilgisi, 1982 Anayasası m. 11"
   },
@@ -439,13 +439,13 @@
    "id": "vt-032",
    "q": "Kamu kurum ve kuruluşlarının hesaplarını denetleyen ve yargılayan yüksek mahkeme hangisidir?",
    "choices": [
-    "Sayıştay",
-    "Danıştay",
     "Yargıtay",
+    "Danıştay",
+    "Sayıştay",
     "Anayasa Mahkemesi",
     "Uyuşmazlık Mahkemesi"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Sayıştay (m. 160), merkezî yönetim bütçesi kapsamındaki kamu idareleri ile sosyal güvenlik kurumlarının bütün gelir ve giderleri ile mallarını TBMM adına denetler ve sorumluların hesap ve işlemlerini kesin hükme bağlar.",
    "source": "1982 Anayasası m. 160"
   },
@@ -468,12 +468,12 @@
    "q": "Adli yargının (ceza ve hukuk) yüksek mahkemesi hangisidir?",
    "choices": [
     "Danıştay",
-    "Yargıtay",
-    "Anayasa Mahkemesi",
     "Sayıştay",
+    "Anayasa Mahkemesi",
+    "Yargıtay",
     "Bölge adliye mahkemesi"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Yargıtay, adli yargı mahkemelerince verilen ve kanunun başka bir adli yargı merciine bırakmadığı karar ve hükümlerin son inceleme merciidir.",
    "source": "1982 Anayasası m. 154"
   },
@@ -509,13 +509,13 @@
    "id": "vt-037",
    "q": "Kişiliğin başlangıcı hangi andır?",
    "choices": [
-    "Çocuğun sağ ve tam doğduğu an",
     "Ana rahmine düştüğü an",
+    "Çocuğun sağ ve tam doğduğu an",
     "İsim verildiği an",
     "Nüfus kütüğüne kaydı",
     "Erginlik yaşı"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "TMK m. 28: Kişilik, çocuğun sağ olarak tamamıyla doğmasıyla başlar ve ölümle sona erer.",
    "source": "Türk Medeni Kanunu m. 28"
   },
@@ -552,12 +552,12 @@
    "q": "Avrupa Konseyi tarafından kurulan, insan hakları ihlallerine ilişkin bireysel başvuruları inceleyen mahkeme hangisidir?",
    "choices": [
     "Avrupa Adalet Divanı",
-    "Avrupa İnsan Hakları Mahkemesi (AİHM)",
+    "Anayasa Mahkemesi",
     "Uluslararası Adalet Divanı",
     "Uluslararası Ceza Mahkemesi",
-    "Anayasa Mahkemesi"
+    "Avrupa İnsan Hakları Mahkemesi (AİHM)"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "AİHM Strazburg'da yer alır ve Avrupa İnsan Hakları Sözleşmesi'ne dayanır. Türkiye 1987'den beri bireysel başvuru hakkını tanımıştır.",
    "source": "Uluslararası kuruluşlar (genel bilgi)"
   },
@@ -565,13 +565,13 @@
    "id": "vt-041",
    "q": "TBMM'nin görev ve yetkilerinden biri aşağıdakilerden hangisidir?",
    "choices": [
-    "Kanun koymak, değiştirmek ve kaldırmak",
+    "Anayasa'ya uygunluk denetimi yapmak",
     "Kanunları yorumlamak",
     "Bakanları atamak",
-    "Anayasa'ya uygunluk denetimi yapmak",
+    "Kanun koymak, değiştirmek ve kaldırmak",
     "Cumhurbaşkanı kararnamesi çıkarmak"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Madde 87: TBMM'nin görev ve yetkileri: kanun koymak, değiştirmek ve kaldırmak; bütçe ve kesin hesap kanun tekliflerini görüşmek ve kabul etmek; para basılmasına ve savaş ilanına karar vermek; milletlerarası antlaşmaların onaylanmasını uygun bulmak; genel ve özel af ilanına karar vermek.",
    "source": "1982 Anayasası m. 87"
   },
@@ -579,13 +579,13 @@
    "id": "vt-042",
    "q": "Türkiye'de zorunlu Milli Güvenlik Kurulu'nun görevi aşağıdakilerden hangisidir?",
    "choices": [
-    "Milli güvenlik siyasetinin belirlenmesi ve uygulanması konusunda görüş bildirmek",
     "Anayasa değişikliği yapmak",
+    "Milli güvenlik siyasetinin belirlenmesi ve uygulanması konusunda görüş bildirmek",
     "Yargı kararlarını iptal etmek",
     "Bakan atamak",
     "Seçimleri yönetmek"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Madde 118: Milli Güvenlik Kurulu, Devletin milli güvenlik siyasetinin belirlenmesi, uygulanması ve ilgili konularda görüşlerini Cumhurbaşkanına bildirir.",
    "source": "1982 Anayasası m. 118"
   },
@@ -593,13 +593,13 @@
    "id": "vt-043",
    "q": "Türkiye'de vergi ödevi Anayasa'ya göre aşağıdakilerden hangisine dayanır?",
    "choices": [
-    "Herkes kamu giderlerini karşılamak için mali gücüne göre vergi ödemekle yükümlüdür.",
     "Vergi yalnızca gelir sahipleri içindir.",
+    "Herkes kamu giderlerini karşılamak için mali gücüne göre vergi ödemekle yükümlüdür.",
     "Vergi gönüllülük esasıdır.",
     "Vergi yabancılardan alınmaz.",
     "Vergi Cumhurbaşkanının kararıdır."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Madde 73: Herkes, kamu giderlerini karşılamak üzere, mali gücüne göre, vergi ödemekle yükümlüdür. Vergi, resim, harç ve benzeri mali yükümlülükler ancak kanunla konulur, değiştirilir veya kaldırılır.",
    "source": "1982 Anayasası m. 73"
   },
@@ -609,11 +609,11 @@
    "choices": [
     "İstanbul",
     "İzmir",
-    "Ankara",
     "Bursa",
+    "Ankara",
     "Eskişehir"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Anayasa'nın 3. maddesine göre başkent Ankara'dır.",
    "source": "T.C. Anayasası (1982) m. 3"
   },
@@ -622,12 +622,12 @@
    "q": "Anayasa'ya göre Türkiye Devleti'nin resmî dili nedir?",
    "choices": [
     "Osmanlıca",
-    "Türkçe",
     "İngilizce",
+    "Türkçe",
     "Arapça",
     "Farsça"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Anayasa m. 3: Devletin dili Türkçedir.",
    "source": "T.C. Anayasası (1982) m. 3"
   },
@@ -650,12 +650,12 @@
    "q": "Türkiye Büyük Millet Meclisi kaç milletvekilinden oluşur?",
    "choices": [
     "450",
-    "550",
     "600",
+    "550",
     "650",
     "400"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Anayasa m. 75: TBMM 600 milletvekilinden oluşur.",
    "source": "T.C. Anayasası (1982) m. 75"
   },
@@ -692,12 +692,12 @@
    "q": "Anayasa'ya göre Türkiye Devleti'nin yönetim biçimi nedir?",
    "choices": [
     "Monarşi",
-    "Cumhuriyet",
     "Federasyon",
+    "Cumhuriyet",
     "Meşrutiyet",
     "Konfederasyon"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Anayasa m. 1: Türkiye Devleti bir Cumhuriyettir.",
    "source": "T.C. Anayasası (1982) m. 1"
   },
@@ -708,10 +708,10 @@
     "Demokratik",
     "Laik",
     "Sosyal hukuk devleti",
-    "Federal",
-    "Atatürk milliyetçiliğine bağlı"
+    "Atatürk milliyetçiliğine bağlı",
+    "Federal"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "Anayasa m. 2: demokratik, laik ve sosyal bir hukuk devleti. Federal olması yer almaz.",
    "source": "T.C. Anayasası (1982) m. 2"
   },
@@ -721,11 +721,11 @@
    "choices": [
     "Cumhurbaşkanına",
     "TBMM'ye",
-    "Milletindir",
     "Bakanlar Kuruluna",
+    "Milletindir",
     "Yargıya"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Anayasa m. 6: Egemenlik kayıtsız şartsız Milletindir.",
    "source": "T.C. Anayasası (1982) m. 6"
   },
@@ -734,12 +734,12 @@
    "q": "Anayasa'ya göre yasama yetkisi kimindir?",
    "choices": [
     "Cumhurbaşkanı",
-    "TBMM",
+    "Bakanlar",
     "Anayasa Mahkemesi",
     "Yargıtay",
-    "Bakanlar"
+    "TBMM"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Anayasa m. 7: Yasama yetkisi Türk Milleti adına TBMM'nindir.",
    "source": "T.C. Anayasası (1982) m. 7"
   },
@@ -748,12 +748,12 @@
    "q": "Yürütme yetkisi Anayasa'ya göre kime aittir?",
    "choices": [
     "TBMM",
-    "Cumhurbaşkanı",
-    "Danıştay",
     "Yargıtay",
+    "Danıştay",
+    "Cumhurbaşkanı",
     "Sayıştay"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Anayasa m. 8: Yürütme yetkisi ve görevi Cumhurbaşkanı tarafından Anayasa ve kanunlara uygun olarak kullanılır.",
    "source": "T.C. Anayasası (1982) m. 8"
   },
@@ -761,13 +761,13 @@
    "id": "vt-055",
    "q": "Yargı yetkisi kimin adına kullanılır?",
    "choices": [
-    "Türk Milleti adına bağımsız mahkemelerce",
+    "Bakanlar adına",
     "Cumhurbaşkanı adına",
     "TBMM adına",
     "Hükümet adına",
-    "Bakanlar adına"
+    "Türk Milleti adına bağımsız mahkemelerce"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Anayasa m. 9: Yargı yetkisi Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılır.",
    "source": "T.C. Anayasası (1982) m. 9"
   },
@@ -777,11 +777,11 @@
    "choices": [
     "Genelkurmay Başkanı",
     "TBMM Başkanı",
-    "TBMM'nin manevi varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil olunur",
+    "Cumhurbaşkanı yardımcısı",
     "Milli Savunma Bakanı",
-    "Cumhurbaşkanı yardımcısı"
+    "TBMM'nin manevi varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil olunur"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "Anayasa m. 117: Başkomutanlık, TBMM'nin manevi varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil olunur.",
    "source": "T.C. Anayasası (1982) m. 117"
   },
@@ -803,13 +803,13 @@
    "id": "vt-058",
    "q": "Anayasa'da yer alan 'Temel hak ve özgürlüklerin niteliği' hangi kısımda düzenlenmiştir?",
    "choices": [
-    "İkinci Kısım",
+    "Dördüncü Kısım",
     "Birinci Kısım",
     "Üçüncü Kısım",
-    "Dördüncü Kısım",
+    "İkinci Kısım",
     "Beşinci Kısım"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Temel haklar ve ödevler Anayasa'nın İkinci Kısmında düzenlenir.",
    "source": "T.C. Anayasası (1982)"
   },
@@ -817,13 +817,13 @@
    "id": "vt-059",
    "q": "Anayasa'ya göre herkes hangi hakka sahiptir? (m. 17)",
    "choices": [
-    "Yaşama, maddi ve manevi varlığını koruma ve geliştirme",
+    "Sadece ibadet hakkı",
     "Sadece seçme hakkı",
     "Sadece çalışma hakkı",
-    "Sadece ibadet hakkı",
+    "Yaşama, maddi ve manevi varlığını koruma ve geliştirme",
     "Sadece mülkiyet hakkı"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Anayasa m. 17: Herkes, yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkına sahiptir.",
    "source": "T.C. Anayasası (1982) m. 17"
   },
@@ -845,13 +845,13 @@
    "id": "vt-061",
    "q": "Anayasa'ya göre Türk vatandaşlığının kazanılması ve kaybı neyle düzenlenir?",
    "choices": [
-    "Kanunla",
+    "Tüzükle",
     "Yönetmelikle",
     "Genelgeyle",
     "Kararnameyle",
-    "Tüzükle"
+    "Kanunla"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Anayasa m. 66: Vatandaşlığın kazanılması ve kaybedilmesi kanunla düzenlenir.",
    "source": "T.C. Anayasası (1982) m. 66"
   },
@@ -860,12 +860,12 @@
    "q": "Hakimler ve Savcılar Kurulu kaç üyeden oluşur?",
    "choices": [
     "11",
-    "13",
-    "15",
     "17",
+    "15",
+    "13",
     "9"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Anayasa m. 159: HSK on üç üyeden oluşur.",
    "source": "T.C. Anayasası (1982) m. 159"
   },
@@ -887,13 +887,13 @@
    "id": "vt-064",
    "q": "Danıştay'ın temel görevi nedir?",
    "choices": [
-    "İdari yargıda son merci olmak",
+    "Vergi toplamak",
     "Ceza davalarına bakmak",
     "Kanun çıkarmak",
     "Seçimleri yönetmek",
-    "Vergi toplamak"
+    "İdari yargıda son merci olmak"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Danıştay idari yargının en üst mahkemesidir.",
    "source": "T.C. Anayasası (1982) m. 155"
   },
@@ -943,13 +943,13 @@
    "id": "vt-068",
    "q": "Cumhurbaşkanlığı kararnamesi hangi konularda çıkarılamaz?",
    "choices": [
-    "Temel haklar, kişi hakları ve ödevleri ile siyasi haklar ve ödevler (Anayasa'nın ikinci kısmının birinci, ikinci ve dördüncü bölümleri)",
+    "Altyapı",
     "Ulaşım",
     "Sağlık",
     "Eğitim",
-    "Altyapı"
+    "Temel haklar, kişi hakları ve ödevleri ile siyasi haklar ve ödevler (Anayasa'nın ikinci kısmının birinci, ikinci ve dördüncü bölümleri)"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Anayasa m. 104: İkinci Kısmın birinci ve ikinci bölümlerindeki temel haklar, kişi hakları ve ödevleri ile dördüncü bölümdeki siyasi haklar ve ödevler Cumhurbaşkanlığı kararnamesiyle düzenlenemez.",
    "source": "T.C. Anayasası (1982) m. 104"
   },
@@ -957,13 +957,13 @@
    "id": "vt-069",
    "q": "Milletvekili dokunulmazlığı ne anlama gelir?",
    "choices": [
-    "Milletvekilinin belli şartlar dışında yargılanamaması",
+    "Hiçbir görev alamaması",
     "Hiç yargılanamaması",
     "Seçimlerde oy kullanamaması",
-    "Hiçbir görev alamaması",
+    "Milletvekilinin belli şartlar dışında yargılanamaması",
     "Dış seyahat edememesi"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Anayasa m. 83: Milletvekilleri belli durumlar dışında tutulamaz, sorguya çekilemez ve yargılanamaz.",
    "source": "T.C. Anayasası (1982) m. 83"
   },
@@ -971,13 +971,13 @@
    "id": "vt-070",
    "q": "TBMM Başkanı kaç yıllık dönem için seçilir?",
    "choices": [
-    "İlk iki yıl ve sonraki üç yıl",
+    "Altı ay",
     "Tüm dönem boyunca",
     "Bir yıl",
     "Dört yıl",
-    "Altı ay"
+    "İlk iki yıl ve sonraki üç yıl"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Anayasa m. 94: İlk seçilenlerin görev süresi iki yıldır; ikinci devre için seçilenlerin görev süresi yasama döneminin sonuna kadar devam eder (beş yıllık dönemde iki seçim).",
    "source": "T.C. Anayasası (1982) m. 94"
   },
@@ -985,13 +985,13 @@
    "id": "vt-071",
    "q": "Anayasa'ya göre Cumhurbaşkanı kaç kez seçilebilir?",
    "choices": [
-    "En fazla iki kez",
     "En fazla üç kez",
+    "En fazla iki kez",
     "Sınırsız",
     "Bir kez",
     "Dört kez"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Anayasa m. 101: Aynı kişi en fazla iki defa Cumhurbaşkanı seçilebilir.",
    "source": "T.C. Anayasası (1982) m. 101"
   },
@@ -1013,13 +1013,13 @@
    "id": "vt-073",
    "q": "Anayasa'da eğitim hakkı hangi maddede düzenlenmiştir?",
    "choices": [
-    "m. 42",
+    "m. 90",
     "m. 10",
     "m. 17",
-    "m. 90",
+    "m. 42",
     "m. 100"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Anayasa m. 42: Kimse eğitim ve öğrenim hakkından yoksun bırakılamaz.",
    "source": "T.C. Anayasası (1982) m. 42"
   },
@@ -1027,13 +1027,13 @@
    "id": "vt-074",
    "q": "Anayasa'ya göre sağlık hakkı ve çevre hakkı hangi maddede düzenlenmiştir?",
    "choices": [
-    "m. 56",
+    "m. 90",
     "m. 10",
     "m. 20",
-    "m. 90",
+    "m. 56",
     "m. 120"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Anayasa m. 56: Herkes sağlıklı ve dengeli bir çevrede yaşama hakkına sahiptir.",
    "source": "T.C. Anayasası (1982) m. 56"
   },
@@ -1055,13 +1055,13 @@
    "id": "vt-076",
    "q": "Anayasa'da 'konut dokunulmazlığı' hangi maddede yer alır?",
    "choices": [
-    "m. 21",
+    "m. 50",
     "m. 10",
     "m. 30",
     "m. 40",
-    "m. 50"
+    "m. 21"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Anayasa m. 21: Konut dokunulmazlığı.",
    "source": "T.C. Anayasası (1982) m. 21"
   },
@@ -1083,13 +1083,13 @@
    "id": "vt-078",
    "q": "Anayasa'da 'düşünce ve kanaat hürriyeti' hangi maddede yer alır?",
    "choices": [
-    "m. 25",
+    "m. 45",
     "m. 10",
     "m. 15",
     "m. 30",
-    "m. 45"
+    "m. 25"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Anayasa m. 25: Düşünce ve kanaat hürriyeti.",
    "source": "T.C. Anayasası (1982) m. 25"
   },
@@ -1097,13 +1097,13 @@
    "id": "vt-079",
    "q": "'Dernek kurma hürriyeti' Anayasa'nın hangi maddesinde düzenlenmiştir?",
    "choices": [
-    "m. 33",
     "m. 20",
+    "m. 33",
     "m. 25",
     "m. 40",
     "m. 60"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Anayasa m. 33: Dernek kurma hakkı.",
    "source": "T.C. Anayasası (1982) m. 33"
   },
@@ -1111,13 +1111,13 @@
    "id": "vt-080",
    "q": "Mülkiyet hakkı Anayasa'nın kaçıncı maddesinde yer alır?",
    "choices": [
-    "m. 35",
-    "m. 10",
     "m. 20",
+    "m. 10",
+    "m. 35",
     "m. 45",
     "m. 75"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Anayasa m. 35: Mülkiyet hakkı.",
    "source": "T.C. Anayasası (1982) m. 35"
   },
@@ -1125,13 +1125,13 @@
    "id": "vt-081",
    "q": "Anayasa'da 'çalışma ve sözleşme hürriyeti' hangi maddede yer alır?",
    "choices": [
-    "m. 48",
     "m. 10",
+    "m. 48",
     "m. 25",
     "m. 60",
     "m. 90"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Anayasa m. 48: Çalışma ve sözleşme hürriyeti.",
    "source": "T.C. Anayasası (1982) m. 48"
   },
@@ -1153,13 +1153,13 @@
    "id": "vt-083",
    "q": "Dilekçe, bilgi edinme ve başvuru hakkı Anayasa'nın hangi maddesinde yer alır?",
    "choices": [
-    "m. 74",
-    "m. 20",
     "m. 40",
+    "m. 20",
+    "m. 74",
     "m. 90",
     "m. 120"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Anayasa m. 74: Dilekçe, bilgi edinme ve kamu denetçisine başvuru hakkı.",
    "source": "T.C. Anayasası (1982) m. 74"
   },
@@ -1181,13 +1181,13 @@
    "id": "vt-085",
    "q": "Türkiye Cumhuriyeti'nin millî marşı nedir?",
    "choices": [
-    "İstiklal Marşı",
+    "Çanakkale Türküsü",
     "Gençlik Marşı",
     "Onuncu Yıl Marşı",
-    "Çanakkale Türküsü",
+    "İstiklal Marşı",
     "Ordu Marşı"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Anayasa m. 3: Millî marş İstiklal Marşı'dır.",
    "source": "T.C. Anayasası (1982) m. 3"
   },
@@ -1195,13 +1195,13 @@
    "id": "vt-086",
    "q": "Anayasa'ya göre 'olağanüstü hâl' kim tarafından ilan edilir?",
    "choices": [
-    "Cumhurbaşkanı",
-    "TBMM Başkanı",
     "Anayasa Mahkemesi",
+    "TBMM Başkanı",
+    "Cumhurbaşkanı",
     "Başbakan",
     "Genelkurmay"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Anayasa m. 119: Cumhurbaşkanı olağanüstü hâl ilan edebilir.",
    "source": "T.C. Anayasası (1982) m. 119"
   },
@@ -1209,13 +1209,13 @@
    "id": "vt-087",
    "q": "Bakanları kim atar?",
    "choices": [
-    "Cumhurbaşkanı",
+    "HSK",
     "TBMM",
     "Cumhurbaşkanı yardımcısı",
     "Anayasa Mahkemesi",
-    "HSK"
+    "Cumhurbaşkanı"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Anayasa m. 106: Bakanlar Cumhurbaşkanı tarafından atanır.",
    "source": "T.C. Anayasası (1982) m. 106"
   },
@@ -1223,13 +1223,13 @@
    "id": "vt-088",
    "q": "Kanun teklif etme yetkisi kime aittir?",
    "choices": [
-    "Milletvekillerine",
-    "Yargıtay",
     "Cumhurbaşkanı",
+    "Yargıtay",
+    "Milletvekillerine",
     "Bakanlar",
     "Belediyelere"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Anayasa m. 88: Kanun teklif etme yetkisi milletvekillerine aittir.",
    "source": "T.C. Anayasası (1982) m. 88"
   },
@@ -1237,13 +1237,13 @@
    "id": "vt-089",
    "q": "Kanunların Resmî Gazete'de yayımlanma süresi kaç gündür?",
    "choices": [
-    "15",
+    "45",
     "7",
     "30",
-    "45",
+    "15",
     "60"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Anayasa m. 89: Cumhurbaşkanı, kabul tarihinden itibaren on beş gün içinde kanunu yayımlar.",
    "source": "T.C. Anayasası (1982) m. 89"
   },
@@ -1251,13 +1251,13 @@
    "id": "vt-090",
    "q": "TBMM'nin görev ve yetkilerinden biri hangisidir?",
    "choices": [
-    "Kanun yapmak",
+    "Hükümeti kurmak",
     "Dava görmek",
     "Fermanlar çıkarmak",
     "Anayasayı iptal etmek",
-    "Hükümeti kurmak"
+    "Kanun yapmak"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Anayasa m. 87: TBMM'nin görevleri arasında kanun yapmak, değiştirmek ve kaldırmak vardır.",
    "source": "T.C. Anayasası (1982) m. 87"
   },
@@ -1265,13 +1265,13 @@
    "id": "vt-091",
    "q": "Anayasa'ya göre Cumhurbaşkanı kaç gün içinde bir kanunu yayımlar ya da yeniden görüşülmek üzere TBMM'ye geri gönderir?",
    "choices": [
-    "15",
     "7",
+    "15",
     "30",
     "45",
     "10"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Anayasa m. 89: On beş gün içinde yayımlar veya geri gönderir.",
    "source": "T.C. Anayasası (1982) m. 89"
   },
@@ -1279,13 +1279,13 @@
    "id": "vt-092",
    "q": "Bir kanunun yürürlüğe girmesi için hangi şart gereklidir?",
    "choices": [
-    "TBMM'de kabul edilmesi ve Cumhurbaşkanınca yayımlanması",
+    "Sadece HSK onayı",
     "Sadece Cumhurbaşkanı onayı",
     "Sadece Anayasa Mahkemesi onayı",
     "Sadece Danıştay onayı",
-    "Sadece HSK onayı"
+    "TBMM'de kabul edilmesi ve Cumhurbaşkanınca yayımlanması"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Kanun TBMM'de kabul edilir ve Cumhurbaşkanı tarafından Resmî Gazete'de yayımlanır.",
    "source": "T.C. Anayasası (1982)"
   },
@@ -1293,13 +1293,13 @@
    "id": "vt-093",
    "q": "Anayasa Mahkemesi'ne iptal davası açma hakkı kimlere aittir?",
    "choices": [
-    "Cumhurbaşkanı, Meclis'te en fazla üyeye sahip iki siyasi parti grubu ve üye tamsayısının en az beşte biri",
+    "Her vatandaş doğrudan",
     "Sadece Danıştay",
     "Sadece Başbakan",
-    "Her vatandaş doğrudan",
+    "Cumhurbaşkanı, Meclis'te en fazla üyeye sahip iki siyasi parti grubu ve üye tamsayısının en az beşte biri",
     "Sadece Yargıtay"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Anayasa m. 150: İptal davası açma hakkı Cumhurbaşkanına, TBMM'de en fazla üyeye sahip iki siyasi parti grubuna ve üye tamsayısının en az beşte biri tutarındaki üyelere aittir.",
    "source": "T.C. Anayasası (1982) m. 150"
   }

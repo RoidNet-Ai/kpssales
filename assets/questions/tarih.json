@@ -6,12 +6,12 @@
    "q": "Bilinen en eski Türkçe yazılı metinler olan Orhun Yazıtları hangi Türk devleti döneminde dikilmiştir?",
    "choices": [
     "Hun Devleti",
-    "Göktürk Devleti",
-    "Uygur Devleti",
     "Karahanlı Devleti",
+    "Uygur Devleti",
+    "Göktürk Devleti",
     "Avrupa Hun Devleti"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Kül Tigin, Bilge Kağan ve Tonyukuk yazıtları Göktürk (Kök Türk) Devleti dönemine aittir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/orhon-yazitlari"
   },
@@ -19,13 +19,13 @@
    "id": "th-002",
    "q": "Aşağıdakilerden hangisi Büyük Hun Devleti'nin hükümdarı olarak bilinir?",
    "choices": [
-    "Bumin Kağan",
     "Mete (Mo-tun)",
+    "Bumin Kağan",
     "Bilge Kağan",
     "Satuk Buğra Han",
     "Alp Er Tunga"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Büyük Hun Devleti'nin kurucusu ve en güçlü hükümdarı Mete'dir (Mo-tun).",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · turkdunyasiansiklopedisi.gov.tr/detay/5100/Mete-Han-"
   },
@@ -33,13 +33,13 @@
    "id": "th-003",
    "q": "Talas Savaşı'nın (751) tarafları aşağıdakilerden hangisidir?",
    "choices": [
-    "Göktürkler ve Çin",
     "Karluklar ve Abbasiler ile Çin (Tang)",
+    "Göktürkler ve Çin",
     "Selçuklular ve Bizans",
     "Hunlar ve Romalılar",
     "Uygurlar ve Tibet"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "751'de Karluk Türklerinin de desteklediği Abbasi ordusu Çin (Tang) ordusunu yenmiştir. Bu savaş Türklerin İslamiyet'e yaklaşmasında etkili olmuştur.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/talas-savasi"
   },
@@ -47,13 +47,13 @@
    "id": "th-004",
    "q": "Müslüman olan ilk Türk devleti aşağıdakilerden hangisidir?",
    "choices": [
-    "Gazneliler",
-    "Büyük Selçuklu Devleti",
     "Karahanlılar",
+    "Büyük Selçuklu Devleti",
+    "Gazneliler",
     "Harezmşahlar",
     "Memlükler"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Satuk Buğra Han'ın Müslüman olmasıyla Karahanlılar, İslamiyet'i resmî din olarak kabul eden ilk Türk devleti sayılır.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/satuk-bugra-han"
   },
@@ -62,12 +62,12 @@
    "q": "Kutadgu Bilig adlı eserin yazarı aşağıdakilerden hangisidir?",
    "choices": [
     "Kaşgarlı Mahmut",
-    "Yusuf Has Hacib",
+    "Yunus Emre",
     "Edip Ahmet Yükneki",
     "Ahmet Yesevi",
-    "Yunus Emre"
+    "Yusuf Has Hacib"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Kutadgu Bilig, Karahanlı döneminde Yusuf Has Hacib tarafından yazılmış, devlet yönetimine ilişkin didaktik bir eserdir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/kutadgu-bilig"
   },
@@ -75,13 +75,13 @@
    "id": "th-006",
    "q": "Divanü Lügati't-Türk, Türk dilinin sözlüğü niteliğinde ilk eserdir. Eserin yazarı kimdir?",
    "choices": [
-    "Yusuf Has Hacib",
     "Kaşgarlı Mahmut",
+    "Yusuf Has Hacib",
     "Edip Ahmet Yükneki",
     "Fuzuli",
     "Ali Şir Nevai"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Divanü Lügati't-Türk'ü Karahanlı bilgini Kaşgarlı Mahmut, Arapça konuşanlara Türkçeyi öğretmek amacıyla yazmıştır.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/divanu-lugatit-turk"
   },
@@ -89,13 +89,13 @@
    "id": "th-007",
    "q": "Selçuklular ile Gazneliler arasında yapılan ve Büyük Selçuklu Devleti'nin kuruluşunu sağlayan savaş hangisidir?",
    "choices": [
-    "Malazgirt Savaşı",
     "Dandanakan Savaşı",
+    "Malazgirt Savaşı",
     "Katvan Savaşı",
     "Miryokefalon Savaşı",
     "Pasinler Savaşı"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "1040 Dandanakan Savaşı'nda Gazneliler yenilmiş ve Büyük Selçuklu Devleti fiilen kurulmuştur.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/tugrul-bey"
   },
@@ -132,12 +132,12 @@
    "q": "Anadolu Selçuklu Devleti'nin zayıflamasına yol açan ve Moğol egemenliğini başlatan savaş hangisidir?",
    "choices": [
     "Miryokefalon",
-    "Kösedağ",
     "Dandanakan",
+    "Kösedağ",
     "Çaldıran",
     "Ankara"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "1243 Kösedağ Savaşı'nda Anadolu Selçukluları İlhanlı (Moğol) ordusuna yenilmiş, devlet Moğollara bağımlı hale gelmiştir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/kosedag-savasi"
   },
@@ -187,13 +187,13 @@
    "id": "th-014",
    "q": "Aşağıdaki savaşlardan hangisi Yavuz Sultan Selim döneminde yapılmıştır?",
    "choices": [
-    "Mohaç",
     "Çaldıran",
+    "Mohaç",
     "Preveze",
     "Kosova",
     "Zitvatorok"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "1514 Çaldıran Savaşı'nda Safevi Devleti yenilmiştir. Mohaç ve Preveze Kanuni dönemine aittir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · turkdunyasiansiklopedisi.gov.tr/detay/10974/Yavuz-Sultan-Selim-"
   },
@@ -216,12 +216,12 @@
    "q": "1538 Preveze Deniz Savaşı'nda Haçlı donanmasını yenen Osmanlı denizcisi kimdir?",
    "choices": [
     "Piri Reis",
-    "Barbaros Hayreddin Paşa",
     "Turgut Reis",
+    "Barbaros Hayreddin Paşa",
     "Seydi Ali Reis",
     "Kemal Reis"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Kanuni döneminde Barbaros Hayreddin Paşa komutasındaki Osmanlı donanması Akdeniz'de üstünlüğü sağlamıştır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/preveze-deniz-muharebesi"
   },
@@ -230,12 +230,12 @@
    "q": "Osmanlı Devleti'nin Avrupa'da toprak kaybettiği ilk antlaşma aşağıdakilerden hangisidir?",
    "choices": [
     "Zitvatorok",
-    "Karlofça",
+    "Edirne",
     "Pasarofça",
     "Küçük Kaynarca",
-    "Edirne"
+    "Karlofça"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "1699 Karlofça Antlaşması ile Osmanlı Devleti ilk kez büyük toprak kaybetmiştir ve gerileme dönemi başlamıştır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/karlofca"
   },
@@ -243,13 +243,13 @@
    "id": "th-018",
    "q": "Osmanlı'da Batılılaşma çabalarının başladığı, Sadrazam Nevşehirli Damat İbrahim Paşa dönemine verilen ad nedir?",
    "choices": [
-    "Lale Devri",
+    "Meşrutiyet Dönemi",
     "Tanzimat Dönemi",
     "Duraklama Dönemi",
-    "Meşrutiyet Dönemi",
+    "Lale Devri",
     "Fetret Devri"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Pasarofça (1718) sonrası dönem Lale Devri'dir. İlk matbaa (İbrahim Müteferrika) bu dönemde kurulmuştur. Dönem Patrona Halil İsyanı ile sona ermiştir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/lale-devri"
   },
@@ -258,12 +258,12 @@
    "q": "Yeniçeri Ocağı'nı kaldıran padişah ve olay aşağıdakilerden hangisidir?",
    "choices": [
     "III. Selim - Kabakçı Mustafa İsyanı",
-    "II. Mahmut - Vaka-i Hayriye (1826)",
+    "I. Mahmut - Patrona İsyanı",
     "Abdülmecit - Tanzimat",
     "II. Abdülhamit - Meşrutiyet",
-    "I. Mahmut - Patrona İsyanı"
+    "II. Mahmut - Vaka-i Hayriye (1826)"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "II. Mahmut 1826'da Vaka-i Hayriye (Hayırlı Olay) ile Yeniçeri Ocağı'nı kaldırmış, yerine Asakir-i Mansure-i Muhammediye'yi kurmuştur.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/vaka-i-hayriyye"
   },
@@ -285,13 +285,13 @@
    "id": "th-021",
    "q": "Tanzimat Fermanı hangi yıl ve kimin tarafından hazırlanarak ilan edilmiştir?",
    "choices": [
-    "1839, Mustafa Reşit Paşa",
+    "1908, Talat Paşa",
     "1856, Ali Paşa",
     "1876, Mithat Paşa",
-    "1908, Talat Paşa",
+    "1839, Mustafa Reşit Paşa",
     "1826, Mahmut Nedim Paşa"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Gülhane Hatt-ı Hümayunu (Tanzimat Fermanı) 1839'da Sultan Abdülmecit döneminde Mustafa Reşit Paşa tarafından okunmuştur. Can, mal ve ırz güvenliği teminat altına alınmıştır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/tanzimat"
   },
@@ -355,13 +355,13 @@
    "id": "th-026",
    "q": "Mustafa Kemal'in Kurtuluş Savaşı'nı başlatmak üzere Samsun'a çıktığı tarih aşağıdakilerden hangisidir?",
    "choices": [
-    "19 Mayıs 1919",
     "23 Nisan 1920",
+    "19 Mayıs 1919",
     "30 Ağustos 1922",
     "9 Eylül 1922",
     "29 Ekim 1923"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "19 Mayıs 1919'da Samsun'a çıkış, milli mücadelenin başlangıcı kabul edilir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -369,13 +369,13 @@
    "id": "th-027",
    "q": "\"Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.\" ilkesi hangi belgede yer almaktadır?",
    "choices": [
-    "Erzurum Kongresi kararları",
     "Amasya Genelgesi",
+    "Erzurum Kongresi kararları",
     "Misak-ı Milli",
     "Sivas Kongresi kararları",
     "Tekâlif-i Milliye"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "22 Haziran 1919 Amasya Genelgesi'nde bu ifade yer alır. Genelge, milli mücadelenin gerekçesini ve amacını ilk kez açıklamıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -383,13 +383,13 @@
    "id": "th-028",
    "q": "Misak-ı Milli (Milli Ant) kararları hangi mecliste kabul edilmiştir?",
    "choices": [
-    "Büyük Millet Meclisi",
     "Son Osmanlı Mebusan Meclisi (1920)",
+    "Büyük Millet Meclisi",
     "Sivas Kongresi",
     "Erzurum Kongresi",
     "Amasya Toplantısı"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Misak-ı Milli, Ocak 1920'de son Osmanlı Mebusan Meclisi'nde kabul edilmiştir; İstanbul'un işgalinden sonra meclis dağıtılmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -397,13 +397,13 @@
    "id": "th-029",
    "q": "TBMM hangi tarihte Ankara'da açılmıştır?",
    "choices": [
-    "23 Nisan 1920",
+    "1 Kasım 1922",
     "19 Mayıs 1919",
     "29 Ekim 1923",
     "30 Ağustos 1922",
-    "1 Kasım 1922"
+    "23 Nisan 1920"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "23 Nisan 1920'de açılan TBMM, ulusal egemenliğin kurumsal temelidir. Mustafa Kemal meclis başkanı seçilmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -412,12 +412,12 @@
    "q": "Milli mücadele döneminde TBMM'nin imzalamadığı ve kabul etmediği antlaşma aşağıdakilerden hangisidir?",
    "choices": [
     "Gümrü",
-    "Sevr",
-    "Moskova",
     "Ankara",
+    "Moskova",
+    "Sevr",
     "Mudanya"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "1920 Sevr Antlaşması Osmanlı hükümeti tarafından imzalanmış, ancak TBMM tarafından tanınmamıştır; uygulanmamıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ttk.gov.tr/kamuoyuna-duyuru"
   },
@@ -425,13 +425,13 @@
    "id": "th-031",
    "q": "Aşağıdakilerden hangisi Sakarya Meydan Muharebesi'nin sonuçlarından biridir?",
    "choices": [
-    "Mustafa Kemal'e Gazilik unvanı ve Mareşallik rütbesi verilmiştir.",
     "Saltanat kaldırılmıştır.",
+    "Mustafa Kemal'e Gazilik unvanı ve Mareşallik rütbesi verilmiştir.",
     "Lozan Antlaşması imzalanmıştır.",
     "Cumhuriyet ilan edilmiştir.",
     "Halifelik kaldırılmıştır."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "1921 Sakarya Meydan Muharebesi'nin ardından TBMM Mustafa Kemal'e Gazilik unvanı ve Mareşallik rütbesi vermiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr"
   },
@@ -454,12 +454,12 @@
    "q": "Kurtuluş Savaşı'nın askeri safhasını sona erdiren ve TBMM hükümeti ile İtilaf Devletleri arasında imzalanan ateşkes hangisidir?",
    "choices": [
     "Mondros",
-    "Mudanya (11 Ekim 1922)",
+    "Ankara",
     "Sevr",
     "Lozan",
-    "Ankara"
+    "Mudanya (11 Ekim 1922)"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Mudanya Ateşkes Antlaşması (11 Ekim 1922) ile Doğu Trakya'nın boşaltılması kararlaştırılmış ve savaş fiilen bitmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/373/Mudanya_Mütarekesi"
   },
@@ -467,13 +467,13 @@
    "id": "th-034",
    "q": "Saltanatın kaldırılması hangi tarihte gerçekleşmiştir?",
    "choices": [
-    "1 Kasım 1922",
+    "10 Kasım 1938",
     "29 Ekim 1923",
     "3 Mart 1924",
-    "10 Kasım 1938",
+    "1 Kasım 1922",
     "30 Ekim 1918"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "1 Kasım 1922'de TBMM saltanatı kaldırmıştır; böylece Osmanlı Devleti hukuken sona ermiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/222/Saltanatın-Kaldırılması"
   },
@@ -496,12 +496,12 @@
    "q": "Türkiye Cumhuriyeti hangi tarihte ilan edilmiştir?",
    "choices": [
     "23 Nisan 1920",
-    "29 Ekim 1923",
+    "24 Temmuz 1923",
     "3 Mart 1924",
     "1 Kasım 1922",
-    "24 Temmuz 1923"
+    "29 Ekim 1923"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "29 Ekim 1923'te Cumhuriyet ilan edilmiş, Mustafa Kemal ilk Cumhurbaşkanı seçilmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -523,13 +523,13 @@
    "id": "th-038",
    "q": "Türk kadınına belediye seçimlerinde seçme ve seçilme hakkı, milletvekili seçme ve seçilme hakkı sırasıyla hangi yıllarda tanınmıştır?",
    "choices": [
-    "1930 - 1934",
+    "1923 - 1926",
     "1926 - 1930",
     "1934 - 1930",
     "1928 - 1934",
-    "1923 - 1926"
+    "1930 - 1934"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "1930'da belediye seçimleri, 1933'te muhtar seçimleri ve 1934'te milletvekili seçme ve seçilme hakkı verilmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -565,13 +565,13 @@
    "id": "th-041",
    "q": "Soyadı Kanunu hangi yıl çıkarılmış ve Mustafa Kemal'e hangi soyadı verilmiştir?",
    "choices": [
-    "1934 - Atatürk",
+    "1930 - Ata",
     "1928 - Gazi",
     "1926 - Kemal",
     "1938 - Atatürk",
-    "1930 - Ata"
+    "1934 - Atatürk"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "1934 Soyadı Kanunu ile vatandaşların soyadı alması zorunlu olmuş; TBMM Mustafa Kemal'e \"Atatürk\" soyadını vermiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -579,13 +579,13 @@
    "id": "th-042",
    "q": "Boğazlar üzerindeki Türk egemenliğini sağlayan sözleşme hangisidir?",
    "choices": [
-    "Lozan Boğazlar Sözleşmesi",
     "Montrö Boğazlar Sözleşmesi (1936)",
+    "Lozan Boğazlar Sözleşmesi",
     "Sevr",
     "Mudanya",
     "Londra"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "1936 Montrö Sözleşmesi ile Türkiye Boğazlar üzerinde askeri ve yönetimsel egemenliği geri almıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -607,13 +607,13 @@
    "id": "th-044",
    "q": "Atatürk hangi tarihte vefat etmiştir?",
    "choices": [
-    "10 Kasım 1938",
-    "29 Ekim 1938",
     "19 Mayıs 1938",
+    "29 Ekim 1938",
+    "10 Kasım 1938",
     "3 Mart 1938",
     "30 Ağustos 1938"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Mustafa Kemal Atatürk 10 Kasım 1938'de İstanbul Dolmabahçe Sarayı'nda vefat etmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -635,13 +635,13 @@
    "id": "th-046",
    "q": "Atatürk ilkelerinden \"Cumhuriyetçilik\" ilkesi aşağıdakilerden hangisini ifade eder?",
    "choices": [
-    "Yönetim biçiminin halkın iradesine dayalı cumhuriyet olması",
+    "Milli kültürün korunması",
     "Dinin devlet işlerinden ayrılması",
     "Devletin ekonomide etkin olması",
     "Eğitimde birliğin sağlanması",
-    "Milli kültürün korunması"
+    "Yönetim biçiminin halkın iradesine dayalı cumhuriyet olması"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Cumhuriyetçilik, yönetimin halkın seçtiği temsilciler eliyle yürütülmesi ve egemenliğin millete ait olmasıdır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/855/Atatürk-İlkeleri"
   },
@@ -663,13 +663,13 @@
    "id": "th-048",
    "q": "Sakarya Meydan Muharebesi öncesinde ordunun ihtiyaçlarını halktan karşılamak için çıkarılan emirler aşağıdakilerden hangisidir?",
    "choices": [
-    "Tekâlif-i Milliye Emirleri (1921)",
-    "Misak-ı Milli",
     "Sevr Antlaşması",
+    "Misak-ı Milli",
+    "Tekâlif-i Milliye Emirleri (1921)",
     "Lozan Antlaşması",
     "Kanun-i Esasi"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Ağustos 1921'de TBMM, Mustafa Kemal'e Başkomutanlık yetkisi vermiş; ardından halktan silah, giyecek, yiyecek gibi ihtiyaçları karşılamayı öngören Tekâlif-i Milliye Emirleri yayımlanmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · nutuk.gov.tr/nutuk/bugunku-dille-nutuk/bolum/264"
   },
@@ -679,11 +679,11 @@
    "choices": [
     "I. Murad",
     "Yıldırım Bayezid",
-    "II. Mehmed",
     "Yavuz Sultan Selim",
+    "II. Mehmed",
     "Kanuni Sultan Süleyman"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "İstanbul, 29 Mayıs 1453'te II. Mehmed (Fatih) tarafından fethedilmiştir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · ttk.gov.tr/istanbulun-fethi"
   },
@@ -706,12 +706,12 @@
    "q": "Mustafa Kemal'in Samsun'a çıkışı hangi tarihte olmuştur?",
    "choices": [
     "23 Nisan 1920",
-    "19 Mayıs 1919",
     "29 Ekim 1923",
+    "19 Mayıs 1919",
     "30 Ağustos 1922",
     "9 Eylül 1922"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Mustafa Kemal 19 Mayıs 1919'da Samsun'a çıkarak Millî Mücadele'yi başlatmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -720,12 +720,12 @@
    "q": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
    "choices": [
     "19 Mayıs 1919",
-    "23 Nisan 1920",
     "30 Ekim 1918",
+    "23 Nisan 1920",
     "29 Ekim 1923",
     "3 Mart 1924"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "TBMM 23 Nisan 1920'de Ankara'da açılmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -734,12 +734,12 @@
    "q": "Cumhuriyet hangi tarihte ilan edilmiştir?",
    "choices": [
     "23 Nisan 1920",
-    "30 Ağustos 1922",
     "29 Ekim 1923",
+    "30 Ağustos 1922",
     "3 Mart 1924",
     "24 Temmuz 1923"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Türkiye Cumhuriyeti 29 Ekim 1923'te ilan edilmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -832,12 +832,12 @@
    "q": "Osmanlı'da ilk düzenli (maaşlı) ordu olan Yaya ve Müsellem birlikleri hangi padişah döneminde kurulmuştur?",
    "choices": [
     "Osman Bey",
-    "Orhan Bey",
-    "I. Murad",
     "Yıldırım Bayezid",
+    "I. Murad",
+    "Orhan Bey",
     "I. Mehmed"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Yaya ve Müsellem birlikleri Orhan Bey döneminde kurulmuştur.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · ansiklopedi.tubitak.gov.tr/ansiklopedi/devsirme_sistemi"
   },
@@ -846,12 +846,12 @@
    "q": "Tanzimat Fermanı hangi padişah döneminde ilan edilmiştir?",
    "choices": [
     "II. Mahmud",
-    "Abdülmecid",
+    "III. Selim",
     "Abdülaziz",
     "II. Abdülhamid",
-    "III. Selim"
+    "Abdülmecid"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Tanzimat Fermanı 1839'da Abdülmecid döneminde Mustafa Reşit Paşa tarafından okunmuştur.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/tanzimat"
   },
@@ -887,13 +887,13 @@
    "id": "th-065",
    "q": "Büyük Taarruz hangi tarihte başlamıştır?",
    "choices": [
-    "26 Ağustos 1922",
+    "24 Temmuz 1923",
     "30 Ağustos 1922",
     "9 Eylül 1922",
     "11 Ekim 1922",
-    "24 Temmuz 1923"
+    "26 Ağustos 1922"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Büyük Taarruz 26 Ağustos 1922'de başlamış, 30 Ağustos'ta Başkomutan Meydan Muharebesi kazanılmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -929,13 +929,13 @@
    "id": "th-068",
    "q": "Kutadgu Bilig adlı eseri yazan Karahanlı bilgini kimdir?",
    "choices": [
-    "Kaşgarlı Mahmud",
     "Yusuf Has Hacib",
+    "Kaşgarlı Mahmud",
     "Ahmet Yesevi",
     "Yunus Emre",
     "Ali Şir Nevai"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Kutadgu Bilig, Yusuf Has Hacib tarafından yazılmıştır.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/kutadgu-bilig"
   },
@@ -944,12 +944,12 @@
    "q": "Divanü Lügati't-Türk adlı sözlüğün yazarı kimdir?",
    "choices": [
     "Yusuf Has Hacib",
-    "Kaşgarlı Mahmud",
     "Edip Ahmet",
+    "Kaşgarlı Mahmud",
     "Ahmet Yesevi",
     "Barthold"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Divanü Lügati't-Türk, Kaşgarlı Mahmud'un eseridir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/divanu-lugatit-turk"
   },
@@ -957,13 +957,13 @@
    "id": "th-070",
    "q": "Anadolu Selçuklu Devleti'nin kurucusu kimdir?",
    "choices": [
-    "Kutalmışoğlu Süleyman Şah",
     "Alparslan",
+    "Kutalmışoğlu Süleyman Şah",
     "Melikşah",
     "Tuğrul Bey",
     "Çağrı Bey"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Anadolu Selçuklu Devleti'nin kurucusu Kutalmışoğlu Süleyman Şah'tır.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/suleyman-sah-i"
   },
@@ -971,13 +971,13 @@
    "id": "th-071",
    "q": "Kösedağ Savaşı hangi devletle Moğollar arasında yapılmıştır?",
    "choices": [
-    "Anadolu Selçuklu",
+    "Bizans",
     "Harezmşahlar",
     "Memlükler",
-    "Bizans",
+    "Anadolu Selçuklu",
     "Eyyubiler"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Kösedağ Savaşı (1243) Anadolu Selçuklu Devleti ile Moğollar arasında yapılmıştır.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/kosedag-savasi"
   },
@@ -986,12 +986,12 @@
    "q": "Preveze Deniz Savaşı (1538) hangi Osmanlı denizcisinin komutasında kazanılmıştır?",
    "choices": [
     "Piri Reis",
-    "Barbaros Hayreddin Paşa",
-    "Turgut Reis",
     "Kemal Reis",
+    "Turgut Reis",
+    "Barbaros Hayreddin Paşa",
     "Seydi Ali Reis"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Preveze Deniz Savaşı'nda Osmanlı donanmasına Barbaros Hayreddin Paşa komuta etmiştir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/preveze-deniz-muharebesi"
   },
@@ -1041,13 +1041,13 @@
    "id": "th-076",
    "q": "Osmanlı Devleti'nde 'Devşirme' sistemi aşağıdakilerden hangisini yetiştirmek amacıyla kullanılmıştır?",
    "choices": [
-    "Yeniçeri ve devlet adamları",
     "Tüccarlar",
+    "Yeniçeri ve devlet adamları",
     "Sanatkârlar",
     "Din adamları",
     "Çiftçiler"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Devşirme sistemiyle gayrimüslim çocuklardan Yeniçeri Ocağı'na asker ve saray bürokrasisi için yönetici yetiştirilmiştir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · ansiklopedi.tubitak.gov.tr/ansiklopedi/devsirme_sistemi"
   },
@@ -1069,13 +1069,13 @@
    "id": "th-078",
    "q": "Mercidabık (1516) ve Ridaniye (1517) savaşlarını kazanan Osmanlı padişahı kimdir?",
    "choices": [
-    "Kanuni",
     "Yavuz Sultan Selim",
+    "Kanuni",
     "II. Bayezid",
     "II. Mehmed",
     "III. Murad"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Yavuz Sultan Selim, Memlük Devleti'ni yenerek Suriye ve Mısır'ı Osmanlı topraklarına katmıştır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · ttk.gov.tr"
   },
@@ -1084,12 +1084,12 @@
    "q": "Osmanlı'da 'Kapitülasyonlar' ilk kez hangi devlete verilmiştir (Kanuni dönemi)?",
    "choices": [
     "İngiltere",
-    "Fransa",
+    "Avusturya",
     "Hollanda",
     "Rusya",
-    "Avusturya"
+    "Fransa"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Kanuni döneminde, 1535 (bazı kaynaklarda 1536) yılında Fransa'ya kapitülasyon verilmiştir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · ataturkansiklopedisi.gov.tr/detay/520/Kapitülasyonlar"
   },
@@ -1097,13 +1097,13 @@
    "id": "th-080",
    "q": "Osmanlı'da Lale Devri hangi padişah döneminde yaşanmıştır?",
    "choices": [
-    "III. Ahmed",
+    "II. Mustafa",
     "I. Mahmud",
     "III. Osman",
-    "II. Mustafa",
+    "III. Ahmed",
     "IV. Mehmed"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Lale Devri III. Ahmed döneminde (1718-1730) yaşanmıştır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/lale-devri"
   },
@@ -1125,13 +1125,13 @@
    "id": "th-082",
    "q": "Yeniçeri Ocağı hangi padişah tarafından kaldırılmıştır (Vaka-i Hayriye)?",
    "choices": [
-    "III. Selim",
     "II. Mahmud",
+    "III. Selim",
     "Abdülmecid",
     "Abdülaziz",
     "I. Mahmud"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Yeniçeri Ocağı 1826'da II. Mahmud tarafından kaldırılmıştır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/vaka-i-hayriyye"
   },
@@ -1168,12 +1168,12 @@
    "q": "Osmanlı Devleti Birinci Dünya Savaşı'na hangi devletlerin yanında katılmıştır?",
    "choices": [
     "İtilaf Devletleri",
-    "İttifak Devletleri",
+    "Sadece Almanya'nın karşısında",
     "Tarafsız kalmıştır",
     "Rusya ve İngiltere",
-    "Sadece Almanya'nın karşısında"
+    "İttifak Devletleri"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Osmanlı Devleti, Almanya ve Avusturya-Macaristan'ın yanında İttifak Devletleri safında yer almıştır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · ttk.gov.tr"
   },
@@ -1363,13 +1363,13 @@
    "id": "th-099",
    "q": "Selçuklularda Nizamiye Medreselerini kuran vezir kimdir?",
    "choices": [
-    "Nizamülmülk",
     "Alparslan",
+    "Nizamülmülk",
     "Kutalmış",
     "Piri Reis",
     "Gazali"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Nizamiye Medreseleri, Alparslan ve Melikşah'ın veziri Nizamülmülk tarafından kurulmuştur.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/nizamulmulk"
   },
@@ -1377,13 +1377,13 @@
    "id": "th-100",
    "q": "İlk Türk devletlerinde 'Kurultay' ne işe yarayan bir kurumdur?",
    "choices": [
-    "Hükümdar seçimi ve devlet işlerinin görüşülmesi",
     "Vergi toplama",
+    "Hükümdar seçimi ve devlet işlerinin görüşülmesi",
     "Askerî eğitim",
     "Din işleri",
     "Ticaret"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Kurultay (Toy), devlet işlerinin görüşüldüğü meclistir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/kurultay"
   },
@@ -1391,13 +1391,13 @@
    "id": "th-101",
    "q": "Osmanlı Devleti'nde divan toplantılarına başkanlık eden kişi kimdir?",
    "choices": [
-    "Şeyhülislam",
-    "Kazasker",
     "Sadrazam (Vezir-i Azam)",
+    "Kazasker",
+    "Şeyhülislam",
     "Nişancı",
     "Defterdar"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Divan-ı Hümayun toplantılarına Padişah adına Sadrazam başkanlık eder.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/divan-i-humayun"
   },
@@ -1405,13 +1405,13 @@
    "id": "th-102",
    "q": "Osmanlı'da toprak yönetimi sisteminin adı nedir?",
    "choices": [
-    "Tımar sistemi",
-    "Lonca sistemi",
     "Vakıf sistemi",
+    "Lonca sistemi",
+    "Tımar sistemi",
     "Millet sistemi",
     "İltizam sistemi"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Tımar sistemi, toprağın gelirini sipahilere vermeye dayanan sistemdir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/timar"
   },
@@ -1433,13 +1433,13 @@
    "id": "th-104",
    "q": "Anadolu'nun Türkleşmesinde ve İslamlaşmasında rol oynayan tasavvuf kuruluşları hangileridir?",
    "choices": [
-    "Tarikatlar ve dergâhlar",
+    "Kurultay",
     "Medreseler",
     "Vakıflar",
     "Lonca",
-    "Kurultay"
+    "Tarikatlar ve dergâhlar"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Yesevilik, Mevlevilik, Bektaşilik gibi tarikatlar ve dergâhlar Anadolu'nun Türkleşmesinde etkili olmuştur.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/anadolu"
   },
@@ -1447,13 +1447,13 @@
    "id": "th-105",
    "q": "Mevlana Celaleddin-i Rumi hangi eseriyle tanınır?",
    "choices": [
-    "Mesnevi",
     "Kutadgu Bilig",
+    "Mesnevi",
     "Divanü Lügat-it Türk",
     "Atabetü'l-Hakayık",
     "Dede Korkut"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Mevlana'nın en bilinen eseri Mesnevi'dir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/mesnevi--mevlana"
   },
@@ -1461,13 +1461,13 @@
    "id": "th-106",
    "q": "Yunus Emre hangi dönem şairidir?",
    "choices": [
-    "Anadolu Selçuklu ve Beylikler dönemi",
-    "Cumhuriyet dönemi",
     "Tanzimat dönemi",
+    "Cumhuriyet dönemi",
+    "Anadolu Selçuklu ve Beylikler dönemi",
     "Göktürk dönemi",
     "Karahanlı dönemi"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Yunus Emre 13-14. yüzyılda yaşamış, sade Türkçe kullanan bir tasavvuf şairidir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · turkdunyasiansiklopedisi.gov.tr/detay/485/Yunus-Emre--"
   },
@@ -1475,13 +1475,13 @@
    "id": "th-107",
    "q": "Malazgirt Savaşı'nın sonuçlarından biri hangisidir?",
    "choices": [
-    "Anadolu'nun kapıları Türklere açılmıştır",
+    "Osmanlı kurulmuştur",
     "Haçlı Seferleri sona ermiştir",
     "Moğol istilası başlamıştır",
-    "Osmanlı kurulmuştur",
+    "Anadolu'nun kapıları Türklere açılmıştır",
     "Bizans yıkılmıştır"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Malazgirt Zaferi ile Anadolu'ya Türk akını ve yerleşimi başlamıştır.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/malazgirt-muharebesi"
   },
@@ -1518,12 +1518,12 @@
    "q": "Cumhuriyet döneminde Türkiye'nin ilk Cumhurbaşkanı kimdir?",
    "choices": [
     "İsmet İnönü",
-    "Mustafa Kemal Atatürk",
-    "Celal Bayar",
     "Fevzi Çakmak",
+    "Celal Bayar",
+    "Mustafa Kemal Atatürk",
     "Refet Bele"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "İlk Cumhurbaşkanı Mustafa Kemal Atatürk'tür.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · tccb.gov.tr/cumhurbaskanlarimiz/kemal_ataturk"
   },
@@ -1531,13 +1531,13 @@
    "id": "th-111",
    "q": "Atatürk dönemi inkılaplarından hangisi hukuk alanındadır?",
    "choices": [
-    "Medeni Kanunun kabulü",
-    "Harf inkılabı",
     "Şapka Kanunu",
+    "Harf inkılabı",
+    "Medeni Kanunun kabulü",
     "Soyadı Kanunu",
     "Kıyafet düzenlemesi"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Medeni Kanun (1926) hukuk alanındaki inkılaptır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -1559,13 +1559,13 @@
    "id": "th-113",
    "q": "Atatürk'ün 'Yurtta sulh, cihanda sulh' ilkesi hangi alanla ilgilidir?",
    "choices": [
-    "Dış politika",
     "Ekonomi",
+    "Dış politika",
     "Eğitim",
     "Sanat",
     "Spor"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Barışçı dış politika anlayışını ifade eder.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · mfa.gov.tr/ataturk-doneminde-turk-dis-politikasi.tr.mfa"
   },
@@ -1573,13 +1573,13 @@
    "id": "th-114",
    "q": "Türkiye'de çok partili hayata geçiş hangi yıllarda başlamıştır?",
    "choices": [
-    "1946",
-    "1923",
     "1938",
+    "1923",
+    "1946",
     "1960",
     "1980"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Çok partili siyasi hayat 1946'da başlamıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/1272/Seçimler-(1939-1950)"
   },
@@ -1615,13 +1615,13 @@
    "id": "th-117",
    "q": "Cumhuriyet'in ilanından sonra kurulan ilk hükümeti (30 Ekim 1923) kuran kişi kimdir?",
    "choices": [
-    "İsmet İnönü",
     "Celal Bayar",
+    "İsmet İnönü",
     "Adnan Menderes",
     "Fethi Okyar",
     "Rauf Orbay"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Cumhuriyet'in ilk hükümeti 30 Ekim 1923'te İsmet İnönü tarafından kurulmuştur.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · tccb.gov.tr/cumhurbaskanlarimiz/kemal_ataturk"
   },
@@ -1629,13 +1629,13 @@
    "id": "th-118",
    "q": "Osmanlı Devleti'nin son padişahı kimdir?",
    "choices": [
-    "VI. Mehmed (Vahdettin)",
-    "V. Mehmed",
     "II. Abdülhamid",
+    "V. Mehmed",
+    "VI. Mehmed (Vahdettin)",
     "Abdülmecid",
     "V. Murad"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Son padişah VI. Mehmed Vahdettin'dir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · ataturkansiklopedisi.gov.tr"
   },
@@ -1657,13 +1657,13 @@
    "id": "th-120",
    "q": "Osmanlı'nın başkenti sırasıyla hangisidir?",
    "choices": [
-    "Bursa, Edirne, İstanbul",
     "Edirne, Bursa, İstanbul",
+    "Bursa, Edirne, İstanbul",
     "İstanbul, Bursa, Edirne",
     "Ankara, Bursa, İstanbul",
     "Bursa, İstanbul, Edirne"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Osmanlı başkentleri: Bursa, Edirne, İstanbul.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · dhmi.gov.tr"
   },
@@ -1671,13 +1671,13 @@
    "id": "th-121",
    "q": "Edirne'nin Osmanlı başkenti yapılması hangi padişah dönemine bağlanır?",
    "choices": [
-    "I. Murad",
+    "Fatih",
     "Orhan Bey",
     "II. Murad",
-    "Fatih",
+    "I. Murad",
     "Yıldırım Bayezid"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Edirne'nin fethi ve başkent yapılması I. Murad dönemine (14. yüzyıl) bağlanır; kesin yıl kaynaklarda tartışmalıdır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · dhmi.gov.tr/Sayfalar/Havalimani/Yenisehir/SehirTarihcesi.aspx"
   },
@@ -1699,13 +1699,13 @@
    "id": "th-123",
    "q": "Mohaç Savaşı (1526) hangi padişah döneminde kazanılmıştır?",
    "choices": [
-    "Kanuni Sultan Süleyman",
+    "Fatih",
     "Yavuz Sultan Selim",
     "II. Selim",
     "III. Murad",
-    "Fatih"
+    "Kanuni Sultan Süleyman"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Mohaç Meydan Muharebesi Kanuni döneminde 1526'da kazanılmıştır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr (Mohaç)"
   },
@@ -1727,13 +1727,13 @@
    "id": "th-125",
    "q": "Ankara Savaşı (1402) hangi iki hükümdar arasında yapılmıştır?",
    "choices": [
-    "Yıldırım Bayezid ve Timur",
+    "Orhan ve Bizans",
     "Fatih ve Uzun Hasan",
     "Kanuni ve Şah Tahmasp",
-    "Orhan ve Bizans",
+    "Yıldırım Bayezid ve Timur",
     "Mete ve Çin"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Ankara Savaşı'nda Yıldırım Bayezid, Timur'a yenilmiştir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/ankara-savasi"
   },
@@ -1741,13 +1741,13 @@
    "id": "th-126",
    "q": "Osmanlı'da 'Fetret Devri' hangi savaştan sonra başlamıştır?",
    "choices": [
-    "Ankara Savaşı",
-    "Mohaç Savaşı",
     "Kosova Savaşı",
+    "Mohaç Savaşı",
+    "Ankara Savaşı",
     "Niğbolu Savaşı",
     "Çaldıran Savaşı"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "1402 Ankara Savaşı'ndan sonra şehzadeler arasında taht mücadeleleri yaşanmıştır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/fetret-devri"
   },
@@ -1755,13 +1755,13 @@
    "id": "th-127",
    "q": "Selçuklu'nun ilk hükümdarı Tuğrul Bey hangi savaşla Gazneliler'e karşı büyük başarı kazanmıştır?",
    "choices": [
-    "Dandanakan Savaşı",
+    "Miryokefalon",
     "Malazgirt",
     "Pasinler",
-    "Miryokefalon",
+    "Dandanakan Savaşı",
     "Kösedağ"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Dandanakan Savaşı (1040) ile Selçuklular kuruluşlarını tamamlamıştır.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/tugrul-bey"
   },
@@ -1769,13 +1769,13 @@
    "id": "th-128",
    "q": "Miryokefalon Savaşı (1176) hangi Anadolu Selçuklu Sultanı döneminde yapılmıştır?",
    "choices": [
-    "II. Kılıç Arslan",
-    "I. Kılıç Arslan",
     "Alaeddin Keykubad",
+    "I. Kılıç Arslan",
+    "II. Kılıç Arslan",
     "Gıyaseddin Keyhüsrev",
     "Alparslan"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Miryokefalon'da II. Kılıç Arslan, Bizans'ı yenmiştir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr (Miryokefalon)"
   },
@@ -1783,13 +1783,13 @@
    "id": "th-129",
    "q": "Atatürk'ün 'Egemenlik kayıtsız şartsız milletindir' sözü hangi kurumla özdeşleşmiştir?",
    "choices": [
-    "TBMM",
+    "Şeyhülislamlık",
     "Saltanat",
     "Halifelik",
     "Divan",
-    "Şeyhülislamlık"
+    "TBMM"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Bu ifade Millî Egemenlik ilkesini ve TBMM'yi vurgular.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · www5.tbmm.gov.tr"
   },
@@ -1797,13 +1797,13 @@
    "id": "th-130",
    "q": "Türkiye Cumhuriyeti'nin ilk anayasası hangisidir?",
    "choices": [
-    "1921 Teşkilat-ı Esasiye Kanunu",
+    "1961 Anayasası",
     "1876 Kanun-i Esasi",
     "1924 Anayasası",
-    "1961 Anayasası",
+    "1921 Teşkilat-ı Esasiye Kanunu",
     "1982 Anayasası"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "1921 Teşkilat-ı Esasiye Kanunu, TBMM'nin ilk anayasasıdır; ardından 1924 Anayasası kabul edilmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · tbmm.gov.tr/anayasa/yirmi-bir-teskilati-esasiye-kanunu"
   },
@@ -1811,13 +1811,13 @@
    "id": "th-131",
    "q": "Türkiye'de Latin harflerine geçişte kurulan okullar hangileridir?",
    "choices": [
-    "Millet Mektepleri",
+    "Enderun",
     "Medreseler",
     "Sıbyan Mektepleri",
-    "Enderun",
+    "Millet Mektepleri",
     "Darülfünun"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Millet Mektepleri 1928'de açılmıştır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/320/Millet-Mektepleri"
   },
@@ -1853,13 +1853,13 @@
    "id": "th-134",
    "q": "Göktürklerde hükümdara ne ad verilirdi?",
    "choices": [
-    "Kağan (Han)",
+    "Bey",
     "Sultan",
     "Şah",
-    "Bey",
+    "Kağan (Han)",
     "Emir"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Göktürk hükümdarına kağan (kağan/han) denirdi.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · adiyamanodm.meb.gov.tr"
   },
@@ -1867,13 +1867,13 @@
    "id": "th-135",
    "q": "Orhun Yazıtları hangi yılda Vilhelm Thomsen tarafından okunmuştur?",
    "choices": [
-    "1893",
+    "1593",
     "1693",
     "1993",
     "1793",
-    "1593"
+    "1893"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Yazıtlar 1893'te Danimarkalı Thomsen tarafından çözülmüştür.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · turkdunyasiansiklopedisi.gov.tr/detay/8439/Vilhelm-Thomsen"
   },
@@ -1881,13 +1881,13 @@
    "id": "th-136",
    "q": "Bilinen en eski Türk yazı sistemi hangisidir?",
    "choices": [
-    "Göktürk (Orhun) alfabesi",
     "Latin alfabesi",
+    "Göktürk (Orhun) alfabesi",
     "Arap alfabesi",
     "Kiril alfabesi",
     "Yunan alfabesi"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Bilinen ilk Türk yazısı Göktürk (Orhun) alfabesidir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · adiyamanodm.meb.gov.tr"
   },
@@ -1895,13 +1895,13 @@
    "id": "th-137",
    "q": "Hunlarda ordu hangi sisteme göre örgütlenmiştir?",
    "choices": [
-    "Onlu sistem",
+    "Ocak",
     "Tımar",
     "Devşirme",
-    "Ocak",
+    "Onlu sistem",
     "Vakıf"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Hun ordusu onlu sistemle düzenlenmiştir; bu sistem sonraki Türk devletlerinde de kullanılmıştır.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · ogmmateryal.eba.gov.tr"
   },
@@ -1909,13 +1909,13 @@
    "id": "th-138",
    "q": "Selçukluların Anadolu'daki ilk büyük başarısı olan Malazgirt'ten sonra kurulan ilk Türk beyliklerinden biri hangisidir?",
    "choices": [
-    "Danişmendliler",
+    "Ramazanoğulları",
     "Karamanoğulları",
     "Osmanlılar",
     "Dulkadiroğulları",
-    "Ramazanoğulları"
+    "Danişmendliler"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Danişmendliler, Anadolu'nun ilk Türk beyliklerindendir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · ogmmateryal.eba.gov.tr"
   },
@@ -1923,13 +1923,13 @@
    "id": "th-139",
    "q": "Selçuklu Devleti'nin kurucu hükümdarı kimdir?",
    "choices": [
-    "Tuğrul Bey",
+    "Sencer",
     "Alparslan",
     "Melikşah",
-    "Sencer",
+    "Tuğrul Bey",
     "Barkyaruk"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Büyük Selçuklu Devleti'nin kurucusu Tuğrul Bey'dir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/tugrul-bey"
   },
@@ -1937,13 +1937,13 @@
    "id": "th-140",
    "q": "Büyük Selçuklu Devleti'nin en geniş sınırlarına ulaştığı dönem hangi hükümdarınındır?",
    "choices": [
-    "Melikşah",
-    "Alparslan",
     "Tuğrul",
+    "Alparslan",
+    "Melikşah",
     "Sencer",
     "Çağrı"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Selçuklu en geniş sınırlarına Melikşah döneminde ulaşmıştır.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri) · islamansiklopedisi.org.tr/selcuklular"
   },
@@ -1951,13 +1951,13 @@
    "id": "th-141",
    "q": "Osmanlı Devleti'nde 'şeyhülislam' hangi alanın başındaki kişidir?",
    "choices": [
-    "İlmiye (din ve hukuk)",
-    "Seyfiye",
     "Kalemiye",
+    "Seyfiye",
+    "İlmiye (din ve hukuk)",
     "Askerî",
     "Maliye"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Şeyhülislam, ilmiye sınıfının başıdır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/seyhulislam"
   },
@@ -1979,13 +1979,13 @@
    "id": "th-143",
    "q": "Osmanlı donanmasının başındaki komutan kimdir?",
    "choices": [
-    "Kaptan-ı Derya",
     "Yeniçeri Ağası",
+    "Kaptan-ı Derya",
     "Sadrazam",
     "Beylerbeyi",
     "Vali"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Kaptan-ı Derya, donanma komutanıdır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/kapudan-pasa"
   },
@@ -1993,13 +1993,13 @@
    "id": "th-144",
    "q": "Osmanlı'da 'Divan-ı Hümayun' ne işe yarardı?",
    "choices": [
-    "Devletin en üst yönetim ve yargı kurulu",
+    "Vakıf yönetimi",
     "Askerî okul",
     "Vergi toplama",
-    "Vakıf yönetimi",
+    "Devletin en üst yönetim ve yargı kurulu",
     "Medrese"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Divan-ı Hümayun, devlet işlerinin görüşüldüğü en önemli kuruldur.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr/divan-i-humayun"
   },
@@ -2035,13 +2035,13 @@
    "id": "th-147",
    "q": "Osmanlı'da ilk anayasa hangisidir?",
    "choices": [
-    "Kanun-i Esasi (1876)",
+    "Islahat Fermanı",
     "Sened-i İttifak",
     "Tanzimat Fermanı",
-    "Islahat Fermanı",
+    "Kanun-i Esasi (1876)",
     "1921 Anayasası"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Osmanlı'nın ilk anayasası Kanun-i Esasi'dir.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · tbmm.gov.tr/anayasa/yetmis-alti-kanuni-esasi"
   },
@@ -2063,13 +2063,13 @@
    "id": "th-149",
    "q": "Balkan Savaşları hangi yıllarda yaşanmıştır?",
    "choices": [
-    "1912-1913",
+    "1897",
     "1914-1918",
     "1919-1922",
     "1877-1878",
-    "1897"
+    "1912-1913"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Balkan Savaşları 1912-1913 yıllarındadır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · ttk.gov.tr/balkan-harbi"
   },
@@ -2091,13 +2091,13 @@
    "id": "th-151",
    "q": "Kırım Savaşı hangi yıllarda olmuştur?",
    "choices": [
-    "1853-1856",
+    "1768-1774",
     "1877-1878",
     "1912-1913",
-    "1768-1774",
+    "1853-1856",
     "1683-1699"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Kırım Savaşı 1853-1856 arasındadır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · devletarsivleri.gov.tr"
   },
@@ -2105,13 +2105,13 @@
    "id": "th-152",
    "q": "Küçük Kaynarca Antlaşması hangi yılda imzalanmıştır?",
    "choices": [
-    "1774",
+    "1878",
     "1699",
     "1856",
-    "1878",
+    "1774",
     "1913"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Küçük Kaynarca (1774) Osmanlı-Rus Antlaşması'dır.",
    "source": "Tarih müfredatı (Osmanlı Devleti) · islamansiklopedisi.org.tr (Küçük Kaynarca, 1774)"
   },
@@ -2119,13 +2119,13 @@
    "id": "th-153",
    "q": "Mudros'tan sonra İzmir'in işgali hangi tarihte başlamıştır?",
    "choices": [
-    "15 Mayıs 1919",
-    "19 Mayıs 1919",
     "30 Ekim 1918",
+    "19 Mayıs 1919",
+    "15 Mayıs 1919",
     "23 Nisan 1920",
     "26 Ağustos 1922"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Yunanlar 15 Mayıs 1919'da İzmir'e çıkmışlardır.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr/ataturk/Hayati/Kronoloji"
   },
@@ -2133,13 +2133,13 @@
    "id": "th-154",
    "q": "Kuva-yi Milliye ne demektir?",
    "choices": [
-    "Millî Kuvvetler (halk direniş birlikleri)",
     "Düzenli ordu",
+    "Millî Kuvvetler (halk direniş birlikleri)",
     "Donanma",
     "Yeniçeriler",
     "Saray muhafızları"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Kuva-yi Milliye, Millî Mücadele'nin başında yerel direniş birlikleridir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · ataturkansiklopedisi.gov.tr/detay/657/Düzenli-Ordunun-Kurulması"
   },
@@ -2147,13 +2147,13 @@
    "id": "th-155",
    "q": "Ankara'nın başkent yapılması hangi yılda olmuştur?",
    "choices": [
-    "1923",
-    "1920",
     "1924",
+    "1920",
+    "1923",
     "1919",
     "1926"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Ankara 13 Ekim 1923'te başkent ilan edilmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr"
   },
@@ -2175,13 +2175,13 @@
    "id": "th-157",
    "q": "Malazgirt Meydan Muharebesi hangi tarihte yapılmıştır?",
    "choices": [
-    "23 Ağustos 1514",
     "26 Ağustos 1071",
+    "23 Ağustos 1514",
     "29 Mayıs 1453",
     "30 Ağustos 1922",
     "28 Temmuz 1402"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Malazgirt Muharebesi 26 Ağustos 1071'de Büyük Selçuklu Sultanı Alp Arslan ile Bizans İmparatoru Romen Diyojen arasında yapılmıştır.",
    "source": "Vikipedi: Malazgirt Muharebesi · tr.wikipedia.org/wiki/Malazgirt_Muharebesi"
   },
@@ -2189,13 +2189,13 @@
    "id": "th-158",
    "q": "İstanbul hangi padişah döneminde fethedilmiştir?",
    "choices": [
-    "II. Mehmed",
     "Yavuz Sultan Selim",
+    "II. Mehmed",
     "I. Murad",
     "Kanuni Sultan Süleyman",
     "I. Bayezid"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "İstanbul, 29 Mayıs 1453'te II. Mehmed (Fatih) tarafından fethedilmiştir.",
    "source": "Vikipedi: İstanbul'un Fethi · tr.wikipedia.org/wiki/İstanbul'un_Fethi"
   },
@@ -2220,10 +2220,10 @@
     "29 Ekim 1923",
     "11 Ekim 1922",
     "10 Ağustos 1920",
-    "24 Temmuz 1923",
-    "30 Ekim 1918"
+    "30 Ekim 1918",
+    "24 Temmuz 1923"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "Lozan Antlaşması 24 Temmuz 1923'te imzalanmıştır.",
    "source": "Vikipedi: Lozan Antlaşması · tr.wikipedia.org/wiki/Lozan_Antlaşması"
   },
@@ -2245,13 +2245,13 @@
    "id": "th-162",
    "q": "Osmanlı Devleti'nin Sevr Antlaşması'nı imzaladığı tarih hangisidir?",
    "choices": [
-    "10 Ağustos 1920",
     "24 Temmuz 1923",
+    "10 Ağustos 1920",
     "11 Ekim 1922",
     "23 Nisan 1920",
     "30 Ekim 1918"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Sevr Antlaşması 10 Ağustos 1920'de imzalanmıştır.",
    "source": "Vikipedi: Sevr Antlaşması · tr.wikipedia.org/wiki/Sevr_Antlaşması"
   },
@@ -2275,11 +2275,11 @@
    "choices": [
     "1922",
     "1920",
-    "1919",
+    "1921",
     "1923",
-    "1921"
+    "1919"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "Birinci İnönü Muharebesi Ocak 1921'de yapılmıştır.",
    "source": "Vikipedi: Birinci İnönü Muharebesi · tr.wikipedia.org/wiki/Birinci_İnönü_Muharebesi"
   }
