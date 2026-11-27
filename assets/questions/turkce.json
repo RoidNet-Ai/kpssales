@@ -871,6 +871,272 @@
   },
   {
    "id": "tr-063",
+   "q": "'Sevgi' sözcüğü hangi türdendir?",
+   "choices": [
+    "Soyut ad",
+    "Somut ad",
+    "Fiil",
+    "Zarf",
+    "Edat"
+   ],
+   "answer": 0,
+   "explanation": "Duyu organlarıyla algılanamayan, soyut bir kavramı karşılayan sözcüktür.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-064",
+   "q": "'Masa' sözcüğü hangi türdendir?",
+   "choices": [
+    "Somut ad",
+    "Soyut ad",
+    "Zamir",
+    "Sıfat",
+    "Bağlaç"
+   ],
+   "answer": 0,
+   "explanation": "Dokunulup görülebilen bir varlığı karşılar.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-065",
+   "q": "Aşağıdaki sözcüklerden hangisi özel addır?",
+   "choices": [
+    "İzmir",
+    "Şehir",
+    "Deniz",
+    "Köy",
+    "Dağ"
+   ],
+   "answer": 0,
+   "explanation": "Tek bir varlığa verilen ad olan 'İzmir' özel addır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-066",
+   "q": "Aşağıdaki cümlelerin hangisinde nesne vardır?",
+   "choices": [
+    "Ali kitabı okudu.",
+    "Ali geldi.",
+    "Ali yarın gelecek.",
+    "Ali çok yorgun.",
+    "Gece oldu."
+   ],
+   "answer": 0,
+   "explanation": "'Kitabı' ne? sorusuna cevap veren belirtili nesnedir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-067",
+   "q": "'Bu kitap benim.' cümlesinde 'bu' sözcüğü hangi türdendir?",
+   "choices": [
+    "Sıfat",
+    "Zamir",
+    "Zarf",
+    "Edat",
+    "Bağlaç"
+   ],
+   "answer": 0,
+   "explanation": "Burada 'bu' bir adın önünde onu niteler; belgeç sıfatıdır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-068",
+   "q": "'O geldi.' cümlesinde 'o' sözcüğü hangi türdendir?",
+   "choices": [
+    "Zamir",
+    "Sıfat",
+    "Zarf",
+    "Fiil",
+    "Ünlem"
+   ],
+   "answer": 0,
+   "explanation": "'O' burada adın yerini tutan kişi zamiridir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-069",
+   "q": "'Aferin!' sözcüğü hangi türdendir?",
+   "choices": [
+    "Ünlem",
+    "Zarf",
+    "Edat",
+    "Bağlaç",
+    "Fiil"
+   ],
+   "answer": 0,
+   "explanation": "Duygu ve heyecan bildirir, ünlemdir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-070",
+   "q": "'İçin' sözcüğü hangi türdendir?",
+   "choices": [
+    "Edat",
+    "Zamir",
+    "Sıfat",
+    "Fiil",
+    "Ünlem"
+   ],
+   "answer": 0,
+   "explanation": "'İçin', ilgeç (edat) görevinde kullanılır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-071",
+   "q": "'Çok güzel bir ev gördük.' cümlesinde 'çok' sözcüğü hangi görevdedir?",
+   "choices": [
+    "Zarf",
+    "Sıfat",
+    "Fiil",
+    "Zamir",
+    "Ad"
+   ],
+   "answer": 0,
+   "explanation": "'Çok', 'güzel' sıfatını pekiştirdiği için zarftır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-072",
+   "q": "'Okuldan eve yürüyerek geldi.' cümlesinde 'yürüyerek' sözcüğü hangi türdendir?",
+   "choices": [
+    "Zarf-fiil",
+    "Sıfat-fiil",
+    "Ad-fiil",
+    "Çatı",
+    "Mastar"
+   ],
+   "answer": 0,
+   "explanation": "'-erek' eki alan fiil, zarf-fiildir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-073",
+   "q": "'Gelen misafirler yemek yedi.' cümlesinde 'gelen' sözcüğü hangi türdendir?",
+   "choices": [
+    "Sıfat-fiil",
+    "Zarf-fiil",
+    "İsim-fiil",
+    "Yardımcı fiil",
+    "Edat"
+   ],
+   "answer": 0,
+   "explanation": "'-en' eki ile türeyen ve misafirleri niteleyen sözcük sıfat-fiildir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-074",
+   "q": "'Gitmek' sözcüğü hangi fiil biçimindedir?",
+   "choices": [
+    "Mastar",
+    "Emir kipi",
+    "Zarf-fiil",
+    "Sıfat-fiil",
+    "Çatı"
+   ],
+   "answer": 0,
+   "explanation": "-mek eki mastar (isim-fiil) ekidir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-075",
+   "q": "Aşağıdaki cümlelerin hangisinde fiil geniş zaman kipindedir?",
+   "choices": [
+    "Her sabah erkenden kalkar.",
+    "Dün geldi.",
+    "Yarın gelecek.",
+    "Şimdi okuyor.",
+    "Gelmiş."
+   ],
+   "answer": 0,
+   "explanation": "'Kalkar' geniş zaman kipindedir; alışkanlık bildirir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-076",
+   "q": "'Okuyacağım' fiili hangi zaman kipindedir?",
+   "choices": [
+    "Gelecek zaman",
+    "Geniş zaman",
+    "Şimdiki zaman",
+    "Görülen geçmiş zaman",
+    "Emir kipi"
+   ],
+   "answer": 0,
+   "explanation": "'-acak' eki gelecek zaman ekidir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-077",
+   "q": "'Okudu' fiili hangi zaman kipindedir?",
+   "choices": [
+    "Görülen geçmiş zaman",
+    "Gelecek zaman",
+    "Geniş zaman",
+    "Şimdiki zaman",
+    "İstek kipi"
+   ],
+   "answer": 0,
+   "explanation": "'-dı' eki görülen geçmiş zaman ekidir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-078",
+   "q": "'Gelsin' fiili hangi kiptedir?",
+   "choices": [
+    "Emir kipi",
+    "İstek kipi",
+    "Dilek-şart",
+    "Gereklilik",
+    "Geniş zaman"
+   ],
+   "answer": 0,
+   "explanation": "3. tekil kişide '-sin' eki emir kipi eklidir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-079",
+   "q": "'Gelirse' fiili hangi kiptedir?",
+   "choices": [
+    "Dilek-şart",
+    "İstek",
+    "Emir",
+    "Gereklilik",
+    "Geniş zaman"
+   ],
+   "answer": 0,
+   "explanation": "'-se' dilek-şart kipi ekidir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-080",
+   "q": "'Gelmeli' fiili hangi kiptedir?",
+   "choices": [
+    "Gereklilik",
+    "İstek",
+    "Emir",
+    "Geniş zaman",
+    "Dilek-şart"
+   ],
+   "answer": 0,
+   "explanation": "'-meli' gereklilik kipi ekidir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-081",
+   "q": "Aşağıdaki cümlelerin hangisinde yüklem isim cümlesidir?",
+   "choices": [
+    "Ali öğretmendir.",
+    "Ali geldi.",
+    "Ali koşuyor.",
+    "Ali gidecek.",
+    "Ali yazdı."
+   ],
+   "answer": 0,
+   "explanation": "'Öğretmendir' ad soylu bir yüklemdir; cümle isim cümlesidir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-082",
    "q": "Kitap okumak yalnızca bilgi edinmek değildir. Okurken hayal gücümüz çalışır, kelime dağarcığımız genişler ve farklı hayatları yaşama fırsatı buluruz. Bu yüzden düzenli okuyan insanlar, düşüncelerini daha açık ifade edebilir.\n\nBu paragrafın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "Kitap okumak çok zaman alan bir etkinliktir.",
@@ -884,7 +1150,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-064",
+   "id": "tr-083",
    "q": "Su, canlılar için vazgeçilmez bir kaynaktır. Ne var ki dünyadaki suyun yalnızca çok küçük bir bölümü içilebilir tatlı sudur. Üstelik bu kaynaklar hızla kirlenmekte ve tükenmektedir. Bu nedenle suyun korunması, gelecek kuşaklara karşı sorumluluğumuzdur.\n\nBu paragraftan aşağıdakilerden hangisi çıkarılabilir?",
    "choices": [
     "İçilebilir su kaynakları sınırsızdır.",
@@ -898,7 +1164,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-065",
+   "id": "tr-084",
    "q": "Başarılı insanlar çoğu kez yetenekleriyle anılır. Oysa yeteneğin tek başına yetmediği, düzenli çalışma ve sabırla birleştiğinde anlam kazandığı gözlenmiştir.\n\nBu paragrafta asıl vurgulanmak istenen aşağıdakilerden hangisidir?",
    "choices": [
     "Yetenekli olmayanlar başarılı olamaz.",
@@ -912,7 +1178,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-066",
+   "id": "tr-085",
    "q": "Kentlerde yaşayanlar günlük koşuşturmanın içinde doğayla bağlarını kaybetme riski taşır. Hafta sonu kısa bir yürüyüş bile hem bedene hem zihne iyi gelir.\n\nBu paragrafın konusu aşağıdakilerden hangisidir?",
    "choices": [
     "Kent yaşamının yararları",
@@ -926,7 +1192,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-067",
+   "id": "tr-086",
    "q": "Dil, yalnızca iletişim aracı değil, aynı zamanda bir kültürün düşünme biçimini taşıyan yapıdır. Bir dil unutulduğunda onunla birlikte o toplumun duyuş ve düşünüş tarzı da kaybolur.\n\nBu paragraftan aşağıdaki yargılardan hangisine ulaşılabilir?",
    "choices": [
     "Her toplumun yalnızca bir dili olur.",

@@ -574,6 +574,244 @@
    "answer": 0,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Elif - Cem - Metin - Eren (soldan sağa). Cevap: Elif.",
    "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-042",
+   "q": "Ali, Berk'ten uzundur. Berk, Can'dan uzundur. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Ali, Can'dan uzundur.",
+    "Can, Ali'den uzundur.",
+    "Berk en kısadır.",
+    "Ali ve Can aynı boydadır.",
+    "Can, Berk'ten uzundur."
+   ],
+   "answer": 0,
+   "explanation": "Ali > Berk > Can sıralaması çıkar; dolayısıyla Ali, Can'dan uzundur.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-043",
+   "q": "Bir sınıfta Ayşe, Zeynep'ten daha hızlı koşar. Zeynep, Elif'ten daha hızlı koşar. Buna göre en yavaş koşan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Zeynep",
+    "Elif",
+    "Ayşe ve Zeynep",
+    "Belirlenemez"
+   ],
+   "answer": 2,
+   "explanation": "Ayşe > Zeynep > Elif sıralaması vardır; en yavaş Elif'tir.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-044",
+   "q": "Bütün kuşlar hayvandır. Bazı hayvanlar uçar. Bu bilgilere göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Bütün kuşlar uçar.",
+    "Bütün hayvanlar kuştur.",
+    "Kuşlar hayvandır.",
+    "Bazı kuşlar uçmaz.",
+    "Hiçbir hayvan uçmaz."
+   ],
+   "answer": 2,
+   "explanation": "İlk önermeden 'kuşlar hayvandır' sonucu kesin çıkar; diğerleri verilen bilgilerle kesinleşmez.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-045",
+   "q": "Bir kutuda yalnızca kırmızı ve mavi bilyeler vardır. Kutudan çekilen bilye kırmızı değilse hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Bilye mavidir.",
+    "Bilye yeşildir.",
+    "Bilye sarıdır.",
+    "Bilye kutuda değildir.",
+    "Belirlenemez"
+   ],
+   "answer": 0,
+   "explanation": "Kutuda yalnızca kırmızı ve mavi bilye olduğundan kırmızı olmayan bilye mavidir.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-046",
+   "q": "Her öğrenci okula gelir. Selin öğrencidir. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Selin okula gelir.",
+    "Selin okula gelmez.",
+    "Selin öğretmendir.",
+    "Herkes öğrencidir.",
+    "Selin eve gider."
+   ],
+   "answer": 0,
+   "explanation": "Her öğrenci okula geldiğine ve Selin öğrenci olduğuna göre Selin okula gelir.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-047",
+   "q": "Eğer yağmur yağarsa maç ertelenir. Maç ertelenmedi. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Yağmur yağmamıştır.",
+    "Yağmur yağmıştır.",
+    "Maç oynanmıştır, yağmur yağmıştır.",
+    "Hava güneşlidir.",
+    "Belirlenemez"
+   ],
+   "answer": 0,
+   "explanation": "Yağmur yağsaydı maç ertelenecekti; ertelenmediğine göre yağmur yağmamıştır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-048",
+   "q": "Bir dizide her terim bir öncekinin 2 katıdır. İlk terim 3 ise dördüncü terim kaçtır?",
+   "choices": [
+    "24",
+    "12",
+    "48",
+    "18",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "3, 6, 12, 24. Dördüncü terim 24'tür.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-049",
+   "q": "Pazartesi günü başlayan bir hafta için 3 gün sonrası hangi gündür?",
+   "choices": [
+    "Perşembe",
+    "Salı",
+    "Çarşamba",
+    "Cuma",
+    "Cumartesi"
+   ],
+   "answer": 0,
+   "explanation": "Pazartesi + 3 gün = Perşembe.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-050",
+   "q": "Bugün Cuma ise 10 gün sonra hangi gün olur?",
+   "choices": [
+    "Pazartesi",
+    "Salı",
+    "Çarşamba",
+    "Pazar",
+    "Cumartesi"
+   ],
+   "answer": 0,
+   "explanation": "10 gün = 1 hafta + 3 gün. Cuma + 3 = Pazartesi.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-051",
+   "q": "'Okumak insanın zihnini besler; ancak yalnızca okumak yeterli değildir, düşünmek de gerekir.' cümlesinde ana düşünce hangisidir?",
+   "choices": [
+    "Okumanın yanında düşünmek de gereklidir.",
+    "Okumak zararlıdır.",
+    "Düşünmek gereksizdir.",
+    "Sadece düşünmek yeterlidir.",
+    "İnsan hiç okumamalıdır."
+   ],
+   "answer": 0,
+   "explanation": "Cümle, okumanın yanında düşünmenin de gerekli olduğunu vurgular.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-052",
+   "q": "'Sabır, acı bir ağaçtır ama meyvesi tatlıdır.' sözü hangi anlama gelir?",
+   "choices": [
+    "Sabır zor olsa da sonunda güzel sonuç verir.",
+    "Ağaçlar acıdır.",
+    "Meyve yemek sabır gerektirir.",
+    "Sabır gereksizdir.",
+    "Tatlı yemek zararlıdır."
+   ],
+   "answer": 0,
+   "explanation": "Söz, sabrın başta zor, sonuçta ise ödüllendirici olduğunu anlatır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-053",
+   "q": "'Gülü seven dikenine katlanır.' atasözünün anlamı hangisidir?",
+   "choices": [
+    "Bir şeyi isteyen, onun zorluklarına da katlanır.",
+    "Güller dikenlidir.",
+    "Bahçe işi zordur.",
+    "Çiçekler güzeldir.",
+    "Dikenler zararlıdır."
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, istenen şey için zorluğa katlanılacağını anlatır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-054",
+   "q": "'Damlaya damlaya göl olur.' atasözünün anlamı aşağıdakilerden hangisidir?",
+   "choices": [
+    "Küçük birikimler zamanla büyük sonuç verir.",
+    "Su israfı kötüdür.",
+    "Göller damlalarla dolar, bu yüzden yağmur gerekir.",
+    "Su çok değerlidir.",
+    "Yağmur sevinç getirir."
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, küçük şeylerin birikerek büyük sonuç oluşturduğunu anlatır.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-055",
+   "q": "'Bugünün işini yarına bırakma.' sözüyle en çok vurgulanan değer hangisidir?",
+   "choices": [
+    "Zamanı iyi kullanmak",
+    "Sabır",
+    "Cömertlik",
+    "Misafirperverlik",
+    "Dürüstlük"
+   ],
+   "answer": 0,
+   "explanation": "Söz, işi ertelememeyi, zamanı iyi kullanmayı öğütler.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-056",
+   "q": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi vardır?",
+   "choices": [
+    "Yağmur yağdığı için yollar kaydı.",
+    "Ali okula gitti.",
+    "Hava güzeldi.",
+    "Kitabı masaya koydu.",
+    "Dün sinemaya gittik."
+   ],
+   "answer": 0,
+   "explanation": "'Yağdığı için' ifadesi neden bildirir; 'yollar kaydı' sonuçtur.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-057",
+   "q": "Bir sayının 5 fazlası 12 ise sayı kaçtır?",
+   "choices": [
+    "7",
+    "17",
+    "5",
+    "12",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "x + 5 = 12 ⇒ x = 7.",
+   "source": "Paragraf anlama ve sözel mantık"
+  },
+  {
+   "id": "sz-058",
+   "q": "Üç arkadaş sırayla Ali, Veli, Selim'dir. Veli'nin önünde Ali, arkasında Selim vardır. En arkada kim vardır?",
+   "choices": [
+    "Selim",
+    "Ali",
+    "Veli",
+    "Ali ve Veli",
+    "Belirlenemez"
+   ],
+   "answer": 0,
+   "explanation": "Sıra Ali, Veli, Selim'dir; en arkada Selim bulunur.",
+   "source": "Paragraf anlama ve sözel mantık"
   }
  ]
 }
