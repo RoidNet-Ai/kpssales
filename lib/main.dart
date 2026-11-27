@@ -2,6 +2,8 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:app_tracking_transparency/app_tracking_transparency.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:in_app_review/in_app_review.dart';
@@ -14,6 +16,7 @@ import 'core/state/app_state.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await _initFirebase();
   final prefs = await SharedPreferences.getInstance();
 
   // Smart review prompt: on the 2nd open, 3 seconds after launch.
@@ -70,4 +73,20 @@ Future<void> _startAds() async {
     },
     (_) {},
   );
+}
+
+/// Firebase (shared RoidNet project): Analytics is automatic, Crashlytics
+/// gets Flutter and platform errors. Never blocks or crashes app start.
+Future<void> _initFirebase() async {
+  if (kIsWeb) return;
+  try {
+    await Firebase.initializeApp();
+    FlutterError.onError = FirebaseCrashlytics.instance.recordFlutterError;
+    PlatformDispatcher.instance.onError = (error, stack) {
+      FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
+      return true;
+    };
+  } catch (e) {
+    debugPrint('Firebase init skipped: $e');
+  }
 }

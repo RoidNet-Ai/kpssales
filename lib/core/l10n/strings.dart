@@ -181,6 +181,11 @@ class Strings {
       'reminderNotifBody': 'Bugünkü sorularını ve tekrar listeni çözmeye ne dersin?',
       'reminderChannel': 'Günlük hatırlatma',
       'settingsTerms': 'Kullanım koşulları',
+      'updateTitle': 'Yeni sürüm var',
+      'updateMsg': 'Yeni bir sürüm ({v}) yayınlandı. Güncellemek için mağazayı aç.',
+      'updateLatest': 'Uygulamanın son sürümünü kullanıyorsun.',
+      'updateLater': 'Sonra',
+      'updateNow': 'Güncelle',
       'settingsAbout': 'Hakkında ve uyarı',
       'settingsPrivacy': 'Gizlilik',
       'settingsPrivacyBody':

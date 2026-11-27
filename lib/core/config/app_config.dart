@@ -34,6 +34,9 @@ class AppConfig {
       ? ''
       : '$url${url.contains('?') ? '&' : '?'}utm_source=$packageSuffix';
 
+  /// App Store page; set once the iOS listing exists.
+  static const String appStoreUrl = '';
+
   static const String playStoreUrl =
       'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
 
