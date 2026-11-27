@@ -1260,6 +1260,48 @@
    "answer": 0,
    "explanation": "Anayasa m. 87: TBMM'nin görevleri arasında kanun yapmak, değiştirmek ve kaldırmak vardır.",
    "source": "T.C. Anayasası (1982) m. 87"
+  },
+  {
+   "id": "vt-091",
+   "q": "Anayasa'ya göre Cumhurbaşkanı kaç gün içinde bir kanunu yayımlar ya da yeniden görüşülmek üzere TBMM'ye geri gönderir?",
+   "choices": [
+    "15",
+    "7",
+    "30",
+    "45",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 89: On beş gün içinde yayımlar veya geri gönderir.",
+   "source": "T.C. Anayasası (1982) m. 89"
+  },
+  {
+   "id": "vt-092",
+   "q": "Bir kanunun yürürlüğe girmesi için hangi şart gereklidir?",
+   "choices": [
+    "TBMM'de kabul edilmesi ve Cumhurbaşkanınca yayımlanması",
+    "Sadece Cumhurbaşkanı onayı",
+    "Sadece Anayasa Mahkemesi onayı",
+    "Sadece Danıştay onayı",
+    "Sadece HSK onayı"
+   ],
+   "answer": 0,
+   "explanation": "Kanun TBMM'de kabul edilir ve Cumhurbaşkanı tarafından Resmî Gazete'de yayımlanır.",
+   "source": "T.C. Anayasası (1982)"
+  },
+  {
+   "id": "vt-093",
+   "q": "Anayasa Mahkemesi'ne iptal davası açma hakkı kimlere aittir?",
+   "choices": [
+    "Cumhurbaşkanı ve TBMM'de grubu bulunan partiler ile üyelerin beşte biri",
+    "Sadece Danıştay",
+    "Sadece Başbakan",
+    "Her vatandaş doğrudan",
+    "Sadece Yargıtay"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 150: Cumhurbaşkanı, Meclis'te grubu bulunan siyasi parti grupları ve milletvekili sayısının en az beşte biri iptal davası açabilir.",
+   "source": "T.C. Anayasası (1982) m. 150"
   }
  ]
 }

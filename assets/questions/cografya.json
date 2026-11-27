@@ -1162,6 +1162,244 @@
    "answer": 0,
    "explanation": "Almanya Avrupa'dadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-084",
+   "q": "Dünya'nın kendi ekseni etrafında dönmesinin sonucu hangisidir?",
+   "choices": [
+    "Gece ve gündüzün oluşması",
+    "Mevsimlerin oluşması",
+    "Yılın 365 gün olması",
+    "Dönenceler",
+    "Ekvator'un uzunluğu"
+   ],
+   "answer": 0,
+   "explanation": "Dünya'nın günlük hareketi (kendi çevresinde dönme) gece-gündüzü oluşturur.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-085",
+   "q": "Mevsimlerin oluşmasının temel nedeni nedir?",
+   "choices": [
+    "Dünya'nın Güneş çevresindeki hareketi ve eksen eğikliği",
+    "Dünya'nın yalnızca kendi ekseninde dönmesi",
+    "Ay'ın hareketi",
+    "Rüzgârlar",
+    "Okyanus akıntıları"
+   ],
+   "answer": 0,
+   "explanation": "Mevsimler, eksen eğikliği ile Dünya'nın Güneş çevresindeki dolanımının birlikte sonucudur.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-086",
+   "q": "Dünya, Güneş çevresindeki bir turunu yaklaşık kaç günde tamamlar?",
+   "choices": [
+    "365",
+    "30",
+    "24",
+    "180",
+    "400"
+   ],
+   "answer": 0,
+   "explanation": "Yaklaşık 365 gün 6 saatte tamamlar.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-087",
+   "q": "Dünya'nın kendi çevresindeki bir turu yaklaşık ne kadar sürer?",
+   "choices": [
+    "24 saat",
+    "12 saat",
+    "30 gün",
+    "365 gün",
+    "1 saat"
+   ],
+   "answer": 0,
+   "explanation": "Bir günlük dönüş süresi yaklaşık 24 saattir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-088",
+   "q": "Türkiye hangi enlem ve boylamlar arasında yer alır (yaklaşık)?",
+   "choices": [
+    "36°–42° Kuzey, 26°–45° Doğu",
+    "10°–20° Kuzey",
+    "60°–70° Kuzey",
+    "0°–10° Doğu",
+    "40°–50° Güney"
+   ],
+   "answer": 0,
+   "explanation": "Türkiye yaklaşık 36°–42° kuzey enlemleri ile 26°–45° doğu boylamları arasındadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-089",
+   "q": "Türkiye'nin yerel saat farkı doğu-batı arasında yaklaşık kaç dakikadır?",
+   "choices": [
+    "76",
+    "20",
+    "40",
+    "120",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "19° boylam farkı × 4 dakika = 76 dakika.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-090",
+   "q": "Aynı boylam üzerindeki iki yer arasında hangi fark yoktur?",
+   "choices": [
+    "Yerel saat farkı",
+    "Enlem farkı",
+    "Yükselti farkı",
+    "İklim farkı",
+    "Uzaklık farkı"
+   ],
+   "answer": 0,
+   "explanation": "Aynı boylamdaki yerlerin yerel saati aynıdır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-091",
+   "q": "Haritalarda ölçek 1/100.000 ise 1 cm gerçekte kaç km'dir?",
+   "choices": [
+    "1",
+    "10",
+    "100",
+    "0,1",
+    "1000"
+   ],
+   "answer": 0,
+   "explanation": "1 cm × 100.000 = 100.000 cm = 1 km.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-092",
+   "q": "Bir haritada iki şehir arası 5 cm, ölçek 1/1.000.000 ise gerçek mesafe kaç km'dir?",
+   "choices": [
+    "50",
+    "5",
+    "500",
+    "0,5",
+    "5000"
+   ],
+   "answer": 0,
+   "explanation": "5 cm × 1.000.000 = 5.000.000 cm = 50 km.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-093",
+   "q": "Harita ölçeği küçüldükçe (payda büyüdükçe) ne olur?",
+   "choices": [
+    "Gösterilen alan genişler, ayrıntı azalır",
+    "Ayrıntı artar",
+    "Alan daralır",
+    "Harita büyür",
+    "Değişmez"
+   ],
+   "answer": 0,
+   "explanation": "Küçük ölçekli haritalarda geniş alan az ayrıntıyla gösterilir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-094",
+   "q": "İzohips eğrileri neyi gösterir?",
+   "choices": [
+    "Eşit yükselti noktalarını",
+    "Eşit sıcaklık noktalarını",
+    "Eşit basınç noktalarını",
+    "Eşit yağış noktalarını",
+    "Eşit nüfus noktalarını"
+   ],
+   "answer": 0,
+   "explanation": "İzohips, eş yükselti eğrisidir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-095",
+   "q": "İzoterm eğrileri neyi gösterir?",
+   "choices": [
+    "Eşit sıcaklık noktalarını",
+    "Eşit yükselti",
+    "Eşit basınç",
+    "Eşit yağış",
+    "Eşit nem"
+   ],
+   "answer": 0,
+   "explanation": "İzoterm eş sıcaklık eğrisidir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-096",
+   "q": "İzobar eğrileri neyi gösterir?",
+   "choices": [
+    "Eşit basınç noktalarını",
+    "Eşit sıcaklık",
+    "Eşit yağış",
+    "Eşit derinlik",
+    "Eşit nüfus"
+   ],
+   "answer": 0,
+   "explanation": "İzobar eş basınç eğrisidir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-097",
+   "q": "Aşağıdakilerden hangisi Türkiye'de volkanik dağlardan biridir?",
+   "choices": [
+    "Erciyes",
+    "Uludağ",
+    "Kaz Dağları",
+    "Toros",
+    "Bolkar"
+   ],
+   "answer": 0,
+   "explanation": "Erciyes, sönmüş bir volkanik dağdır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-098",
+   "q": "Türkiye'nin yağış bakımından en az yağış alan bölgesi hangisidir?",
+   "choices": [
+    "İç Anadolu",
+    "Doğu Karadeniz",
+    "Marmara",
+    "Ege",
+    "Akdeniz"
+   ],
+   "answer": 0,
+   "explanation": "İç Anadolu'nun özellikle Konya-Tuz Gölü çevresi Türkiye'nin en az yağış alan yeridir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-099",
+   "q": "Türkiye'nin en çok yağış alan bölgesi hangisidir?",
+   "choices": [
+    "Doğu Karadeniz",
+    "İç Anadolu",
+    "Güneydoğu Anadolu",
+    "Ege",
+    "Marmara"
+   ],
+   "answer": 0,
+   "explanation": "Doğu Karadeniz kıyıları Türkiye'nin en çok yağış alan bölgesidir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-100",
+   "q": "Karasal iklim özelliği hangisidir?",
+   "choices": [
+    "Yazlar sıcak, kışlar soğuk ve kar yağışlı",
+    "Her mevsim yağışlı",
+    "Yazlar serin, kışlar ılık",
+    "Her mevsim kurak",
+    "Yazları yağışlı"
+   ],
+   "answer": 0,
+   "explanation": "Karasal iklimde yaz-kış sıcaklık farkı büyüktür.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   }
  ]
 }
