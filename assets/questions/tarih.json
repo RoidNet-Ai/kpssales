@@ -1095,7 +1095,7 @@
   },
   {
    "id": "th-079",
-   "q": "Osmanlı'da 'Kapitülasyonlar' ilk kez hangi devlete verilmiştir (Kanuni dönemi, 1535)?",
+   "q": "Osmanlı'da 'Kapitülasyonlar' ilk kez hangi devlete verilmiştir (Kanuni dönemi)?",
    "choices": [
     "İngiltere",
     "Fransa",
@@ -1104,7 +1104,7 @@
     "Avusturya"
    ],
    "answer": 1,
-   "explanation": "1535'te Kanuni döneminde Fransa'ya kapitülasyon verilmiştir.",
+   "explanation": "Kanuni döneminde, 1535 (bazı kaynaklarda 1536) yılında Fransa'ya kapitülasyon verilmiştir.",
    "source": "Tarih müfredatı (Osmanlı Devleti)"
   },
   {
@@ -1893,7 +1893,7 @@
   },
   {
    "id": "th-136",
-   "q": "Türklerin kullandığı ilk yazı sistemi hangisidir?",
+   "q": "Bilinen en eski Türk yazı sistemi hangisidir?",
    "choices": [
     "Göktürk (Orhun) alfabesi",
     "Latin alfabesi",

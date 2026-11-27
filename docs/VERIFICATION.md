@@ -26,3 +26,9 @@ Only items listed as verified below were checked against a source that was opene
 - The remaining coğrafya items (about 90: climate, vegetation, agriculture, mining, regions, provinces, maps, coordinates) are written from general knowledge and not source-checked.
 - Most other tarih items (early Turkish states, many Osmanlı items, many Atatürk-era items not in the chronology), coğrafya items, ALES Sözel reasoning items, general Türkçe grammar items. They are written from general knowledge.
 - Maths and ALES Sayısal answers are computed by code and recomputed by gen/verify.py. That checks arithmetic, not the wording of the question.
+
+## Pass 2 (tarih, Türkçe, ALES Sözel)
+Opened and confirmed: Talas 751 (islamansiklopedisi.org.tr/talas-savasi), Sened-i İttifak 7 Ekim 1808 (islamansiklopedisi.org.tr/sened-i-ittifak), Süleyman Şah I, İznik 1075, Anadolu Selçuklu başşehri (islamansiklopedisi.org.tr/suleyman-sah-i), Thomsen 1893 Orhon çözümü (turkdunyasiansiklopedisi.gov.tr/detay/8439/Vilhelm-Thomsen), kapitülasyon Fransa 1535/1536 (ataturkansiklopedisi.gov.tr/detay/520/Kapitülasyonlar), TDK sözlük (şoför, herkes, yalnız; sozluk.gov.tr).
+Changed: kapitülasyon sorusu "1535" kesin tarihi kaldırıldı (kaynaklar 1535/1536 veriyor); "ilk yazı sistemi" sorusu "bilinen en eski Türk yazı sistemi" olarak yumuşatıldı.
+ALES Sözel: mantık/sıralama/dizi maddeleri yerelde çözüm denetiminden geçti (oturma düzeni üreteci permütasyonla doğrulanır); metin maddeleri yazar kurgusu.
+Hâlâ resmi kaynakla açılmamış: tarih maddelerinin çoğu (Lale Devri sayfası ve Müteferrika sayfası tarih satırı okunamadı), coğrafya'nın ~90 maddesi, Türkçe dil bilgisi maddeleri (kural bilgisi TDK sayfalarıyla uyumlu, tek tek açılmadı).
