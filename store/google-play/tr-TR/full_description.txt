@@ -1,49 +1,33 @@
-📚 KPSS ÇALIŞMASINI DÜZENE SOK
-KPSS için soru çözmek, KPSS deneme sınavlarına girmek ve yanlışlarını tekrar etmek tek uygulamada. KPSS ALES Deneme ve Soru, KPSS ve ALES'e hazırlanırken her gün açıp çalışabileceğin sade bir araçtır. Tüm sorular bu uygulama için özgün yazılmıştır.
+📚 KPSS ve ALES için sade bir çalışma arkadaşı
+KPSS ALES Deneme ve Soru, sınava hazırlanırken her gün açıp birkaç soru çözmek, arada bir süreli deneme sınavına girmek ve yanlışlarını unutmadan tekrar etmek isteyenler için hazırlandı. Reklamla dolu listeler ya da dağınık PDF'ler yerine tek bir yerde konu konu KPSS soru çözebilir, ALES çalışabilir ve neyi ne kadar bildiğini görebilirsin. Uygulamadaki bütün sorular bu uygulama için özgün olarak yazıldı; ÖSYM sorularından alınmadı.
 
-🎯 KPSS SORU ÇÖZME
-✅ KPSS soru çözme: Türkçe, Matematik, Tarih, Coğrafya ve Vatandaşlık konularında konu bazlı KPSS soru
-✅ Her KPSS soru için açıklama: doğru cevabın nedenini hemen oku
-✅ Her konuda kısa ders notu: KPSS tarih, KPSS coğrafya ve KPSS vatandaşlık notlarını soru çözmeden önce gözden geçir
-✅ KPSS soru arama: aradığın konuyu veya kelimeyi bulup o soruya hemen git
-✅ Soruları kaydet: sonra dönmek istediğin KPSS soru kaydedilir
+🎯 Konu konu soru çözme
+Türkçe, Matematik, Tarih, Coğrafya ve Vatandaşlık konularında ayrı ayrı çalışabilirsin. Önce kısa ders notunu okuyup sonra o konunun sorularına geçmek istersen sıralama sana kalmış. Her sorunun altında doğru cevabın neden doğru olduğunu anlatan bir açıklama var, böylece yanlış yaptığında da ne öğrendiğini hemen görürsün. Aradığın bir konu ya da kelime varsa arama ekranından o soruya doğrudan gidebilir, önemli bulduğun soruları kaydedip sonra dönebilirsin.
 
-⏱ KPSS DENEME SINAVI
-✅ Süreli KPSS deneme: Genel Yetenek, Genel Kültür ve karışık KPSS deneme seçenekleri
-✅ ALES deneme: ALES Sayısal ve ALES Sözel çalışması için ayrı deneme
-✅ Konu denemesi: sadece KPSS tarih veya sadece KPSS coğrafya gibi tek konuda süreli deneme
-✅ KPSS net hesaplama: sonuç ekranında doğru, yanlış, boş sayısı ve net (doğru eksi yanlışın dörtte biri) görünür
-✅ Denemeden sonra her soruyu açıklamasıyla incele
+⏱ Süreli deneme sınavı
+Genel Yetenek, Genel Kültür ve karışık deneme seçenekleri var. İstersen sadece tarih ya da sadece coğrafya gibi tek bir konuda da süreli deneme çözebilirsin. Süre ekranda görünür ve dolduğunda deneme kendiliğinden biter. Sonuç ekranında doğru, yanlış ve boş sayını, ayrıca neti görürsün. Net, doğru sayısından yanlış sayısının dörtte biri çıkarılarak hesaplanır. Denemeden sonra her soruyu açıklamasıyla birlikte tek tek inceleyebilirsin.
 
-📓 HATA DEFTERİ
-Yanlış yaptığın her KPSS soru otomatik olarak hata defterine eklenir. Arka arkaya doğru yanıtladıkça defterden çıkar. Böylece KPSS deneme sonrası neyi tekrar etmen gerektiğini aramak zorunda kalmazsın.
+📓 Hata defteri
+Yanlış yaptığın her soru otomatik olarak hata defterine girer. Sonradan o soruyu arka arkaya doğru yanıtlarsan defterden çıkar. Böylece deneme bittikten sonra hangi konuları yeniden çalışman gerektiğini kâğıda yazmak zorunda kalmazsın.
 
-🔁 ARALIKLI TEKRAR
-Doğru bildiğin KPSS soru 1, 3, 7, 14 ve 30 gün sonra, yanlışlar ertesi gün tekrar karşına çıkar. "Bugün tekrar" listesi o gün hangi soruları çözmen gerektiğini gösterir. KPSS tarih ve KPSS coğrafya gibi ezber ağırlıklı konularda düzenli tekrar işine yarar.
+🔁 Aralıklı tekrar
+Doğru bildiğin sorular 1, 3, 7, 14 ve 30 gün sonra, yanlışlar ertesi gün yeniden karşına çıkar. "Bugün tekrar" listesi o gün hangi soruları çözmen gerektiğini gösterir. Tarih tarihleri, coğrafya bilgileri ve vatandaşlık maddeleri gibi ezber gerektiren konularda düzenli tekrar işe yarar.
 
-📊 İLERLEMENİ GÖR
-✅ Konu bazlı doğruluk oranı: hangi KPSS konusunda zayıf olduğunu gör
-✅ Günlük çalışma serisi: her gün KPSS çalışmayı alışkanlık yap
-✅ Hedef net belirle: KPSS deneme sonuçlarını hedefinle karşılaştır
-✅ İnternet gerekmeden çalışır
+🧮 ALES çalışması
+ALES Sayısal ve ALES Sözel soruları ayrı konular olarak listelenir. Matematik ve ALES Sayısal sorularının önemli bir bölümü şablonla üretilir; el yazımı sorular ile üretilen soruların sayısı ana ekranda ayrı ayrı gösterilir, böylece bankanın neyle dolu olduğunu açıkça görürsün.
 
-🗂 KONULAR
-KPSS Türkçe, KPSS Matematik, KPSS Tarih, KPSS Coğrafya, KPSS Vatandaşlık, ALES Sayısal, ALES Sözel. KPSS Genel Yetenek ve KPSS Genel Kültür denemeleri bu konulardan oluşur.
+🗂 Konulara kısa bakış
+Türkçede yazım kuralları, anlam bilgisi ve dil bilgisi soruları; tarihte Türk devletleri, Osmanlı, Kurtuluş Savaşı ve Atatürk dönemi; coğrafyada Türkiye'nin iklimi, yer şekilleri, harita bilgisi ve bölgeleri; vatandaşlıkta Anayasa, devlet organları ve temel haklar yer alır. Matematikte işlemler, problemler ve yüzdeler gibi sık çıkan başlıklarda çalışırsın.
 
-👤 KİMLER İÇİN?
-KPSS lisans, ön lisans veya ortaöğretim sınavına hazırlananlar, ALES'e çalışanlar ve KPSS soru çözerek düzenli tekrar yapmak isteyenler için hazırlandı. Günde 15 dakika da çalışsan, KPSS deneme ve KPSS soru çözme alışkanlığı kurmana yardım eder.
+📊 İlerlemeni takip et
+Konu bazında doğruluk oranını görerek hangi alanda zayıf olduğunu fark edebilirsin. Günlük hedefini 10, 20 ya da 30 soru olarak seçebilir, çalışma serini koruyarak düzen oturtabilirsin. Uygulama internet olmadan da çalışır; metroda ya da yolda birkaç soru çözmek için uygundur.
 
-❓ KPSS ÇALIŞIRKEN SIK SORULAN
-KPSS net hesaplama nasıl yapılır? Her KPSS deneme sonunda net otomatik hesaplanır: doğru sayısından yanlış sayısının dörtte biri çıkarılır. Boş bırakılan soru neti etkilemez, KPSS net hesaplama ekranında sayıları ayrı görürsün.
-KPSS tarih nasıl çalışılır? Önce KPSS tarih notunu oku, sonra KPSS tarih soruları çöz, yanlışlarını hata defterinden tekrar et. KPSS tarih konusunda aralıklı tekrar özellikle işe yarar.
-KPSS coğrafya nasıl çalışılır? KPSS coğrafya notlarını gözden geçir, KPSS coğrafya sorularını çöz, KPSS coğrafya denemesiyle konuyu süreli dene.
-KPSS vatandaşlık için ne var? KPSS vatandaşlık soruları Anayasa, devlet organları ve temel haklar gibi başlıklarda hazırlandı, her KPSS vatandaşlık sorusunda açıklama bulunur.
-ALES için ne var? ALES Sayısal ve ALES Sözel soruları, ALES deneme seçenekleri ve ALES çalışması için ayrı konu listesi.
-KPSS deneme kaç dakika sürer? KPSS deneme süresini seçeneğe göre ekranda görürsün, süre dolunca KPSS deneme otomatik biter ve net hesaplanır.
+👤 Kimler için?
+KPSS lisans, önlisans ya da ortaöğretim sınavına hazırlananlar, ALES'e çalışanlar ve günde yarım saati bile düzenli soru çözmeye ayırmak isteyenler için tasarlandı. Büyük ve okunaklı yazı tipiyle uzun çalışma seanslarında gözünü yormaz, koyu temayı seçebilirsin.
 
-ℹ️ BİLMEN GEREKENLER
-Bu uygulama bağımsız bir KPSS ve ALES çalışma aracıdır. ÖSYM veya herhangi bir kamu kurumuyla bağlantısı yoktur. Sorular özgündür ve ÖSYM sorularından alınmamıştır. Sınav başarısı veya puan vaadi içermez. Yasal mevzuat sorularında güncel metni resmi kaynaktan kontrol etmeni öneririz.
+ℹ️ Bilmen gerekenler
+Bu uygulama bağımsız bir çalışma aracıdır; ÖSYM veya herhangi bir kamu kurumuyla bağlantısı yoktur. Gerçek sınavda hangi soruların çıkacağını bilemeyiz ve uygulama bir başarı ya da puan vaadi vermez. Anayasa, kanun ve tarih gibi resmî bilgiler zamanla değişebileceği için kesin bilgiyi her zaman resmî kaynaktan kontrol etmeni öneririz.
 
-KPSS ve ALES çalışman için hemen başla: KPSS soru çöz, KPSS deneme çöz, hata defterini tekrar et.
+KPSS ve ALES çalışmana bugün başla: birkaç soru çöz, bir deneme dene, yanlışlarını hata defterinden tekrar et.
 
 Destek ve iletişim: info@roidnet.com
