@@ -1,0 +1,5 @@
+Name: KPSS ALES Deneme ve Soru
+Subtitle: Konu soruları, deneme, hata defteri
+Promotional text: Özgün sorular, süreli denemeler ve aralıklı tekrar ile düzenli çalış.
+Keywords: kpss,ales,deneme,soru bankası,hata defteri,tekrar,genel yetenek,genel kültür
+Description: (store/google-play/tr-TR/full_description.txt ile aynı)

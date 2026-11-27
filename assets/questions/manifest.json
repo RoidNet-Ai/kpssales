@@ -1,0 +1,143 @@
+{
+ "categories": [
+  {
+   "id": "turkce",
+   "title": "Türkçe",
+   "subtitle": "Dil bilgisi, yazım, noktalama, anlam ve paragraf",
+   "icon": "menu_book",
+   "endorsement": false,
+   "notes": [
+    {
+     "title": "Yazım kuralları",
+     "body": "\"de/da\" bağlacı ayrı, bulunma eki bitişik yazılır. \"ki\" bağlaç ise ayrı, aitlik ya da sıfat yapan ek ise bitişik yazılır. Soru eki \"mi\" ayrı yazılır (geldin mi?). Millet adlarına ve özel olmayan sözcüklere gelen ekler kesme ile ayrılmaz."
+    },
+    {
+     "title": "Ses olayları",
+     "body": "Ünsüz yumuşaması: çok heceli sözcüklerde p, ç, t, k + ünlü ile başlayan ek (kitap → kitabı). Ünlü düşmesi: burun → burnu. Ünlü daralması: demek → diyor."
+    },
+    {
+     "title": "Anlatım bozuklukları",
+     "body": "En sık sorulanlar: gereksiz sözcük (birlikte beraber), anlam çelişkisi, özne-yüklem uyumsuzluğu, mantık hatası, yanlış sözcük seçimi."
+    }
+   ]
+  },
+  {
+   "id": "matematik",
+   "title": "Matematik",
+   "subtitle": "Sayılar, problemler, oran-orantı, olasılık ve geometri",
+   "icon": "calculate",
+   "endorsement": false,
+   "notes": [
+    {
+     "title": "Sık kullanılan formüller",
+     "body": "Yüzde: sayı × oran / 100. Hız = yol / zaman. İki işçi birlikte süre = (a × b) / (a + b). Ortalama = toplam / adet. Aritmetik dizi: a_n = a_1 + (n − 1)d. Geometrik dizi: a_n = a_1 × q^(n−1)."
+    },
+    {
+     "title": "EBOB ve EKOK",
+     "body": "a × b = EBOB(a, b) × EKOK(a, b). Aralarında asal sayıların EBOB'u 1, EKOK'u çarpımlarıdır."
+    },
+    {
+     "title": "Sayma ve olasılık",
+     "body": "n! = 1 × 2 × ... × n. C(n, k) = n! / (k! (n − k)!). Olasılık = istenen durum sayısı / tüm durum sayısı."
+    }
+   ]
+  },
+  {
+   "id": "tarih",
+   "title": "Tarih",
+   "subtitle": "İslam öncesi, Osmanlı, Kurtuluş Savaşı ve inkılaplar",
+   "icon": "history_edu",
+   "endorsement": false,
+   "notes": [
+    {
+     "title": "Kurtuluş Savaşı tarihleri",
+     "body": "19 Mayıs 1919 Samsun'a çıkış. 22 Haziran 1919 Amasya Genelgesi. 23 Nisan 1920 TBMM açılışı. 26 Ağustos 1922 Büyük Taarruz. 30 Ağustos 1922 Başkomutanlık Meydan Muharebesi. 9 Eylül 1922 İzmir'in kurtuluşu. 11 Ekim 1922 Mudanya Ateşkesi. 24 Temmuz 1923 Lozan."
+    },
+    {
+     "title": "Cumhuriyet dönemi",
+     "body": "1 Kasım 1922 saltanatın kaldırılması. 29 Ekim 1923 Cumhuriyet. 3 Mart 1924 halifeliğin kaldırılması. 1926 Medeni Kanun. 1928 harf devrimi. 1934 kadınlara milletvekili seçme ve seçilme hakkı. 1936 Montrö. 1939 Hatay."
+    },
+    {
+     "title": "Osmanlı kilometre taşları",
+     "body": "1453 İstanbul'un fethi. 1514 Çaldıran. 1517 Ridaniye. 1526 Mohaç. 1699 Karlofça. 1839 Tanzimat. 1876 Kanun-i Esasi. 1908 II. Meşrutiyet."
+    }
+   ]
+  },
+  {
+   "id": "cografya",
+   "title": "Coğrafya",
+   "subtitle": "Türkiye ve dünya coğrafyası, harita bilgisi",
+   "icon": "public",
+   "endorsement": false,
+   "notes": [
+    {
+     "title": "Türkiye'de rekorlar",
+     "body": "En yüksek dağ Ağrı Dağı (yaklaşık 5137 m). En uzun akarsu Kızılırmak. En büyük göl Van Gölü. En büyük tatlı su gölü Beyşehir. En büyük ada Gökçeada. En büyük ova Konya Ovası."
+    },
+    {
+     "title": "Harita ve saat",
+     "body": "Ölçek: harita uzunluğu × ölçek paydası = gerçek uzunluk. 1° boylam = 4 dakika yerel saat farkı. 15° = 1 saat. Yükseldikçe sıcaklık yaklaşık her 100 m'de 0,5-0,6 °C azalır."
+    },
+    {
+     "title": "Eğriler",
+     "body": "İzohips eş yükselti, izoterm eş sıcaklık, izobar eş basınç, izohiyet eş yağış, izobat eş derinlik eğrisidir."
+    }
+   ]
+  },
+  {
+   "id": "vatandaslik",
+   "title": "Vatandaşlık",
+   "subtitle": "1982 Anayasası, devlet yapısı ve hukuk bilgisi",
+   "icon": "gavel",
+   "endorsement": false,
+   "notes": [
+    {
+     "title": "Anayasa'daki sayılar",
+     "body": "TBMM 600 milletvekili. Seçimler 5 yılda bir. Milletvekili seçilme yaşı 18. Cumhurbaşkanı adaylığı için 40 yaş ve yükseköğrenim. Anayasa Mahkemesi 15 üye. HSK 13 üye."
+    },
+    {
+     "title": "Değiştirilemez maddeler",
+     "body": "1. madde (Devletin şekli Cumhuriyettir), 2. madde (Cumhuriyetin nitelikleri) ve 3. madde (bütünlük, dil, bayrak, marş, başkent) değiştirilemez ve değiştirilmesi teklif edilemez."
+    },
+    {
+     "title": "Erkler",
+     "body": "Yasama (m. 7) TBMM, yürütme (m. 8) Cumhurbaşkanı, yargı (m. 9) bağımsız mahkemeler tarafından kullanılır."
+    }
+   ]
+  },
+  {
+   "id": "ales_sayisal",
+   "title": "ALES Sayısal",
+   "subtitle": "Sayısal akıl yürütme, problemler, geometri",
+   "icon": "functions",
+   "endorsement": false,
+   "notes": [
+    {
+     "title": "Hızlı çözüm ipuçları",
+     "body": "Problemlerde önce verilenleri tek bir birime çevirin. İşçi-havuz sorularında 1 saatte yapılan kısmı toplayın. Yüzde sorularında bütünü 100 kabul etmek çoğu zaman işi kısaltır."
+    },
+    {
+     "title": "Sayı dizileri",
+     "body": "Önce ardışık terimlerin farkına, sonra oranına, ardından karelere ve küplere bakın. Farkların farkı sabitse ikinci derece dizidir."
+    }
+   ]
+  },
+  {
+   "id": "ales_sozel",
+   "title": "ALES Sözel",
+   "subtitle": "Paragraf, sözel mantık ve sıralama",
+   "icon": "psychology",
+   "endorsement": false,
+   "notes": [
+    {
+     "title": "Paragraf soruları",
+     "body": "Ana düşünce, paragrafın bütününü kapsayan ve her cümlenin bağlandığı fikirdir. Paragraftan çıkarılabilecek yargı, metinde açıkça söylenenle sınırlıdır; metinde olmayan bilgiyi doğru kabul etmeyin."
+    },
+    {
+     "title": "Mantık soruları",
+     "body": "\"Bütün A, B'dir\" yargısından \"bazı B, A'dır\" çıkarılmaz ancak \"bazı A, B'dir\" çıkarılır. Sıralamada kesin bilgilerle başlayıp tek bir diziliş kalana kadar elemeyin."
+    }
+   ]
+  }
+ ]
+}

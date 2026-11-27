@@ -1,0 +1,579 @@
+{
+ "category": "ales_sozel",
+ "questions": [
+  {
+   "id": "sz-001",
+   "q": "Kimi insanlar mükemmeliyetçilik adı altında bir işi bitirmeyi sürekli erteler. Oysa yapılan işin kusursuz olması, onun hiç yapılmamasından iyi değildir; eksik de olsa başlanmış iş, düzeltilmeye açıktır.\n\nYazar aşağıdakilerden hangisini savunmaktadır?",
+   "choices": [
+    "Her iş mutlaka kusursuz olmalıdır.",
+    "İşe başlamak, mükemmeli beklemekten yeğdir.",
+    "Kusurlu iş hiç yapılmamalıdır.",
+    "Erteleme iyi bir alışkanlıktır.",
+    "Düzeltilen iş her zaman daha kötüdür."
+   ],
+   "answer": 1,
+   "explanation": "Yazar, eksik de olsa başlamayı mükemmeli bekleyip ertelemeye tercih eder.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "sz-002",
+   "q": "Sağlıklı beslenmek yalnızca kilo vermekle ilgili değildir. Vücudun ihtiyaç duyduğu besinleri dengeli almak, enerji düzeyini, bağışıklığı ve ruh halini doğrudan etkiler.\n\nBu paragrafta aşağıdakilerden hangisi savunulmaktadır?",
+   "choices": [
+    "Sağlıklı beslenme sadece kilo vermek için gereklidir.",
+    "Dengeli beslenme birçok yönden sağlığı etkiler.",
+    "Yemek yemek bağışıklığı zayıflatır.",
+    "Ruh hali beslenmeden bağımsızdır.",
+    "Enerji sadece uykuyla gelir."
+   ],
+   "answer": 1,
+   "explanation": "Yazar, dengeli beslenmenin enerji, bağışıklık ve ruh hali üzerindeki etkisine dikkat çekiyor.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "sz-003",
+   "q": "Teknoloji hayatımızı kolaylaştırdı ama dikkat sürelerimizi kısalttı. Sürekli bildirim alan zihin, tek bir işe uzun süre odaklanmakta zorlanıyor.\n\nBu paragrafa göre aşağıdakilerden hangisi doğrudur?",
+   "choices": [
+    "Teknoloji dikkat süresini artırmıştır.",
+    "Sürekli bildirimler odaklanmayı zorlaştırabilir.",
+    "Teknoloji hayatı zorlaştırmıştır.",
+    "Zihin hiçbir şeye odaklanamaz.",
+    "Bildirimler dikkati toplar."
+   ],
+   "answer": 1,
+   "explanation": "Paragraf, bildirimlerin odaklanmayı zorlaştırdığını söyler; teknolojinin hayatı kolaylaştırdığını da kabul eder.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "sz-004",
+   "q": "Bir toplumda adalet duygusu zayıfladığında güven de zayıflar. Güvenin olmadığı yerde ise işbirliği ve üretim yavaşlar.\n\nBu paragraftan aşağıdaki çıkarımlardan hangisi yapılabilir?",
+   "choices": [
+    "Adalet duygusu üretimi etkileyebilir.",
+    "Güven yalnızca bireyleri ilgilendirir.",
+    "Üretim her koşulda artar.",
+    "İşbirliği adaletten bağımsızdır.",
+    "Adalet duygusu hiçbir şeyi etkilemez."
+   ],
+   "answer": 0,
+   "explanation": "Adalet → güven → işbirliği ve üretim zinciri paragrafta kurulmuştur.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "sz-005",
+   "q": "Erken kalkmanın verdiği avantaj yalnızca günün uzun olması değildir; sabah saatlerinde gürültü azdır, zihin dinçtir ve önemli işler daha kolay tamamlanır.\n\nAşağıdakilerden hangisi bu paragrafta belirtilen bir sabah avantajı değildir?",
+   "choices": [
+    "Gürültünün az olması",
+    "Zihnin dinç olması",
+    "Önemli işlerin kolay tamamlanması",
+    "Hava durumunun hep güzel olması",
+    "Günün uzun olması"
+   ],
+   "answer": 3,
+   "explanation": "Hava durumundan paragrafta söz edilmemiştir.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "sz-006",
+   "q": "Bilimsel gelişmeler, yeni sorular sorabilen merak dolu zihinlerin ürünüdür. Meraktan yoksun bir eğitim sistemi ezber üretir; merakı destekleyen bir sistem ise araştıran bireyler yetiştirir.\n\nYazar, eğitim sisteminden ne beklemektedir?",
+   "choices": [
+    "Daha fazla ezber yaptırması",
+    "Merakı desteklemesi",
+    "Bilimsel gelişmeleri engellemesi",
+    "Sorulara cevap vermemesi",
+    "Yalnızca sınav yapması"
+   ],
+   "answer": 1,
+   "explanation": "Yazar, merakı destekleyen eğitimin araştıran bireyler yetiştireceğini söyler.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "sz-007",
+   "q": "Her şeyi bilmek zorunda olmamak, öğrenme sürecini rahatlatır. Bilmediğini kabul eden kişi soru sorar, soru soran kişi öğrenir.\n\nBu paragrafta kurulan düşünce zinciri aşağıdakilerden hangisidir?",
+   "choices": [
+    "Bilmediğini kabul etme → soru sorma → öğrenme",
+    "Soru sorma → utanma → öğrenme",
+    "Öğrenme → bilme → kabul etme",
+    "Bilmeme → utanma → pes etme",
+    "Öğrenme → soru sorma → kabul etme"
+   ],
+   "answer": 0,
+   "explanation": "Metindeki sıralama: bilmediğini kabul eden soru sorar, soru soran öğrenir.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "sz-008",
+   "q": "Bütün öğretmenler çalışkandır. Bazı çalışkanlar gönüllüdür.\n\nBu yargılara göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Bütün öğretmenler gönüllüdür.",
+    "Bazı öğretmenler gönüllüdür.",
+    "Hiçbir öğretmen gönüllü değildir.",
+    "Bütün gönüllüler öğretmendir.",
+    "Belirlenemez: Verilenlerden hiçbiri kesin değildir."
+   ],
+   "answer": 4,
+   "explanation": "Gönüllü çalışkanların öğretmen olup olmadığı belli değildir; kesin sonuç çıkarılamaz.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-009",
+   "q": "Tüm kediler hayvandır. Tüm hayvanlar canlıdır.\n\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Tüm kediler canlıdır.",
+    "Tüm canlılar kedidir.",
+    "Bazı canlılar kedi değildir ve hayvan değildir.",
+    "Hiçbir kedi hayvan değildir.",
+    "Bazı hayvanlar kedi değildir."
+   ],
+   "answer": 0,
+   "explanation": "Kediler ⊂ hayvanlar ⊂ canlılar olduğundan tüm kediler canlıdır.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-010",
+   "q": "Hiçbir yazar sessiz değildir. Bazı sessizler gözlemcidir.\n\nBu bilgilere göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Bazı gözlemciler yazar değildir.",
+    "Hiçbir gözlemci yazar değildir.",
+    "Tüm gözlemciler sessizdir.",
+    "Bazı yazarlar gözlemcidir.",
+    "Tüm yazarlar gözlemcidir."
+   ],
+   "answer": 0,
+   "explanation": "Gözlemci olan sessizler yazar olamaz (hiçbir yazar sessiz değildir), yani bazı gözlemciler yazar değildir.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-011",
+   "q": "Ali, Veli'den uzundur. Veli, Can'dan uzundur.\n\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Can, Ali'den uzundur.",
+    "Ali, Can'dan uzundur.",
+    "Veli en uzundur.",
+    "Ali ve Can aynı boydadır.",
+    "Can en uzundur."
+   ],
+   "answer": 1,
+   "explanation": "Ali > Veli > Can; Ali, Can'dan uzundur.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-012",
+   "q": "Bir sınıfta öğrenciler yalnızca matematik ya da yalnızca fen ya da her iki dersi seven olarak gruplanıyor. Matematik seven 18, fen seven 15, her iki dersi seven 8 öğrenci vardır. Sınıfta kaç öğrenci vardır? (Her öğrenci en az bir dersi seviyor.)",
+   "choices": [
+    "25",
+    "26",
+    "33",
+    "23",
+    "41"
+   ],
+   "answer": 0,
+   "explanation": "Birleşim = 18 + 15 − 8 = 25 öğrenci.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-013",
+   "q": "\"Eğer yağmur yağarsa maç ertelenir.\" Maç ertelenmediğine göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Yağmur yağmamıştır.",
+    "Yağmur yağmıştır.",
+    "Maç oynanmıştır ve yağmur yağmıştır.",
+    "Maç erkendir.",
+    "Hava soğuktur."
+   ],
+   "answer": 0,
+   "explanation": "Koşullu önermede sonuç gerçekleşmediyse (ertelenmedi), koşul da gerçekleşmemiştir (yağmur yağmamıştır).",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-014",
+   "q": "Bir adada herkes ya doğru ya da yalan söyler. Selim: \"Ben yalancıyım.\" demiştir. Bu durumda Selim'le ilgili aşağıdakilerden hangisi söylenebilir?",
+   "choices": [
+    "Selim doğru söylüyordur.",
+    "Selim yalan söylüyordur.",
+    "Böyle bir ifade çelişkili olduğundan adada geçerli olamaz.",
+    "Selim sessizdir.",
+    "Selim yalancı değildir."
+   ],
+   "answer": 2,
+   "explanation": "İfade doğruysa Selim yalancıdır, yani yalan söylemiş olur; yalansa doğru söylemiş olur. Bu çelişki nedeniyle ifade tutarsızdır.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-015",
+   "q": "A, B ve C üç kardeştir. A, B'den büyük; C, A'dan küçük; B, C'den büyüktür. Yaş sıralaması büyükten küçüğe nasıldır?",
+   "choices": [
+    "A - B - C",
+    "A - C - B",
+    "B - A - C",
+    "C - B - A",
+    "B - C - A"
+   ],
+   "answer": 0,
+   "explanation": "A > B ve B > C olduğundan A > B > C. (C < A bilgisi bunu destekler.)",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-016",
+   "q": "Aşağıdaki sayı dizisinde soru işareti yerine hangisi gelmelidir? 3, 6, 12, 24, ?",
+   "choices": [
+    "30",
+    "36",
+    "42",
+    "48",
+    "54"
+   ],
+   "answer": 3,
+   "explanation": "Her terim bir öncekinin 2 katıdır: 24 × 2 = 48.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-017",
+   "q": "Aşağıdaki sayı dizisinde soru işareti yerine hangisi gelmelidir? 1, 4, 9, 16, ?",
+   "choices": [
+    "20",
+    "24",
+    "25",
+    "32",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "Sayılar ardışık doğal sayıların karesidir: 5² = 25.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-018",
+   "q": "Aşağıdaki sayı dizisinde soru işareti yerine hangisi gelmelidir? 2, 3, 5, 8, 12, ?",
+   "choices": [
+    "15",
+    "16",
+    "17",
+    "18",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "Farklar 1, 2, 3, 4 diye artar; sıradaki fark 5: 12 + 5 = 17.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-019",
+   "q": "\"Bütün gülmeyen insanlar mutsuzdur.\" Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "choices": [
+    "Mutlu bir insan gülüyordur.",
+    "Mutsuz her insan gülmez.",
+    "Gülen insan mutludur.",
+    "Mutlu insanlar hiç gülmez.",
+    "Bazı gülen insanlar mutsuzdur."
+   ],
+   "answer": 0,
+   "explanation": "\"Gülmeyen → mutsuz\" önermesinin karşıt-tersi \"mutlu (mutsuz değil) → gülüyor\" doğrudur.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-020",
+   "q": "4 kişi bir sırada yan yana oturuyor. Emre, Metin'den daha solda oturuyor. Elif, Emre'den daha sağda oturuyor. Metin ile Cem yan yanadır. Emre ile Cem yan yanadır.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Cem",
+    "Deniz",
+    "Elif",
+    "Emre",
+    "Metin"
+   ],
+   "answer": 3,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Emre - Cem - Metin - Elif (soldan sağa). Cevap: Emre.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-021",
+   "q": "4 kişi bir sırada yan yana oturuyor. Cem, Deniz'den daha sağda oturuyor. Emre ile Cem yan yanadır. Emre, Cem'den daha solda oturuyor. Emre ile Deniz yan yanadır. Emre, Selim'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Deniz",
+    "Emre",
+    "Elif",
+    "Cem",
+    "Selim"
+   ],
+   "answer": 0,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Deniz - Emre - Cem - Selim (soldan sağa). Cevap: Deniz.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-022",
+   "q": "4 kişi bir sırada yan yana oturuyor. Selim ile Ece yan yanadır. Deniz ile Ece yan yanadır. Deniz, Ece'den daha solda oturuyor. Deniz, Metin'den daha sağda oturuyor.\n\nBuna göre en sağda kimdir?",
+   "choices": [
+    "Cem",
+    "Ece",
+    "Metin",
+    "Deniz",
+    "Selim"
+   ],
+   "answer": 4,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Metin - Deniz - Ece - Selim (soldan sağa). Cevap: Selim.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-023",
+   "q": "4 kişi bir sırada yan yana oturuyor. Eren ile Metin yan yanadır. Deniz, Metin'den daha sağda oturuyor. Eren, Metin'den daha sağda oturuyor. Deniz ile Emre yan yanadır. Deniz ile Eren yan yanadır.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Emre",
+    "Eren",
+    "Metin",
+    "Cem",
+    "Deniz"
+   ],
+   "answer": 2,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Metin - Eren - Deniz - Emre (soldan sağa). Cevap: Metin.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-024",
+   "q": "4 kişi bir sırada yan yana oturuyor. Selim, Ece'den daha sağda oturuyor. Metin ile Elif yan yanadır. Metin ile Ece yan yanadır. Selim ile Ece yan yanadır.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Ece",
+    "Cem",
+    "Selim",
+    "Metin",
+    "Elif"
+   ],
+   "answer": 4,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Elif - Metin - Ece - Selim (soldan sağa). Cevap: Elif.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-025",
+   "q": "4 kişi bir sırada yan yana oturuyor. Deniz ile Ece yan yanadır. Selim ile Ece yan yanadır. Selim, Ece'den daha sağda oturuyor. Cem, Deniz'den daha sağda oturuyor.\n\nBuna göre en sağda kimdir?",
+   "choices": [
+    "Deniz",
+    "Elif",
+    "Selim",
+    "Cem",
+    "Ece"
+   ],
+   "answer": 3,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Deniz - Ece - Selim - Cem (soldan sağa). Cevap: Cem.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-026",
+   "q": "5 kişi bir sırada yan yana oturuyor. Selim, Deniz'den daha sağda oturuyor. Selim, Cem'den daha sağda oturuyor. Selim, Emre'den daha solda oturuyor. Selim ile Deniz yan yanadır. Selim, Metin'den daha solda oturuyor. Selim ile Metin yan yanadır.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Elif",
+    "Emre",
+    "Metin",
+    "Selim",
+    "Cem"
+   ],
+   "answer": 4,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Cem - Deniz - Selim - Metin - Emre (soldan sağa). Cevap: Cem.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-027",
+   "q": "4 kişi bir sırada yan yana oturuyor. Emre, Eren'den daha solda oturuyor. Metin ile Elif yan yanadır. Emre, Elif'den daha solda oturuyor. Metin, Elif'den daha sağda oturuyor. Metin, Eren'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Metin",
+    "Emre",
+    "Cem",
+    "Eren",
+    "Elif"
+   ],
+   "answer": 1,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Emre - Elif - Metin - Eren (soldan sağa). Cevap: Emre.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-028",
+   "q": "4 kişi bir sırada yan yana oturuyor. Cem, Eren'den daha sağda oturuyor. Cem, Emre'den daha solda oturuyor. Metin ile Cem yan yanadır. Cem ile Emre yan yanadır.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Cem",
+    "Emre",
+    "Metin",
+    "Deniz",
+    "Eren"
+   ],
+   "answer": 4,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Eren - Metin - Cem - Emre (soldan sağa). Cevap: Eren.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-029",
+   "q": "5 kişi bir sırada yan yana oturuyor. Metin, Cem'den daha sağda oturuyor. Elif ile Metin yan yanadır. Elif, Deniz'den daha solda oturuyor. Emre, Metin'den daha sağda oturuyor. Elif, Metin'den daha solda oturuyor. Emre ile Metin yan yanadır.\n\nBuna göre ortadaki kimdir?",
+   "choices": [
+    "Selim",
+    "Metin",
+    "Deniz",
+    "Cem",
+    "Emre"
+   ],
+   "answer": 1,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Cem - Elif - Metin - Emre - Deniz (soldan sağa). Cevap: Metin.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-030",
+   "q": "5 kişi bir sırada yan yana oturuyor. Metin, Selim'den daha solda oturuyor. Cem, Selim'den daha sağda oturuyor. Metin ile Selim yan yanadır. Cem, Emre'den daha sağda oturuyor. Elif ile Metin yan yanadır. Cem ile Emre yan yanadır.\n\nBuna göre ortadaki kimdir?",
+   "choices": [
+    "Cem",
+    "Selim",
+    "Deniz",
+    "Elif",
+    "Emre"
+   ],
+   "answer": 1,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Elif - Metin - Selim - Emre - Cem (soldan sağa). Cevap: Selim.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-031",
+   "q": "4 kişi bir sırada yan yana oturuyor. Eren, Elif'den daha sağda oturuyor. Cem, Deniz'den daha solda oturuyor. Eren ile Deniz yan yanadır. Eren, Deniz'den daha solda oturuyor. Elif, Cem'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Elif",
+    "Emre",
+    "Eren",
+    "Deniz",
+    "Cem"
+   ],
+   "answer": 0,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Elif - Cem - Eren - Deniz (soldan sağa). Cevap: Elif.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-032",
+   "q": "4 kişi bir sırada yan yana oturuyor. Deniz ile Metin yan yanadır. Ece, Metin'den daha sağda oturuyor. Ece, Elif'den daha sağda oturuyor. Deniz, Metin'den daha sağda oturuyor. Elif, Metin'den daha sağda oturuyor.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Cem",
+    "Elif",
+    "Ece",
+    "Metin",
+    "Deniz"
+   ],
+   "answer": 3,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Metin - Deniz - Elif - Ece (soldan sağa). Cevap: Metin.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-033",
+   "q": "4 kişi bir sırada yan yana oturuyor. Ece ile Eren yan yanadır. Ece, Metin'den daha sağda oturuyor. Ece, Eren'den daha sağda oturuyor. Ece ile Elif yan yanadır.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Eren",
+    "Elif",
+    "Cem",
+    "Ece",
+    "Metin"
+   ],
+   "answer": 4,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Metin - Eren - Ece - Elif (soldan sağa). Cevap: Metin.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-034",
+   "q": "5 kişi bir sırada yan yana oturuyor. Selim ile Deniz yan yanadır. Elif, Cem'den daha solda oturuyor. Ece, Elif'den daha solda oturuyor. Deniz, Cem'den daha solda oturuyor. Ece ile Selim yan yanadır. Selim, Deniz'den daha sağda oturuyor.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Deniz",
+    "Selim",
+    "Elif",
+    "Emre",
+    "Ece"
+   ],
+   "answer": 0,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Deniz - Selim - Ece - Elif - Cem (soldan sağa). Cevap: Deniz.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-035",
+   "q": "5 kişi bir sırada yan yana oturuyor. Ece, Selim'den daha sağda oturuyor. Deniz, Ece'den daha solda oturuyor. Elif ile Ece yan yanadır. Deniz ile Selim yan yanadır. Emre ile Elif yan yanadır. Deniz, Selim'den daha solda oturuyor. Emre, Elif'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Emre",
+    "Elif",
+    "Deniz",
+    "Selim",
+    "Cem"
+   ],
+   "answer": 2,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Deniz - Selim - Emre - Elif - Ece (soldan sağa). Cevap: Deniz.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-036",
+   "q": "4 kişi bir sırada yan yana oturuyor. Elif, Deniz'den daha solda oturuyor. Emre, Cem'den daha sağda oturuyor. Emre, Elif'den daha solda oturuyor.\n\nBuna göre en sağda kimdir?",
+   "choices": [
+    "Emre",
+    "Selim",
+    "Deniz",
+    "Cem",
+    "Elif"
+   ],
+   "answer": 2,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Cem - Emre - Elif - Deniz (soldan sağa). Cevap: Deniz.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-037",
+   "q": "4 kişi bir sırada yan yana oturuyor. Eren, Cem'den daha sağda oturuyor. Ece, Selim'den daha solda oturuyor. Ece, Cem'den daha solda oturuyor. Cem, Selim'den daha sağda oturuyor.\n\nBuna göre en sağda kimdir?",
+   "choices": [
+    "Selim",
+    "Cem",
+    "Deniz",
+    "Ece",
+    "Eren"
+   ],
+   "answer": 4,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Ece - Selim - Cem - Eren (soldan sağa). Cevap: Eren.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-038",
+   "q": "4 kişi bir sırada yan yana oturuyor. Selim, Ece'den daha sağda oturuyor. Selim ile Metin yan yanadır. Ece, Elif'den daha solda oturuyor. Selim, Elif'den daha sağda oturuyor. Selim ile Elif yan yanadır.\n\nBuna göre en sağda kimdir?",
+   "choices": [
+    "Cem",
+    "Selim",
+    "Ece",
+    "Metin",
+    "Elif"
+   ],
+   "answer": 3,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Ece - Elif - Selim - Metin (soldan sağa). Cevap: Metin.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-039",
+   "q": "4 kişi bir sırada yan yana oturuyor. Cem, Selim'den daha solda oturuyor. Eren ile Emre yan yanadır. Eren, Emre'den daha sağda oturuyor. Eren ile Cem yan yanadır.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Eren",
+    "Selim",
+    "Deniz",
+    "Emre",
+    "Cem"
+   ],
+   "answer": 3,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Emre - Eren - Cem - Selim (soldan sağa). Cevap: Emre.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-040",
+   "q": "4 kişi bir sırada yan yana oturuyor. Emre, Deniz'den daha solda oturuyor. Eren ile Elif yan yanadır. Eren, Deniz'den daha solda oturuyor. Eren, Elif'den daha solda oturuyor. Eren, Emre'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Elif",
+    "Deniz",
+    "Emre",
+    "Eren",
+    "Cem"
+   ],
+   "answer": 3,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Eren - Elif - Emre - Deniz (soldan sağa). Cevap: Eren.",
+   "source": "Sözel mantık (özgün)"
+  },
+  {
+   "id": "sz-041",
+   "q": "4 kişi bir sırada yan yana oturuyor. Cem ile Elif yan yanadır. Elif, Metin'den daha solda oturuyor. Eren, Metin'den daha sağda oturuyor. Cem ile Metin yan yanadır.\n\nBuna göre en solda kimdir?",
+   "choices": [
+    "Elif",
+    "Deniz",
+    "Eren",
+    "Metin",
+    "Cem"
+   ],
+   "answer": 0,
+   "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Elif - Cem - Metin - Eren (soldan sağa). Cevap: Elif.",
+   "source": "Sözel mantık (özgün)"
+  }
+ ]
+}

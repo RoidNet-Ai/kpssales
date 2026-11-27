@@ -1,0 +1,537 @@
+{
+ "category": "turkce",
+ "questions": [
+  {
+   "id": "tr-001",
+   "q": "Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?",
+   "choices": [
+    "Her şey yolunda gitti.",
+    "Herkes evine döndü.",
+    "Yanlız kaldığı için üzgündü.",
+    "Hiçbir şey söylemedi.",
+    "Birçok kişi toplantıya katıldı."
+   ],
+   "answer": 2,
+   "explanation": "Doğru yazım \"yalnız\"dır; \"yanlız\" yanlıştır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-002",
+   "q": "Aşağıdaki cümlelerin hangisinde \"de\" bağlacı yanlış yazılmıştır?",
+   "choices": [
+    "Ben de geleceğim.",
+    "Sen de bizimle gel.",
+    "Çocuklarda bizimle geldi.",
+    "O da her şeyi biliyor.",
+    "Evde de huzur bulamadı."
+   ],
+   "answer": 2,
+   "explanation": "Bağlaç olan \"de/da\" ayrı yazılır. Üçüncü cümlede bağlaç anlamı olduğu için \"Çocuklar da\" şeklinde ayrı yazılmalıdır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-003",
+   "q": "Aşağıdaki cümlelerin hangisinde \"ki\" bağlaç olarak kullanılmıştır ve ayrı yazılır?",
+   "choices": [
+    "Duvardaki saat durdu.",
+    "Sanki hiçbir şey olmamış gibiydi.",
+    "Öyle yorgundum ki hemen uyudum.",
+    "Benimki yeşil renkli.",
+    "Dünkü toplantı uzun sürdü."
+   ],
+   "answer": 2,
+   "explanation": "Bağlaç olan \"ki\" ayrı yazılır. \"Duvardaki, benimki, dünkü\" bitişik ek; \"sanki\" ise tek sözcüktür.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-004",
+   "q": "Aşağıdaki cümlelerin hangisinde soru eki \"mi\" yanlış yazılmıştır?",
+   "choices": [
+    "Dün akşam geldin mi?",
+    "Yarın bana gelirmisin?",
+    "O kitabı okudun mu?",
+    "Bu yolu biliyor musunuz?",
+    "Çay içecek misin?"
+   ],
+   "answer": 1,
+   "explanation": "Soru eki \"mi\" ayrı yazılır. Doğrusu \"gelir misin?\" biçimindedir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-005",
+   "q": "Aşağıdaki sözcüklerden hangisi büyük ünlü uyumuna uymaz?",
+   "choices": [
+    "çocuk",
+    "bulut",
+    "arkadaş",
+    "kalem",
+    "yazar"
+   ],
+   "answer": 3,
+   "explanation": "Büyük ünlü uyumunda bir sözcükteki ünlülerin hepsi kalın ya da hepsi ince olmalıdır. \"Kalem\" sözcüğünde kalın (a) ve ince (e) ünlüler birlikte bulunur.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-006",
+   "q": "Aşağıdaki sözcüklerden hangisinde ünsüz yumuşaması vardır?",
+   "choices": [
+    "at + ı → atı",
+    "top + u → topu",
+    "çiçek + i → çiçeği",
+    "kat + ı → katı",
+    "ok + u → oku"
+   ],
+   "answer": 2,
+   "explanation": "Çok heceli sözcüklerde sondaki p, ç, t, k ünsüzleri ünlü ile başlayan ek aldığında yumuşar (çiçek → çiçeği). Tek heceli sözcüklerin çoğunda yumuşama olmaz.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-007",
+   "q": "Aşağıdaki sözcüklerden hangisinde ünlü düşmesi vardır?",
+   "choices": [
+    "kitap → kitabı",
+    "su → suyu",
+    "burun → burnu",
+    "okul → okulu",
+    "göz → gözü"
+   ],
+   "answer": 2,
+   "explanation": "Ünlü düşmesi: burun → burnu, ağız → ağzı, gönül → gönlü gibi sözcüklerde ek geldiğinde ikinci hecedeki ünlü düşer.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-008",
+   "q": "Aşağıdakilerden hangisi pekiştirmeli sıfattır?",
+   "choices": [
+    "kırmızı",
+    "açık",
+    "kıpkırmızı",
+    "büyükçe",
+    "sarımsı"
+   ],
+   "answer": 2,
+   "explanation": "Pekiştirme, sıfatın başındaki ses veya heceyle yeniden oluşturulur: kırmızı → kıpkırmızı. \"-ça\" ve \"-ımsı\" küçültme eki, \"büyükçe\" ise yine küçültmedir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-009",
+   "q": "Aşağıdaki sözcüklerden hangisi basit (yapım eki almamış) sözcüktür?",
+   "choices": [
+    "gözlük",
+    "göz",
+    "gözcü",
+    "gözlükçü",
+    "gözlüklü"
+   ],
+   "answer": 1,
+   "explanation": "\"Göz\" kök durumundadır, yapım eki almamıştır. Diğerleri -lik, -cü, -lü yapım eki almış türemiş sözcüklerdir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-010",
+   "q": "Aşağıdaki sözcüklerden hangisi yapım eki almıştır?",
+   "choices": [
+    "evler",
+    "evde",
+    "evim",
+    "evli",
+    "evden"
+   ],
+   "answer": 3,
+   "explanation": "\"-ler, -de, -im, -den\" çekim eki; \"-li\" yapım ekidir. Yapım eki sözcüğün anlamını ve türünü değiştirir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-011",
+   "q": "Aşağıdaki fiillerden hangisi duyulan (öğrenilen) geçmiş zaman kipindedir?",
+   "choices": [
+    "geldi",
+    "gelmiş",
+    "gelir",
+    "gelecek",
+    "gelsin"
+   ],
+   "answer": 1,
+   "explanation": "\"-miş\" eki duyulan geçmiş zaman kipidir. \"-di\" görülen geçmiş zamandır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-012",
+   "q": "\"Ayşe, kardeşine bir hediye aldı.\" cümlesinde \"kardeşine\" sözcüğünün cümledeki görevi nedir?",
+   "choices": [
+    "Özne",
+    "Belirtili nesne",
+    "Dolaylı tümleç",
+    "Zarf tümleci",
+    "Yüklem"
+   ],
+   "answer": 2,
+   "explanation": "\"Kime?\" sorusuna cevap veren, yönelme hali eki (-e) almış sözcük dolaylı tümleçtir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-013",
+   "q": "Aşağıdaki cümlelerin hangisinde \"güzel\" sözcüğü zarf olarak kullanılmıştır?",
+   "choices": [
+    "Güzel bir resim çizdi.",
+    "Çocuk resmi güzel çizdi.",
+    "Güzeller geçti.",
+    "Güzel gün gelir bizim de evimize.",
+    "Güzel kokular yayıldı."
+   ],
+   "answer": 1,
+   "explanation": "\"Güzel çizdi\" ifadesinde \"güzel\", fiili (çizdi) niteler; bu nedenle zarftır. Diğerlerinde isim niteleyen sıfat veya isim olarak kullanılmıştır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-014",
+   "q": "Aşağıdaki tamlamalardan hangisi sıfat tamlamasıdır?",
+   "choices": [
+    "Ali'nin evi",
+    "okul çantası",
+    "kırmızı elma",
+    "kapı kolu",
+    "çocuk bahçesi"
+   ],
+   "answer": 2,
+   "explanation": "Sıfat tamlamasında ilk sözcük ikincisini niteler (kırmızı elma). Diğerleri isim tamlamasıdır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-015",
+   "q": "Aşağıdaki cümlelerin hangisinde fiil edilgen çatılıdır?",
+   "choices": [
+    "Kapıyı açtı.",
+    "Kapı açıldı.",
+    "Kapıyı kapattı.",
+    "Çocuk kapıya baktı.",
+    "Ali kapıyı itti."
+   ],
+   "answer": 1,
+   "explanation": "Edilgen fiilde işi yapan belli değildir, iş nesnenin üzerinde olur: \"Kapı açıldı.\" Özne gerçek anlamda işi yapmamıştır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-016",
+   "q": "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanımı vardır?",
+   "choices": [
+    "Kitabı okuyup bitirdim.",
+    "Yarın sabah erkenden kalkıp işe gideceğim.",
+    "Hepimiz birlikte beraber gittik.",
+    "Toplantı saat onda başlayacak.",
+    "Çocuklar bahçede oynuyor."
+   ],
+   "answer": 2,
+   "explanation": "\"Birlikte\" ve \"beraber\" aynı anlama geldiği için biri gereksizdir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-017",
+   "q": "Aşağıdaki cümlelerin hangisinde anlam çelişkisi (mantık hatası) vardır?",
+   "choices": [
+    "Çok çalıştığı için sınavı iyi geçti.",
+    "Çok yoksul olduğu için lüks bir hayat sürüyordu.",
+    "Hava soğuk olduğundan kalın giyindik.",
+    "Yağmur yağdığı için maç ertelendi.",
+    "Yorgun olduğu için erken uyudu."
+   ],
+   "answer": 1,
+   "explanation": "Yoksulluk ile lüks bir hayat sürmek neden-sonuç ilişkisi bakımından çelişir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-018",
+   "q": "Aşağıdaki cümlelerin hangisinde noktalama yanlışı vardır?",
+   "choices": [
+    "Kaçta geliyorsun?",
+    "Ne yapıyorsun?",
+    "Yarın okula gidecek misin?",
+    "Bana neden yardım etmediğini sordu?",
+    "Nereye gidiyoruz?"
+   ],
+   "answer": 3,
+   "explanation": "Dolaylı anlatımda soru ifadesi cümle içinde kaldığında cümle soru işareti ile değil nokta ile biter: \"...sordu.\"",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-019",
+   "q": "Aşağıdaki cümlelerin hangisinde kesme işareti yanlış kullanılmıştır?",
+   "choices": [
+    "Ankara'ya gittik.",
+    "Atatürk'ün sözü",
+    "Türk'ler çalışkandır.",
+    "Ayşe'nin kitabı",
+    "Türkiye'de yaşıyor."
+   ],
+   "answer": 2,
+   "explanation": "Millet (Türk) gibi tür adlarına gelen ekler kesme ile ayrılmaz: \"Türkler\". Özel adlara gelen ekler kesme ile ayrılır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-020",
+   "q": "Aşağıdaki cümlelerin hangisinde büyük harf yanlış kullanılmış veya kullanılması gereken yerde kullanılmamıştır?",
+   "choices": [
+    "Ankara'ya gidiyoruz.",
+    "Yarın ankara'ya gidiyoruz.",
+    "Türkçe dersini seviyorum.",
+    "Dedem Karadeniz'de yaşıyor.",
+    "Mustafa Kemal Atatürk vatanını sevdi."
+   ],
+   "answer": 1,
+   "explanation": "Özel adların (şehir, kişi, ülke) ilk harfi büyük yazılır. \"ankara\" yanlıştır, \"Ankara\" olmalıdır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-021",
+   "q": "Aşağıdakilerden hangisi dört heceli bir sözcüktür?",
+   "choices": [
+    "kalem",
+    "defter",
+    "öğretmenler",
+    "çocuk",
+    "masa"
+   ],
+   "answer": 2,
+   "explanation": "Öğ-ret-men-ler: 4 hece. Kalem: ka-lem (2), defter: def-ter (2), çocuk: ço-cuk (2), masa: ma-sa (2).",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-022",
+   "q": "Aşağıdaki sözcük çiftlerinden hangisi eş anlamlıdır?",
+   "choices": [
+    "cesur - yürekli",
+    "kısa - uzun",
+    "sıcak - soğuk",
+    "yağmur - kar",
+    "ev - bahçe"
+   ],
+   "answer": 0,
+   "explanation": "Cesur ve yürekli aynı anlama gelir. Kısa-uzun, sıcak-soğuk zıt anlamlıdır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-023",
+   "q": "\"Taşıma suyla değirmen dönmez.\" atasözünün anlamı aşağıdakilerden hangisidir?",
+   "choices": [
+    "Başkasının yardımıyla kalıcı iş yürütülemez.",
+    "Su gelince değirmen çalışır.",
+    "Taşımak güzel bir iştir.",
+    "Değirmenler hep döner.",
+    "Su bulmak kolaydır."
+   ],
+   "answer": 0,
+   "explanation": "Bu atasözü, geçici ve dışarıdan sağlanan kaynaklarla sürekli bir işin yürütülemeyeceğini anlatır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-024",
+   "q": "\"Damlaya damlaya göl olur.\" atasözü hangi düşünceyi anlatır?",
+   "choices": [
+    "Küçük birikimler zamanla büyük sonuç verir.",
+    "Yağmur hep gölü doldurur.",
+    "Su israf edilmemelidir.",
+    "Gölde balıklar çoktur.",
+    "Acele eden kazanır."
+   ],
+   "answer": 0,
+   "explanation": "Atasözü, az da olsa sürekli yapılan birikimin zamanla büyük sonuç doğurduğunu ifade eder.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-025",
+   "q": "\"Göz boyamak\" deyimi aşağıdakilerden hangisini anlatır?",
+   "choices": [
+    "Gerçeği gizleyerek aldatmak",
+    "Çok uyumak",
+    "Boya yapmak",
+    "Dikkatle bakmak",
+    "Çok ağlamak"
+   ],
+   "answer": 0,
+   "explanation": "Göz boyamak: gerçekte olmadığı halde olduğu gibi göstererek karşısındakini kandırmaktır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-026",
+   "q": "\"Yüreği ağzına gelmek\" deyimi hangi anlamda kullanılır?",
+   "choices": [
+    "Çok korkmak ya da heyecanlanmak",
+    "Çok sevinmek",
+    "Çok yorulmak",
+    "Çok susamak",
+    "Çok acıkmak"
+   ],
+   "answer": 0,
+   "explanation": "Yüreği ağzına gelmek: ani bir korku, heyecan ya da telaş yaşamaktır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-027",
+   "q": "\"Burun kıvırmak\" deyimiyle aşağıdakilerden hangisi anlatılmak istenir?",
+   "choices": [
+    "Beğenmemek, küçümsemek",
+    "Koklamak",
+    "Sinirlenmek",
+    "Üşümek",
+    "Hasta olmak"
+   ],
+   "answer": 0,
+   "explanation": "Burun kıvırmak: bir şeyi beğenmediğini, küçümsediğini davranışıyla göstermek.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-028",
+   "q": "\"Kulak vermek\" deyiminin anlamı aşağıdakilerden hangisidir?",
+   "choices": [
+    "Dikkatle dinlemek",
+    "Kulağı ağrımak",
+    "Bağırmak",
+    "Fısıldamak",
+    "Duymazlıktan gelmek"
+   ],
+   "answer": 0,
+   "explanation": "Kulak vermek: söylenenleri dikkatle dinlemektir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-029",
+   "q": "Aşağıdaki cümlelerin hangisinde \"yüz\" sözcüğü sayı sıfatı (sayıdır) olarak kullanılmıştır?",
+   "choices": [
+    "Yüz kitap okudum.",
+    "Yüzünü yıkadı.",
+    "Havuzda yüz.",
+    "Yüzüme baktı.",
+    "Elbisenin yüzü kaymıştı."
+   ],
+   "answer": 0,
+   "explanation": "\"Yüz kitap\" ifadesinde yüz, 100 sayısını bildirir ve kitabı niteler; bu nedenle asıl sayı sıfatıdır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-030",
+   "q": "Aşağıdaki cümlelerden hangisinin yüklemi isim soylu bir yüklemdir?",
+   "choices": [
+    "Çocuklar bahçede oynuyor.",
+    "Ali okula gitti.",
+    "Bu çiçekler çok güzel.",
+    "Kitabı masaya bıraktım.",
+    "Yarın sana gelirim."
+   ],
+   "answer": 2,
+   "explanation": "İsim soylu yüklem, bir ad ya da sıfat sözcük ile kurulur: \"güzel\" sıfatı yüklemdir. Diğerlerinde fiil yüklemi vardır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-031",
+   "q": "Aşağıdaki cümlelerden hangisi kurallı birleşik cümledir?",
+   "choices": [
+    "Ders çalışmak için kütüphaneye gitti.",
+    "Yarın gelirsen sana kitabı veririm.",
+    "Ahmet geldi.",
+    "Yağmur yağıyor.",
+    "Çocuklar oynuyor."
+   ],
+   "answer": 1,
+   "explanation": "Kurallı birleşik cümlede yan cümle ile ana cümle bulunur; \"Yarın gelirsen\" koşul bildiren yan cümledir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-032",
+   "q": "Aşağıdaki cümlelerin hangisinde \"-ki\" eki zamir olarak kullanılmıştır?",
+   "choices": [
+    "Duvardaki resim güzel.",
+    "Dünkü toplantı uzun sürdü.",
+    "Benimki kırmızı.",
+    "Evdeki hesap çarşıya uymadı.",
+    "Sabahki yolculuk yorucuydu."
+   ],
+   "answer": 2,
+   "explanation": "\"Benimki\" ifadesinde -ki eki, aitlik bildirerek zamir görevinde kullanılmıştır. Diğerlerinde sıfat yapan -ki eki vardır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-033",
+   "q": "Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır? (Ek eylem ve soru eki)",
+   "choices": [
+    "Hava çok sıcaktı.",
+    "Öğrenciymiş.",
+    "Evde değilsin.",
+    "Çok yorgunmuşum.",
+    "Bu işi yapabilirmiyim?"
+   ],
+   "answer": 4,
+   "explanation": "\"Yapabilir miyim?\" biçiminde soru eki ayrı yazılır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-034",
+   "q": "Kitap okumak yalnızca bilgi edinmek değildir. Okurken hayal gücümüz çalışır, kelime dağarcığımız genişler ve farklı hayatları yaşama fırsatı buluruz. Bu yüzden düzenli okuyan insanlar, düşüncelerini daha açık ifade edebilir.\n\nBu paragrafın ana düşüncesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "Kitap okumak çok zaman alan bir etkinliktir.",
+    "Okumanın bilgi vermenin ötesinde birçok yararı vardır.",
+    "Herkes aynı türde kitap okumalıdır.",
+    "Kelime dağarcığı yalnızca okumayla gelişir.",
+    "Hayal gücü çalışmadan okunamaz."
+   ],
+   "answer": 1,
+   "explanation": "Paragraf, okumanın hayal gücü, kelime hazinesi ve ifade becerisi gibi çok yönlü yararlarını sıralıyor; ana düşünce budur.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "tr-035",
+   "q": "Su, canlılar için vazgeçilmez bir kaynaktır. Ne var ki dünyadaki suyun yalnızca çok küçük bir bölümü içilebilir tatlı sudur. Üstelik bu kaynaklar hızla kirlenmekte ve tükenmektedir. Bu nedenle suyun korunması, gelecek kuşaklara karşı sorumluluğumuzdur.\n\nBu paragraftan aşağıdakilerden hangisi çıkarılabilir?",
+   "choices": [
+    "İçilebilir su kaynakları sınırsızdır.",
+    "Su yalnızca insanlar için gereklidir.",
+    "Suyun korunması gerekli bir görevdir.",
+    "Kirlilik su kaynaklarını etkilemez.",
+    "Tatlı su okyanuslarda bulunur."
+   ],
+   "answer": 2,
+   "explanation": "Paragraf, içilebilir suyun az ve tehdit altında olduğunu söyleyip korunmasını sorumluluk olarak belirtir.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "tr-036",
+   "q": "Başarılı insanlar çoğu kez yetenekleriyle anılır. Oysa yeteneğin tek başına yetmediği, düzenli çalışma ve sabırla birleştiğinde anlam kazandığı gözlenmiştir.\n\nBu paragrafta asıl vurgulanmak istenen aşağıdakilerden hangisidir?",
+   "choices": [
+    "Yetenekli olmayanlar başarılı olamaz.",
+    "Başarı için yeteneğin yanında çalışma ve sabır da gerekir.",
+    "Sabırlı insanlar hep zengin olur.",
+    "Yetenek doğuştan gelir, geliştirilemez.",
+    "Çalışmak yeteneği yok eder."
+   ],
+   "answer": 1,
+   "explanation": "Yetenek tek başına yeterli değildir; çalışma ve sabır tamamlayıcıdır.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "tr-037",
+   "q": "Kentlerde yaşayanlar günlük koşuşturmanın içinde doğayla bağlarını kaybetme riski taşır. Hafta sonu kısa bir yürüyüş bile hem bedene hem zihne iyi gelir.\n\nBu paragrafın konusu aşağıdakilerden hangisidir?",
+   "choices": [
+    "Kent yaşamının yararları",
+    "Doğayla temasın insana olan olumlu etkisi",
+    "Yürüyüş yolları yapımı",
+    "Hafta sonu tatil planları",
+    "Beden eğitimi derslerinin önemi"
+   ],
+   "answer": 1,
+   "explanation": "Paragraf, doğayla (yürüyüşle) temasın bedene ve zihne iyi geldiğini anlatır.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  },
+  {
+   "id": "tr-038",
+   "q": "Dil, yalnızca iletişim aracı değil, aynı zamanda bir kültürün düşünme biçimini taşıyan yapıdır. Bir dil unutulduğunda onunla birlikte o toplumun duyuş ve düşünüş tarzı da kaybolur.\n\nBu paragraftan aşağıdaki yargılardan hangisine ulaşılabilir?",
+   "choices": [
+    "Her toplumun yalnızca bir dili olur.",
+    "Dil, kültürün taşıyıcısıdır.",
+    "Dil iletişimden başka işe yaramaz.",
+    "Kültürler dil olmadan da aynı kalır.",
+    "Yeni diller kültürü yok eder."
+   ],
+   "answer": 1,
+   "explanation": "Paragraf dilin kültürün düşünme biçimini taşıdığını söylüyor.",
+   "source": "Paragraf ve anlama becerisi (özgün metin)"
+  }
+ ]
+}

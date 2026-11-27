@@ -1,0 +1,14 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../models/question.dart';
+
+/// The explanation text of a question.
+class ExplanationText extends StatelessWidget {
+  const ExplanationText(this.question, {super.key, this.style});
+  final Question question;
+  final TextStyle? style;
+
+  @override
+  Widget build(BuildContext context) =>
+      Text(question.explanation, style: style);
+}

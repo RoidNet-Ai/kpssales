@@ -1,0 +1,406 @@
+import 'dart:convert';
+
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../config/app_config.dart';
+
+final prefsProvider = Provider<SharedPreferences>(
+  (ref) => throw UnimplementedError('override in main'),
+);
+
+/// One finished exam record.
+class ExamResult {
+  const ExamResult({
+    required this.categoryId,
+    required this.correct,
+    required this.total,
+    required this.passed,
+    required this.secondsUsed,
+    required this.dateIso,
+  });
+
+  final String categoryId;
+  final int correct;
+  final int total;
+  final bool passed;
+  final int secondsUsed;
+  final String dateIso;
+
+  Map<String, dynamic> toJson() => {
+        'categoryId': categoryId,
+        'correct': correct,
+        'total': total,
+        'passed': passed,
+        'secondsUsed': secondsUsed,
+        'dateIso': dateIso,
+      };
+
+  factory ExamResult.fromJson(Map<String, dynamic> j) => ExamResult(
+        categoryId: j['categoryId'] as String,
+        correct: j['correct'] as int,
+        total: j['total'] as int,
+        passed: j['passed'] as bool,
+        secondsUsed: j['secondsUsed'] as int,
+        dateIso: j['dateIso'] as String,
+      );
+}
+
+class ProgressData {
+  const ProgressData({
+    this.attempts = const {},
+    this.correct = const {},
+    this.missedStreak = const {},
+    this.bookmarks = const {},
+    this.exams = const [],
+    this.daily = const {},
+    this.themeCode = 'system',
+    this.dailyGoal = AppConfig.defaultDailyGoal,
+    this.onboarded = false,
+    this.targetExam = 'lisans',
+    this.box = const {},
+    this.dueDay = const {},
+    this.disclaimerAccepted = false,
+    this.lastCategory = '',
+    this.localeCode = 'system',
+    this.testWindow = '',
+    this.firstPaywallShown = false,
+    this.resultPaywallShown = false,
+    this.welcomeShown = false,
+  });
+
+  /// questionId -> attempts
+  final Map<String, int> attempts;
+
+  /// questionId -> correct answers
+  final Map<String, int> correct;
+
+  /// questionId -> consecutive correct since last miss (queue exits at 2)
+  final Map<String, int> missedStreak;
+
+  final Set<String> bookmarks;
+  final List<ExamResult> exams;
+
+  /// 'yyyy-MM-dd' -> answered count
+  final Map<String, int> daily;
+
+  final String themeCode;
+  final int dailyGoal;
+  final bool onboarded;
+  /// 'lisans', 'onlisans', 'ortaogretim' or 'ales'.
+  final String targetExam;
+
+  /// questionId -> Leitner box (0..4) for spaced repetition.
+  final Map<String, int> box;
+
+  /// questionId -> day number (days since epoch) when it is due again.
+  final Map<String, int> dueDay;
+  final bool disclaimerAccepted;
+  final String lastCategory;
+
+  final String localeCode;
+
+  /// Planned test date window: '' (not asked), 'soon' (within 2 weeks),
+  /// 'month' (within a month), 'later', 'none'.
+  final String testWindow;
+  final bool firstPaywallShown;
+  final bool resultPaywallShown;
+  final bool welcomeShown;
+
+  Set<String> get missed => missedStreak.keys.toSet();
+
+  /// Days since epoch for the local date.
+  static int dayNumber([DateTime? d]) {
+    final t = d ?? DateTime.now();
+    return DateTime.utc(t.year, t.month, t.day).millisecondsSinceEpoch ~/
+        86400000;
+  }
+
+  /// Questions whose spaced-repetition date is today or earlier.
+  Set<String> get dueToday {
+    final today = dayNumber();
+    return {
+      for (final e in dueDay.entries)
+        if (e.value <= today) e.key,
+    };
+  }
+
+  int get answeredCount => attempts.length;
+
+  int get totalCorrect {
+    var n = 0;
+    for (final v in correct.values) {
+      n += v;
+    }
+    return n;
+  }
+
+  int get totalAttempts {
+    var n = 0;
+    for (final v in attempts.values) {
+      n += v;
+    }
+    return n;
+  }
+
+  double get accuracy =>
+      totalAttempts == 0 ? 0 : totalCorrect / totalAttempts;
+
+  static String _today() {
+    final d = DateTime.now();
+    return '${d.year.toString().padLeft(4, '0')}-'
+        '${d.month.toString().padLeft(2, '0')}-'
+        '${d.day.toString().padLeft(2, '0')}';
+  }
+
+  /// Finished mock exams today (local date).
+  int get examsToday {
+    final t = _today();
+    return exams.where((e) => e.dateIso.startsWith(t)).length;
+  }
+
+  int get todayCount => daily[_today()] ?? 0;
+
+  int get streak {
+    var n = 0;
+    var day = DateTime.now();
+    if ((daily[_today()] ?? 0) == 0) {
+      day = day.subtract(const Duration(days: 1));
+    }
+    while (true) {
+      final key = '${day.year.toString().padLeft(4, '0')}-'
+          '${day.month.toString().padLeft(2, '0')}-'
+          '${day.day.toString().padLeft(2, '0')}';
+      if ((daily[key] ?? 0) > 0) {
+        n++;
+        day = day.subtract(const Duration(days: 1));
+      } else {
+        break;
+      }
+    }
+    return n;
+  }
+
+  ProgressData copyWith({
+    Map<String, int>? attempts,
+    Map<String, int>? correct,
+    Map<String, int>? missedStreak,
+    Set<String>? bookmarks,
+    List<ExamResult>? exams,
+    Map<String, int>? daily,
+    String? themeCode,
+    int? dailyGoal,
+    bool? onboarded,
+    String? targetExam,
+    Map<String, int>? box,
+    Map<String, int>? dueDay,
+    bool? disclaimerAccepted,
+    String? lastCategory,
+    String? localeCode,
+    String? testWindow,
+    bool? firstPaywallShown,
+    bool? resultPaywallShown,
+    bool? welcomeShown,
+  }) {
+    return ProgressData(
+      attempts: attempts ?? this.attempts,
+      correct: correct ?? this.correct,
+      missedStreak: missedStreak ?? this.missedStreak,
+      bookmarks: bookmarks ?? this.bookmarks,
+      exams: exams ?? this.exams,
+      daily: daily ?? this.daily,
+      themeCode: themeCode ?? this.themeCode,
+      dailyGoal: dailyGoal ?? this.dailyGoal,
+      onboarded: onboarded ?? this.onboarded,
+      targetExam: targetExam ?? this.targetExam,
+      box: box ?? this.box,
+      dueDay: dueDay ?? this.dueDay,
+      disclaimerAccepted: disclaimerAccepted ?? this.disclaimerAccepted,
+      lastCategory: lastCategory ?? this.lastCategory,
+      localeCode: localeCode ?? this.localeCode,
+      testWindow: testWindow ?? this.testWindow,
+      firstPaywallShown: firstPaywallShown ?? this.firstPaywallShown,
+      resultPaywallShown: resultPaywallShown ?? this.resultPaywallShown,
+      welcomeShown: welcomeShown ?? this.welcomeShown,
+    );
+  }
+}
+
+class ProgressNotifier extends Notifier<ProgressData> {
+  static const _key = 'progress_v1';
+
+  @override
+  ProgressData build() {
+    final prefs = ref.watch(prefsProvider);
+    final raw = prefs.getString(_key);
+    if (raw == null) return const ProgressData();
+    try {
+      final j = jsonDecode(raw) as Map<String, dynamic>;
+      Map<String, int> mapOf(String k) =>
+          ((j[k] as Map<String, dynamic>?) ?? {}).map(
+            (key, value) => MapEntry(key, (value as num).toInt()),
+          );
+      return ProgressData(
+        attempts: mapOf('attempts'),
+        correct: mapOf('correct'),
+        missedStreak: mapOf('missedStreak'),
+        bookmarks:
+            ((j['bookmarks'] as List<dynamic>?) ?? []).cast<String>().toSet(),
+        exams: ((j['exams'] as List<dynamic>?) ?? [])
+            .map((e) => ExamResult.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        daily: mapOf('daily'),
+        themeCode: j['themeCode'] as String? ?? 'system',
+        dailyGoal: j['dailyGoal'] as int? ?? AppConfig.defaultDailyGoal,
+        onboarded: j['onboarded'] as bool? ?? false,
+        targetExam: j['targetExam'] as String? ?? 'lisans',
+        box: mapOf('box'),
+        dueDay: mapOf('dueDay'),
+        disclaimerAccepted: j['disclaimerAccepted'] as bool? ?? false,
+        lastCategory: j['lastCategory'] as String? ?? '',
+        localeCode: j['localeCode'] as String? ?? 'system',
+        testWindow: j['testWindow'] as String? ?? '',
+        firstPaywallShown: j['firstPaywallShown'] as bool? ?? false,
+        resultPaywallShown: j['resultPaywallShown'] as bool? ?? false,
+        welcomeShown: j['welcomeShown'] as bool? ?? false,
+      );
+    } on Exception {
+      return const ProgressData();
+    }
+  }
+
+  Future<void> _save() async {
+    final prefs = ref.read(prefsProvider);
+    final s = state;
+    await prefs.setString(
+      ProgressNotifier._key,
+      jsonEncode({
+        'attempts': s.attempts,
+        'correct': s.correct,
+        'missedStreak': s.missedStreak,
+        'bookmarks': s.bookmarks.toList(),
+        'exams': s.exams.map((e) => e.toJson()).toList(),
+        'daily': s.daily,
+        'themeCode': s.themeCode,
+        'dailyGoal': s.dailyGoal,
+        'onboarded': s.onboarded,
+        'targetExam': s.targetExam,
+        'box': s.box,
+        'dueDay': s.dueDay,
+        'disclaimerAccepted': s.disclaimerAccepted,
+        'lastCategory': s.lastCategory,
+        'localeCode': s.localeCode,
+        'testWindow': s.testWindow,
+        'firstPaywallShown': s.firstPaywallShown,
+        'resultPaywallShown': s.resultPaywallShown,
+        'welcomeShown': s.welcomeShown,
+      }),
+    );
+  }
+
+  /// Record one answered question: updates stats, the missed queue,
+  /// the spaced-repetition schedule and daily activity.
+  Future<void> recordAnswer(String questionId, bool isCorrect) async {
+    final s = state;
+    final attempts = Map<String, int>.from(s.attempts)
+      ..[questionId] = (s.attempts[questionId] ?? 0) + 1;
+    final correct = Map<String, int>.from(s.correct);
+    final missed = Map<String, int>.from(s.missedStreak);
+    if (isCorrect) {
+      correct[questionId] = (s.correct[questionId] ?? 0) + 1;
+      if (missed.containsKey(questionId)) {
+        final n = missed[questionId]! + 1;
+        if (n >= 2) {
+          missed.remove(questionId);
+        } else {
+          missed[questionId] = n;
+        }
+      }
+    } else {
+      missed[questionId] = 0;
+    }
+    final boxes = Map<String, int>.from(s.box);
+    final due = Map<String, int>.from(s.dueDay);
+    final newBox =
+        isCorrect ? ((s.box[questionId] ?? -1) + 1).clamp(0, 4) : 0;
+    boxes[questionId] = newBox;
+    due[questionId] =
+        ProgressData.dayNumber() + AppConfig.reviewIntervalsDays[newBox];
+    final today = ProgressData._today();
+    final daily = Map<String, int>.from(s.daily)
+      ..[today] = (s.daily[today] ?? 0) + 1;
+    state = s.copyWith(
+      attempts: attempts,
+      correct: correct,
+      missedStreak: missed,
+      daily: daily,
+      box: boxes,
+      dueDay: due,
+    );
+    await _save();
+  }
+
+  Future<void> toggleBookmark(String questionId) async {
+    final b = Set<String>.from(state.bookmarks);
+    if (!b.remove(questionId)) b.add(questionId);
+    state = state.copyWith(bookmarks: b);
+    await _save();
+  }
+
+  Future<void> recordExam(ExamResult result) async {
+    state = state.copyWith(exams: [...state.exams, result]);
+    await _save();
+  }
+
+  Future<void> setTheme(String code) async {
+    state = state.copyWith(themeCode: code);
+    await _save();
+  }
+
+  Future<void> setLocale(String code) async {
+    state = state.copyWith(localeCode: code);
+    await _save();
+  }
+
+  Future<void> setTestWindow(String w) async {
+    state = state.copyWith(testWindow: w);
+    await _save();
+  }
+
+  Future<void> markPaywall({bool? first, bool? result, bool? welcome}) async {
+    state = state.copyWith(
+      firstPaywallShown: first,
+      resultPaywallShown: result,
+      welcomeShown: welcome,
+    );
+    await _save();
+  }
+
+  Future<void> setDailyGoal(int goal) async {
+    state = state.copyWith(dailyGoal: goal);
+    await _save();
+  }
+
+  Future<void> completeOnboarding(String targetExam) async {
+    state = state.copyWith(onboarded: true, targetExam: targetExam);
+    await _save();
+  }
+
+  Future<void> acceptDisclaimer() async {
+    state = state.copyWith(disclaimerAccepted: true);
+    await _save();
+  }
+
+  Future<void> setLastCategory(String id) async {
+    state = state.copyWith(lastCategory: id);
+    await _save();
+  }
+
+  Future<void> resetAll() async {
+    state = const ProgressData();
+    await _save();
+  }
+}
+
+final progressProvider =
+    NotifierProvider<ProgressNotifier, ProgressData>(ProgressNotifier.new);

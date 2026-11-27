@@ -1,0 +1,1175 @@
+{
+ "category": "matematik",
+ "questions": [
+  {
+   "id": "mt-001",
+   "q": "Bir ürünün etiket fiyatı 1200 TL'dir. Üründe %45 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "640",
+    "650",
+    "660",
+    "670",
+    "680"
+   ],
+   "answer": 2,
+   "explanation": "İndirimli fiyat = 1200 × (100 − 45) / 100 = 660 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-002",
+   "q": "Bir sayının %50'i 40 ise bu sayının %25'i kaçtır?",
+   "choices": [
+    "18",
+    "20",
+    "22",
+    "24",
+    "26"
+   ],
+   "answer": 1,
+   "explanation": "Sayı = 40 × 100 / 50 = 80. Bunun %25'i = 20.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-003",
+   "q": "Sabit hızla giden bir araç 2 saatte 160 km yol alıyor. Bu araç aynı hızla 4 saatte kaç km yol alır?",
+   "choices": [
+    "160",
+    "240",
+    "320",
+    "400",
+    "480"
+   ],
+   "answer": 2,
+   "explanation": "Hız = 160/2 = 80 km/sa. 4 saatte yol = 80 × 4 = 320 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-004",
+   "q": "Aralarındaki uzaklık 140 km olan iki şehirden aynı anda birbirine doğru hareket eden iki araçtan birinin hızı 40 km/sa, diğerinin hızı 30 km/sa'tir. Araçlar kaç saat sonra karşılaşır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "Karşılaşma süresi = 140 / (40+30) = 2 saat.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-005",
+   "q": "Bir işi A ustası tek başına 15 günde, B ustası tek başına 60 günde bitirebiliyor. İkisi birlikte çalışırsa bu işi kaç günde bitirir?",
+   "choices": [
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "Birlikte süre = (15×60)/(15+60) = 12 gün.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-006",
+   "q": "Boş bir havuzu bir musluk 12 saatte doldurabiliyor, havuzun tabanındaki bir boşaltma borusu dolu havuzu 60 saatte boşaltabiliyor. Havuz boşken musluk ve boru birlikte açılırsa havuz kaç saatte dolar?",
+   "choices": [
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "1 saatte dolan kısım = 1/12 − 1/60 = 48/720. Süre = 720/48 = 15 saat.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-007",
+   "q": "Babanın yaşı oğlunun yaşının 4 katıdır. 6 yıl önce babanın ve oğlunun yaşları toplamı 18 olduğuna göre babanın şimdiki yaşı kaçtır?",
+   "choices": [
+    "22",
+    "24",
+    "26",
+    "28",
+    "30"
+   ],
+   "answer": 1,
+   "explanation": "Oğul x ise baba 4x. 6 yıl önce toplam: 4x + x − 12 = 18 ⇒ 5x = 30 ⇒ x = 6. Baba = 24.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-008",
+   "q": "24 ve 108 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "24 = 12×2, 108 = 12×9 ve 2, 9 aralarında asal olduğundan EBOB = 12.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-009",
+   "q": "4 sayının aritmetik ortalaması 70'dir. Bu sayılara 90 sayısı eklenirse yeni ortalama kaç olur?",
+   "choices": [
+    "70",
+    "71",
+    "72",
+    "73",
+    "74"
+   ],
+   "answer": 4,
+   "explanation": "Toplam = 4×70 = 280. Yeni ortalama = (280+90)/5 = 74.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-010",
+   "q": "İki sayının oranı 3/7 ve toplamları 60'dir. Bu sayıların büyüğü kaçtır?",
+   "choices": [
+    "24",
+    "30",
+    "36",
+    "42",
+    "48"
+   ],
+   "answer": 3,
+   "explanation": "Sayılar 3k ve 7k; toplam 10k = 60 ⇒ k = 6. Büyük sayı = 42.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-011",
+   "q": "Ardışık 3 tam sayının toplamı 36'dür. Bu sayıların en büyüğü kaçtır?",
+   "choices": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "answer": 3,
+   "explanation": "Ortadaki sayı = 36/3 = 12. En büyük = 12 + 1 = 13.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-012",
+   "q": "2^3 + 2^3 işleminin sonucu kaçtır?",
+   "choices": [
+    "16",
+    "24",
+    "32",
+    "40",
+    "48"
+   ],
+   "answer": 0,
+   "explanation": "2^3 = 8, 2^3 = 8; toplam = 16.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-013",
+   "q": "44 sayısı 9 ile bölündüğünde kalan kaçtır?",
+   "choices": [
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "44 = 9×4 + 8 olduğundan kalan 8'dir.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-014",
+   "q": "5 kişilik bir gruptan 3 kişilik bir komite kaç farklı şekilde seçilebilir?",
+   "choices": [
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "C(5,3) = 10.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-015",
+   "q": "Birbirinden farklı 6 kitap bir rafta yan yana kaç farklı biçimde sıralanabilir?",
+   "choices": [
+    "630",
+    "720",
+    "810",
+    "900",
+    "990"
+   ],
+   "answer": 1,
+   "explanation": "6! = 720.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-016",
+   "q": "Bir torbada 3 kırmızı ve 3 mavi bilye vardır. Torbadan rastgele çekilen bir bilyenin kırmızı olma olasılığı yüzde kaçtır?",
+   "choices": [
+    "40",
+    "45",
+    "50",
+    "55",
+    "60"
+   ],
+   "answer": 2,
+   "explanation": "Olasılık = 3/6 = %50.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-017",
+   "q": "30 kişilik bir sınıfta A dersini alanlar 20, B dersini alanlar 18 kişidir. İki dersi birden alanlar 10 kişi ise iki dersten hiçbirini almayan kaç kişi vardır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "Birleşim = 20+18−10 = 28. Hiçbirini almayan = 30 − 28 = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-018",
+   "q": "Kenar uzunlukları 10 cm ve 9 cm olan dikdörtgenin alanı kaç cm²'dir?",
+   "choices": [
+    "81",
+    "90",
+    "99",
+    "108",
+    "117"
+   ],
+   "answer": 1,
+   "explanation": "Alan = 10 × 9 = 90 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-019",
+   "q": "Dik kenar uzunlukları 6 cm ve 8 cm olan bir dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "Pisagor: √(6²+8²) = √100 = 10 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-020",
+   "q": "Bir üçgenin iki iç açısı 75° ve 80° ise üçüncü iç açısı kaç derecedir?",
+   "choices": [
+    "10°",
+    "15°",
+    "20°",
+    "25°",
+    "30°"
+   ],
+   "answer": 3,
+   "explanation": "İç açılar toplamı 180°. 180 − (75+80) = 25°.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-021",
+   "q": "Yıllık %20 basit faiz oranıyla 5000 TL, 2 yıl süreyle bankaya yatırılırsa bu sürenin sonunda elde edilen faiz kaç TL olur?",
+   "choices": [
+    "1800",
+    "2000",
+    "2200",
+    "2400",
+    "2600"
+   ],
+   "answer": 1,
+   "explanation": "Basit faiz = 5000 × 20 × 2 / 100 = 2000 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-022",
+   "q": "20 litrelik bir karışımın %30'i tuzdur. Bu karışıma 40 litre saf su eklenirse karışımdaki tuz oranı yüzde kaç olur?",
+   "choices": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "Tuz miktarı = 20×30/100 = 6 L, değişmez. Yeni oran = 6/60 = %10.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-023",
+   "q": "5x + 5 = 40 denkleminde x kaçtır?",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "5x = 40 − 5 = 35 ⇒ x = 7.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-024",
+   "q": "3, 7, 11, 15, ... şeklinde devam eden aritmetik dizinin 10. terimi kaçtır?",
+   "choices": [
+    "31",
+    "35",
+    "39",
+    "43",
+    "47"
+   ],
+   "answer": 2,
+   "explanation": "Ortak fark 4. a_10 = 3 + (10−1)×4 = 39.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-025",
+   "q": "1, 2, 4, 8, ... şeklinde devam eden dizinin 5. terimi kaçtır?",
+   "choices": [
+    "16",
+    "24",
+    "32",
+    "40",
+    "48"
+   ],
+   "answer": 0,
+   "explanation": "Ortak çarpan 2. a_5 = 1×2^4 = 16.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-026",
+   "q": "İki basamaklı 32 sayısı ile rakamlarının yeri değiştirilerek elde edilen sayının toplamı kaçtır?",
+   "choices": [
+    "22",
+    "33",
+    "44",
+    "55",
+    "66"
+   ],
+   "answer": 3,
+   "explanation": "32 + 23 = 55.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-027",
+   "q": "Bir ürünün etiket fiyatı 250 TL'dir. Üründe %20 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "180",
+    "190",
+    "200",
+    "210",
+    "220"
+   ],
+   "answer": 2,
+   "explanation": "İndirimli fiyat = 250 × (100 − 20) / 100 = 200 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-028",
+   "q": "Bir sayının %10'i 120 ise bu sayının %80'i kaçtır?",
+   "choices": [
+    "864",
+    "960",
+    "1056",
+    "1152",
+    "1248"
+   ],
+   "answer": 1,
+   "explanation": "Sayı = 120 × 100 / 10 = 1200. Bunun %80'i = 960.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-029",
+   "q": "Sabit hızla giden bir araç 3 saatte 180 km yol alıyor. Bu araç aynı hızla 5 saatte kaç km yol alır?",
+   "choices": [
+    "120",
+    "180",
+    "240",
+    "300",
+    "360"
+   ],
+   "answer": 3,
+   "explanation": "Hız = 180/3 = 60 km/sa. 5 saatte yol = 60 × 5 = 300 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-030",
+   "q": "Aralarındaki uzaklık 240 km olan iki şehirden aynı anda birbirine doğru hareket eden iki araçtan birinin hızı 40 km/sa, diğerinin hızı 40 km/sa'tir. Araçlar kaç saat sonra karşılaşır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "Karşılaşma süresi = 240 / (40+40) = 3 saat.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-031",
+   "q": "Bir işi A ustası tek başına 6 günde, B ustası tek başına 30 günde bitirebiliyor. İkisi birlikte çalışırsa bu işi kaç günde bitirir?",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "Birlikte süre = (6×30)/(6+30) = 5 gün.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-032",
+   "q": "Boş bir havuzu bir musluk 15 saatte doldurabiliyor, havuzun tabanındaki bir boşaltma borusu dolu havuzu 60 saatte boşaltabiliyor. Havuz boşken musluk ve boru birlikte açılırsa havuz kaç saatte dolar?",
+   "choices": [
+    "19",
+    "20",
+    "21",
+    "22",
+    "23"
+   ],
+   "answer": 1,
+   "explanation": "1 saatte dolan kısım = 1/15 − 1/60 = 45/900. Süre = 900/45 = 20 saat.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-033",
+   "q": "Babanın yaşı oğlunun yaşının 3 katıdır. 5 yıl önce babanın ve oğlunun yaşları toplamı 30 olduğuna göre babanın şimdiki yaşı kaçtır?",
+   "choices": [
+    "24",
+    "26",
+    "28",
+    "30",
+    "32"
+   ],
+   "answer": 3,
+   "explanation": "Oğul x ise baba 3x. 5 yıl önce toplam: 3x + x − 10 = 30 ⇒ 4x = 40 ⇒ x = 10. Baba = 30.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-034",
+   "q": "60 ve 135 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "540",
+    "555",
+    "570",
+    "585",
+    "600"
+   ],
+   "answer": 0,
+   "explanation": "EBOB = 15. EKOK = (60×135)/15 = 540.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-035",
+   "q": "4 sayının aritmetik ortalaması 85'dir. Bu sayılara 100 sayısı eklenirse yeni ortalama kaç olur?",
+   "choices": [
+    "87",
+    "88",
+    "89",
+    "90",
+    "91"
+   ],
+   "answer": 1,
+   "explanation": "Toplam = 4×85 = 340. Yeni ortalama = (340+100)/5 = 88.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-036",
+   "q": "İki sayının oranı 3/7 ve toplamları 40'dir. Bu sayıların büyüğü kaçtır?",
+   "choices": [
+    "20",
+    "24",
+    "28",
+    "32",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "Sayılar 3k ve 7k; toplam 10k = 40 ⇒ k = 4. Büyük sayı = 28.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-037",
+   "q": "Ardışık 5 tam sayının toplamı 55'dür. Bu sayıların en büyüğü kaçtır?",
+   "choices": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "answer": 3,
+   "explanation": "Ortadaki sayı = 55/5 = 11. En büyük = 11 + 2 = 13.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-038",
+   "q": "3^5 + 3^3 işleminin sonucu kaçtır?",
+   "choices": [
+    "270",
+    "297",
+    "324",
+    "351",
+    "378"
+   ],
+   "answer": 0,
+   "explanation": "3^5 = 243, 3^3 = 27; toplam = 270.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-039",
+   "q": "83 sayısı 7 ile bölündüğünde kalan kaçtır?",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "83 = 7×11 + 6 olduğundan kalan 6'dir.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-040",
+   "q": "6 kişilik bir gruptan 3 kişilik bir komite kaç farklı şekilde seçilebilir?",
+   "choices": [
+    "14",
+    "17",
+    "20",
+    "23",
+    "26"
+   ],
+   "answer": 2,
+   "explanation": "C(6,3) = 20.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-041",
+   "q": "Birbirinden farklı 5 kitap bir rafta yan yana kaç farklı biçimde sıralanabilir?",
+   "choices": [
+    "90",
+    "105",
+    "120",
+    "135",
+    "150"
+   ],
+   "answer": 2,
+   "explanation": "5! = 120.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-042",
+   "q": "Bir torbada 4 kırmızı ve 6 mavi bilye vardır. Torbadan rastgele çekilen bir bilyenin kırmızı olma olasılığı yüzde kaçtır?",
+   "choices": [
+    "20",
+    "25",
+    "30",
+    "35",
+    "40"
+   ],
+   "answer": 4,
+   "explanation": "Olasılık = 4/10 = %40.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-043",
+   "q": "30 kişilik bir sınıfta A dersini alanlar 20, B dersini alanlar 15 kişidir. İki dersi birden alanlar 8 kişi ise iki dersten hiçbirini almayan kaç kişi vardır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "Birleşim = 20+15−8 = 27. Hiçbirini almayan = 30 − 27 = 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-044",
+   "q": "Kenar uzunlukları 12 cm ve 4 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "30",
+    "32",
+    "34",
+    "36",
+    "38"
+   ],
+   "answer": 1,
+   "explanation": "Çevre = 2 × (12+4) = 32 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-045",
+   "q": "Dik kenar uzunlukları 5 cm ve 12 cm olan bir dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "Pisagor: √(5²+12²) = √169 = 13 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-046",
+   "q": "Bir üçgenin iki iç açısı 75° ve 65° ise üçüncü iç açısı kaç derecedir?",
+   "choices": [
+    "35°",
+    "40°",
+    "45°",
+    "50°",
+    "55°"
+   ],
+   "answer": 1,
+   "explanation": "İç açılar toplamı 180°. 180 − (75+65) = 40°.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-047",
+   "q": "Yıllık %15 basit faiz oranıyla 4000 TL, 2 yıl süreyle bankaya yatırılırsa bu sürenin sonunda elde edilen faiz kaç TL olur?",
+   "choices": [
+    "960",
+    "1080",
+    "1200",
+    "1320",
+    "1440"
+   ],
+   "answer": 2,
+   "explanation": "Basit faiz = 4000 × 15 × 2 / 100 = 1200 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-048",
+   "q": "60 litrelik bir karışımın %10'i tuzdur. Bu karışıma 40 litre saf su eklenirse karışımdaki tuz oranı yüzde kaç olur?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 4,
+   "explanation": "Tuz miktarı = 60×10/100 = 6 L, değişmez. Yeni oran = 6/100 = %6.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-049",
+   "q": "4x + 7 = 31 denkleminde x kaçtır?",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "4x = 31 − 7 = 24 ⇒ x = 6.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-050",
+   "q": "4, 7, 10, 13, ... şeklinde devam eden aritmetik dizinin 10. terimi kaçtır?",
+   "choices": [
+    "25",
+    "28",
+    "31",
+    "34",
+    "37"
+   ],
+   "answer": 2,
+   "explanation": "Ortak fark 3. a_10 = 4 + (10−1)×3 = 31.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-051",
+   "q": "2, 6, 18, 54, ... şeklinde devam eden dizinin 6. terimi kaçtır?",
+   "choices": [
+    "324",
+    "486",
+    "648",
+    "810",
+    "972"
+   ],
+   "answer": 1,
+   "explanation": "Ortak çarpan 3. a_6 = 2×3^5 = 486.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-052",
+   "q": "İki basamaklı 62 sayısı ile rakamlarının yeri değiştirilerek elde edilen sayının toplamı kaçtır?",
+   "choices": [
+    "44",
+    "55",
+    "66",
+    "77",
+    "88"
+   ],
+   "answer": 4,
+   "explanation": "62 + 26 = 88.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-053",
+   "q": "Bir ürünün etiket fiyatı 1200 TL'dir. Üründe %15 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "1000",
+    "1010",
+    "1020",
+    "1030",
+    "1040"
+   ],
+   "answer": 2,
+   "explanation": "İndirimli fiyat = 1200 × (100 − 15) / 100 = 1020 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-054",
+   "q": "Bir sayının %50'i 240 ise bu sayının %25'i kaçtır?",
+   "choices": [
+    "120",
+    "132",
+    "144",
+    "156",
+    "168"
+   ],
+   "answer": 0,
+   "explanation": "Sayı = 240 × 100 / 50 = 480. Bunun %25'i = 120.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-055",
+   "q": "Sabit hızla giden bir araç 5 saatte 300 km yol alıyor. Bu araç aynı hızla 7 saatte kaç km yol alır?",
+   "choices": [
+    "300",
+    "360",
+    "420",
+    "480",
+    "540"
+   ],
+   "answer": 2,
+   "explanation": "Hız = 300/5 = 60 km/sa. 7 saatte yol = 60 × 7 = 420 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-056",
+   "q": "Aralarındaki uzaklık 240 km olan iki şehirden aynı anda birbirine doğru hareket eden iki araçtan birinin hızı 60 km/sa, diğerinin hızı 60 km/sa'tir. Araçlar kaç saat sonra karşılaşır?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "Karşılaşma süresi = 240 / (60+60) = 2 saat.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-057",
+   "q": "Bir işi A ustası tek başına 20 günde, B ustası tek başına 30 günde bitirebiliyor. İkisi birlikte çalışırsa bu işi kaç günde bitirir?",
+   "choices": [
+    "9",
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "Birlikte süre = (20×30)/(20+30) = 12 gün.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-058",
+   "q": "Boş bir havuzu bir musluk 15 saatte doldurabiliyor, havuzun tabanındaki bir boşaltma borusu dolu havuzu 30 saatte boşaltabiliyor. Havuz boşken musluk ve boru birlikte açılırsa havuz kaç saatte dolar?",
+   "choices": [
+    "29",
+    "30",
+    "31",
+    "32",
+    "33"
+   ],
+   "answer": 1,
+   "explanation": "1 saatte dolan kısım = 1/15 − 1/30 = 15/450. Süre = 450/15 = 30 saat.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-059",
+   "q": "Babanın yaşı oğlunun yaşının 5 katıdır. 12 yıl önce babanın ve oğlunun yaşları toplamı 0 olduğuna göre babanın şimdiki yaşı kaçtır?",
+   "choices": [
+    "16",
+    "18",
+    "20",
+    "22",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "Oğul x ise baba 5x. 12 yıl önce toplam: 5x + x − 24 = 0 ⇒ 6x = 24 ⇒ x = 4. Baba = 20.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-060",
+   "q": "45 ve 54 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "45 = 9×5, 54 = 9×6 ve 5, 6 aralarında asal olduğundan EBOB = 9.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-061",
+   "q": "4 sayının aritmetik ortalaması 60'dir. Bu sayılara 90 sayısı eklenirse yeni ortalama kaç olur?",
+   "choices": [
+    "64",
+    "65",
+    "66",
+    "67",
+    "68"
+   ],
+   "answer": 2,
+   "explanation": "Toplam = 4×60 = 240. Yeni ortalama = (240+90)/5 = 66.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-062",
+   "q": "İki sayının oranı 4/7 ve toplamları 66'dir. Bu sayıların büyüğü kaçtır?",
+   "choices": [
+    "30",
+    "36",
+    "42",
+    "48",
+    "54"
+   ],
+   "answer": 2,
+   "explanation": "Sayılar 4k ve 7k; toplam 11k = 66 ⇒ k = 6. Büyük sayı = 42.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-063",
+   "q": "Ardışık 7 tam sayının toplamı 126'dür. Bu sayıların en büyüğü kaçtır?",
+   "choices": [
+    "20",
+    "21",
+    "22",
+    "23",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "Ortadaki sayı = 126/7 = 18. En büyük = 18 + 3 = 21.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-064",
+   "q": "2^4 + 2^3 işleminin sonucu kaçtır?",
+   "choices": [
+    "0",
+    "8",
+    "16",
+    "24",
+    "32"
+   ],
+   "answer": 3,
+   "explanation": "2^4 = 16, 2^3 = 8; toplam = 24.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-065",
+   "q": "44 sayısı 6 ile bölündüğünde kalan kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "44 = 6×7 + 2 olduğundan kalan 2'dir.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-066",
+   "q": "6 kişilik bir gruptan 2 kişilik bir komite kaç farklı şekilde seçilebilir?",
+   "choices": [
+    "9",
+    "11",
+    "13",
+    "15",
+    "17"
+   ],
+   "answer": 3,
+   "explanation": "C(6,2) = 15.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-067",
+   "q": "Birbirinden farklı 4 kitap bir rafta yan yana kaç farklı biçimde sıralanabilir?",
+   "choices": [
+    "15",
+    "18",
+    "21",
+    "24",
+    "27"
+   ],
+   "answer": 3,
+   "explanation": "4! = 24.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-068",
+   "q": "Bir torbada 5 kırmızı ve 5 mavi bilye vardır. Torbadan rastgele çekilen bir bilyenin kırmızı olma olasılığı yüzde kaçtır?",
+   "choices": [
+    "40",
+    "45",
+    "50",
+    "55",
+    "60"
+   ],
+   "answer": 2,
+   "explanation": "Olasılık = 5/10 = %50.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-069",
+   "q": "30 kişilik bir sınıfta A dersini alanlar 20, B dersini alanlar 15 kişidir. İki dersi birden alanlar 5 kişi ise iki dersten hiçbirini almayan kaç kişi vardır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "Birleşim = 20+15−5 = 30. Hiçbirini almayan = 30 − 30 = 0.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-070",
+   "q": "Kenar uzunlukları 8 cm ve 4 cm olan dikdörtgenin alanı kaç cm²'dir?",
+   "choices": [
+    "16",
+    "20",
+    "24",
+    "28",
+    "32"
+   ],
+   "answer": 4,
+   "explanation": "Alan = 8 × 4 = 32 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-071",
+   "q": "Dik kenar uzunlukları 9 cm ve 12 cm olan bir dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": 4,
+   "explanation": "Pisagor: √(9²+12²) = √225 = 15 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-072",
+   "q": "Bir üçgenin iki iç açısı 30° ve 40° ise üçüncü iç açısı kaç derecedir?",
+   "choices": [
+    "110°",
+    "115°",
+    "120°",
+    "125°",
+    "130°"
+   ],
+   "answer": 0,
+   "explanation": "İç açılar toplamı 180°. 180 − (30+40) = 110°.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-073",
+   "q": "Yıllık %20 basit faiz oranıyla 4000 TL, 2 yıl süreyle bankaya yatırılırsa bu sürenin sonunda elde edilen faiz kaç TL olur?",
+   "choices": [
+    "1440",
+    "1600",
+    "1760",
+    "1920",
+    "2080"
+   ],
+   "answer": 1,
+   "explanation": "Basit faiz = 4000 × 20 × 2 / 100 = 1600 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-074",
+   "q": "60 litrelik bir karışımın %20'i tuzdur. Bu karışıma 60 litre saf su eklenirse karışımdaki tuz oranı yüzde kaç olur?",
+   "choices": [
+    "9",
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "Tuz miktarı = 60×20/100 = 12 L, değişmez. Yeni oran = 12/120 = %10.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-075",
+   "q": "2x + 5 = 11 denkleminde x kaçtır?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "2x = 11 − 5 = 6 ⇒ x = 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-076",
+   "q": "7, 14, 21, 28, ... şeklinde devam eden aritmetik dizinin 10. terimi kaçtır?",
+   "choices": [
+    "63",
+    "70",
+    "77",
+    "84",
+    "91"
+   ],
+   "answer": 1,
+   "explanation": "Ortak fark 7. a_10 = 7 + (10−1)×7 = 70.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-077",
+   "q": "2, 4, 8, 16, ... şeklinde devam eden dizinin 6. terimi kaçtır?",
+   "choices": [
+    "64",
+    "96",
+    "128",
+    "160",
+    "192"
+   ],
+   "answer": 0,
+   "explanation": "Ortak çarpan 2. a_6 = 2×2^5 = 64.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  },
+  {
+   "id": "mt-078",
+   "q": "İki basamaklı 63 sayısı ile rakamlarının yeri değiştirilerek elde edilen sayının toplamı kaçtır?",
+   "choices": [
+    "66",
+    "77",
+    "88",
+    "99",
+    "110"
+   ],
+   "answer": 3,
+   "explanation": "63 + 36 = 99.",
+   "source": "Temel matematik kuralları",
+   "fixed": true
+  }
+ ]
+}
