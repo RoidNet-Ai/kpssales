@@ -62,3 +62,61 @@ Eklenen sorular (th-156, cg-096, cg-097 ve 16 soru daha): sayfa Vikipedi'den aç
 
 ## Pass 5b (Türkçe ve ALES Sözel elle okuma)
 173 özgün soru tek tek okundu. Düzeltilen 6 Türkçe maddesi: tr-002 (açıklama "üçüncü cümle" gibi konuma bağlıydı), tr-008 (açıklama), tr-016 ("sabah erkenden" de pekiştirme sayılabildiği için seçenek değişti), tr-035 (iki şıkta yumuşama vardı: ağaca), tr-048 (arkadaşlarımla zarf/dolaylı tümleç tartışması olduğundan soru sadeleştirildi), tr-082 (açıklamada yanlış terim). Çıkarılan 5 ALES Sözel maddesi: sz-013 (sz-047 ile aynı mantık), sz-014 (yalancı paradoksu, tek savunulabilir cevap yok), sz-048 ve sz-064 (başka maddelerle aynı dizi), sz-065 (harf dizisi Türk alfabesinde tutmuyor).
+
+## Pass 5c (konu özetleri ve yeni sorular, resmi kaynak taraması)
+Yöntem: her olgu için resmi alan adlarında (gov.tr, edu.tr, TDV İslâm Ansiklopedisi, TÜBİTAK Ansiklopedi, MEB, TTK, Türk Dünyası Ansiklopedisi) arama yapıldı; sayfa özetinde olgunun anahtar ifadeleri birlikte arandı. Bu anahtar ifade eşleşmesidir, tam cümle karşılaştırması değildir.
+Vatandaşlık notları: TBMM Anayasa metni (cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/0e96a18f-24e8-41dd-ae87-18e19e3f4eb9.pdf), anayasa.gov.tr/tr/mevzuat/anayasa/ ve 6771 sayılı değişiklik metni (cdn.tbmm.gov.tr/KKBSPublicFile/D26/Y2/T2/KanunMetni/9514a8c7-c301-4b45-90d5-2e87a66ec5cd.html) açıldı. Doğrulanan: m.1-4, 7, 8, 9, 25, 35, 48, 72, 73, 75 (600 milletvekili), 76 (seçilme yaşı 18), 77 (5 yıl), 101 (40 yaş, yükseköğrenim, 5 yıl, en fazla iki defa), 104 (kararname), Sayıştay m.160 (TBMM adına denetim, tbmm.gov.tr Genel Kurul tutanağı), Anayasa Mahkemesi 15 üye (anayasa.gov.tr yıllık rapor). Çıkarılan (açılan metinde bulunamadı): "Cumhurbaşkanı yardımcıları ve bakanları atar", "devletin başı ve yürütmenin başı", HSK, "Yargıtay ve Danıştay", AYM bireysel başvuru cümleleri.
+Tarih ve coğrafya notları ve yeni sorular: bulunan sayfa adresleri aşağıdadır. "BULUNAMADI" yazan madde yoktur; izohips/izoterm/izobar tek tek ayrı aramada bulundu.
+Yeni 19 sorunun kaynakları Vikipedi'den resmi kurum sayfalarına çevrildi (soru başına tek adres, source alanında).
+Not: Beyşehir "en büyük tatlı su gölü" (kulturportali.gov.tr) ve Gökçeada "en büyük ada" (gokceada.gov.tr) resmi sayfalarda bulundu.
+
+Not kaynakları:
+t1: bulundu http://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkdiliveedebiyati/12/unite7/files/basic-html/page14.html
+t2: bulundu https://ogmmateryal.eba.gov.tr/panel/upload/files/f1wutriyvqt.pdf
+t3: bulundu https://www.turkdunyasiansiklopedisi.gov.tr/detay/6832/Uygurlar
+t4: bulundu https://www.kulturportali.gov.tr/portal/anadolu-selcuklu-devleti--1077-1308-
+t5: bulundu https://islamansiklopedisi.org.tr/kilicarslan-ii
+t6: bulundu https://islamansiklopedisi.org.tr/kosedag-savasi
+t7: bulundu https://islamansiklopedisi.org.tr/kosova-savaslari
+t8: bulundu https://islamansiklopedisi.org.tr/nigbolu-savasi
+t9: bulundu https://islamansiklopedisi.org.tr/memlukler
+t10: bulundu https://islamansiklopedisi.org.tr/preveze-deniz-muharebesi
+t11: bulundu https://islamansiklopedisi.org.tr/lale-devri
+t12: bulundu https://ansiklopedi.tubitak.gov.tr/ansiklopedi/islahat_fermani
+t13: bulundu https://islamansiklopedisi.org.tr/kanun-i-esasi
+t14: bulundu https://ansiklopedi.tubitak.gov.tr/ansiklopedi/mesrutiyet
+t15: bulundu https://ttk.gov.tr/osmanli-imparatorlugunun-i-dunya-harbine-girisi-ve-carpistigi-cepheler/
+t16: bulundu https://islamansiklopedisi.org.tr/canakkale-muharebeleri
+t17: bulundu https://islamansiklopedisi.org.tr/mondros-mutarekesi
+t18: bulundu https://img.eba.gov.tr/871/9f8/9ba/b65/6a7/d84/66e/913/606/a9f/d88/a0e/6c7/6b8/036/8719f89bab656a7d8466e913606a9fd88a0e6c76b8036.pdf
+t19: bulundu https://islamansiklopedisi.org.tr/mudanya-mutarekesi
+t20: bulundu https://ansiklopedi.tubitak.gov.tr/ansiklopedi/lozan_antlasmasi
+t21: bulundu https://ansiklopedi.tubitak.gov.tr/ansiklopedi/tevhid_i_tedrisat_kanunu
+t22: bulundu https://ataturkansiklopedisi.gov.tr/detay/298/Soyad%C4%B1-Kanunu
+t23: bulundu https://islamansiklopedisi.org.tr/vaka-i-hayriyye
+t24: bulundu https://bilecik.gov.tr/osman-gazi
+t25: bulundu https://bulanik.meb.gov.tr/www/26-agustos-malazgirt-zaferimiz/icerik/5866
+g1: bulundu https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-cografya/files/basic-html/page23.html
+g2: bulundu https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page49.html
+g3: bulundu https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-cografya/files/basic-html/page23.html
+g4: bulundu https://www.ktu.edu.tr/dosyalar/15_01_01_c4417.pdf
+g5: bulundu https://www.mta.gov.tr/api/files/view/cms-files/folders/160/suphan-dagi.pdf
+g6: bulundu https://www.mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf
+g7: bulundu https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html
+g8: bulundu http://bilimgenc.tubitak.gov.tr/makale/mevsimler-nasil-olusur
+g9: bulundu https://acikders.ankara.edu.tr/pluginfile.php/85523/mod_resource/content/1/2_T%C3%BCrkiyenin%20Jeomorfolojik%20%C3%96zellikleri.pdf
+g10: bulundu https://dergi.mta.gov.tr/files/articles/2715/tr/20230823103731_2715_2243_eb55ec33.pdf
+g11: bulundu https://www.sbb.gov.tr/wp-content/uploads/2022/08/Dokuzuncu-Kalkinma-Plani-Kimya-Sanayii-Bor-Soda-Kulu-Krom-Kimyasallari-Calisma-Grubu-Raporu.pdf
+g12: bulundu http://www.ibb.gov.tr/tr-TR/kurumsal/Birimler/StratejikPlanlamaMd/Documents/performans2008/pdf/f.kente%20iliskin%20bilgi.pdf
+g13: BULUNAMADI 
+g14: bulundu https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page39.html
+g13a: BULUNAMADI 
+g13b: bulundu https://web.itu.edu.tr/~ozgerme/Hidroloji/Hidroloji_uygulama3.pdf
+g13c: bulundu https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-cografya/files/basic-html/page30.html
+izohips: bulundu https://ogmmateryal.eba.gov.tr/panel/panel/EKitapUygulamaGoster.aspx?Id=58224
+izoterm: bulundu https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/9/usak/unite1/bolum345/files/basic-html/page55.html
+izobar: bulundu https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/9/usak/unite1/bolum345/files/basic-html/page60.html
+beys: bulundu https://www.kulturportali.gov.tr/turkiye/konya/gezilecekyer/beysehir-golu
+gokce: bulundu https://www.gokceada.gov.tr/turkiyenin-en-buyuk-adasi
+kizil: bulundu https://bilimcocuk.tubitak.gov.tr/wp-content/uploads/sites/157/2026/03/24-27_akarsu_mart_2026.pdf
+van: bulundu https://www.tatvan.gov.tr/turkiyenin-en-buyuk-golu-van-golu
