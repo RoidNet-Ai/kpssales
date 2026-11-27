@@ -194,7 +194,7 @@
     "Sınırsız"
    ],
    "answer": 1,
-   "explanation": "Madde 101: Bir kişi en çok iki defa Cumhurbaşkanı seçilebilir. Cumhurbaşkanının görev süresi beş yıldır.",
+   "explanation": "Madde 101: Bir kimse en fazla iki defa Cumhurbaşkanı seçilebilir. Cumhurbaşkanının görev süresi beş yıldır.",
    "source": "1982 Anayasası m. 101"
   },
   {
@@ -208,7 +208,7 @@
     "Katılan seçmenlerin yarısı"
    ],
    "answer": 0,
-   "explanation": "Madde 101: Geçerli oyların salt çoğunluğunu alan aday Cumhurbaşkanı seçilir. Birinci oylamada çoğunluk sağlanamazsa en çok oyu alan iki aday arasında ikinci tur yapılır.",
+   "explanation": "Madde 101: Genel oyla yapılacak seçimde geçerli oyların salt çoğunluğunu alan aday Cumhurbaşkanı seçilir; birinci oylamada bu çoğunluk sağlanamazsa ikinci oylama yapılır.",
    "source": "1982 Anayasası m. 101"
   },
   {
@@ -222,7 +222,7 @@
     "Başbakan"
    ],
    "answer": 1,
-   "explanation": "Madde 106: Cumhurbaşkanı, Cumhurbaşkanı yardımcılarını ve bakanları atar ve görevlerine son verir.",
+   "explanation": "Madde 106: Cumhurbaşkanı yardımcıları ve bakanlar Cumhurbaşkanı tarafından atanır ve görevden alınır.",
    "source": "1982 Anayasası m. 106"
   },
   {
@@ -236,7 +236,7 @@
     "Her konuda sınırsız şekilde"
    ],
    "answer": 0,
-   "explanation": "Madde 104: Cumhurbaşkanı, yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnameleri çıkarabilir. Temel haklar, kişi hakları ve ödevleri ile kanunla açıkça düzenlenen konularda kararname çıkarılamaz.",
+   "explanation": "Madde 104: Cumhurbaşkanı, yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarabilir. İkinci Kısmın birinci ve ikinci bölümlerindeki temel haklar, kişi hakları ve ödevleri ile dördüncü bölümdeki siyasi haklar ve ödevler, ayrıca Anayasada münhasıran kanunla düzenlenmesi öngörülen konular kararnameyle düzenlenemez.",
    "source": "1982 Anayasası m. 104"
   },
   {
@@ -264,7 +264,7 @@
     "9"
    ],
    "answer": 0,
-   "explanation": "Madde 159: Hakimler ve Savcılar Kurulu, on üç üyeden oluşur. Adalet Bakanı kurulun başkanıdır.",
+   "explanation": "Madde 159: Hakimler ve Savcılar Kurulu, on üç üyeden oluşur. Kurulun Başkanı Adalet Bakanıdır.",
    "source": "1982 Anayasası m. 159"
   },
   {
@@ -334,7 +334,7 @@
     "m. 70"
    ],
    "answer": 0,
-   "explanation": "Madde 42: Kimse, eğitim ve öğrenim hakkından yoksun bırakılamaz. İlköğretim kız ve erkek bütün vatandaşlar için zorunludur ve devlet okullarında parasızdır.",
+   "explanation": "Madde 42: Kimse, eğitim ve öğrenim hakkından yoksun bırakılamaz. İlköğretim, kız ve erkek bütün vatandaşlar için zorunludur ve Devlet okullarında parasızdır.",
    "source": "1982 Anayasası m. 42"
   },
   {
@@ -446,7 +446,7 @@
     "Uyuşmazlık Mahkemesi"
    ],
    "answer": 0,
-   "explanation": "Sayıştay, merkezi yönetim bütçesine dahil daireler ile mahalli idarelerin gelir ve giderlerini ve mallarını TBMM adına denetler.",
+   "explanation": "Sayıştay (m. 160), merkezî yönetim bütçesi kapsamındaki kamu idareleri ile sosyal güvenlik kurumlarının bütün gelir ve giderleri ile mallarını TBMM adına denetler ve sorumluların hesap ve işlemlerini kesin hükme bağlar.",
    "source": "1982 Anayasası m. 160"
   },
   {
@@ -501,8 +501,8 @@
     "20",
     "21"
    ],
-   "answer": 2,
-   "explanation": "TMK m. 124: Erkek veya kadın onsekiz yaşını doldurmadıkça evlenemez. Olağanüstü durumlarda ve çok önemli bir sebeple hakim, 16 yaşını doldurmuş olanların evlenmesine izin verebilir.",
+   "answer": 1,
+   "explanation": "TMK m. 124: Erkek veya kadın onyedi yaşını doldurmadıkça evlenemez. Hâkim, olağanüstü durumlarda ve pek önemli bir sebeple onaltı yaşını doldurmuş olan erkek veya kadının evlenmesine izin verebilir.",
    "source": "Türk Medeni Kanunu m. 124"
   },
   {
@@ -777,13 +777,13 @@
    "choices": [
     "Genelkurmay Başkanı",
     "TBMM Başkanı",
-    "Türkiye Büyük Millet Meclisi'nin manevi varlığından ayrılamaz; Cumhurbaşkanına aittir",
+    "TBMM'nin manevi varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil olunur",
     "Milli Savunma Bakanı",
     "Cumhurbaşkanı yardımcısı"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 104: Başkomutanlık TBMM'nin manevi varlığından ayrılamaz ve Cumhurbaşkanlığı makamına aittir.",
-   "source": "T.C. Anayasası (1982) m. 104"
+   "explanation": "Anayasa m. 117: Başkomutanlık, TBMM'nin manevi varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil olunur.",
+   "source": "T.C. Anayasası (1982) m. 117"
   },
   {
    "id": "vt-057",
@@ -943,14 +943,14 @@
    "id": "vt-068",
    "q": "Cumhurbaşkanlığı kararnamesi hangi konularda çıkarılamaz?",
    "choices": [
-    "Anayasa'nın ikinci kısmının birinci ve ikinci bölümlerinde yer alan temel hak ve özgürlükler",
+    "Temel haklar, kişi hakları ve ödevleri ile siyasi haklar ve ödevler (Anayasa'nın ikinci kısmının birinci, ikinci ve dördüncü bölümleri)",
     "Ulaşım",
     "Sağlık",
     "Eğitim",
     "Altyapı"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 104: Temel haklar, kişi hakları ve ödevleri gibi konular Cumhurbaşkanlığı kararnamesiyle düzenlenemez.",
+   "explanation": "Anayasa m. 104: İkinci Kısmın birinci ve ikinci bölümlerindeki temel haklar, kişi hakları ve ödevleri ile dördüncü bölümdeki siyasi haklar ve ödevler Cumhurbaşkanlığı kararnamesiyle düzenlenemez.",
    "source": "T.C. Anayasası (1982) m. 104"
   },
   {
@@ -978,7 +978,7 @@
     "Altı ay"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 94: TBMM Başkanı ilk iki yıl ve sonraki üç yıl için seçilir.",
+   "explanation": "Anayasa m. 94: İlk seçilenlerin görev süresi iki yıldır; ikinci devre için seçilenlerin görev süresi yasama döneminin sonuna kadar devam eder (beş yıllık dönemde iki seçim).",
    "source": "T.C. Anayasası (1982) m. 94"
   },
   {
@@ -1293,14 +1293,14 @@
    "id": "vt-093",
    "q": "Anayasa Mahkemesi'ne iptal davası açma hakkı kimlere aittir?",
    "choices": [
-    "Cumhurbaşkanı ve TBMM'de grubu bulunan partiler ile üyelerin beşte biri",
+    "Cumhurbaşkanı, Meclis'te en fazla üyeye sahip iki siyasi parti grubu ve üye tamsayısının en az beşte biri",
     "Sadece Danıştay",
     "Sadece Başbakan",
     "Her vatandaş doğrudan",
     "Sadece Yargıtay"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 150: Cumhurbaşkanı, Meclis'te grubu bulunan siyasi parti grupları ve milletvekili sayısının en az beşte biri iptal davası açabilir.",
+   "explanation": "Anayasa m. 150: İptal davası açma hakkı Cumhurbaşkanına, TBMM'de en fazla üyeye sahip iki siyasi parti grubuna ve üye tamsayısının en az beşte biri tutarındaki üyelere aittir.",
    "source": "T.C. Anayasası (1982) m. 150"
   }
  ]
