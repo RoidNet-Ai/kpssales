@@ -2156,6 +2156,20 @@
    "answer": 0,
    "explanation": "Ankara 13 Ekim 1923'te başkent ilan edilmiştir.",
    "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı · meb.gov.tr"
+  },
+  {
+   "id": "th-156",
+   "q": "Osmanlı Padişahı I. Selim ile Safevi Hükümdarı Şah İsmail arasındaki Çaldıran Muharebesi hangi tarihte yapılmıştır?",
+   "choices": [
+    "29 Mayıs 1453",
+    "26 Ağustos 1071",
+    "28 Temmuz 1402",
+    "23 Ağustos 1514",
+    "17 Haziran 1826"
+   ],
+   "answer": 3,
+   "explanation": "Çaldıran Muharebesi 23 Ağustos 1514'te Çaldıran Ovası'nda yapılmış, Osmanlı'nın kesin zaferiyle sonuçlanmıştır.",
+   "source": "Vikipedi: Çaldıran Muharebesi · tr.wikipedia.org/wiki/Çaldıran_Muharebesi"
   }
  ]
 }

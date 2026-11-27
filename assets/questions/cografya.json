@@ -1232,6 +1232,34 @@
    "answer": 0,
    "explanation": "Karasal iklimde yaz-kış sıcaklık farkı büyüktür.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · orgm.meb.gov.tr"
+  },
+  {
+   "id": "cg-096",
+   "q": "Ağrı Dağı'nın yüksekliği yaklaşık kaç metredir?",
+   "choices": [
+    "5137",
+    "3917",
+    "4300",
+    "2800",
+    "3898"
+   ],
+   "answer": 0,
+   "explanation": "Ağrı Dağı 5137 m ile Türkiye'nin en yüksek dağıdır; volkanik bir dağdır.",
+   "source": "Vikipedi: Ağrı Dağı · tr.wikipedia.org/wiki/Ağrı_Dağı"
+  },
+  {
+   "id": "cg-097",
+   "q": "Erciyes Dağı, hangi bölgenin en yüksek dağıdır?",
+   "choices": [
+    "Ege Bölgesi",
+    "İç Anadolu Bölgesi",
+    "Akdeniz Bölgesi",
+    "Karadeniz Bölgesi",
+    "Doğu Anadolu Bölgesi"
+   ],
+   "answer": 1,
+   "explanation": "3917 m'lik Erciyes Dağı, İç Anadolu Bölgesi'nin en yüksek dağıdır.",
+   "source": "Vikipedi: Erciyes Dağı · tr.wikipedia.org/wiki/Erciyes_Dağı"
   }
  ]
 }
