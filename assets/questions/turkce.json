@@ -703,6 +703,62 @@
   },
   {
    "id": "tr-051",
+   "q": "Aşağıdaki cümlelerin hangisinde 'ki' bağlacı yanlış yazılmıştır?",
+   "choices": [
+    "Sanki hiç gelmeyecekmiş gibi bekliyordu.",
+    "Öyle yorulmuştu ki hemen uyudu.",
+    "Gördüğümki onu tanıyordum.",
+    "Umarım ki başarılı olursun.",
+    "Dedi ki bu iş bitti."
+   ],
+   "answer": 2,
+   "explanation": "Bağlaç olan 'ki' ayrı yazılır: 'Gördüğüm ki'. Bu cümlede bitişik yazılmıştır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-052",
+   "q": "'Yalnız' sözcüğünün doğru yazımı aşağıdakilerden hangisidir?",
+   "choices": [
+    "Yanlız",
+    "Yalnız",
+    "Yalınız",
+    "Yalnıs",
+    "Yalniz"
+   ],
+   "answer": 1,
+   "explanation": "TDK yazımı 'yalnız'dır.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-053",
+   "q": "Aşağıdakilerden hangisinin yazımı doğrudur?",
+   "choices": [
+    "Herkez",
+    "Her kes",
+    "Herkes",
+    "Herkeş",
+    "Hergez"
+   ],
+   "answer": 2,
+   "explanation": "Doğru yazım 'herkes'tir.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-054",
+   "q": "Aşağıdaki sözcüklerden hangisi yanlış yazılmıştır?",
+   "choices": [
+    "Yanlış",
+    "Doğru",
+    "Şöför",
+    "Dürüst",
+    "Mühendis"
+   ],
+   "answer": 2,
+   "explanation": "Doğru yazım 'şoför'dür.",
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+  },
+  {
+   "id": "tr-055",
    "q": "Kitap okumak yalnızca bilgi edinmek değildir. Okurken hayal gücümüz çalışır, kelime dağarcığımız genişler ve farklı hayatları yaşama fırsatı buluruz. Bu yüzden düzenli okuyan insanlar, düşüncelerini daha açık ifade edebilir.\n\nBu paragrafın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
     "Kitap okumak çok zaman alan bir etkinliktir.",
@@ -716,7 +772,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-052",
+   "id": "tr-056",
    "q": "Su, canlılar için vazgeçilmez bir kaynaktır. Ne var ki dünyadaki suyun yalnızca çok küçük bir bölümü içilebilir tatlı sudur. Üstelik bu kaynaklar hızla kirlenmekte ve tükenmektedir. Bu nedenle suyun korunması, gelecek kuşaklara karşı sorumluluğumuzdur.\n\nBu paragraftan aşağıdakilerden hangisi çıkarılabilir?",
    "choices": [
     "İçilebilir su kaynakları sınırsızdır.",
@@ -730,7 +786,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-053",
+   "id": "tr-057",
    "q": "Başarılı insanlar çoğu kez yetenekleriyle anılır. Oysa yeteneğin tek başına yetmediği, düzenli çalışma ve sabırla birleştiğinde anlam kazandığı gözlenmiştir.\n\nBu paragrafta asıl vurgulanmak istenen aşağıdakilerden hangisidir?",
    "choices": [
     "Yetenekli olmayanlar başarılı olamaz.",
@@ -744,7 +800,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-054",
+   "id": "tr-058",
    "q": "Kentlerde yaşayanlar günlük koşuşturmanın içinde doğayla bağlarını kaybetme riski taşır. Hafta sonu kısa bir yürüyüş bile hem bedene hem zihne iyi gelir.\n\nBu paragrafın konusu aşağıdakilerden hangisidir?",
    "choices": [
     "Kent yaşamının yararları",
@@ -758,7 +814,7 @@
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
   {
-   "id": "tr-055",
+   "id": "tr-059",
    "q": "Dil, yalnızca iletişim aracı değil, aynı zamanda bir kültürün düşünme biçimini taşıyan yapıdır. Bir dil unutulduğunda onunla birlikte o toplumun duyuş ve düşünüş tarzı da kaybolur.\n\nBu paragraftan aşağıdaki yargılardan hangisine ulaşılabilir?",
    "choices": [
     "Her toplumun yalnızca bir dili olur.",

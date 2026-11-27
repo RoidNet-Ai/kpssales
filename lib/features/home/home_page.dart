@@ -80,6 +80,17 @@ class HomePage extends ConsumerWidget {
                   const SizedBox(height: 8),
                   Text(context.tr('homeOfBank',
                       {'done': '${progress.answeredCount}', 'total': '$total'})),
+                  if (total > 0)
+                    Builder(builder: (_) {
+                      final all = allAsync.value ?? const <Question>[];
+                      final gen = all.where((q) => q.generated).length;
+                      return Text(
+                          context.tr('homeBankSplit', {
+                            'hand': '${total - gen}',
+                            'gen': '$gen'
+                          }),
+                          style: Theme.of(context).textTheme.bodySmall);
+                    }),
                   const SizedBox(height: 8),
                   Wrap(
                     spacing: 16,

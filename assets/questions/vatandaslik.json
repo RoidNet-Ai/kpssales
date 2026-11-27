@@ -994,6 +994,174 @@
    "answer": 0,
    "explanation": "Anayasa m. 101: Aynı kişi en fazla iki defa Cumhurbaşkanı seçilebilir.",
    "source": "T.C. Anayasası (1982) m. 101"
+  },
+  {
+   "id": "vt-072",
+   "q": "Anayasa'ya göre Türkiye'nin yönetim biçimi nedir?",
+   "choices": [
+    "Cumhurbaşkanlığı hükümet sistemi",
+    "Parlamenter sistem",
+    "Yarı başkanlık",
+    "Meşruti monarşi",
+    "Konsey sistemi"
+   ],
+   "answer": 0,
+   "explanation": "2017 değişikliğiyle Cumhurbaşkanlığı hükümet sistemine geçilmiştir.",
+   "source": "T.C. Anayasası (1982)"
+  },
+  {
+   "id": "vt-073",
+   "q": "Anayasa'da eğitim hakkı hangi maddede düzenlenmiştir?",
+   "choices": [
+    "m. 42",
+    "m. 10",
+    "m. 17",
+    "m. 90",
+    "m. 100"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 42: Kimse eğitim ve öğrenim hakkından yoksun bırakılamaz.",
+   "source": "T.C. Anayasası (1982) m. 42"
+  },
+  {
+   "id": "vt-074",
+   "q": "Anayasa'ya göre sağlık hakkı ve çevre hakkı hangi maddede düzenlenmiştir?",
+   "choices": [
+    "m. 56",
+    "m. 10",
+    "m. 20",
+    "m. 90",
+    "m. 120"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 56: Herkes sağlıklı ve dengeli bir çevrede yaşama hakkına sahiptir.",
+   "source": "T.C. Anayasası (1982) m. 56"
+  },
+  {
+   "id": "vt-075",
+   "q": "Anayasa'ya göre dinî bayramlar ve genel tatiller neyle belirlenir?",
+   "choices": [
+    "Kanunla",
+    "Yönetmelikle",
+    "Genelgeyle",
+    "Cumhurbaşkanı kararıyla",
+    "Belediye kararıyla"
+   ],
+   "answer": 0,
+   "explanation": "Bayram ve genel tatiller kanunla düzenlenir.",
+   "source": "T.C. Anayasası (1982)"
+  },
+  {
+   "id": "vt-076",
+   "q": "Anayasa'da 'konut dokunulmazlığı' hangi maddede yer alır?",
+   "choices": [
+    "m. 21",
+    "m. 10",
+    "m. 30",
+    "m. 40",
+    "m. 50"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 21: Konut dokunulmazlığı.",
+   "source": "T.C. Anayasası (1982) m. 21"
+  },
+  {
+   "id": "vt-077",
+   "q": "Anayasa'ya göre 'özel hayatın gizliliği' hangi maddede düzenlenmiştir?",
+   "choices": [
+    "m. 20",
+    "m. 25",
+    "m. 35",
+    "m. 45",
+    "m. 55"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 20: Özel hayatın gizliliği.",
+   "source": "T.C. Anayasası (1982) m. 20"
+  },
+  {
+   "id": "vt-078",
+   "q": "Anayasa'da 'düşünce ve kanaat hürriyeti' hangi maddede yer alır?",
+   "choices": [
+    "m. 25",
+    "m. 10",
+    "m. 15",
+    "m. 30",
+    "m. 45"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 25: Düşünce ve kanaat hürriyeti.",
+   "source": "T.C. Anayasası (1982) m. 25"
+  },
+  {
+   "id": "vt-079",
+   "q": "'Dernek kurma hürriyeti' Anayasa'nın hangi maddesinde düzenlenmiştir?",
+   "choices": [
+    "m. 33",
+    "m. 20",
+    "m. 25",
+    "m. 40",
+    "m. 60"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 33: Dernek kurma hakkı.",
+   "source": "T.C. Anayasası (1982) m. 33"
+  },
+  {
+   "id": "vt-080",
+   "q": "Mülkiyet hakkı Anayasa'nın kaçıncı maddesinde yer alır?",
+   "choices": [
+    "m. 35",
+    "m. 10",
+    "m. 20",
+    "m. 45",
+    "m. 75"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 35: Mülkiyet hakkı.",
+   "source": "T.C. Anayasası (1982) m. 35"
+  },
+  {
+   "id": "vt-081",
+   "q": "Anayasa'da 'çalışma ve sözleşme hürriyeti' hangi maddede yer alır?",
+   "choices": [
+    "m. 48",
+    "m. 10",
+    "m. 25",
+    "m. 60",
+    "m. 90"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 48: Çalışma ve sözleşme hürriyeti.",
+   "source": "T.C. Anayasası (1982) m. 48"
+  },
+  {
+   "id": "vt-082",
+   "q": "Sosyal güvenlik hakkı Anayasa'nın kaçıncı maddesinde düzenlenmiştir?",
+   "choices": [
+    "m. 60",
+    "m. 10",
+    "m. 30",
+    "m. 90",
+    "m. 120"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 60: Sosyal güvenlik hakkı.",
+   "source": "T.C. Anayasası (1982) m. 60"
+  },
+  {
+   "id": "vt-083",
+   "q": "Dilekçe, bilgi edinme ve başvuru hakkı Anayasa'nın hangi maddesinde yer alır?",
+   "choices": [
+    "m. 74",
+    "m. 20",
+    "m. 40",
+    "m. 90",
+    "m. 120"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 74: Dilekçe, bilgi edinme ve kamu denetçisine başvuru hakkı.",
+   "source": "T.C. Anayasası (1982) m. 74"
   }
  ]
 }

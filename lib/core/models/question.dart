@@ -13,6 +13,7 @@ class Question {
     required this.source,
     this.sample = false,
     this.fixed = false,
+    this.generated = false,
   });
 
   final String id;
@@ -30,6 +31,9 @@ class Question {
 
   /// Choices keep their authored order (numeric or ordered options).
   final bool fixed;
+
+  /// True for questions produced from a template with computed answers.
+  final bool generated;
 
   /// Copy with the answer choices in random order (answerIndex remapped).
   /// Questions whose choices refer to each other ("all of the above",
@@ -50,6 +54,7 @@ class Question {
       source: source,
       sample: sample,
       fixed: fixed,
+      generated: generated,
     );
   }
 
@@ -64,6 +69,7 @@ class Question {
       source: json['source'] as String,
       sample: json['sample'] as bool? ?? false,
       fixed: json['fixed'] as bool? ?? false,
+      generated: json['generated'] as bool? ?? false,
     );
   }
 }

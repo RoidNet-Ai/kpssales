@@ -59,6 +59,7 @@ class Strings {
       // Home
       'homeGreeting': 'Bugün hangi konuyu çalışıyorsun?',
       'homeReadiness': 'Banka ilerlemesi',
+      'homeBankSplit': 'El yazımı {hand} soru, şablonla üretilen {gen} sayısal soru',
       'homeOfBank': '{total} sorudan {done} tanesi çözüldü',
       'homeContinue': 'Devam et',
       'homeDailyProgress': 'Bugün {done} / {goal}',

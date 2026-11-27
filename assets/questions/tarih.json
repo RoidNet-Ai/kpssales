@@ -1400,6 +1400,272 @@
    "answer": 0,
    "explanation": "Kurultay (Toy), devlet işlerinin görüşüldüğü meclistir.",
    "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-101",
+   "q": "Osmanlı Devleti'nde divan toplantılarına başkanlık eden kişi kimdir?",
+   "choices": [
+    "Şeyhülislam",
+    "Kazasker",
+    "Sadrazam (Vezir-i Azam)",
+    "Nişancı",
+    "Defterdar"
+   ],
+   "answer": 2,
+   "explanation": "Divan-ı Hümayun toplantılarına Padişah adına Sadrazam başkanlık eder.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-102",
+   "q": "Osmanlı'da toprak yönetimi sisteminin adı nedir?",
+   "choices": [
+    "Tımar sistemi",
+    "Lonca sistemi",
+    "Vakıf sistemi",
+    "Millet sistemi",
+    "İltizam sistemi"
+   ],
+   "answer": 0,
+   "explanation": "Tımar sistemi, toprağın gelirini sipahilere vermeye dayanan sistemdir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-103",
+   "q": "Osmanlı'da esnaf teşkilatı hangisidir?",
+   "choices": [
+    "Ahilik/Lonca",
+    "Tımar",
+    "Divan",
+    "Devşirme",
+    "Ocak"
+   ],
+   "answer": 0,
+   "explanation": "Esnaf ve sanatkârların örgütü Ahilik ve Lonca teşkilatıdır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-104",
+   "q": "Anadolu'nun Türkleşmesinde ve İslamlaşmasında rol oynayan tasavvuf kuruluşları hangileridir?",
+   "choices": [
+    "Tarikatlar ve dergâhlar",
+    "Medreseler",
+    "Vakıflar",
+    "Lonca",
+    "Kurultay"
+   ],
+   "answer": 0,
+   "explanation": "Yesevilik, Mevlevilik, Bektaşilik gibi tarikatlar ve dergâhlar Anadolu'nun Türkleşmesinde etkili olmuştur.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-105",
+   "q": "Mevlana Celaleddin-i Rumi hangi eseriyle tanınır?",
+   "choices": [
+    "Mesnevi",
+    "Kutadgu Bilig",
+    "Divanü Lügat-it Türk",
+    "Atabetü'l-Hakayık",
+    "Dede Korkut"
+   ],
+   "answer": 0,
+   "explanation": "Mevlana'nın en bilinen eseri Mesnevi'dir.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-106",
+   "q": "Yunus Emre hangi dönem şairidir?",
+   "choices": [
+    "Anadolu Selçuklu ve Beylikler dönemi",
+    "Cumhuriyet dönemi",
+    "Tanzimat dönemi",
+    "Göktürk dönemi",
+    "Karahanlı dönemi"
+   ],
+   "answer": 0,
+   "explanation": "Yunus Emre 13-14. yüzyılda yaşamış, sade Türkçe kullanan bir tasavvuf şairidir.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-107",
+   "q": "Malazgirt Savaşı'nın sonuçlarından biri hangisidir?",
+   "choices": [
+    "Anadolu'nun kapıları Türklere açılmıştır",
+    "Haçlı Seferleri sona ermiştir",
+    "Moğol istilası başlamıştır",
+    "Osmanlı kurulmuştur",
+    "Bizans yıkılmıştır"
+   ],
+   "answer": 0,
+   "explanation": "Malazgirt Zaferi ile Anadolu'ya Türk akını ve yerleşimi başlamıştır.",
+   "source": "Tarih müfredatı (İslam öncesi ve Türk-İslam devletleri)"
+  },
+  {
+   "id": "th-108",
+   "q": "I. Dünya Savaşı sırasında Osmanlı'nın Çanakkale'de savaştığı devletler hangileridir?",
+   "choices": [
+    "İngiltere ve Fransa",
+    "Rusya ve Almanya",
+    "İtalya ve Avusturya",
+    "ABD ve Japonya",
+    "Yunanistan ve Bulgaristan"
+   ],
+   "answer": 0,
+   "explanation": "Çanakkale'de Osmanlı, İngiliz ve Fransız donanması ve kara kuvvetleriyle savaşmıştır.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-109",
+   "q": "Çanakkale Kara Savaşları'nda Anafartalar Grup Komutanı olarak başarı gösteren kimdir?",
+   "choices": [
+    "Mustafa Kemal",
+    "İsmet İnönü",
+    "Fevzi Çakmak",
+    "Kazım Karabekir",
+    "Ali Fuat Cebesoy"
+   ],
+   "answer": 0,
+   "explanation": "Mustafa Kemal Anafartalar'da ve Conkbayırı'nda başarı göstermiştir.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-110",
+   "q": "Cumhuriyet döneminde Türkiye'nin ilk Cumhurbaşkanı kimdir?",
+   "choices": [
+    "İsmet İnönü",
+    "Mustafa Kemal Atatürk",
+    "Celal Bayar",
+    "Fevzi Çakmak",
+    "Refet Bele"
+   ],
+   "answer": 1,
+   "explanation": "İlk Cumhurbaşkanı Mustafa Kemal Atatürk'tür.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-111",
+   "q": "Atatürk dönemi inkılaplarından hangisi hukuk alanındadır?",
+   "choices": [
+    "Medeni Kanunun kabulü",
+    "Harf inkılabı",
+    "Şapka Kanunu",
+    "Soyadı Kanunu",
+    "Kıyafet düzenlemesi"
+   ],
+   "answer": 0,
+   "explanation": "Medeni Kanun (1926) hukuk alanındaki inkılaptır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-112",
+   "q": "Atatürk dönemi eğitim alanındaki inkılaplardan hangisi 1924'te yapılmıştır?",
+   "choices": [
+    "Tevhid-i Tedrisat Kanunu",
+    "Harf İnkılabı",
+    "Millet Mektepleri",
+    "Türk Tarih Kurumu",
+    "Üniversite Reformu"
+   ],
+   "answer": 0,
+   "explanation": "1924'te öğretimin birleştirilmesi sağlanmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-113",
+   "q": "Atatürk'ün 'Yurtta sulh, cihanda sulh' ilkesi hangi alanla ilgilidir?",
+   "choices": [
+    "Dış politika",
+    "Ekonomi",
+    "Eğitim",
+    "Sanat",
+    "Spor"
+   ],
+   "answer": 0,
+   "explanation": "Barışçı dış politika anlayışını ifade eder.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-114",
+   "q": "Türkiye'de çok partili hayata geçiş hangi yıllarda başlamıştır?",
+   "choices": [
+    "1946",
+    "1923",
+    "1938",
+    "1960",
+    "1980"
+   ],
+   "answer": 0,
+   "explanation": "Çok partili siyasi hayat 1946'da başlamıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-115",
+   "q": "Kıbrıs Barış Harekâtı hangi yıl yapılmıştır?",
+   "choices": [
+    "1963",
+    "1971",
+    "1974",
+    "1980",
+    "1990"
+   ],
+   "answer": 2,
+   "explanation": "Kıbrıs Barış Harekâtı Temmuz 1974'te yapılmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-116",
+   "q": "Türkiye hangi yıl Avrupa Konseyi'ne üye olmuştur?",
+   "choices": [
+    "1949",
+    "1952",
+    "1960",
+    "1974",
+    "1987"
+   ],
+   "answer": 0,
+   "explanation": "Türkiye 1949'da Avrupa Konseyi'ne üye olmuştur.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-117",
+   "q": "Türkiye Cumhuriyeti'nin ilk Başbakanı kimdir?",
+   "choices": [
+    "İsmet İnönü",
+    "Celal Bayar",
+    "Adnan Menderes",
+    "Fethi Okyar",
+    "Rauf Orbay"
+   ],
+   "answer": 0,
+   "explanation": "Cumhuriyet'in ilk başbakanı (hükümet başkanı) İsmet İnönü'dür.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
+  },
+  {
+   "id": "th-118",
+   "q": "Osmanlı Devleti'nin son padişahı kimdir?",
+   "choices": [
+    "VI. Mehmed (Vahdettin)",
+    "V. Mehmed",
+    "II. Abdülhamid",
+    "Abdülmecid",
+    "V. Murad"
+   ],
+   "answer": 0,
+   "explanation": "Son padişah VI. Mehmed Vahdettin'dir.",
+   "source": "Tarih müfredatı (Osmanlı Devleti)"
+  },
+  {
+   "id": "th-119",
+   "q": "Saltanat hangi yıl kaldırılmıştır?",
+   "choices": [
+    "1920",
+    "1921",
+    "1922",
+    "1923",
+    "1924"
+   ],
+   "answer": 2,
+   "explanation": "Saltanat 1 Kasım 1922'de kaldırılmıştır.",
+   "source": "T.C. İnkılap Tarihi ve Atatürkçülük müfredatı"
   }
  ]
 }

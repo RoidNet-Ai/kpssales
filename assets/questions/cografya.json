@@ -882,6 +882,118 @@
    "answer": 1,
    "explanation": "Türkiye'nin en batı noktası Çanakkale'nin Gökçeada'sındadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-064",
+   "q": "Aşağıdakilerden hangisi Türkiye'nin yenilenebilir enerji kaynaklarından biridir?",
+   "choices": [
+    "Güneş",
+    "Kömür",
+    "Petrol",
+    "Doğalgaz",
+    "Uranyum"
+   ],
+   "answer": 0,
+   "explanation": "Güneş enerjisi yenilenebilir enerji kaynağıdır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-065",
+   "q": "Türkiye'nin en büyük barajı olarak bilinen Atatürk Barajı hangi nehir üzerindedir?",
+   "choices": [
+    "Fırat",
+    "Dicle",
+    "Kızılırmak",
+    "Sakarya",
+    "Seyhan"
+   ],
+   "answer": 0,
+   "explanation": "Atatürk Barajı Fırat Nehri üzerindedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-066",
+   "q": "Aşağıdakilerden hangisi Karadeniz Bölgesi'nde yer alan bir ildir?",
+   "choices": [
+    "Samsun",
+    "Konya",
+    "İzmir",
+    "Mersin",
+    "Adana"
+   ],
+   "answer": 0,
+   "explanation": "Samsun Karadeniz Bölgesi'ndedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-067",
+   "q": "Aşağıdakilerden hangisi Ege Bölgesi'nde yer alan bir ildir?",
+   "choices": [
+    "Aydın",
+    "Rize",
+    "Erzurum",
+    "Kayseri",
+    "Mardin"
+   ],
+   "answer": 0,
+   "explanation": "Aydın Ege Bölgesi'ndedir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-068",
+   "q": "Zeytin yetiştiriciliği en yoğun hangi bölgede yapılır?",
+   "choices": [
+    "Ege",
+    "Karadeniz",
+    "Doğu Anadolu",
+    "İç Anadolu",
+    "Güneydoğu Anadolu"
+   ],
+   "answer": 0,
+   "explanation": "Zeytin, Akdeniz ikliminin görüldüğü Ege kıyılarında yoğun yetiştirilir.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-069",
+   "q": "İç Anadolu Bölgesi'nde en çok yetiştirilen tarım ürünü hangisidir?",
+   "choices": [
+    "Buğday",
+    "Çay",
+    "Muz",
+    "Pamuk",
+    "Fındık"
+   ],
+   "answer": 0,
+   "explanation": "İç Anadolu, karasal iklim nedeniyle tahıl (özellikle buğday) tarımı için uygundur.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-070",
+   "q": "Türkiye'nin en kalabalık ikinci ili hangisidir?",
+   "choices": [
+    "Ankara",
+    "İzmir",
+    "Bursa",
+    "Antalya",
+    "Konya"
+   ],
+   "answer": 0,
+   "explanation": "İstanbul'dan sonra Ankara nüfus bakımından ikinci sıradadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
+  },
+  {
+   "id": "cg-071",
+   "q": "İstanbul Boğazı hangi iki denizi birbirine bağlar?",
+   "choices": [
+    "Karadeniz ve Marmara",
+    "Ege ve Akdeniz",
+    "Karadeniz ve Ege",
+    "Marmara ve Akdeniz",
+    "Hazar ve Karadeniz"
+   ],
+   "answer": 0,
+   "explanation": "İstanbul Boğazı Karadeniz ile Marmara Denizi arasındadır.",
+   "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası)"
   }
  ]
 }
