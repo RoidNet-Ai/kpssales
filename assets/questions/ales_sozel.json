@@ -157,7 +157,7 @@
   },
   {
    "id": "sz-012",
-   "q": "Bir sınıfta öğrenciler yalnızca matematik ya da yalnızca fen ya da her iki dersi seven olarak gruplanıyor. Matematik seven 18, fen seven 15, her iki dersi seven 8 öğrenci vardır. Sınıfta kaç öğrenci vardır? (Her öğrenci en az bir dersi seviyor.)",
+   "q": "Bir sınıfta matematik dersini seven toplam 18, fen dersini seven toplam 15 öğrenci vardır. Her iki dersi de seven 8 öğrenci bulunmaktadır. Her öğrenci en az bir dersi sevdiğine göre sınıfta kaç öğrenci vardır?",
    "choices": [
     "25",
     "26",

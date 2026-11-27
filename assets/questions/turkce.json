@@ -13,7 +13,7 @@
    ],
    "answer": 2,
    "explanation": "Doğru yazım \"yalnız\"dır; \"yanlız\" yanlıştır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr"
   },
   {
    "id": "tr-002",
@@ -27,7 +27,7 @@
    ],
    "answer": 2,
    "explanation": "Bağlaç olan \"de/da\" ayrı yazılır. Üçüncü cümlede bağlaç anlamı olduğu için \"Çocuklar da\" şeklinde ayrı yazılmalıdır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
   {
    "id": "tr-003",
@@ -41,7 +41,7 @@
    ],
    "answer": 2,
    "explanation": "Bağlaç olan \"ki\" ayrı yazılır. \"Duvardaki, benimki, dünkü\" bitişik ek; \"sanki\" ise tek sözcüktür.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
   {
    "id": "tr-004",
@@ -55,7 +55,7 @@
    ],
    "answer": 1,
    "explanation": "Soru eki \"mi\" ayrı yazılır. Doğrusu \"gelir misin?\" biçimindedir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
   {
    "id": "tr-005",
@@ -69,7 +69,7 @@
    ],
    "answer": 3,
    "explanation": "Büyük ünlü uyumunda bir sözcükteki ünlülerin hepsi kalın ya da hepsi ince olmalıdır. \"Kalem\" sözcüğünde kalın (a) ve ince (e) ünlüler birlikte bulunur.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-006",
@@ -83,7 +83,7 @@
    ],
    "answer": 2,
    "explanation": "Çok heceli sözcüklerde sondaki p, ç, t, k ünsüzleri ünlü ile başlayan ek aldığında yumuşar (çiçek → çiçeği). Tek heceli sözcüklerin çoğunda yumuşama olmaz.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-007",
@@ -97,7 +97,7 @@
    ],
    "answer": 2,
    "explanation": "Ünlü düşmesi: burun → burnu, ağız → ağzı, gönül → gönlü gibi sözcüklerde ek geldiğinde ikinci hecedeki ünlü düşer.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-008",
@@ -111,7 +111,7 @@
    ],
    "answer": 2,
    "explanation": "Pekiştirme, sıfatın başındaki ses veya heceyle yeniden oluşturulur: kırmızı → kıpkırmızı. \"-ça\" ve \"-ımsı\" küçültme eki, \"büyükçe\" ise yine küçültmedir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
   {
    "id": "tr-009",
@@ -125,7 +125,7 @@
    ],
    "answer": 1,
    "explanation": "\"Göz\" kök durumundadır, yapım eki almamıştır. Diğerleri -lik, -cü, -lü yapım eki almış türemiş sözcüklerdir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
   {
    "id": "tr-010",
@@ -139,7 +139,7 @@
    ],
    "answer": 3,
    "explanation": "\"-ler, -de, -im, -den\" çekim eki; \"-li\" yapım ekidir. Yapım eki sözcüğün anlamını ve türünü değiştirir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
   {
    "id": "tr-011",
@@ -153,7 +153,7 @@
    ],
    "answer": 1,
    "explanation": "\"-miş\" eki duyulan geçmiş zaman kipidir. \"-di\" görülen geçmiş zamandır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · eskisehirodm.meb.gov.tr"
   },
   {
    "id": "tr-012",
@@ -167,7 +167,7 @@
    ],
    "answer": 2,
    "explanation": "\"Kime?\" sorusuna cevap veren, yönelme hali eki (-e) almış sözcük dolaylı tümleçtir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-013",
@@ -195,7 +195,7 @@
    ],
    "answer": 2,
    "explanation": "Sıfat tamlamasında ilk sözcük ikincisini niteler (kırmızı elma). Diğerleri isim tamlamasıdır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mus.meb.gov.tr"
   },
   {
    "id": "tr-015",
@@ -209,7 +209,7 @@
    ],
    "answer": 1,
    "explanation": "Edilgen fiilde işi yapan belli değildir, iş nesnenin üzerinde olur: \"Kapı açıldı.\" Özne gerçek anlamda işi yapmamıştır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-016",
@@ -251,7 +251,7 @@
    ],
    "answer": 3,
    "explanation": "Dolaylı anlatımda soru ifadesi cümle içinde kaldığında cümle soru işareti ile değil nokta ile biter: \"...sordu.\"",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · yazim.tdk.gov.tr/content/09-noktalama-isaretleri.html"
   },
   {
    "id": "tr-019",
@@ -265,7 +265,7 @@
    ],
    "answer": 2,
    "explanation": "Millet (Türk) gibi tür adlarına gelen ekler kesme ile ayrılmaz: \"Türkler\". Özel adlara gelen ekler kesme ile ayrılır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr/icerik/yazim-kurallari/kesme-isareti"
   },
   {
    "id": "tr-020",
@@ -279,7 +279,7 @@
    ],
    "answer": 1,
    "explanation": "Özel adların (şehir, kişi, ülke) ilk harfi büyük yazılır. \"ankara\" yanlıştır, \"Ankara\" olmalıdır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · yazim.tdk.gov.tr"
   },
   {
    "id": "tr-021",
@@ -293,7 +293,7 @@
    ],
    "answer": 2,
    "explanation": "Öğ-ret-men-ler: 4 hece. Kalem: ka-lem (2), defter: def-ter (2), çocuk: ço-cuk (2), masa: ma-sa (2).",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · siirt.meb.gov.tr"
   },
   {
    "id": "tr-022",
@@ -321,7 +321,7 @@
    ],
    "answer": 0,
    "explanation": "Bu atasözü, geçici ve dışarıdan sağlanan kaynaklarla sürekli bir işin yürütülemeyeceğini anlatır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr/kelime/taşıma su ile değirmen dönmez"
   },
   {
    "id": "tr-024",
@@ -335,7 +335,7 @@
    ],
    "answer": 0,
    "explanation": "Atasözü, az da olsa sürekli yapılan birikimin zamanla büyük sonuç doğurduğunu ifade eder.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · f.eba.gov.tr"
   },
   {
    "id": "tr-025",
@@ -349,7 +349,7 @@
    ],
    "answer": 0,
    "explanation": "Göz boyamak: gerçekte olmadığı halde olduğu gibi göstererek karşısındakini kandırmaktır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr/kelime/göz boyamak"
   },
   {
    "id": "tr-026",
@@ -363,7 +363,7 @@
    ],
    "answer": 0,
    "explanation": "Yüreği ağzına gelmek: ani bir korku, heyecan ya da telaş yaşamaktır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ozel.sozluk.gov.tr/kelime/kalbi ağzına gelmek"
   },
   {
    "id": "tr-027",
@@ -377,7 +377,7 @@
    ],
    "answer": 0,
    "explanation": "Burun kıvırmak: bir şeyi beğenmediğini, küçümsediğini davranışıyla göstermek.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdkbelleten.gov.tr/tam-metin-pdf/961/tur"
   },
   {
    "id": "tr-028",
@@ -391,7 +391,7 @@
    ],
    "answer": 0,
    "explanation": "Kulak vermek: söylenenleri dikkatle dinlemektir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · f.eba.gov.tr"
   },
   {
    "id": "tr-029",
@@ -419,7 +419,7 @@
    ],
    "answer": 2,
    "explanation": "İsim soylu yüklem, bir ad ya da sıfat sözcük ile kurulur: \"güzel\" sıfatı yüklemdir. Diğerlerinde fiil yüklemi vardır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-031",
@@ -433,7 +433,7 @@
    ],
    "answer": 1,
    "explanation": "Kurallı birleşik cümlede yan cümle ile ana cümle bulunur; \"Yarın gelirsen\" koşul bildiren yan cümledir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
   {
    "id": "tr-032",
@@ -461,7 +461,7 @@
    ],
    "answer": 4,
    "explanation": "\"Yapabilir miyim?\" biçiminde soru eki ayrı yazılır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
   {
    "id": "tr-034",
@@ -475,7 +475,7 @@
    ],
    "answer": 0,
    "explanation": "'Gönül' sözcüğü ek alınca ikinci hecedeki 'ü' düşer: gönlüm. Diğerlerinde ünsüz yumuşaması ya da ek ekleme vardır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-035",
@@ -489,7 +489,7 @@
    ],
    "answer": 1,
    "explanation": "'Kitap' sözcüğündeki sondaki 'p', ünlüyle başlayan ek gelince 'b' olur: kitabı.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-036",
@@ -503,7 +503,7 @@
    ],
    "answer": 0,
    "explanation": "'Göz' adına '-lük' yapım eki gelerek yeni bir ad (gözlük) türetilmiştir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
   {
    "id": "tr-037",
@@ -517,7 +517,7 @@
    ],
    "answer": 1,
    "explanation": "'Okula geç kaldım' cümlesinde özne ('ben') fiilin kişi ekinden anlaşılır, cümlede ayrıca bulunmaz.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-038",
@@ -531,7 +531,7 @@
    ],
    "answer": 1,
    "explanation": "'Okundu' fiili edilgendir; iş yapan 'tarafından' ile belirtilmiştir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-039",
@@ -615,7 +615,7 @@
    ],
    "answer": 2,
    "explanation": "O-ku-yu-cu: dört hecelidir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · siirt.meb.gov.tr"
   },
   {
    "id": "tr-045",
@@ -643,7 +643,7 @@
    ],
    "answer": 1,
    "explanation": "'-ci' yapım ekidir, ad kökünden meslek bildiren yeni bir ad türetir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
   {
    "id": "tr-047",
@@ -657,7 +657,7 @@
    ],
    "answer": 4,
    "explanation": "Soru eki 'mi' ayrı yazılır: 'gelir mi?'.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
   {
    "id": "tr-048",
@@ -685,7 +685,7 @@
    ],
    "answer": 1,
    "explanation": "'Kitaplık', 'kitap' köküne '-lık' yapım ekinin gelmesiyle türemiştir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
   {
    "id": "tr-050",
@@ -699,7 +699,7 @@
    ],
    "answer": 0,
    "explanation": "'İş' köküne '-çi' yapım eki gelmiştir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
   {
    "id": "tr-051",
@@ -713,7 +713,7 @@
    ],
    "answer": 2,
    "explanation": "Bağlaç olan 'ki' ayrı yazılır: 'Gördüğüm ki'. Bu cümlede bitişik yazılmıştır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
   {
    "id": "tr-052",
@@ -727,7 +727,7 @@
    ],
    "answer": 1,
    "explanation": "TDK yazımı 'yalnız'dır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr"
   },
   {
    "id": "tr-053",
@@ -741,7 +741,7 @@
    ],
    "answer": 2,
    "explanation": "Doğru yazım 'herkes'tir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr"
   },
   {
    "id": "tr-054",
@@ -755,7 +755,7 @@
    ],
    "answer": 2,
    "explanation": "Doğru yazım 'şoför'dür.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr"
   },
   {
    "id": "tr-055",
@@ -811,7 +811,7 @@
    ],
    "answer": 0,
    "explanation": "kitap-çı: yalnızca yapım eki '-çı' vardır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
   {
    "id": "tr-059",
@@ -853,7 +853,7 @@
    ],
    "answer": 0,
    "explanation": "'Burun' ünlü düşmesine uğrar: burnu.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-062",
@@ -867,7 +867,7 @@
    ],
    "answer": 2,
    "explanation": "Doğru yazım 'bir şey'dir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr"
   },
   {
    "id": "tr-063",
@@ -951,7 +951,7 @@
    ],
    "answer": 0,
    "explanation": "Atasözü, yapılan iyiliğin uzun süre hatırlanacağını anlatır.",
-   "source": "Paragraf anlama ve sözel mantık"
+   "source": "Paragraf anlama ve sözel mantık · kulturportali.gov.tr/portal/turkkahvesikulturuvegelenegi"
   },
   {
    "id": "tr-069",
@@ -965,7 +965,7 @@
    ],
    "answer": 0,
    "explanation": "Atasözü, eğitimin ve terbiyenin küçük yaşta verilmesinin önemini vurgular.",
-   "source": "Paragraf anlama ve sözel mantık"
+   "source": "Paragraf anlama ve sözel mantık · sozluk.gov.tr/kelime/ağaç yaşken eğilir"
   },
   {
    "id": "tr-070",
@@ -979,7 +979,7 @@
    ],
    "answer": 0,
    "explanation": "Atasözü, güler yüzlü ve nazik sözün zor durumları çözdüğünü anlatır.",
-   "source": "Paragraf anlama ve sözel mantık"
+   "source": "Paragraf anlama ve sözel mantık · ozel.sozluk.gov.tr/kelime/yılanı"
   },
   {
    "id": "tr-071",
@@ -993,7 +993,7 @@
    ],
    "answer": 0,
    "explanation": "Atasözü, tasarruf ve birikim yapmanın önemini anlatır.",
-   "source": "Paragraf anlama ve sözel mantık"
+   "source": "Paragraf anlama ve sözel mantık · sozluk.gov.tr/kelime/sakla samanı, gelir zamanı"
   },
   {
    "id": "tr-072",
@@ -1007,7 +1007,7 @@
    ],
    "answer": 0,
    "explanation": "Atasözü, iş birliğinin ve dayanışmanın değerini vurgular.",
-   "source": "Paragraf anlama ve sözel mantık"
+   "source": "Paragraf anlama ve sözel mantık · sozluk.gov.tr/kelime/bir elin nesi var, iki elin sesi var"
   },
   {
    "id": "tr-073",
@@ -1021,7 +1021,7 @@
    ],
    "answer": 0,
    "explanation": "Atasözü, isteğini ifade etmenin gerekliliğini söyler.",
-   "source": "Paragraf anlama ve sözel mantık"
+   "source": "Paragraf anlama ve sözel mantık · ozel.sozluk.gov.tr/kelime/atasözü"
   },
   {
    "id": "tr-074",
@@ -1035,7 +1035,7 @@
    ],
    "answer": 0,
    "explanation": "Atasözü, insanların çevrelerinden etkilendiğini anlatır.",
-   "source": "Paragraf anlama ve sözel mantık"
+   "source": "Paragraf anlama ve sözel mantık · dogm.meb.gov.tr"
   },
   {
    "id": "tr-075",
@@ -1049,7 +1049,7 @@
    ],
    "answer": 0,
    "explanation": "Atasözü, kalıcı çözümün kendi kaynaklarla sağlanması gerektiğini anlatır.",
-   "source": "Paragraf anlama ve sözel mantık"
+   "source": "Paragraf anlama ve sözel mantık · sozluk.gov.tr/kelime/taşıma su ile değirmen dönmez"
   },
   {
    "id": "tr-076",
@@ -1063,7 +1063,7 @@
    ],
    "answer": 0,
    "explanation": "Atasözü, insanların birbirine ihtiyaç duyduğunu ve komşuluğun önemini anlatır.",
-   "source": "Paragraf anlama ve sözel mantık"
+   "source": "Paragraf anlama ve sözel mantık · burdur.diyanet.gov.tr/bucak/sayfalar/contentdetail.aspx"
   },
   {
    "id": "tr-077",
@@ -1077,7 +1077,7 @@
    ],
    "answer": 0,
    "explanation": "Söz, gelirine göre davranmayı öğütler.",
-   "source": "Paragraf anlama ve sözel mantık"
+   "source": "Paragraf anlama ve sözel mantık · ayk.gov.tr"
   },
   {
    "id": "tr-078",
@@ -1091,7 +1091,7 @@
    ],
    "answer": 0,
    "explanation": "Duyu organlarıyla algılanamayan, soyut bir kavramı karşılayan sözcüktür.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · adiyamanodm.meb.gov.tr"
   },
   {
    "id": "tr-079",
@@ -1105,7 +1105,7 @@
    ],
    "answer": 0,
    "explanation": "Dokunulup görülebilen bir varlığı karşılar.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · adiyamanodm.meb.gov.tr"
   },
   {
    "id": "tr-080",
@@ -1119,7 +1119,7 @@
    ],
    "answer": 0,
    "explanation": "Tek bir varlığa verilen ad olan 'İzmir' özel addır.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · adiyamanodm.meb.gov.tr"
   },
   {
    "id": "tr-081",
@@ -1133,7 +1133,7 @@
    ],
    "answer": 0,
    "explanation": "'Kitabı' ne? sorusuna cevap veren belirtili nesnedir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-082",
@@ -1217,7 +1217,7 @@
    ],
    "answer": 0,
    "explanation": "'-erek' eki alan fiil, zarf-fiildir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mus.meb.gov.tr"
   },
   {
    "id": "tr-088",
@@ -1231,7 +1231,7 @@
    ],
    "answer": 0,
    "explanation": "'-en' eki ile türeyen ve misafirleri niteleyen sözcük sıfat-fiildir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mus.meb.gov.tr"
   },
   {
    "id": "tr-089",
@@ -1245,7 +1245,7 @@
    ],
    "answer": 0,
    "explanation": "-mek eki mastar (isim-fiil) ekidir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mus.meb.gov.tr"
   },
   {
    "id": "tr-090",
@@ -1259,7 +1259,7 @@
    ],
    "answer": 0,
    "explanation": "'Kalkar' geniş zaman kipindedir; alışkanlık bildirir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mufredat.meb.gov.tr"
   },
   {
    "id": "tr-091",
@@ -1273,7 +1273,7 @@
    ],
    "answer": 0,
    "explanation": "'-acak' eki gelecek zaman ekidir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mufredat.meb.gov.tr"
   },
   {
    "id": "tr-092",
@@ -1287,7 +1287,7 @@
    ],
    "answer": 0,
    "explanation": "'-dı' eki görülen geçmiş zaman ekidir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · eskisehirodm.meb.gov.tr"
   },
   {
    "id": "tr-093",
@@ -1301,7 +1301,7 @@
    ],
    "answer": 0,
    "explanation": "3. tekil kişide '-sin' eki emir kipi eklidir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mufredat.meb.gov.tr"
   },
   {
    "id": "tr-094",
@@ -1315,7 +1315,7 @@
    ],
    "answer": 0,
    "explanation": "'-se' dilek-şart kipi ekidir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mufredat.meb.gov.tr"
   },
   {
    "id": "tr-095",
@@ -1329,7 +1329,7 @@
    ],
    "answer": 0,
    "explanation": "'-meli' gereklilik kipi ekidir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · eskisehirodm.meb.gov.tr"
   },
   {
    "id": "tr-096",
@@ -1343,7 +1343,7 @@
    ],
    "answer": 0,
    "explanation": "'Öğretmendir' ad soylu bir yüklemdir; cümle isim cümlesidir.",
-   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
+   "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
   {
    "id": "tr-097",
