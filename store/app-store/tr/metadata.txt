@@ -1,4 +1,4 @@
-Name: KPSS ALES Deneme ve Soru
+Name: KPSS ALES Deneme ve Soru 2027
 Subtitle: Konu testi, hata defteri
 Promotional text: Özgün sorular, süreli denemeler ve aralıklı tekrar ile düzenli çalış.
 Keywords: soru bankası,genel yetenek,genel kültür,tarih,coğrafya,vatandaşlık,matematik,türkçe,sınav

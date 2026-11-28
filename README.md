@@ -8,3 +8,6 @@ KPSS (Genel Yetenek, Genel Kültür) and ALES preparation for Turkish users. Flu
 - All questions are original, written for this app. No ÖSYM papers are copied.
 - Keys by dart-define only: RC_ANDROID_KEY, ADMOB_BANNER_ANDROID, ADMOB_BANNER_IOS.
 - CI: GitHub Actions (debug APK on push).
+
+## Store products (create in Play Console, App Store Connect and RevenueCat)
+Product ids end with: `pro_weekly`, `pro_monthly`, `pro_yearly` (auto-renewing subscriptions) and `pro_lifetime` (one-time purchase). Entitlement id: `pro`. Nothing is created or published from this repo.

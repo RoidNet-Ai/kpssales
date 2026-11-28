@@ -8,7 +8,7 @@ Model stack: Nano Banana (Google Flow) for stills. Language of on-image text: Tu
 
 ## Brand tokens
 ```yaml
-app_name: KPSS ALES Deneme ve Soru
+app_name: KPSS ALES Deneme ve Soru 2027
 category: Education
 device_type: phone
 target_keywords: [kpss deneme, kpss soru, kpss net hesaplama, kpss tarih, ales deneme]
@@ -40,7 +40,7 @@ Headlines are 2 to 4 words by the skill's rule; check the exact on-image text af
 ## Feature graphic (1024x500)
 Attach: `Screenshot_04.png` (exam) and `Ref_Icon.png`.
 ```text
-Create a 1024x500 Google Play feature graphic. Left 40%: title "KPSS ALES Deneme ve Soru" in bold white Poppins ExtraBold on dark navy, tagline "Soru, deneme, hata defteri" below it. Right 60%: the attached screenshot unchanged inside a neutral phone frame, slightly angled, with soft shadow, plus 3 simple floating shapes (a check mark, a clock, a notebook) with light motion blur. No stars, ratings, badges or claims. Use the attached icon only as the small brand mark.
+Create a 1024x500 Google Play feature graphic. Left 40%: title "KPSS ALES Deneme ve Soru 2027" in bold white Poppins ExtraBold on dark navy, tagline "Soru, deneme, hata defteri" below it. Right 60%: the attached screenshot unchanged inside a neutral phone frame, slightly angled, with soft shadow, plus 3 simple floating shapes (a check mark, a clock, a notebook) with light motion blur. No stars, ratings, badges or claims. Use the attached icon only as the small brand mark.
 ```
 
 ## Not included

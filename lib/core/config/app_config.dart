@@ -7,7 +7,7 @@ class AppConfig {
   static const String packageName = 'com.roidnet.kpssales';
   static const String packageSuffix = 'kpssales';
   static const String appName = 'KPSS ALES Deneme';
-  static const String storeTitle = 'KPSS ALES Deneme ve Soru';
+  static const String storeTitle = 'KPSS ALES Deneme ve Soru 2027';
   static const String developerName = 'RoidNet';
 
   /// Free tier: full mock exams per day. Applies only when billing is

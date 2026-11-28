@@ -28,9 +28,8 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
   String? _selected;
 
   static const _order = [
-    BillingConfig.pass1Day,
-    BillingConfig.pass1Week,
-    BillingConfig.pass1Month,
+    BillingConfig.weekly,
+    BillingConfig.monthly,
     BillingConfig.yearly,
     BillingConfig.lifetime,
   ];
@@ -55,8 +54,8 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
 
   String _defaultKind(Map<String, Package> pk) {
     final w = ref.read(progressProvider).testWindow;
-    if ((w == 'soon' || w == 'month') && pk.containsKey(BillingConfig.pass1Month)) {
-      return BillingConfig.pass1Month;
+    if ((w == 'soon' || w == 'month') && pk.containsKey(BillingConfig.monthly)) {
+      return BillingConfig.monthly;
     }
     if (pk.containsKey(BillingConfig.yearly)) return BillingConfig.yearly;
     return pk.keys.isEmpty ? '' : pk.keys.first;
@@ -190,7 +189,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                         BillingConfig.yearly =>
                           '${_perWeek(context, pk[k]!)}  ·  ${_perMonth(context, pk[k]!)}',
                         BillingConfig.lifetime => context.tr('planLifetimeNote'),
-                        _ => context.tr('planOneOffNote'),
+                        _ => context.tr('planRenewNote'),
                       },
                       badge: k == BillingConfig.yearly
                           ? context.tr('planRecommended')
@@ -207,7 +206,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                           if (ok && context.mounted && context.canPop()) context.pop();
                         },
                   child: Text(
-                    _kind(sel) == BillingConfig.yearly &&
+                    BillingConfig.subscriptions.contains(_kind(sel)) &&
                             sel.storeProduct.introductoryPrice != null
                         ? context.tr('ctaTrial')
                         : context.tr('ctaContinue'),
@@ -226,9 +225,9 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                 child: Text(context.tr('restorePurchases')),
               ),
               Text(
-                sel != null && _kind(sel) == BillingConfig.yearly
-                    ? context.tr('legalSub')
-                    : context.tr('legalOneOff'),
+                sel != null && _kind(sel) == BillingConfig.lifetime
+                    ? context.tr('legalOneOff')
+                    : context.tr('legalSub'),
                 style: theme.textTheme.bodySmall,
               ),
             ],
