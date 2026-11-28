@@ -149,3 +149,6 @@ All items from the opened MEB Ataturk kronolojisi page (meb.gov.tr/ataturk/Hayat
 
 ## Pass 5k (cografya cg-121..130)
 All from the opened MGM page Turkiye Iklim Siniflandirmasi (mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf). The PDF text extraction is out of order, so each climate type was matched to its paragraph by the stated temperatures and rainfall.
+
+## Pass 5l
+11 vatandaşlık (vt-106..116) written from the opened anayasa.gov.tr Üyelerin Seçimi page; each fact checked against its text (composition, 2/3 and absolute majority, age 45, 20 yrs lawyer, 4-year Başkan, one election, retirement 65, 3 candidates).

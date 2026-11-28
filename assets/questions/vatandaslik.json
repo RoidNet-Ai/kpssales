@@ -1400,6 +1400,160 @@
    "answer": 1,
    "explanation": "Anayasa Mahkemesi sayfası: Mahkeme bu iptal istemini onbeş gün içinde kesin olarak karara bağlar.",
    "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/genel-kurul/"
+  },
+  {
+   "id": "vt-111",
+   "q": "Anayasa Mahkemesi üyelerinden kaçını TBMM seçer?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): TBMM iki üyeyi Sayıştay'ın gösterdiği adaylardan, bir üyeyi baro başkanlarının gösterdiği adaylardan seçer; toplam üç üye.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-112",
+   "q": "TBMM'nin Anayasa Mahkemesine seçtiği üyelerden ikisi hangi kurumun gösterdiği adaylar arasından seçilir?",
+   "choices": [
+    "Yükseköğretim Kurulu",
+    "Sayıştay Genel Kurulu",
+    "Hâkimler ve Savcılar Kurulu",
+    "Danıştay Genel Kurulu",
+    "Yargıtay Genel Kurulu"
+   ],
+   "answer": 1,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): TBMM iki üyeyi Sayıştay Genel Kurulunun kendi başkan ve üyeleri arasından gösterdiği adaylar içinden seçer.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-113",
+   "q": "Anayasa Mahkemesi üyeliği için TBMM'de ilk oylamada hangi çoğunluk aranır?",
+   "choices": [
+    "Üye tamsayısının üçte ikisi",
+    "Üye tamsayısının dörtte üçü",
+    "Üye tamsayısının salt çoğunluğu",
+    "Katılan üyelerin salt çoğunluğu",
+    "Üye tamsayısının beşte üçü"
+   ],
+   "answer": 0,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): TBMM'de her boş üyelik için ilk oylamada üye tamsayısının üçte ikisi, ikinci oylamada salt çoğunluğu aranır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-114",
+   "q": "Anayasa Mahkemesine Cumhurbaşkanı kaç üye seçer?",
+   "choices": [
+    "3",
+    "8",
+    "10",
+    "12",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): 15 üyeden TBMM üç üyeyi seçer, Cumhurbaşkanı kalan on iki üyeyi seçer (3 Yargıtay, 2 Danıştay, 3 YÖK, 4 üst kademe yönetici, avukat, hâkim-savcı, raportör kökenli).",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-115",
+   "q": "Anayasa Mahkemesine üye seçilebilmek için en az kaç yaşın doldurulmuş olması gerekir?",
+   "choices": [
+    "35",
+    "40",
+    "45",
+    "50",
+    "55"
+   ],
+   "answer": 2,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): Üye seçilebilmek için kırkbeş yaşın doldurulmuş olması şarttır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-116",
+   "q": "Anayasa Mahkemesi üyeleri kaç yaşını doldurunca emekliye ayrılır?",
+   "choices": [
+    "60",
+    "62",
+    "65",
+    "67",
+    "70"
+   ],
+   "answer": 2,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): Üyeler altmışbeş yaşını doldurunca emekliye ayrılır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-117",
+   "q": "Anayasa Mahkemesi Başkanı ve iki başkanvekili kaç yıl için seçilir?",
+   "choices": [
+    "6 yıl",
+    "12 yıl",
+    "2 yıl",
+    "Yaş haddine kadar",
+    "4 yıl"
+   ],
+   "answer": 4,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): Üyeler arasından gizli oyla ve üye tamsayısının salt çoğunluğuyla dört yıl için bir Başkan ve iki başkanvekili seçilir; süresi bitenler yeniden seçilebilir.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-118",
+   "q": "Bir kimse Anayasa Mahkemesi üyeliğine kaç defa seçilebilir?",
+   "choices": [
+    "İki defa",
+    "Başkan olursa sınırsız",
+    "Süresiz olarak",
+    "Üç defa",
+    "Yalnızca bir defa"
+   ],
+   "answer": 4,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): Anayasa Mahkemesi üyeleri on iki yıl için seçilirler; bir kimse iki defa Anayasa Mahkemesi üyesi seçilemez.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-119",
+   "q": "Avukatlar arasından Anayasa Mahkemesi üyeliğine seçilebilmek için en az kaç yıl fiilen avukatlık yapmış olmak gerekir?",
+   "choices": [
+    "5 yıl",
+    "10 yıl",
+    "15 yıl",
+    "20 yıl",
+    "25 yıl"
+   ],
+   "answer": 3,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): Avukatların en az yirmi yıl fiilen avukatlık yapmış olması şarttır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-120",
+   "q": "Anayasa Mahkemesi üyeleri, aslî görevleri dışında ne yapabilir?",
+   "choices": [
+    "Cumhurbaşkanının onayıyla her görevi alabilir",
+    "Yalnızca siyasi parti görevi alabilir",
+    "Yalnızca özel görev alabilir",
+    "Resmî veya özel hiçbir görev alamaz",
+    "Yalnızca kamu görevi alabilir"
+   ],
+   "answer": 3,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): Üyeler aslî görevleri dışında resmî veya özel hiçbir görev alamazlar.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-121",
+   "q": "Yargıtay ve Danıştay genel kurulları Anayasa Mahkemesi üyeliği için her boş yer başına kaç aday gösterir?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): Genel kurullar her boş yer için gösterecekleri üçer aday içinden Cumhurbaşkanının seçimine sunar; en fazla oy alan üç kişi aday gösterilmiş sayılır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
   }
  ]
 }
