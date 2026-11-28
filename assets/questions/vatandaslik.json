@@ -1316,6 +1316,90 @@
    "answer": 1,
    "explanation": "Anayasa m. 83: TBMM üyeleri Meclisteki oy ve sözlerinden, Meclis çalışmalarında ileri sürdükleri düşüncelerden sorumlu tutulamaz (yasama sorumsuzluğu).",
    "source": "T.C. Anayasası m. 83 (TBMM İngilizce metin)"
+  },
+  {
+   "id": "vt-105",
+   "q": "Anayasa m. 80'e göre TBMM üyeleri kimi temsil eder?",
+   "choices": [
+    "Yalnızca seçildikleri bölgeyi",
+    "Yalnızca bağlı oldukları siyasi partiyi",
+    "Yalnızca Cumhurbaşkanını ve bakanları",
+    "Yalnızca kendilerini seçenleri",
+    "Seçildikleri bölgeyi veya kendilerini seçenleri değil, bütün Milleti"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 80: TBMM üyeleri, seçildikleri bölgeyi veya kendilerini seçenleri değil, bütün Milleti temsil ederler.",
+   "source": "T.C. Anayasası m. 80 (TBMM, Ağustos 2020 baskısı)"
+  },
+  {
+   "id": "vt-106",
+   "q": "Yüksek Seçim Kurulu kaç asıl ve kaç yedek üyeden oluşur?",
+   "choices": [
+    "Beş asıl, üç yedek",
+    "On bir asıl, dört yedek",
+    "Dokuz asıl, dört yedek",
+    "Yedi asıl, dört yedek",
+    "Yedi asıl, iki yedek"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 79 ve YSK Tanıtım Kitapçığı (7062 sayılı Kanun m. 4): Kurul yedi asıl ve dört yedek üyeden oluşur.",
+   "source": "T.C. Anayasası m. 79; ysk.gov.tr YSK Tanıtım Kitabı"
+  },
+  {
+   "id": "vt-107",
+   "q": "Yüksek Seçim Kurulu üyelerinin kaçı Yargıtay, kaçı Danıştay Genel Kurullarınca seçilir?",
+   "choices": [
+    "Hepsi Yargıtay Genel Kurulunca",
+    "Altısı Yargıtay, beşi Danıştay",
+    "Dördü Yargıtay, yedisi Danıştay",
+    "Beşi Yargıtay, altısı Danıştay",
+    "Yedisi Yargıtay, dördü Danıştay"
+   ],
+   "answer": 1,
+   "explanation": "YSK Tanıtım Kitapçığı: Üyelerin altısı Yargıtay, beşi Danıştay Genel Kurullarınca kendi üyeleri arasından gizli oyla seçilir.",
+   "source": "ysk.gov.tr YSK Tanıtım Kitabı; Anayasa m. 79"
+  },
+  {
+   "id": "vt-108",
+   "q": "Anayasa m. 79'a göre Yüksek Seçim Kurulu kararlarına karşı ne yapılabilir?",
+   "choices": [
+    "TBMM'ye başvurulabilir",
+    "Yargıtay'a temyiz edilebilir",
+    "Danıştay'a başvurulabilir",
+    "Başka bir mercie başvurulamaz",
+    "Anayasa Mahkemesine itiraz edilebilir"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 79: Yüksek Seçim Kurulunun kararlarına karşı başka bir mercie başvurulamaz.",
+   "source": "T.C. Anayasası m. 79 (TBMM İngilizce metin, bu hüküm değişmemiştir; YSK kitapçığıyla tutarlı)"
+  },
+  {
+   "id": "vt-109",
+   "q": "Yasama dokunulmazlığının kaldırılması kararına karşı ilgili milletvekili, karar tarihinden itibaren kaç gün içinde Anayasa Mahkemesine başvurabilir?",
+   "choices": [
+    "3 gün",
+    "7 gün",
+    "15 gün",
+    "30 gün",
+    "60 gün"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa Mahkemesi sayfası: Karar tarihinden başlayarak yedi gün içinde iptal istemiyle başvurulabilir.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/genel-kurul/"
+  },
+  {
+   "id": "vt-110",
+   "q": "Anayasa Mahkemesi, milletvekilliğinin düşmesi veya dokunulmazlığın kaldırılması kararının iptali başvurusunu kaç gün içinde karara bağlar?",
+   "choices": [
+    "7 gün",
+    "15 gün",
+    "30 gün",
+    "45 gün",
+    "60 gün"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa Mahkemesi sayfası: Mahkeme bu iptal istemini onbeş gün içinde kesin olarak karara bağlar.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/genel-kurul/"
   }
  ]
 }
