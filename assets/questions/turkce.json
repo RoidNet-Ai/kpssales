@@ -2175,12 +2175,13 @@
    "id": "tr-158",
    "q": "Aşağıdakilerden hangisi, TDK yazım kurallarına göre bitişik yazılan \"ki\" örneklerinden biri değildir?",
    "choices": [
-    "Belki",
-    "Çünkü",
+    "Demek ki",
     "Oysaki",
-    "Demek ki"
+    "Hâlbuki",
+    "Belki",
+    "Çünkü"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "TDK: demek ki, kaldı ki gibi bağlaç olan ki ayrı yazılır; belki, çünkü, hâlbuki, mademki, meğerki, oysaki, sanki kalıplaşmış olduğundan bitişik yazılır.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-kinin-yazilisi/"
   },
@@ -2188,12 +2189,13 @@
    "id": "tr-159",
    "q": "Aşağıdaki cümlelerin hangisinde \"da\" bağlacı TDK kuralına uygun yazılmıştır?",
    "choices": [
-    "Gidip te gelmemek var.",
     "Ya,da sen gel.",
+    "Gelip da görmemek var.",
     "Ayşe'de geldi.",
+    "Gidip te gelmemek var.",
     "Gidip de gelmemek var."
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "TDK: Ayrı yazılan da/de hiçbir zaman ta/te biçiminde yazılmaz ve önceki kelimeden kesmeyle ayrılmaz.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/"
   },
@@ -2202,11 +2204,12 @@
    "q": "Aşağıdakilerden hangisinde para birimi TDK kuralına uygun yazılmıştır?",
    "choices": [
     "Cebimde elli LİRA vardı.",
-    "Cebimde elli lira vardı.",
+    "Cebimde elli LİRA'lık vardı.",
     "Cebimde elli Lira vardı.",
+    "Cebimde elli lira vardı.",
     "Cebimde elli Lira'lık vardı."
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "TDK: Para birimleri büyük harfle başlamaz: avro, dinar, dolar, lira, kuruş vb.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
   },
@@ -2214,12 +2217,13 @@
    "id": "tr-161",
    "q": "Aşağıdakilerin hangisinde büyük harf kullanımı TDK kuralına uygundur?",
    "choices": [
-    "van Gölü",
     "Van GÖLÜ",
     "Van Gölü",
+    "van gölü",
+    "van Gölü",
     "Van gölü"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "TDK: Yer adlarında ilk isimden sonra gelen ve deniz, nehir, göl, dağ, boğaz gibi tür bildiren ikinci isimler büyük harfle başlar.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
   },
@@ -2228,9 +2232,10 @@
    "q": "Aşağıdakilerin hangisinde büyük harf kullanımı TDK kuralına uygundur?",
    "choices": [
     "Konya İLİ",
+    "konya İli",
     "konya ili",
-    "Konya İli",
-    "Konya ili"
+    "Konya ili",
+    "Konya İli"
    ],
    "answer": 3,
    "explanation": "TDK: Özel ada dâhil olmayıp tamlama kuran şehir, il, ilçe, belde, köy gibi sözler küçük harfle başlar.",
@@ -2241,9 +2246,10 @@
    "q": "Aşağıdakilerden hangisinde kitap adı TDK kuralına uygun yazılmıştır?",
    "choices": [
     "Suç ve Ceza",
-    "Suç Ve Ceza",
     "SUÇ ve CEZA",
-    "suç ve ceza"
+    "suç ve ceza",
+    "Suç Ve ceza",
+    "Suç Ve Ceza"
    ],
    "answer": 0,
    "explanation": "TDK: Kitap adı gibi özel adlarda ve, ile, ya, veya, yahut, ki, da, de sözleri ve soru eki küçük harfle yazılır.",
@@ -2253,12 +2259,13 @@
    "id": "tr-164",
    "q": "Aşağıdakilerin hangisinde dil adı TDK kuralına uygun yazılmıştır?",
    "choices": [
-    "Almanca'Öğreniyorum.",
-    "Almanca öğreniyorum.",
+    "ALMANCA öğreniyorum.",
     "almanca öğreniyorum.",
-    "ALMANCA öğreniyorum."
+    "almanca'yı öğreniyorum.",
+    "Almanca öğreniyorum.",
+    "Almanca'Öğreniyorum."
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "TDK: Dil ve lehçe adları büyük harfle başlar: Türkçe, Almanca, İngilizce vb.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
   },
@@ -2266,12 +2273,13 @@
    "id": "tr-165",
    "q": "Aşağıdaki ifadelerden hangisinde \"doğu\" sözünün ilk harfi büyük yazılmalıdır?",
    "choices": [
-    "Doğu mistisizmi",
-    "Doğu rüzgârı esiyor",
     "Evin doğu yanı",
-    "Okulun doğu cephesi"
+    "Doğu mistisizmi",
+    "Evin doğu kapısı",
+    "Okulun doğu cephesi",
+    "Doğu rüzgârı esiyor"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "TDK: Düşünce, hayat tarzı, politika gibi anlamlar bildirdiğinde doğu ve batı sözlerinin ilk harfi büyük yazılır (Batı medeniyeti, Doğu mistisizmi).",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
   },
@@ -2279,12 +2287,13 @@
    "id": "tr-166",
    "q": "Aşağıdakilerden hangisi, TDK'ye göre kısaltma kuralına uygun yazılmıştır?",
    "choices": [
-    "TBMM",
     "T.B.M.M.",
+    "TBMM",
+    "T.b.m.m.",
     "Tbmm",
-    "T.b.m.m."
+    "tbmm"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "TDK: Kuruluş adı kısaltmaları her kelimenin ilk harfinin büyük yazılmasıyla yapılır; gelenekleşmiş T.C. ve T. dışında büyük harfli kısaltmalarda nokta kullanılmaz.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/"
   },
@@ -2292,10 +2301,11 @@
    "id": "tr-167",
    "q": "Aşağıdakilerden hangisi, büyük harflerle yapılan ve kelime gibi okunan bir kısaltmaya ek getirilişi bakımından TDK kuralına uygundur?",
    "choices": [
-    "BOTAŞ'ın'ı",
     "BOTAŞın",
+    "BOTAŞ'ın'ı",
     "BOTAŞ'ın",
-    "BOTAŞ'in"
+    "BOTAŞ'in",
+    "BOTAŞ'un"
    ],
    "answer": 2,
    "explanation": "TDK: Büyük harflerle yapılıp kelime gibi okunan kısaltmalara getirilen eklerde kısaltmanın okunuşu esas alınır: ASELSAN'da, BOTAŞ'ın, NATO'dan.",
@@ -2305,10 +2315,11 @@
    "id": "tr-168",
    "q": "\"cm\" kısaltmasına belirtme eki getirildiğinde TDK'ye göre doğru yazılış aşağıdakilerden hangisidir?",
    "choices": [
-    "cm'yı",
-    "cm'yi",
     "cm'ı",
-    "cmi"
+    "cm'yi",
+    "cmi",
+    "cm'yı",
+    "cm'i"
    ],
    "answer": 1,
    "explanation": "TDK: Küçük harflerle yapılan kısaltmalara getirilen eklerde kelimenin okunuşu esas alınır: cm'yi, kg'dan, mm'den.",
@@ -2318,12 +2329,13 @@
    "id": "tr-169",
    "q": "Aşağıdakilerin hangisinde kısaltma, TDK'ye göre doğru yazılmıştır?",
    "choices": [
+    "prof",
     "Prf.",
+    "prof.",
     "PROF",
-    "Prof.",
-    "prof."
+    "Prof."
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "TDK: Kısaltılan kelime ünvan ise ilk harf büyük olur: Prof. (Profesör), Dr. (Doktor), Av. (Avukat).",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/"
   }
