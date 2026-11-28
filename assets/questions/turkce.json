@@ -1960,6 +1960,216 @@
    "answer": 4,
    "explanation": "Paragrafta müzelerin giriş ücretinden söz edilmemiştir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
+  },
+  {
+   "id": "tr-143",
+   "q": "\"Kitabı okumadan önce kapağına uzun uzun baktı.\" cümlesinde kaç yüklem vardır?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "Cümlede tek çekimli fiil vardır: \"baktı\". \"okumadan\" zarf-fiildir ve yüklem görevi görmez.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-144",
+   "q": "\"Ali, Veli'ye kitabı verdi.\" cümlesinde dolaylı tümleç hangisidir?",
+   "choices": [
+    "Ali",
+    "kitabı",
+    "Ali, Veli'ye",
+    "Veli'ye",
+    "verdi"
+   ],
+   "answer": 3,
+   "explanation": "Yönelme (-e) hâlindeki \"Veli'ye\" dolaylı tümleçtir. \"kitabı\" belirtili nesnedir.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-145",
+   "q": "\"Gözlükçü\" sözcüğü yapısı bakımından hangisidir?",
+   "choices": [
+    "Kısaltma",
+    "Ek almamış kök",
+    "Basit",
+    "Birleşik",
+    "Türemiş"
+   ],
+   "answer": 4,
+   "explanation": "göz + -lük + -çü: sözcük iki yapım eki almıştır, bu yüzden türemiştir.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-146",
+   "q": "\"Karabiber\" sözcüğü yapısı bakımından hangisidir?",
+   "choices": [
+    "Türemiş",
+    "Basit",
+    "Yansıma",
+    "Birleşik",
+    "Ek almış kök"
+   ],
+   "answer": 3,
+   "explanation": "kara + biber: iki sözcüğün birleşmesiyle yeni bir kavram oluşmuştur, bu yüzden birleşiktir.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-147",
+   "q": "\"Evlerimizden\" sözcüğünde kaç çekim eki vardır?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "ev + -ler (çoğul) + -imiz (iyelik) + -den (ayrılma hâli): üç çekim eki vardır.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-148",
+   "q": "\"Gelecek ay tatile çıkacağız.\" cümlesinde \"gelecek\" sözcüğü hangi görevdedir?",
+   "choices": [
+    "Zarf",
+    "Sıfat (sıfat-fiil olarak \"ay\" sözcüğünü niteler)",
+    "İsim",
+    "Bağlaç",
+    "Edat"
+   ],
+   "answer": 1,
+   "explanation": "\"gelecek\" fiilden türeyen sıfat-fiildir ve \"ay\" adını niteleyerek sıfat görevi görür.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-149",
+   "q": "Aşağıdakilerin hangisinde yazım yanlışı vardır?",
+   "choices": [
+    "Hiçbir şey söylemedi.",
+    "Birkaç gün bekledik.",
+    "Her gün erkenden koştu.",
+    "Herkes zamanında geldi.",
+    "Bir çok insan toplantıya katıldı."
+   ],
+   "answer": 4,
+   "explanation": "\"birçok\" bitişik yazılır; \"bir çok\" yanlıştır. Diğer seçeneklerdeki yazımlar doğrudur.",
+   "source": "Yazım kuralı (özgün soru; TDK Yazım Kılavuzu bu oturumda açılıp doğrulanmadı)"
+  },
+  {
+   "id": "tr-150",
+   "q": "Aşağıdaki cümlelerin hangisinde zarf-fiil vardır?",
+   "choices": [
+    "Açılan kapıdan çocuk girdi.",
+    "Dün akşam eve geç geldi.",
+    "Koşarak okula yetişti.",
+    "Okumak insanı geliştirir.",
+    "Güzel bir şiiri çok beğendiği için ezberledi."
+   ],
+   "answer": 2,
+   "explanation": "\"koşarak\" -arak ekiyle kurulmuş zarf-fiildir. \"Okumak\" isim-fiil, \"açılan\" sıfat-fiildir.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-151",
+   "q": "Aşağıdaki cümlelerin hangisinde isim-fiil vardır?",
+   "choices": [
+    "Çalıştı ve sınavı kazandı.",
+    "Çalışan öğrenci başarılı oldu.",
+    "Çalışarak sınavı kazandı.",
+    "Çalışmak başarının anahtarıdır.",
+    "Çalışınca sonuç aldığını gördü."
+   ],
+   "answer": 3,
+   "explanation": "\"çalışmak\" -mak ekiyle oluşmuş isim-fiildir ve cümlenin öznesidir.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-152",
+   "q": "\"Annem pazardan elma aldı.\" cümlesinde belirtisiz nesne hangisidir?",
+   "choices": [
+    "aldı",
+    "pazardan",
+    "elma",
+    "Annem pazardan",
+    "Annem"
+   ],
+   "answer": 2,
+   "explanation": "Yapma (-i) hâli eki almayan \"elma\" belirtisiz nesnedir. \"pazardan\" dolaylı tümleçtir.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-153",
+   "q": "Aşağıdakilerden hangisi belirtisiz isim tamlamasıdır?",
+   "choices": [
+    "Çocuğun ayakkabısı",
+    "Okulun bahçesi",
+    "Gelen misafir",
+    "Okul bahçesi",
+    "Kırmızı kalem"
+   ],
+   "answer": 3,
+   "explanation": "Tamlayan eki almayan \"Okul\" ve tamlanan eki almış \"bahçesi\": belirtisiz isim tamlamasıdır.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-154",
+   "q": "Aşağıdakilerden hangisi sıfat tamlamasıdır?",
+   "choices": [
+    "Kırmızı kalem",
+    "Kalem ve defter",
+    "Kalem kutusunun kapağı",
+    "Kalemin ucu",
+    "Kalem ucu"
+   ],
+   "answer": 0,
+   "explanation": "\"Kırmızı\" \"kalem\" adını niteler: sıfat tamlaması. Diğerleri isim tamlaması veya sıralamadır.",
+   "source": "Dil bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-155",
+   "q": "\"Gözden düşmek\" deyiminin anlamı hangisidir?",
+   "choices": [
+    "Çok sevinmek",
+    "Birine zarar vermek",
+    "Görme duyusunu kaybetmek",
+    "Değerini ve itibarını yitirmek",
+    "Bir şeyi tamamen unutmak"
+   ],
+   "answer": 3,
+   "explanation": "\"Gözden düşmek\": sevgi, saygı ve değerini kaybetmek.",
+   "source": "Deyim bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-156",
+   "q": "Aşağıdaki cümlelerin hangisinde \"kırmak\" sözcüğü mecaz anlamda kullanılmıştır?",
+   "choices": [
+    "Bardağı yere düşürüp kırdı.",
+    "Rüzgâr ağacın dalını kırdı.",
+    "Sert sözleriyle onu çok kırdı.",
+    "Düşünce kolunu kırdı.",
+    "Cevizi taşla kırdı."
+   ],
+   "answer": 2,
+   "explanation": "\"kırdı\" yalnızca ilk cümlede \"üzmek, incitmek\" anlamındadır (mecaz). Diğerleri gerçek anlamdadır.",
+   "source": "Anlam bilgisi (özgün soru)"
+  },
+  {
+   "id": "tr-157",
+   "q": "Aşağıdaki cümlelerden hangisi isim cümlesidir?",
+   "choices": [
+    "Çocuklar bahçede oynuyor.",
+    "Akşam eve döndü.",
+    "Bu ev çok eski.",
+    "Kapıyı yavaşça açtı.",
+    "Yarın size geleceğim."
+   ],
+   "answer": 2,
+   "explanation": "Yüklemi isim olan (\"eski\") cümle isim cümlesidir. Diğerlerinin yüklemi fiildir.",
+   "source": "Dil bilgisi (özgün soru)"
   }
  ]
 }
