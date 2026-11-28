@@ -146,3 +146,6 @@ All items from the opened MEB Ataturk kronolojisi page (meb.gov.tr/ataturk/Hayat
 
 ## Pass 5j (tarih th-211..230)
 20 items from the opened MEB Ataturk kronolojisi page, 1881-1919 section (read in full). Spelling of the Minber newspaper follows common usage; the page writes Mimber.
+
+## Pass 5k (cografya cg-121..130)
+All from the opened MGM page Turkiye Iklim Siniflandirmasi (mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf). The PDF text extraction is out of order, so each climate type was matched to its paragraph by the stated temperatures and rainfall.

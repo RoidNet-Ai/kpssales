@@ -1484,6 +1484,146 @@
    "answer": 2,
    "explanation": "TÜİK, 9 Şubat 2026: Türkiye nüfusu 86 milyon 92 bin 168 kişi olmuştur. Bu zamana bağlı bir veridir.",
    "source": "Resmi kurum sayfası · veriportali.tuik.gov.tr/tr/press/53899"
+  },
+  {
+   "id": "cg-121",
+   "q": "Meteoroloji Genel Müdürlüğü, Türkiye'yi kaç temel iklim bölgesine ayırmıştır?",
+   "choices": [
+    "6",
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "MGM Türkiye İklim Sınıflandırması: Türkiye 5 temel iklim bölgesine ayrılmıştır.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
+  },
+  {
+   "id": "cg-122",
+   "q": "Karadeniz kıyıları boyunca iklimin en belirgin özelliği hangisidir?",
+   "choices": [
+    "Yaz kuraklığının uzun sürmesi",
+    "Yıllık yağışın 350 mm'nin altında kalması",
+    "Kışın yağışın hiç görülmemesi",
+    "Gece-gündüz sıcaklık farkının çok yüksek olması",
+    "Bütün mevsimlerin yağışlı olması"
+   ],
+   "answer": 4,
+   "explanation": "MGM Türkiye İklim Sınıflandırması: Karadeniz kıyıları boyunca bütün mevsimler yağışlıdır; yağışların çoğu sonbahar ve kış mevsiminde düşer.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
+  },
+  {
+   "id": "cg-123",
+   "q": "MGM sayfasına göre Rize ve Hopa'da yıllık yağış en fazla kaç mm'ye kadar çıkar?",
+   "choices": [
+    "1000 mm",
+    "1500 mm",
+    "600 mm",
+    "3000 mm",
+    "2200 mm"
+   ],
+   "answer": 4,
+   "explanation": "MGM Türkiye İklim Sınıflandırması: Yıllık yağış doğu ve batı kıyılarında 1000 mm'nin üzerindedir; Rize ve Hopa'da 2200 mm'ye kadar çıkar.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
+  },
+  {
+   "id": "cg-124",
+   "q": "Step ikliminin en belirgin özelliği hangisidir?",
+   "choices": [
+    "Yaz yağışlarının yıllık yağışın yarısını oluşturması",
+    "Kışların ılık geçmesi",
+    "Gece ile gündüz arasındaki sıcaklık farkının yüksek olması",
+    "Her mevsim bol yağış alması",
+    "Yıllık ortalama sıcaklığın 20°C'yi aşması"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklim Sınıflandırması: Step ikliminin en belirgin özelliği gece ile gündüz arasındaki sıcaklık farkının yüksek olmasıdır.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
+  },
+  {
+   "id": "cg-125",
+   "q": "MGM sınıflandırmasında Marmara Bölgesi'nin Karadeniz sahil kesimi dışındaki bölümünü etkileyen iklim tipi hangisidir?",
+   "choices": [
+    "Yarı-nemli Marmara iklimi",
+    "Nemli Akdeniz iklimi",
+    "Yarı-kurak Güneydoğu Anadolu iklimi",
+    "Karadeniz iklimi",
+    "Karasal Doğu Anadolu iklimi"
+   ],
+   "answer": 0,
+   "explanation": "MGM Türkiye İklim Sınıflandırması: Yarı-nemli Marmara iklimi, Karadeniz sahil kesimi hariç bütün Marmara Bölgesi'ni etkiler.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
+  },
+  {
+   "id": "cg-126",
+   "q": "Yarı-nemli Marmara ikliminde Temmuz ayı ortalama sıcaklığı yaklaşık kaç °C'dir?",
+   "choices": [
+    "23-24°C",
+    "15-16°C",
+    "8-10°C",
+    "27-28°C",
+    "30-32°C"
+   ],
+   "answer": 0,
+   "explanation": "MGM Türkiye İklim Sınıflandırması: En sıcak ay olan Temmuz'un ortalama sıcaklığı yaklaşık 23-24°C'dir; yaz sıcakları Akdeniz'deki kadar yüksek değildir.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
+  },
+  {
+   "id": "cg-127",
+   "q": "MGM sayfasına göre Türkiye'nin en kurak iklim bölgesi hangisidir?",
+   "choices": [
+    "Yarı-nemli Marmara iklimi",
+    "Karasal Doğu Anadolu iklimi",
+    "Karadeniz iklimi",
+    "Nemli Akdeniz iklimi",
+    "Yarı-kurak Güneydoğu Anadolu iklimi"
+   ],
+   "answer": 4,
+   "explanation": "MGM Türkiye İklim Sınıflandırması: Yüksek sıcaklık ve yüksek buharlaşma nedeniyle bu iklim bölgesi Türkiye'nin en kurak bölgesidir.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
+  },
+  {
+   "id": "cg-128",
+   "q": "Nemli Akdeniz ikliminde yıllık toplam yağış yaklaşık kaç mm'dir?",
+   "choices": [
+    "500 mm",
+    "1000 mm",
+    "3000 mm",
+    "2200 mm",
+    "350 mm"
+   ],
+   "answer": 1,
+   "explanation": "MGM Türkiye İklim Sınıflandırması: Nemli Akdeniz ikliminde yıllık toplam yağış 1000 mm civarındadır.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
+  },
+  {
+   "id": "cg-129",
+   "q": "Karasal Doğu Anadolu ikliminde ortalama kış sıcaklığı nasıldır?",
+   "choices": [
+    "Mevsimlere göre değişmez",
+    "8-10°C'dir",
+    "15°C civarındadır",
+    "0°C'nin altındadır",
+    "20°C'nin üzerindedir"
+   ],
+   "answer": 3,
+   "explanation": "MGM Türkiye İklim Sınıflandırması: Karasal Doğu Anadolu ikliminde ortalama kış sıcaklığı 0°C'nin altındadır; soğuk periyotta bölge kar altındadır.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
+  },
+  {
+   "id": "cg-130",
+   "q": "Yarı-kurak Orta Anadolu ikliminde ortalama yıllık yağış hangi aralıktadır?",
+   "choices": [
+    "1800-2200 mm",
+    "1000-1500 mm",
+    "100-200 mm",
+    "350-500 mm",
+    "600-800 mm"
+   ],
+   "answer": 3,
+   "explanation": "MGM Türkiye İklim Sınıflandırması: Yarı-kurak Orta Anadolu ikliminde ortalama yıllık yağış 350-500 mm arasındadır; yağışların çoğu ilkbaharda düşer.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
   }
  ]
 }
