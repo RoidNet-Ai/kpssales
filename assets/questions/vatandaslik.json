@@ -3878,6 +3878,230 @@
    "answer": 0,
    "explanation": "Anayasa m. 77 metnine göre doğru cevap: 101 inci madde.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 77)"
+  },
+  {
+   "id": "vt-288",
+   "q": "2802 sayılı Hâkimler ve Savcılar Kanunu m. 4'e göre hâkimler görevlerinde neye göre görev yaparlar?",
+   "choices": [
+    "Kamuoyu beklentisine göre",
+    "Yargıtay genelgelerine göre",
+    "Bakanlık talimatlarına göre",
+    "Mahkemelerin bağımsızlığı ve hâkimlik teminatı esaslarına göre",
+    "Başsavcının emirlerine göre"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 4 metnine göre doğru cevap: Mahkemelerin bağımsızlığı ve hâkimlik teminatı esaslarına göre.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 4)"
+  },
+  {
+   "id": "vt-289",
+   "q": "2802 sayılı Kanun m. 4'e göre yargı yetkisinin kullanılmasında mahkemelere ve hâkimlere kim emir ve talimat veremez?",
+   "choices": [
+    "Yalnızca TBMM",
+    "Yalnızca Yargıtay",
+    "Yalnızca Cumhurbaşkanı",
+    "Yalnızca Adalet Bakanı",
+    "Hiçbir organ, makam, merci veya kişi"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 4 metnine göre doğru cevap: Hiçbir organ, makam, merci veya kişi.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 4)"
+  },
+  {
+   "id": "vt-290",
+   "q": "2802 sayılı Kanun m. 4'e göre hâkimler hükmü neye göre verirler?",
+   "choices": [
+    "Önceki kararlara bağlı kalarak",
+    "Savcının talebine göre",
+    "Bakanlık görüşüne göre",
+    "Kamuoyu görüşüne göre",
+    "Anayasaya, kanuna ve hukuka uygun olarak vicdani kanaatlerine göre"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 4 metnine göre doğru cevap: Anayasaya, kanuna ve hukuka uygun olarak vicdani kanaatlerine göre.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 4)"
+  },
+  {
+   "id": "vt-291",
+   "q": "2802 sayılı Kanun m. 5'e göre Yargıtay hangi alanda yargı denetimi ve gözetimi yapar?",
+   "choices": [
+    "Anayasa Mahkemesi üzerinde",
+    "Bütün adalet mahkemeleri üzerinde",
+    "Yalnızca ceza mahkemeleri üzerinde",
+    "Yalnızca asliye mahkemeleri üzerinde",
+    "Bütün idari mahkemeler üzerinde"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 5 metnine göre doğru cevap: Bütün adalet mahkemeleri üzerinde.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 5)"
+  },
+  {
+   "id": "vt-292",
+   "q": "2802 sayılı Kanun m. 5'e göre Danıştay hangi mahkemeler üzerinde yargı denetimi ve gözetimi yapar?",
+   "choices": [
+    "Anayasa Mahkemesi",
+    "Bütün adli mahkemeler",
+    "Yalnızca askerî mahkemeler",
+    "Yalnızca vergi mahkemeleri",
+    "Bütün idari mahkemeler"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 5 metnine göre doğru cevap: Bütün idari mahkemeler.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 5)"
+  },
+  {
+   "id": "vt-293",
+   "q": "2802 sayılı Kanun m. 5'e göre Adalet Bakanı hâkim ve savcılar üzerinde hangi hakkı haizdir?",
+   "choices": [
+    "Yargı yetkisinin kullanılmasına ilişkin görevler hariç gözetim hakkını",
+    "Dava açma hakkını",
+    "Hüküm verme hakkını",
+    "Karar bozma hakkını",
+    "Karar değiştirme hakkını"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 5 metnine göre doğru cevap: Yargı yetkisinin kullanılmasına ilişkin görevler hariç gözetim hakkını.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 5)"
+  },
+  {
+   "id": "vt-294",
+   "q": "2802 sayılı Kanun m. 5'e göre hâkim ve savcılar idari görevleri yönünden hangi makama bağlıdır?",
+   "choices": [
+    "Adalet Bakanlığına",
+    "Sayıştaya",
+    "Danıştaya",
+    "Anayasa Mahkemesine",
+    "Yargıtaya"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 5 metnine göre doğru cevap: Adalet Bakanlığına.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 5)"
+  },
+  {
+   "id": "vt-295",
+   "q": "2802 sayılı Kanun m. 8'e göre hâkim ve savcı yardımcılığına atanabilmek için giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla en fazla hangi yaşı doldurmamış olmak gerekir?",
+   "choices": [
+    "Otuz",
+    "Kırk",
+    "Otuzbeş",
+    "Kırkbeş",
+    "Yirmibeş"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 8 metnine göre doğru cevap: Otuzbeş.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 8)"
+  },
+  {
+   "id": "vt-296",
+   "q": "2802 sayılı Kanun m. 8'e göre hâkim ve savcı yardımcılığına atanabilmek için hangi vatandaşlık şartı aranır?",
+   "choices": [
+    "Şart yoktur",
+    "Çifte vatandaş olmak",
+    "Yurt dışında doğmuş olmak",
+    "Doğuştan vatandaş olmak",
+    "Türk vatandaşı olmak"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 8 metnine göre doğru cevap: Türk vatandaşı olmak.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 8)"
+  },
+  {
+   "id": "vt-297",
+   "q": "2802 sayılı Kanun m. 8'e göre adli yargı hâkim ve savcı yardımcılığı için hangi fakülteden mezun olmak gerekir?",
+   "choices": [
+    "İşletme fakültesi",
+    "İlahiyat fakültesi",
+    "İktisat fakültesi",
+    "Siyasal bilgiler fakültesi",
+    "Hukuk fakültesi"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 8 metnine göre doğru cevap: Hukuk fakültesi.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 8)"
+  },
+  {
+   "id": "vt-298",
+   "q": "2802 sayılı Kanun m. 8'e göre avukatlıktan geçmek isteyenler için mesleklerinde fiilen en az kaç yıl çalışmış olmak şartı vardır?",
+   "choices": [
+    "İki yıl",
+    "Beş yıl",
+    "Bir yıl",
+    "On yıl",
+    "Üç yıl"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 8 metnine göre doğru cevap: Üç yıl.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 8)"
+  },
+  {
+   "id": "vt-299",
+   "q": "2802 sayılı Kanun m. 8'e göre avukatlıktan geçmek isteyenler için giriş sınavının yapıldığı yılın ocak ayının birinci günü itibariyle en fazla hangi yaşı doldurmamış olmak gerekir?",
+   "choices": [
+    "Kırkbeş",
+    "Otuzbeş",
+    "Otuz",
+    "Kırk",
+    "Elli"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 8 metnine göre doğru cevap: Kırkbeş.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 8)"
+  },
+  {
+   "id": "vt-300",
+   "q": "2802 sayılı Kanun m. 8'e göre hâkim ve savcı yardımcılığına atanabilmek için aşağıdaki şartlardan hangisi aranır?",
+   "choices": [
+    "Kamu haklarından yasaklı olmamak",
+    "Yabancı dil sertifikası",
+    "Yüksek lisans yapmış olmak",
+    "Evli olmak",
+    "Yönetici olmak"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 8 metnine göre doğru cevap: Kamu haklarından yasaklı olmamak.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 8)"
+  },
+  {
+   "id": "vt-301",
+   "q": "2802 sayılı Kanun m. 9'a göre yazılı yarışma sınavı ve mülakatta başarı gösterenler hangi ölçüye göre sıraya konulur?",
+   "choices": [
+    "Yaşlarına göre",
+    "Aile durumlarına göre",
+    "Kura ile",
+    "Başarı derecelerine göre",
+    "Mezuniyet yılına göre"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 9 metnine göre doğru cevap: Başarı derecelerine göre.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 9)"
+  },
+  {
+   "id": "vt-302",
+   "q": "2802 sayılı Kanun m. 9'a göre doktora yapanlar hangi sınava tabi tutulurlar?",
+   "choices": [
+    "Sadece yazılı sınava",
+    "Hiçbirine",
+    "Sadece mülakata",
+    "Sadece sözlü sınava ve staja",
+    "Hem yazılı hem mülakata"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 9 metnine göre doğru cevap: Sadece mülakata.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 9)"
+  },
+  {
+   "id": "vt-303",
+   "q": "2802 sayılı Kanun m. 3'e göre adli yargıda hâkim sayılanlardan biri hangisidir?",
+   "choices": [
+    "Avukatlar",
+    "Noterler",
+    "İcra memurları",
+    "Bilirkişiler",
+    "Yargıtay tetkik hâkimleri"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 3 metnine göre doğru cevap: Yargıtay tetkik hâkimleri.",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 3)"
   }
  ]
 }
