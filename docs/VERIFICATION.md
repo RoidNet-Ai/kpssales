@@ -152,3 +152,6 @@ All from the opened MGM page Turkiye Iklim Siniflandirmasi (mgm.gov.tr/FILES/gen
 
 ## Pass 5l
 11 vatandaşlık (vt-106..116) written from the opened anayasa.gov.tr Üyelerin Seçimi page; each fact checked against its text (composition, 2/3 and absolute majority, age 45, 20 yrs lawyer, 4-year Başkan, one election, retirement 65, 3 candidates).
+
+## Pass 5m
+11 vatandaşlık (vt-117..127) on AYM norm denetimi/iptal davası/bireysel başvuru, each fact read in the opened anayasa.gov.tr pages (norm-denetimi, 6216 sayılı Kanun m.3,35-38, İçtüzük m.64).

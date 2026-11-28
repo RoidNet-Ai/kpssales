@@ -1554,6 +1554,160 @@
    "answer": 2,
    "explanation": "AYM Üyelerin Seçimi sayfası (Anayasa m. 146): Genel kurullar her boş yer için gösterecekleri üçer aday içinden Cumhurbaşkanının seçimine sunar; en fazla oy alan üç kişi aday gösterilmiş sayılır.",
    "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/yapisi/uyelerin-secimi/"
+  },
+  {
+   "id": "vt-122",
+   "q": "Anayasa değişiklikleri Anayasa Mahkemesi tarafından hangi yönden denetlenir?",
+   "choices": [
+    "Yalnızca yetki bakımından",
+    "Yalnızca şekil bakımından",
+    "Yalnızca esas bakımından",
+    "Hem şekil hem esas bakımından",
+    "Hiçbir yönden denetlenemez"
+   ],
+   "answer": 1,
+   "explanation": "AYM norm denetimi sayfası: Anayasa değişikliklerini sadece şekil bakımından inceler ve denetler.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/gorev-ve-yetkileri/norm-denetimi/"
+  },
+  {
+   "id": "vt-123",
+   "q": "Aşağıdakilerden hangisi hakkında Anayasa Mahkemesine iptal davası açılamaz?",
+   "choices": [
+    "Usulüne göre yürürlüğe konulmuş uluslararası antlaşmalar",
+    "Cumhurbaşkanlığı kararnameleri",
+    "Kanunlar",
+    "TBMM İçtüzüğü",
+    "Olağan dönemde çıkarılan Cumhurbaşkanlığı kararnameleri"
+   ],
+   "answer": 0,
+   "explanation": "AYM norm denetimi sayfası: Usulüne göre yürürlüğe konulmuş uluslararası antlaşmalar ile olağanüstü hâl ve savaş hâlinde çıkarılan Cumhurbaşkanlığı kararnameleri hakkında dava açılamaz.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mahkeme/gorev-ve-yetkileri/norm-denetimi/"
+  },
+  {
+   "id": "vt-124",
+   "q": "Doğrudan iptal davası açma hakkı, iptali istenen kanunun Resmî Gazete'de yayımlanmasından başlayarak kaç gün sonra düşer?",
+   "choices": [
+    "10 gün",
+    "15 gün",
+    "30 gün",
+    "60 gün",
+    "90 gün"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 151 ve 6216 sayılı Kanun m. 37: esas yönünden iptal davası hakkı yayımdan başlayarak altmış gün sonra düşer.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/kanun/ (6216 sayılı Kanun)"
+  },
+  {
+   "id": "vt-125",
+   "q": "Kanunların şekil yönünden Anayasaya aykırılığı iddiasıyla iptal davası, Resmî Gazete'de yayımdan başlayarak kaç gün içinde açılmalıdır?",
+   "choices": [
+    "5 gün",
+    "10 gün",
+    "30 gün",
+    "60 gün",
+    "90 gün"
+   ],
+   "answer": 1,
+   "explanation": "6216 sayılı Kanun m. 37: şekil yönünden iptal davası hakkı yayımdan başlayarak on gün sonra düşer.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/kanun/ (6216 sayılı Kanun)"
+  },
+  {
+   "id": "vt-126",
+   "q": "Siyasi parti gruplarının iptal davası açması için grup genel kurulunun hangi çoğunlukla karar alması gerekir?",
+   "choices": [
+    "Üye tamsayısının beşte biri",
+    "Üye tamsayısının salt çoğunluğu",
+    "Üye tamsayısının üçte ikisi",
+    "Oybirliği",
+    "Katılanların salt çoğunluğu"
+   ],
+   "answer": 1,
+   "explanation": "6216 sayılı Kanun m. 38: dava, grup genel kurulunun üye tam sayısının salt çoğunluğu ile alacağı karar üzerine açılır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/kanun/ (6216 sayılı Kanun)"
+  },
+  {
+   "id": "vt-127",
+   "q": "Anayasa Mahkemesine bireysel başvuru, başvuru yollarının tüketildiği tarihten itibaren kaç gün içinde yapılmalıdır?",
+   "choices": [
+    "10 gün",
+    "15 gün",
+    "30 gün",
+    "60 gün",
+    "90 gün"
+   ],
+   "answer": 2,
+   "explanation": "AYM İçtüzüğü m. 64: bireysel başvuru, başvuru yollarının tüketildiği tarihten itibaren otuz gün içinde yapılır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/ictuzuk/"
+  },
+  {
+   "id": "vt-128",
+   "q": "Anayasa Mahkemesinin itiraz yoluyla (somut norm denetimi) kendisine gelen işleri karara bağlama süresi, işin noksansız gelişinden itibaren ne kadardır?",
+   "choices": [
+    "1 ay",
+    "1 yıl",
+    "3 ay",
+    "5 ay",
+    "6 ay"
+   ],
+   "answer": 3,
+   "explanation": "6216 sayılı Kanun m. 3 sayfası ve ilgili madde metni: AYM işin kendisine noksansız gelişinden başlayarak beş ay içinde kararını verir.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/kanun/ (6216 sayılı Kanun)"
+  },
+  {
+   "id": "vt-129",
+   "q": "Cumhurbaşkanını görevleriyle ilgili suçlardan dolayı yargılayan yargı yeri hangisidir?",
+   "choices": [
+    "Danıştay",
+    "Anayasa Mahkemesi (Yüce Divan)",
+    "Sayıştay",
+    "Yargıtay Ceza Genel Kurulu",
+    "Uyuşmazlık Mahkemesi"
+   ],
+   "answer": 1,
+   "explanation": "6216 sayılı Kanun m. 3/ç: Cumhurbaşkanı, bakanlar ve üst yargı mensupları görevleriyle ilgili suçlardan dolayı AYM tarafından Yüce Divan sıfatıyla yargılanır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/kanun/ (6216 sayılı Kanun)"
+  },
+  {
+   "id": "vt-130",
+   "q": "Aşağıdakilerden hangisi Anayasa Mahkemesinin Yüce Divan sıfatıyla yargıladığı makamlardan biridir?",
+   "choices": [
+    "Belediye başkanları",
+    "Yükseköğretim Kurulu Başkanı",
+    "Valiler",
+    "Genelkurmay Başkanı",
+    "Diyanet İşleri Başkanı"
+   ],
+   "answer": 3,
+   "explanation": "6216 sayılı Kanun m. 3/ç: Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri komutanları listede yer alır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/kanun/ (6216 sayılı Kanun)"
+  },
+  {
+   "id": "vt-131",
+   "q": "Siyasi partilerin kapatılmasına ilişkin davalara bakan yargı yeri hangisidir?",
+   "choices": [
+    "Anayasa Mahkemesi",
+    "Sayıştay",
+    "Danıştay",
+    "Yüksek Seçim Kurulu",
+    "Yargıtay"
+   ],
+   "answer": 0,
+   "explanation": "6216 sayılı Kanun m. 3/d: siyasi partilerin kapatılmasına ve devlet yardımından yoksun bırakılmasına ilişkin davalar AYM'nin görevidir.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/kanun/ (6216 sayılı Kanun)"
+  },
+  {
+   "id": "vt-132",
+   "q": "İptal davası dilekçesinde, aşağıdakilerden hangisinin belirtilmesi zorunludur?",
+   "choices": [
+    "Davalı olarak gösterilen kişi",
+    "İptali istenen hükümlerin Anayasanın hangi maddelerine aykırı olduğu ve gerekçeleri",
+    "Davacının siyasi görüşü",
+    "Tanık listesi",
+    "Yargılama giderlerinin miktarı"
+   ],
+   "answer": 1,
+   "explanation": "6216 sayılı Kanun m. 38/6: Anayasaya aykırılığı ileri sürülen hükümlerin hangi maddelere aykırı olduğu ve gerekçeleri belirtilmelidir.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/kanun/ (6216 sayılı Kanun)"
   }
  ]
 }
