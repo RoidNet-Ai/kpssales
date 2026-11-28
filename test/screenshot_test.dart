@@ -11,6 +11,10 @@ import 'package:kpssales/features/home/home_page.dart';
 import 'package:kpssales/features/quiz/quiz_page.dart';
 import 'package:kpssales/features/quiz/session.dart';
 import 'package:kpssales/features/stats/stats_page.dart';
+import 'package:kpssales/features/practice/practice_page.dart';
+import 'package:kpssales/features/review/review_page.dart';
+import 'package:kpssales/features/settings/settings_page.dart';
+import 'package:kpssales/features/search/search_page.dart';
 import 'package:kpssales/core/data/question_repository.dart';
 import 'package:kpssales/core/state/app_state.dart';
 import 'package:kpssales/core/theme/app_theme.dart';
@@ -37,8 +41,9 @@ Future<void> _loadFonts() async {
 Future<void> _pumpScreen(
   WidgetTester tester,
   Widget child,
-  SharedPreferences prefs,
-) async {
+  SharedPreferences prefs, {
+  Brightness brightness = Brightness.light,
+}) async {
   // Phone logical size (390x844 dp) at 3x so store-frame text reads
   // like a real phone, not a tablet.
   tester.view.physicalSize = const Size(1170, 2532);
@@ -49,7 +54,7 @@ Future<void> _pumpScreen(
       overrides: [prefsProvider.overrideWithValue(prefs)],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        theme: AppTheme.build(Brightness.light),
+        theme: AppTheme.build(brightness),
         home: child,
       ),
     ),
@@ -65,9 +70,10 @@ Future<void> _snap(
   WidgetTester tester,
   Widget child,
   SharedPreferences prefs,
-  String name,
-) async {
-  await _pumpScreen(tester, child, prefs);
+  String name, {
+  Brightness brightness = Brightness.light,
+}) async {
+  await _pumpScreen(tester, child, prefs, brightness: brightness);
   await expectLater(
     find.byType(MaterialApp),
     matchesGoldenFile('screenshots/$name.png'),
@@ -153,5 +159,29 @@ void main() {
 
     await _snap(tester, const ExamPage(), prefs, '04_exam');
     await _snap(tester, const StatsPage(), prefs, '05_stats');
+    await _snap(tester, const PracticePage(), prefs, '06_practice');
+    // Review tab: show the populated error notebook, not the empty today tab.
+    await _pumpScreen(tester, const ReviewPage(), prefs);
+    await tester.tap(find.textContaining('Hata defteri'));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('screenshots/07_review.png'),
+    );
+    await _snap(tester, const SettingsPage(), prefs, '08_settings');
+
+    // Search with a real query so results lead the frame.
+    await _pumpScreen(tester, const SearchPage(), prefs);
+    await tester.enterText(find.byType(TextField), 'denklem');
+    await tester.pumpAndSettle();
+    await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 1)));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('screenshots/09_search.png'),
+    );
+
+    await _snap(tester, const HomePage(), prefs, '10_home_dark',
+        brightness: Brightness.dark);
   });
 }
