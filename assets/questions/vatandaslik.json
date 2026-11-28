@@ -2520,6 +2520,888 @@
    "answer": 0,
    "explanation": "Anayasa m. 68 metnine göre doğru cevap: Önceden izin almadan kurulurlar.",
    "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 68)"
+  },
+  {
+   "id": "vt-191",
+   "q": "Anayasa m. 77'ye göre TBMM ve Cumhurbaşkanlığı seçimleri kaç yılda bir yapılır?",
+   "choices": [
+    "İki yılda bir",
+    "Altı yılda bir",
+    "Yedi yılda bir",
+    "Dört yılda bir",
+    "Beş yılda bir"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 77 metnine göre doğru cevap: Beş yılda bir.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 77)"
+  },
+  {
+   "id": "vt-192",
+   "q": "Anayasa m. 77'ye göre TBMM ve Cumhurbaşkanlığı seçimleri nasıl yapılır?",
+   "choices": [
+    "Aynı günde",
+    "Ayrı yıllarda",
+    "Yılın ilk gününde",
+    "Cumhurbaşkanlığı seçimi önce",
+    "Altı ay arayla"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 77 metnine göre doğru cevap: Aynı günde.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 77)"
+  },
+  {
+   "id": "vt-193",
+   "q": "Anayasa m. 77'ye göre süresi biten milletvekili için hangisi doğrudur?",
+   "choices": [
+    "Yalnızca bakan olabilir",
+    "Yalnızca bir kez seçilebilir",
+    "İki dönem ara vermelidir",
+    "Yeniden seçilemez",
+    "Yeniden seçilebilir"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 77 metnine göre doğru cevap: Yeniden seçilebilir.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 77)"
+  },
+  {
+   "id": "vt-194",
+   "q": "Aşağıdakilerden hangisi TBMM'nin görev ve yetkilerindendir?",
+   "choices": [
+    "Yönetmelik çıkarmak",
+    "Kanunları yayımlamak",
+    "Bakanları atamak",
+    "Kanun koymak, değiştirmek ve kaldırmak",
+    "Milletlerarası andlaşmaları onaylamak"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 87 metnine göre doğru cevap: Kanun koymak, değiştirmek ve kaldırmak.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 87)"
+  },
+  {
+   "id": "vt-195",
+   "q": "Anayasa m. 87'ye göre savaş ilânına kim karar verir?",
+   "choices": [
+    "Anayasa Mahkemesi",
+    "Cumhurbaşkanı",
+    "Türkiye Büyük Millet Meclisi",
+    "Genelkurmay Başkanı",
+    "Millî Güvenlik Kurulu"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 87 metnine göre doğru cevap: Türkiye Büyük Millet Meclisi.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 87)"
+  },
+  {
+   "id": "vt-196",
+   "q": "Anayasa m. 87'ye göre genel ve özel af ilânı için TBMM üye tamsayısının hangi çoğunluğu gerekir?",
+   "choices": [
+    "Üçte bir",
+    "Beşte üç",
+    "Üçte iki",
+    "Dörtte üç",
+    "Salt çoğunluk"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 87 metnine göre doğru cevap: Beşte üç.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 87)"
+  },
+  {
+   "id": "vt-197",
+   "q": "Anayasa m. 87'ye göre para basılmasına kim karar verir?",
+   "choices": [
+    "Türkiye Büyük Millet Meclisi",
+    "Merkez Bankası",
+    "Cumhurbaşkanı",
+    "Hazine",
+    "Maliye Bakanı"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 87 metnine göre doğru cevap: Türkiye Büyük Millet Meclisi.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 87)"
+  },
+  {
+   "id": "vt-198",
+   "q": "Anayasa m. 98'e göre TBMM bilgi edinme ve denetleme yetkisini hangi yollarla kullanır?",
+   "choices": [
+    "Yalnızca gensoru",
+    "Kanun hükmünde kararname",
+    "Güvensizlik oyu ve gensoru",
+    "Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı soru",
+    "Yalnızca bütçe görüşmesi"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 98 metnine göre doğru cevap: Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı soru.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 98)"
+  },
+  {
+   "id": "vt-199",
+   "q": "Anayasa m. 98'e göre yazılı soru en geç kaç gün içinde cevaplanır?",
+   "choices": [
+    "Kırk beş gün",
+    "Onbeş gün",
+    "Üç gün",
+    "Yedi gün",
+    "Otuz gün"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 98 metnine göre doğru cevap: Onbeş gün.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 98)"
+  },
+  {
+   "id": "vt-200",
+   "q": "Anayasa m. 98'e göre belli bir konuda bilgi edinmek için yapılan inceleme hangisidir?",
+   "choices": [
+    "Meclis araştırması",
+    "Meclis soruşturması",
+    "Gensoru",
+    "Genel görüşme",
+    "Yazılı soru"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 98 metnine göre doğru cevap: Meclis araştırması.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 98)"
+  },
+  {
+   "id": "vt-201",
+   "q": "Anayasa m. 98'e göre toplumu ve Devlet faaliyetlerini ilgilendiren belli bir konunun Genel Kurulda görüşülmesi hangisidir?",
+   "choices": [
+    "Meclis soruşturması",
+    "Genel görüşme",
+    "Meclis araştırması",
+    "Seçim",
+    "Yazılı soru"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 98 metnine göre doğru cevap: Genel görüşme.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 98)"
+  },
+  {
+   "id": "vt-202",
+   "q": "Anayasa m. 98'e göre Meclis soruşturması kimler hakkında yapılır?",
+   "choices": [
+    "Üst kademe kamu yöneticileri",
+    "Cumhurbaşkanı yardımcıları ve bakanlar",
+    "Valiler",
+    "Milletvekilleri",
+    "Hâkimler"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 98 metnine göre doğru cevap: Cumhurbaşkanı yardımcıları ve bakanlar.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 98)"
+  },
+  {
+   "id": "vt-203",
+   "q": "Anayasa m. 101'e göre Cumhurbaşkanı seçilebilmek için en az kaç yaşını doldurmuş olmak gerekir?",
+   "choices": [
+    "Kırk beş",
+    "Elli",
+    "Kırk",
+    "Otuz",
+    "Otuz beş"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Kırk.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-204",
+   "q": "Anayasa m. 101'e göre Cumhurbaşkanı adayı hangi öğrenim şartını taşımalıdır?",
+   "choices": [
+    "Lise mezunu olmak",
+    "Hukuk fakültesi mezunu olmak",
+    "İlköğretim mezunu olmak",
+    "Yüksek lisans yapmış olmak",
+    "Yükseköğrenim yapmış olmak"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Yükseköğrenim yapmış olmak.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-205",
+   "q": "Anayasa m. 101'e göre Cumhurbaşkanı nasıl seçilir?",
+   "choices": [
+    "Doğrudan halk tarafından",
+    "Anayasa Mahkemesi tarafından",
+    "Millî Güvenlik Kurulu tarafından",
+    "Yüksek Seçim Kurulu tarafından",
+    "TBMM tarafından"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Doğrudan halk tarafından.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-206",
+   "q": "Anayasa m. 101'e göre Cumhurbaşkanının görev süresi kaç yıldır?",
+   "choices": [
+    "Beş",
+    "On",
+    "Altı",
+    "Dört",
+    "Yedi"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Beş.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-207",
+   "q": "Anayasa m. 101'e göre bir kimse en fazla kaç defa Cumhurbaşkanı seçilebilir?",
+   "choices": [
+    "İki",
+    "Bir",
+    "Sınırsız",
+    "Üç",
+    "Dört"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: İki.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-208",
+   "q": "Anayasa m. 101'e göre Cumhurbaşkanlığına en az kaç seçmen aday gösterebilir?",
+   "choices": [
+    "Yüz bin",
+    "Elli bin",
+    "İki yüz bin",
+    "On bin",
+    "Bir milyon"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Yüz bin.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-209",
+   "q": "Anayasa m. 101'e göre son genel seçimde toplam geçerli oyların en az yüzde kaçını almış siyasi partiler Cumhurbaşkanı adayı gösterebilir?",
+   "choices": [
+    "Yüzde on",
+    "Yüzde yedi",
+    "Yüzde beş",
+    "Yüzde yirmi",
+    "Yüzde üç"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Yüzde beş.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-210",
+   "q": "Anayasa m. 101'e göre ilk turda gerekli çoğunluk sağlanamazsa ikinci oylama ne zaman yapılır?",
+   "choices": [
+    "Yüz gün sonra",
+    "Ertesi gün",
+    "Bir ay sonra",
+    "İlk oylamayı izleyen ilk cumartesi",
+    "İlk oylamayı izleyen ikinci pazar günü"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: İlk oylamayı izleyen ikinci pazar günü.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-211",
+   "q": "Anayasa m. 101'e göre ikinci oylamaya kaç aday katılır?",
+   "choices": [
+    "İlk oylamada en çok oy almış iki aday",
+    "Üç aday",
+    "Bütün adaylar",
+    "En az oy alan iki aday",
+    "Yalnızca bağımsız adaylar"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: İlk oylamada en çok oy almış iki aday.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-212",
+   "q": "Anayasa m. 101'e göre Cumhurbaşkanı seçilen milletvekilinin TBMM üyeliği ne olur?",
+   "choices": [
+    "Askıya alınır",
+    "Sona erer",
+    "Yedeğe devredilir",
+    "Bir yıl sürer",
+    "Devam eder"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Sona erer.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-213",
+   "q": "Anayasa m. 101'e göre ilk oylamada Cumhurbaşkanı seçilmek için gerekli çoğunluk nedir?",
+   "choices": [
+    "Geçerli oyların salt çoğunluğu",
+    "Kayıtlı seçmenlerin salt çoğunluğu",
+    "Geçerli oyların beşte üçü",
+    "Geçerli oyların üçte ikisi",
+    "Geçerli oyların yüzde otuzu"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Geçerli oyların salt çoğunluğu.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-214",
+   "q": "Anayasa m. 101'e göre seçimlerin tamamlanamaması hâlinde yenisi göreve başlayıncaya kadar kim görevine devam eder?",
+   "choices": [
+    "TBMM Başkanı",
+    "Cumhurbaşkanı yardımcısı",
+    "Mevcut Cumhurbaşkanı",
+    "Yüksek Seçim Kurulu Başkanı",
+    "Anayasa Mahkemesi Başkanı"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Mevcut Cumhurbaşkanı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
+  },
+  {
+   "id": "vt-215",
+   "q": "Anayasa m. 104'e göre Devletin başı kimdir?",
+   "choices": [
+    "Cumhurbaşkanı",
+    "Yargıtay Başkanı",
+    "TBMM Başkanı",
+    "Cumhurbaşkanı yardımcısı",
+    "Genelkurmay Başkanı"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-216",
+   "q": "Anayasa m. 104'e göre yürütme yetkisi kime aittir?",
+   "choices": [
+    "Danıştaya",
+    "Yargıtaya",
+    "TBMM'ye",
+    "Bakanlar Kuruluna",
+    "Cumhurbaşkanına"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanına.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-217",
+   "q": "Anayasa m. 104'e göre Cumhurbaşkanı Türk Silahlı Kuvvetlerinin Başkomutanlığını kim adına temsil eder?",
+   "choices": [
+    "Anayasa Mahkemesi adına",
+    "Türkiye Büyük Millet Meclisi adına",
+    "Genelkurmay adına",
+    "Millî Savunma Bakanı adına",
+    "Hükümet adına"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Türkiye Büyük Millet Meclisi adına.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-218",
+   "q": "Anayasa m. 104'e göre Cumhurbaşkanı yardımcıları ile bakanları kim atar ve görevlerine son verir?",
+   "choices": [
+    "Yüksek Seçim Kurulu",
+    "Başbakan",
+    "TBMM",
+    "Cumhurbaşkanı",
+    "Danıştay"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-219",
+   "q": "Anayasa m. 104'e göre Cumhurbaşkanı aşağıdakilerden hangisini yapar?",
+   "choices": [
+    "Bütçeyi kabul eder",
+    "Mahkeme kararlarını bozar",
+    "Kanunları yayımlar",
+    "Kanun çıkarır",
+    "Milletvekili seçer"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Kanunları yayımlar.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-220",
+   "q": "Anayasa m. 104'e göre Cumhurbaşkanı kanunları Anayasaya aykırılık gerekçesiyle hangi mercide iptal davası ile götürebilir?",
+   "choices": [
+    "Danıştayda",
+    "Sayıştayda",
+    "Anayasa Mahkemesinde",
+    "Yargıtayda",
+    "Uyuşmazlık Mahkemesinde"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Anayasa Mahkemesinde.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-221",
+   "q": "Anayasa m. 104'e göre milletlerarası andlaşmaları kim onaylar ve yayımlar?",
+   "choices": [
+    "Cumhurbaşkanı",
+    "Dışişleri Bakanı",
+    "Anayasa Mahkemesi",
+    "TBMM Başkanı",
+    "Yüksek Seçim Kurulu"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-222",
+   "q": "Anayasa m. 104'e göre Cumhurbaşkanı kimler lehine cezaların hafifletilmesi veya kaldırılması yetkisini kullanır?",
+   "choices": [
+    "Yalnızca yabancı hükümlülerin",
+    "Bütün hükümlülerin",
+    "Sürekli hastalık, sakatlık ve kocama sebebiyle kişilerin",
+    "Yalnızca memurların",
+    "Yalnızca bakanların"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Sürekli hastalık, sakatlık ve kocama sebebiyle kişilerin.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-223",
+   "q": "Anayasa m. 104'e göre Cumhurbaşkanlığı kararnamesi hangi konuda çıkarılabilir?",
+   "choices": [
+    "Siyasi haklar konusunda",
+    "Yalnızca bütçe konusunda",
+    "Yasama yetkisine ilişkin konularda",
+    "Yürütme yetkisine ilişkin konularda",
+    "Yargı yetkisine ilişkin konularda"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Yürütme yetkisine ilişkin konularda.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-224",
+   "q": "Anayasa m. 104'e göre temel haklar ve siyasi haklar hangi yolla düzenlenemez?",
+   "choices": [
+    "Cumhurbaşkanlığı kararnamesiyle",
+    "Kanunla",
+    "Anayasayla",
+    "Anayasa değişikliğiyle",
+    "Milletlerarası andlaşmayla"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanlığı kararnamesiyle.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-225",
+   "q": "Anayasa m. 104'e göre kararnameler ve yönetmelikler yayımdan sonraki tarih belirlenmemişse ne zaman yürürlüğe girer?",
+   "choices": [
+    "Yayımdan 45 gün sonra",
+    "Resmî Gazetede yayımlandıkları gün",
+    "Yayımdan bir ay sonra",
+    "TBMM onayından sonra",
+    "Yayımdan 15 gün sonra"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Resmî Gazetede yayımlandıkları gün.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-226",
+   "q": "Anayasa m. 104'e göre Cumhurbaşkanı yasama yılının ilk günü TBMM'de ne yapar?",
+   "choices": [
+    "Yemin eder",
+    "Kanun teklifi okur",
+    "Bütçeyi sunar",
+    "Gerekli gördüğü takdirde açılış konuşması yapar",
+    "Güvenoyu ister"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Gerekli gördüğü takdirde açılış konuşması yapar.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-227",
+   "q": "Anayasa m. 104'e göre Cumhurbaşkanı Anayasa değişikliklerine ilişkin kanunları gerekli gördüğü takdirde neye sunar?",
+   "choices": [
+    "Askerî Yargıtaya",
+    "Anayasa Mahkemesine",
+    "Danıştaya",
+    "Halkoyuna",
+    "Yüksek Seçim Kuruluna"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Halkoyuna.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-228",
+   "q": "Anayasa m. 104'e göre Türk Silahlı Kuvvetlerinin kullanılmasına kim karar verir?",
+   "choices": [
+    "Genelkurmay Başkanı",
+    "TBMM Başkanı",
+    "Cumhurbaşkanı",
+    "Millî Güvenlik Kurulu",
+    "Millî Savunma Bakanı"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
+  },
+  {
+   "id": "vt-229",
+   "q": "Anayasa m. 105'e göre Cumhurbaşkanı hakkında soruşturma açılması istenmesi için TBMM üye tamsayısının kaçının önergesi gerekir?",
+   "choices": [
+    "Salt çoğunluğunun",
+    "Yarısından azının",
+    "Onda birinin",
+    "Üçte ikisinin",
+    "Beşte üçünün"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Salt çoğunluğunun.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
+  },
+  {
+   "id": "vt-230",
+   "q": "Anayasa m. 105'e göre Meclis soruşturma önergesini en geç ne kadar sürede görüşür?",
+   "choices": [
+    "On gün içinde",
+    "Üç ay içinde",
+    "Altı ay içinde",
+    "Bir ay içinde",
+    "Bir hafta içinde"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Bir ay içinde.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
+  },
+  {
+   "id": "vt-231",
+   "q": "Anayasa m. 105'e göre soruşturma açılmasına karar verilmesi için TBMM üye tamsayısının kaçının gizli oyu gerekir?",
+   "choices": [
+    "Dörtte üçünün",
+    "Üçte ikisinin",
+    "Salt çoğunluğunun",
+    "Beşte üçünün",
+    "Üçte birinin"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Beşte üçünün.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
+  },
+  {
+   "id": "vt-232",
+   "q": "Anayasa m. 105'e göre soruşturmayı yapan komisyon kaç kişiden oluşur?",
+   "choices": [
+    "Onbeş",
+    "Yedi",
+    "Yirmi bir",
+    "Otuz",
+    "On bir"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Onbeş.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
+  },
+  {
+   "id": "vt-233",
+   "q": "Anayasa m. 105'e göre komisyon soruşturma raporunu en geç ne kadar sürede sunar?",
+   "choices": [
+    "Yedi gün içinde",
+    "İki ay içinde",
+    "Bir yıl içinde",
+    "Bir hafta içinde",
+    "On beş gün içinde"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 105 metnine göre doğru cevap: İki ay içinde.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
+  },
+  {
+   "id": "vt-234",
+   "q": "Anayasa m. 105'e göre Cumhurbaşkanının Yüce Divana sevki için TBMM üye tamsayısının kaçının gizli oyu gerekir?",
+   "choices": [
+    "Üçte ikisinin",
+    "Salt çoğunluğunun",
+    "Yarısının",
+    "Dörtte üçünün",
+    "Beşte üçünün"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Üçte ikisinin.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
+  },
+  {
+   "id": "vt-235",
+   "q": "Anayasa m. 105'e göre Yüce Divan yargılaması kaç ay içinde tamamlanır?",
+   "choices": [
+    "Üç ay",
+    "Bir ay",
+    "On iki ay",
+    "İki ay",
+    "Altı ay"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Üç ay.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
+  },
+  {
+   "id": "vt-236",
+   "q": "Anayasa m. 105'e göre hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı neyi yapamaz?",
+   "choices": [
+    "Bakan atayamaz",
+    "Kanun yayımlayamaz",
+    "Yurt dışına çıkamaz",
+    "Yemin edemez",
+    "Seçim kararı alamaz"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Seçim kararı alamaz.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
+  },
+  {
+   "id": "vt-237",
+   "q": "Anayasa m. 105'e göre Yüce Divanda seçilmeye engel bir suçtan mahkûm edilen Cumhurbaşkanının görevi ne olur?",
+   "choices": [
+    "Devam eder",
+    "Sona erer",
+    "Bir yıl ertelenir",
+    "Askıya alınır",
+    "Yardımcısına devredilir"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Sona erer.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
+  },
+  {
+   "id": "vt-238",
+   "q": "Anayasa m. 106'ya göre Cumhurbaşkanlığı makamının boşalması hâlinde kaç gün içinde Cumhurbaşkanı seçimi yapılır?",
+   "choices": [
+    "On beş gün",
+    "Otuz gün",
+    "Altmış gün",
+    "Kırkbeş gün",
+    "Doksan gün"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 106 metnine göre doğru cevap: Kırkbeş gün.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 106)"
+  },
+  {
+   "id": "vt-239",
+   "q": "Anayasa m. 106'ya göre Cumhurbaşkanlığı boşaldığında yenisi seçilene kadar kim vekâlet eder?",
+   "choices": [
+    "Cumhurbaşkanı yardımcısı",
+    "Başbakan",
+    "Yargıtay Başkanı",
+    "Anayasa Mahkemesi Başkanı",
+    "TBMM Başkanı"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 106 metnine göre doğru cevap: Cumhurbaşkanı yardımcısı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 106)"
+  },
+  {
+   "id": "vt-240",
+   "q": "Anayasa m. 106'ya göre Cumhurbaşkanı seçildikten sonra kaç Cumhurbaşkanı yardımcısı atayabilir?",
+   "choices": [
+    "Tam üç",
+    "Yalnızca bir",
+    "Bir veya daha fazla",
+    "Hiç atayamaz",
+    "Tam iki"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 106 metnine göre doğru cevap: Bir veya daha fazla.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 106)"
+  },
+  {
+   "id": "vt-241",
+   "q": "Anayasa m. 106'ya göre Cumhurbaşkanı yardımcıları ve bakanlar kime karşı sorumludur?",
+   "choices": [
+    "Anayasa Mahkemesine",
+    "Danıştaya",
+    "TBMM'ye",
+    "Cumhurbaşkanına",
+    "Yüksek Seçim Kuruluna"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 106 metnine göre doğru cevap: Cumhurbaşkanına.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 106)"
+  },
+  {
+   "id": "vt-242",
+   "q": "Anayasa m. 106'ya göre TBMM üyeleri Cumhurbaşkanı yardımcısı veya bakan olarak atanırlarsa üyelikleri ne olur?",
+   "choices": [
+    "Sona erer",
+    "Bir yıl korunur",
+    "Devam eder",
+    "Yedeğe geçer",
+    "Askıya alınır"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 106 metnine göre doğru cevap: Sona erer.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 106)"
+  },
+  {
+   "id": "vt-243",
+   "q": "Anayasa m. 106'ya göre bakanlıkların kurulması ve kaldırılması hangi yolla düzenlenir?",
+   "choices": [
+    "Yönetmelikle",
+    "TBMM kararıyla",
+    "Genelgeyle",
+    "Cumhurbaşkanlığı kararnamesiyle",
+    "Anayasa Mahkemesi kararıyla"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 106 metnine göre doğru cevap: Cumhurbaşkanlığı kararnamesiyle.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 106)"
+  },
+  {
+   "id": "vt-244",
+   "q": "Anayasa m. 106'ya göre Cumhurbaşkanı yardımcıları ve bakanlar kimler arasından atanır?",
+   "choices": [
+    "Yalnızca hukukçular arasından",
+    "Yalnızca üst yöneticiler arasından",
+    "Yalnızca milletvekilleri arasından",
+    "Milletvekili seçilme yeterliliğine sahip olanlar arasından",
+    "Yalnızca askerler arasından"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 106 metnine göre doğru cevap: Milletvekili seçilme yeterliliğine sahip olanlar arasından.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 106)"
+  },
+  {
+   "id": "vt-245",
+   "q": "Anayasa m. 116'ya göre TBMM seçimlerin yenilenmesine hangi çoğunlukla karar verebilir?",
+   "choices": [
+    "Salt çoğunluk",
+    "Üçte iki",
+    "Üye tamsayısının beşte üçü",
+    "Üçte bir",
+    "Dörtte üç"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 116 metnine göre doğru cevap: Üye tamsayısının beşte üçü.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 116)"
+  },
+  {
+   "id": "vt-246",
+   "q": "Anayasa m. 116'ya göre seçimlerin yenilenmesi kararıyla TBMM seçimi ile hangi seçim birlikte yapılır?",
+   "choices": [
+    "Referandum",
+    "Cumhurbaşkanlığı seçimi",
+    "Yerel seçim",
+    "Muhtarlık seçimi",
+    "Senato seçimi"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 116 metnine göre doğru cevap: Cumhurbaşkanlığı seçimi.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 116)"
+  },
+  {
+   "id": "vt-247",
+   "q": "Anayasa m. 116'ya göre bu şekilde seçilen Meclis ve Cumhurbaşkanının görev süresi kaç yıldır?",
+   "choices": [
+    "Altı yıl",
+    "Yedi yıl",
+    "Üç yıl",
+    "Dört yıl",
+    "Beş yıl"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 116 metnine göre doğru cevap: Beş yıl.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 116)"
+  },
+  {
+   "id": "vt-248",
+   "q": "Anayasa m. 116'ya göre Cumhurbaşkanının ikinci döneminde Meclis seçimlerin yenilenmesine karar verirse Cumhurbaşkanı ne yapabilir?",
+   "choices": [
+    "Bir defa daha aday olabilir",
+    "Yalnızca bakan olabilir",
+    "İki defa daha aday olabilir",
+    "Yalnızca milletvekili adayı olabilir",
+    "Aday olamaz"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 116 metnine göre doğru cevap: Bir defa daha aday olabilir.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 116)"
+  },
+  {
+   "id": "vt-249",
+   "q": "Anayasa m. 119'a göre olağanüstü hâli kim ilan eder?",
+   "choices": [
+    "İçişleri Bakanı",
+    "Genelkurmay Başkanı",
+    "Cumhurbaşkanı",
+    "Millî Güvenlik Kurulu",
+    "TBMM"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 119 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 119)"
+  },
+  {
+   "id": "vt-250",
+   "q": "Anayasa m. 119'a göre olağanüstü hâl ilanı kararı hangi gün Resmî Gazetede yayımlanır ve TBMM'nin onayına sunulur?",
+   "choices": [
+    "Verildiği gün",
+    "Bir hafta sonra",
+    "Yayımlanmaz",
+    "Ertesi gün",
+    "Bir ay sonra"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 119 metnine göre doğru cevap: Verildiği gün.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 119)"
+  },
+  {
+   "id": "vt-251",
+   "q": "Anayasa m. 119'a göre TBMM, Cumhurbaşkanının talebiyle olağanüstü hâl süresini her defasında en fazla kaç ay uzatabilir (savaş hâli dışında)?",
+   "choices": [
+    "Üç ay",
+    "İki ay",
+    "Bir yıl",
+    "Altı ay",
+    "Dört ay"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 119 metnine göre doğru cevap: Dört ay.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 119)"
+  },
+  {
+   "id": "vt-252",
+   "q": "Anayasa m. 119'a göre TBMM tatildeyse olağanüstü hâl ilanı kararı üzerine ne yapılır?",
+   "choices": [
+    "Karar iptal olur",
+    "Cumhurbaşkanı onaylar",
+    "Derhal toplantıya çağrılır",
+    "Tatil sonunu bekler",
+    "Genel seçim yapılır"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 119 metnine göre doğru cevap: Derhal toplantıya çağrılır.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 119)"
+  },
+  {
+   "id": "vt-253",
+   "q": "Anayasa m. 119'a göre olağanüstü hâlde temel hak ve hürriyetlerin nasıl sınırlanacağı hangi yolla düzenlenir?",
+   "choices": [
+    "Genelgeyle",
+    "Mahkeme içtihadıyla",
+    "Valilik kararıyla",
+    "Yönetmelikle",
+    "Kanunla"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 119 metnine göre doğru cevap: Kanunla.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 119)"
   }
  ]
 }
