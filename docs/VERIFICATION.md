@@ -126,3 +126,8 @@ Vatandaşlık soruları (vt-001..vt-093) denetimi: Anayasa metni TBMM ve anayasa
 ## Pass 5d (yinelenen soruların temizliği, yeni resmi kaynaklı sorular)
 Aynı cevaplı ve benzer sorulu madde çiftleri tarandı. Soru metni farklı yazılmış ama aynı bilgiyi soran 40 madde bulundu ve çıkarıldı (tarih 31, coğrafya 4, Türkçe 1, vatandaşlık 8, ALES Sözel 1 dahil önceki turlar). Kalan her çiftte kaynaklı/tarihli olan sürüm tutuldu. Oturma düzeni bulmacaları farklı bulmaca olduğu için yinelenen sayılmadı.
 Yeni eklenen 13 tarih ve coğrafya sorusu (Büyük Taarruz, Başkomutanlık, Sakarya, Erzurum/Sivas Kongresi, Harf Devrimi vb.) resmi kurum sayfalarına dayanır; her sorunun source alanında sayfa adresi vardır. Doğrulama anahtar ifade eşleşmesidir.
+
+## Pass 5e (Nov 28)
+- Turkce: 39 original grammar and paragraph questions (tr-102 onward). No external claims; each hand-audited for a single defensible answer.
+- Vatandaslik vt-084..091 checked against the opened Anayasa text (m. 11, 12, 15, 38, 54, 55, 57, 66). vt-092..094 (m. 74, 83) checked against the opened TBMM English article pages (www5.tbmm.gov.tr anayasaeng.maddeler p3=74 and 83).
+- Cografya cg-109..114: pages opened via search: igdir.ktb.gov.tr (Kucuk Agri 3896 m), MEB EBA 10. sinif cografya (Akdeniz kiyisi 1577 km), mfa.gov.tr (Iran siniri 560 km), trade.gov.tr (8 komsu), csb.gov.tr (2025 su yili yagis: Rize en fazla, Sanliurfa en az; yila ozgu veri).

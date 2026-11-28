@@ -1316,6 +1316,90 @@
    "answer": 0,
    "explanation": "Tuz Gölü, Van Gölü'nden sonra ikinci büyük göldür.",
    "source": "Resmi kurum sayfası · kvmgm.ktb.gov.tr/TR-51375/tuz-golu-ozel-cevre-koruma-alani.html"
+  },
+  {
+   "id": "cg-109",
+   "q": "Ağrı Dağı'nın doğu yüzeyinde yer alan, Türk, İran ve Ermenistan sınır bölgesindeki komşu volkan konisi olan Küçük Ağrı Dağı'nın yüksekliği kaç metredir?",
+   "choices": [
+    "4058 m",
+    "2918 m",
+    "3896 m",
+    "4421 m",
+    "3125 m"
+   ],
+   "answer": 2,
+   "explanation": "Kültür ve Turizm Bakanlığı Iğdır sayfası: Büyük Ağrı 5137 m, Küçük Ağrı Dağı 3896 m yüksekliğindedir.",
+   "source": "Resmi kurum sayfası · igdir.ktb.gov.tr/TR-55717/agri-dagi.html"
+  },
+  {
+   "id": "cg-110",
+   "q": "Türkiye'nin Akdeniz kıyı uzunluğu MEB 10. sınıf coğrafya ders materyaline göre yaklaşık kaç kilometredir?",
+   "choices": [
+    "1577 km",
+    "2013 km",
+    "1824 km",
+    "946 km",
+    "1250 km"
+   ],
+   "answer": 0,
+   "explanation": "MEB EBA 10. sınıf coğrafya materyali: Türkiye'nin Akdeniz'de yaklaşık 1577 km'lik kıyı uzunluğu vardır.",
+   "source": "MEB EBA 10. sınıf coğrafya · ogmmateryal.eba.gov.tr"
+  },
+  {
+   "id": "cg-111",
+   "q": "Dışişleri Bakanlığı sayfasına göre Türkiye ile İran arasındaki kara sınırı yaklaşık kaç kilometre uzunluğundadır?",
+   "choices": [
+    "1240 km",
+    "915 km",
+    "560 km",
+    "405 km",
+    "322 km"
+   ],
+   "answer": 2,
+   "explanation": "T.C. Dışişleri Bakanlığı: Türkiye ve İran yaklaşık 400 yıldır değişmeyen 560 km uzunluğunda bir kara sınırını paylaşır.",
+   "source": "Resmi kurum sayfası · mfa.gov.tr/turkiye-iran_siyasi-iliskileri.tr.mfa"
+  },
+  {
+   "id": "cg-112",
+   "q": "T.C. Ticaret Bakanlığı sayfasına göre Türkiye'nin kaç komşu ülkesi vardır?",
+   "choices": [
+    "10",
+    "8",
+    "6",
+    "9",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "Ticaret Bakanlığı gümrük sayfası: Türkiye'nin sekiz komşu ülkesi vardır.",
+   "source": "Resmi kurum sayfası · trade.gov.tr (Customs Offices SSS)"
+  },
+  {
+   "id": "cg-113",
+   "q": "Meteoroloji Genel Müdürlüğü verilerine göre 1 Ekim 2024 - 30 Eylül 2025 su yılında il geneli yağışın en fazla olduğu il hangisidir?",
+   "choices": [
+    "Ordu",
+    "Trabzon",
+    "Giresun",
+    "Artvin",
+    "Rize"
+   ],
+   "answer": 4,
+   "explanation": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı haberi: en fazla yağış 1812,1 mm ile Rize'de ölçüldü. Bu, o su yılına özgü bir veridir.",
+   "source": "Resmi kurum sayfası · csb.gov.tr (2025 su yılı yağış)"
+  },
+  {
+   "id": "cg-114",
+   "q": "Meteoroloji Genel Müdürlüğü verilerine göre 2025 su yılında il geneli yağışın en az olduğu il hangisidir?",
+   "choices": [
+    "Konya",
+    "Şanlıurfa",
+    "Aksaray",
+    "Iğdır",
+    "Karaman"
+   ],
+   "answer": 1,
+   "explanation": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı haberi: en az yağış 182,8 mm ile Şanlıurfa'da ölçüldü. Bu, o su yılına özgü bir veridir.",
+   "source": "Resmi kurum sayfası · csb.gov.tr (2025 su yılı yağış)"
   }
  ]
 }

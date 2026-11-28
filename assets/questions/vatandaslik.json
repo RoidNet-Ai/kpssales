@@ -1274,6 +1274,48 @@
    "answer": 4,
    "explanation": "Anayasa m. 57: Devlet, şehirlerin özelliklerini ve çevre şartlarını gözeten bir planlama çerçevesinde, konut ihtiyacını karşılayacak tedbirleri alır.",
    "source": "T.C. Anayasası m. 57 (TBMM metni)"
+  },
+  {
+   "id": "vt-102",
+   "q": "Anayasa'nın 74. maddesine göre kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında yetkili makamlara ve TBMM'ye yazı ile başvurma hakkı kimlere tanınmıştır?",
+   "choices": [
+    "Yalnızca seçmenlere",
+    "Vatandaşlara",
+    "Yalnızca memurlara",
+    "Yalnızca dernek üyelerine",
+    "Herkese, uyruğa bakılmaksızın"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 74: Vatandaşlar, kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında yetkili makamlara ve TBMM'ye yazı ile başvurma hakkına sahiptir.",
+   "source": "T.C. Anayasası m. 74 (TBMM)"
+  },
+  {
+   "id": "vt-103",
+   "q": "Anayasa m. 74'e göre kişinin kendisiyle ilgili dilekçesinin sonucu dilekçe sahibine nasıl bildirilir?",
+   "choices": [
+    "Yazılı olarak",
+    "Bildirilmesi zorunlu değildir",
+    "İlan yoluyla",
+    "Telefonla",
+    "Sözlü olarak"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 74: Dilekçe sahibine kendisiyle ilgili başvurunun sonucu yazılı olarak bildirilir.",
+   "source": "T.C. Anayasası m. 74 (TBMM)"
+  },
+  {
+   "id": "vt-104",
+   "q": "Anayasa m. 83'e göre milletvekilleri hangi konularda sorumlu tutulamaz?",
+   "choices": [
+    "Meclis dışındaki bütün konuşmalarından",
+    "Meclisteki oy ve sözlerinden, TBMM çalışmalarındaki görüşlerinden",
+    "Seçim dönemindeki vaatlerinden",
+    "Yalnızca yazılı önergelerinden",
+    "Hiçbir konuşmasından sorumsuzluk yoktur"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 83: TBMM üyeleri Meclisteki oy ve sözlerinden, Meclis çalışmalarında ileri sürdükleri düşüncelerden sorumlu tutulamaz (yasama sorumsuzluğu).",
+   "source": "T.C. Anayasası m. 83 (TBMM İngilizce metin)"
   }
  ]
 }
