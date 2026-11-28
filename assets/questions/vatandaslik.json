@@ -3402,6 +3402,482 @@
    "answer": 4,
    "explanation": "Anayasa m. 119 metnine göre doğru cevap: Kanunla.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 119)"
+  },
+  {
+   "id": "vt-254",
+   "q": "Anayasa m. 159'a göre Hâkimler ve Savcılar Kurulu kaç üyeden oluşur?",
+   "choices": [
+    "Onbir",
+    "Onüç",
+    "Yedi",
+    "Onbeş",
+    "Yirmi"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Onüç.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-255",
+   "q": "Anayasa m. 159'a göre Hâkimler ve Savcılar Kurulu kaç daire halinde çalışır?",
+   "choices": [
+    "Üç",
+    "Dört",
+    "Beş",
+    "İki",
+    "Bir"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: İki.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-256",
+   "q": "Anayasa m. 159'a göre Hâkimler ve Savcılar Kurulunun Başkanı kimdir?",
+   "choices": [
+    "Adalet Bakanı",
+    "Cumhurbaşkanı",
+    "Anayasa Mahkemesi Başkanı",
+    "Danıştay Başkanı",
+    "Yargıtay Başkanı"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Adalet Bakanı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-257",
+   "q": "Anayasa m. 159'a göre Kurulun tabiî üyesi kimdir?",
+   "choices": [
+    "Danıştay Başkanı",
+    "Başsavcı",
+    "Yargıtay Başkanı",
+    "Adalet Bakanlığı Müsteşarı",
+    "İçişleri Bakanı"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Adalet Bakanlığı Müsteşarı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-258",
+   "q": "Anayasa m. 159'a göre Hâkimler ve Savcılar Kurulu üyeleri kaç yıl için seçilir?",
+   "choices": [
+    "Altı yıl",
+    "İki yıl",
+    "Sekiz yıl",
+    "Dört yıl",
+    "Bir yıl"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Dört yıl.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-259",
+   "q": "Anayasa m. 159'a göre süresi biten Kurul üyeleri için hangisi doğrudur?",
+   "choices": [
+    "Üç kez daha seçilebilirler",
+    "Bir kez daha seçilebilirler",
+    "Yeniden seçilemezler",
+    "Yalnızca başkan olabilirler",
+    "İki kez daha seçilebilirler"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Bir kez daha seçilebilirler.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-260",
+   "q": "Anayasa m. 159'a göre Kurul üyeliği seçimi, üyelerin görev süresinin dolmasından önceki kaç gün içinde yapılır?",
+   "choices": [
+    "On gün",
+    "Otuz gün",
+    "Doksan gün",
+    "Yedi gün",
+    "Altmış gün"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Otuz gün.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-261",
+   "q": "Anayasa m. 159'a göre Kurulun üyelerinden dördünü kim seçer (adlî yargıdan üç, idarî yargıdan bir hâkim ve savcı arasından)?",
+   "choices": [
+    "Yargıtay",
+    "Adalet Bakanı",
+    "Cumhurbaşkanı",
+    "TBMM",
+    "Danıştay"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-262",
+   "q": "Anayasa m. 159'a göre Kurulun üç üyesi hangi kurumun üyeleri arasından TBMM tarafından seçilir?",
+   "choices": [
+    "Uyuşmazlık Mahkemesi",
+    "Askerî Yargıtay",
+    "Yargıtay",
+    "Sayıştay",
+    "Anayasa Mahkemesi"
+   ],
+   "answer": 2,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Yargıtay.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-263",
+   "q": "Anayasa m. 159'a göre Kurulun bir üyesi hangi kurumun üyeleri arasından TBMM tarafından seçilir?",
+   "choices": [
+    "Yargıtay",
+    "Danıştay",
+    "Barolar Birliği",
+    "Anayasa Mahkemesi",
+    "Sayıştay"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Danıştay.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-264",
+   "q": "Anayasa m. 159'a göre TBMM Kurula öğretim üyeleri ile hangi meslek mensupları arasından üye seçer?",
+   "choices": [
+    "Noterler",
+    "Avukatlar",
+    "Mühendisler",
+    "Mali müşavirler",
+    "Doktorlar"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Avukatlar.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
+  },
+  {
+   "id": "vt-265",
+   "q": "Anayasa'ya göre disiplin mahkemeleri dışında askerî mahkemeler hangi hâlde kurulabilir?",
+   "choices": [
+    "Savaş hâlinde, asker kişilerin görevleriyle ilgili suçları için",
+    "Olağanüstü hâl dışında sivil suçlar için",
+    "Hiçbir hâlde",
+    "Seçim dönemlerinde",
+    "Barış zamanında her suç için"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 142 metnine göre doğru cevap: Savaş hâlinde, asker kişilerin görevleriyle ilgili suçları için.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 142)"
+  },
+  {
+   "id": "vt-266",
+   "q": "Anayasa m. 146'ya göre Anayasa Mahkemesi kaç üyeden oluşur?",
+   "choices": [
+    "Onyedi",
+    "Onbeş",
+    "Dokuz",
+    "Yirmi",
+    "Onbir"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 146 metnine göre doğru cevap: Onbeş.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 146)"
+  },
+  {
+   "id": "vt-267",
+   "q": "6771 sayılı Kanunla Anayasa Mahkemesi üye sayısı kaçtan kaça indirilmiştir?",
+   "choices": [
+    "Onyediden onbeşe",
+    "Onbeşten onbire",
+    "Yirmiden onyediye",
+    "Dokuzdan yediye",
+    "Onbirden dokuza"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 146 metnine göre doğru cevap: Onyediden onbeşe.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 146)"
+  },
+  {
+   "id": "vt-268",
+   "q": "6771 sayılı Kanunla Anayasa Mahkemesi üyeleri arasından hangi mahkemelerin gösterdiği üyelikler kaldırılmıştır?",
+   "choices": [
+    "Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi",
+    "Yargıtay ve Sayıştay",
+    "Bölge adliye mahkemeleri",
+    "Sayıştay ve Danıştay",
+    "Yargıtay ve Danıştay"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 146 metnine göre doğru cevap: Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 146)"
+  },
+  {
+   "id": "vt-269",
+   "q": "Anayasa m. 161'e göre Cumhurbaşkanı bütçe kanun teklifini malî yılbaşından en az kaç gün önce TBMM'ye sunar?",
+   "choices": [
+    "Yetmişbeş gün",
+    "Otuz gün",
+    "Altmış gün",
+    "Yüz gün",
+    "Kırk beş gün"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Yetmişbeş gün.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-270",
+   "q": "Anayasa m. 161'e göre bütçe teklifi hangi komisyonda görüşülür?",
+   "choices": [
+    "Bütçe Komisyonunda",
+    "Adalet Komisyonunda",
+    "Dışişleri Komisyonunda",
+    "Plan Komisyonunda",
+    "Anayasa Komisyonunda"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Bütçe Komisyonunda.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-271",
+   "q": "Anayasa m. 161'e göre Bütçe Komisyonu metni kaç gün içinde kabul eder?",
+   "choices": [
+    "Yetmişbeş gün",
+    "Yüz gün",
+    "Otuz gün",
+    "Ellibeş gün",
+    "Yirmi gün"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Ellibeş gün.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-272",
+   "q": "Anayasa m. 161'e göre bütçe kanunu süresinde yürürlüğe konulamazsa hangi kanun çıkarılır?",
+   "choices": [
+    "Olağanüstü bütçe kanunu",
+    "Kesinhesap kanunu",
+    "Ek bütçe kanunu",
+    "Af kanunu",
+    "Geçici bütçe kanunu"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Geçici bütçe kanunu.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-273",
+   "q": "Anayasa m. 161'e göre bütçe kanununa hangi hükümler konulamaz?",
+   "choices": [
+    "Gider hükümleri",
+    "Gelir hükümleri",
+    "Ödenek hükümleri",
+    "Vergi oranları",
+    "Bütçe ile ilgili hükümler dışında hiçbir hüküm"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Bütçe ile ilgili hükümler dışında hiçbir hüküm.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-274",
+   "q": "Anayasa m. 161'e göre merkezî yönetim kesinhesap kanunu teklifi malî yılın sonundan itibaren en geç kaç ay sonra sunulur?",
+   "choices": [
+    "Üç ay",
+    "Altı ay",
+    "Dokuz ay",
+    "Bir yıl",
+    "İki ay"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Altı ay.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-275",
+   "q": "Anayasa m. 161'e göre kesinhesap kanunu teklifini TBMM'ye kim sunar?",
+   "choices": [
+    "Hazine Müsteşarı",
+    "Maliye Bakanı",
+    "Sayıştay Başkanı",
+    "Cumhurbaşkanı",
+    "TBMM Başkanı"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-276",
+   "q": "Anayasa m. 161'e göre Sayıştay genel uygunluk bildirimini kesinhesap teklifinin verilmesinden başlayarak en geç kaç gün içinde Meclise sunar?",
+   "choices": [
+    "Altmış gün",
+    "Yetmişbeş gün",
+    "Otuz gün",
+    "Kırk gün",
+    "Yüz gün"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Yetmişbeş gün.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-277",
+   "q": "Anayasa m. 161'e göre TBMM üyeleri bütçe görüşmelerinde neleri yapamaz?",
+   "choices": [
+    "Komisyona katılamaz",
+    "Gider artırıcı veya gelirleri azaltıcı önerilerde bulunamaz",
+    "Konuşma yapamaz",
+    "Oy kullanamaz",
+    "Soru soramaz"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Gider artırıcı veya gelirleri azaltıcı önerilerde bulunamaz.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-278",
+   "q": "Anayasa m. 161'e göre bütçe kanunu uygulanamazsa geçici bütçe de çıkarılamazsa ne uygulanır?",
+   "choices": [
+    "Sıfır bütçe",
+    "Bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak",
+    "Yeni bütçe kararnamesi",
+    "Bütçe uygulanmaz",
+    "Cumhurbaşkanlığı bütçesi"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-279",
+   "q": "Anayasa m. 161'e göre merkezî yönetim bütçesiyle verilen ödenek neyi gösterir?",
+   "choices": [
+    "Faiz oranını",
+    "Harcanabilecek tutarın sınırını",
+    "Vergi gelirini",
+    "Harcanması zorunlu tutarı",
+    "Borç miktarını"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Harcanabilecek tutarın sınırını.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-280",
+   "q": "Anayasa m. 161'e göre kesinhesap kanunu teklifi ne ile birlikte görüşülür?",
+   "choices": [
+    "Seçim kanunuyla",
+    "Yeni yıl bütçe kanunu teklifiyle",
+    "Vergi kanunuyla",
+    "Dilekçe raporuyla",
+    "Af kanunuyla"
+   ],
+   "answer": 1,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Yeni yıl bütçe kanunu teklifiyle.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-281",
+   "q": "Anayasa m. 161'e göre kamu idarelerinin harcamaları neyle yapılır?",
+   "choices": [
+    "Yıllık bütçelerle",
+    "Genelgeyle",
+    "Hazine kararıyla",
+    "Beş yıllık planla",
+    "Karar defteriyle"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Yıllık bütçelerle.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
+  },
+  {
+   "id": "vt-282",
+   "q": "Anayasa m. 89'a göre Cumhurbaşkanınca geri gönderilen kanun TBMM'de yeniden kabul edilirse hangi çoğunluk aranır (6771 ile eklenen ibare)?",
+   "choices": [
+    "Oy birliği",
+    "Beşte üç",
+    "Dörtte üç",
+    "Üye tamsayısının salt çoğunluğu",
+    "Üçte iki"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 89 metnine göre doğru cevap: Üye tamsayısının salt çoğunluğu.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 89)"
+  },
+  {
+   "id": "vt-283",
+   "q": "6771 sayılı Kanunla Anayasa m. 108'e (Devlet Denetleme Kurulu) hangi denetim türü eklenmiştir?",
+   "choices": [
+    "Ceza soruşturması",
+    "Seçim denetimi",
+    "Mali denetim",
+    "Yargı denetimi",
+    "İdari soruşturma"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 108 metnine göre doğru cevap: İdari soruşturma.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 108)"
+  },
+  {
+   "id": "vt-284",
+   "q": "6771 sayılı Kanunla m. 118'de 'Başbakan ... Başbakan yardımcıları' yerine hangi ibare getirilmiştir?",
+   "choices": [
+    "Cumhurbaşkanı danışmanları",
+    "Valiler",
+    "Bakanlar Kurulu üyeleri",
+    "Genelkurmay heyeti",
+    "Cumhurbaşkanı yardımcıları"
+   ],
+   "answer": 4,
+   "explanation": "Anayasa m. 118 metnine göre doğru cevap: Cumhurbaşkanı yardımcıları.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 118)"
+  },
+  {
+   "id": "vt-285",
+   "q": "6771 sayılı Kanunla m. 125'ten çıkarılan ibare hangisidir?",
+   "choices": [
+    "Yargı denetimi ancak kanunla kaldırılır",
+    "Her türlü idari işlem yargı denetimine açıktır",
+    "Bakanlar Kurulu kararları denetlenemez",
+    "Cumhurbaşkanının tek başına yapacağı işlemler ile Yüksek Askerî Şuranın kararları yargı denetimi dışındadır",
+    "Danıştay kararları kesindir"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 125 metnine göre doğru cevap: Cumhurbaşkanının tek başına yapacağı işlemler ile Yüksek Askerî Şuranın kararları yargı denetimi dışındadır.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 125)"
+  },
+  {
+   "id": "vt-286",
+   "q": "6771 sayılı Kanunla Anayasa'nın birçok maddesinden hangi ibare çıkarılmıştır (m. 8, 88, 93 vb.)?",
+   "choices": [
+    "Meclis",
+    "Danıştay",
+    "Cumhurbaşkanı",
+    "Bakanlar Kurulu",
+    "Yargıtay"
+   ],
+   "answer": 3,
+   "explanation": "Anayasa m. 16 metnine göre doğru cevap: Bakanlar Kurulu.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 16)"
+  },
+  {
+   "id": "vt-287",
+   "q": "Anayasa m. 77'ye göre Cumhurbaşkanlığı seçiminde ilk oylamada gerekli çoğunluk sağlanamazsa hangi maddedeki usule göre ikinci oylama yapılır?",
+   "choices": [
+    "101 inci madde",
+    "161 inci madde",
+    "104 üncü madde",
+    "116 ncı madde",
+    "79 uncu madde"
+   ],
+   "answer": 0,
+   "explanation": "Anayasa m. 77 metnine göre doğru cevap: 101 inci madde.",
+   "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 77)"
   }
  ]
 }
