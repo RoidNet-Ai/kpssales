@@ -161,3 +161,6 @@ All from the opened MGM page Turkiye Iklim Siniflandirmasi (mgm.gov.tr/FILES/gen
 
 ## Pass 5o
 10 tarih on 1921/1924 Teşkilat-ı Esasiye from opened tbmm.gov.tr/anayasa pages and the TBMM 1921 book. Note: the TBMM page gives 21.1.1921 for the 1921 law while the TBMM book says 20 Ocak 1921, so no question asks that date.
+
+## Pass 5p
+12 Türkçe (tr-156+ range) on yazım kuralları, each rule read on the opened tdk.gov.tr pages: ki and da/de, büyük harf, kısaltmalar.
