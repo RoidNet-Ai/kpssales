@@ -6400,6 +6400,8950 @@
    "source": "Temel matematik kuralları",
    "fixed": true,
    "generated": true
+  },
+  {
+   "id": "as-401",
+   "q": "1750 TL anaparanın yıllık %40 basit faizle 5 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "2100",
+    "2626",
+    "3500",
+    "4550",
+    "5250"
+   ],
+   "answer": 2,
+   "explanation": "1750 × 40 × 5 / 100 = 3500 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-402",
+   "q": "2/8 + 1/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/7",
+    "11/28",
+    "61/84",
+    "139/140",
+    "53/28"
+   ],
+   "answer": 1,
+   "explanation": "2/8 + 1/7 = 11/28.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-403",
+   "q": "70 sayısının %60'i kaçtır?",
+   "choices": [
+    "35",
+    "42",
+    "49",
+    "56",
+    "63"
+   ],
+   "answer": 1,
+   "explanation": "70 × 60/100 = 42.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-404",
+   "q": "50 sayısının %30'i kaçtır?",
+   "choices": [
+    "11",
+    "13",
+    "15",
+    "17",
+    "21"
+   ],
+   "answer": 2,
+   "explanation": "50 × 30/100 = 15.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-405",
+   "q": "Dikdörtgenin kenarları 18 cm ve 5 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "72",
+    "81",
+    "90",
+    "117",
+    "156"
+   ],
+   "answer": 2,
+   "explanation": "18×5 = 90 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-406",
+   "q": "70 sayısının %40'i kaçtır?",
+   "choices": [
+    "13",
+    "18",
+    "23",
+    "28",
+    "38"
+   ],
+   "answer": 3,
+   "explanation": "70 × 40/100 = 28.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-407",
+   "q": "a/b = 8/7 ve a + b = 45 ise a × b kaçtır?",
+   "choices": [
+    "126",
+    "404",
+    "504",
+    "604",
+    "630"
+   ],
+   "answer": 2,
+   "explanation": "a = 24, b = 21, çarpım 504.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-408",
+   "q": "Saatte 370 km hızla giden bir araç 3 saatte kaç km yol alır?",
+   "choices": [
+    "834",
+    "888",
+    "1110",
+    "1386",
+    "1776"
+   ],
+   "answer": 2,
+   "explanation": "370 × 3 = 1110 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-409",
+   "q": "261 sayısının 11 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "5",
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "261 = 11×23 + 8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-410",
+   "q": "Etiket fiyatı 460 TL olan bir ürüne %30 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "194",
+    "202",
+    "322",
+    "362",
+    "442"
+   ],
+   "answer": 2,
+   "explanation": "460 × 70/100 = 322 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-411",
+   "q": "a/b = 4/4 ve a + b = 48 ise a × b kaçtır?",
+   "choices": [
+    "346",
+    "360",
+    "576",
+    "690",
+    "864"
+   ],
+   "answer": 2,
+   "explanation": "a = 24, b = 24, çarpım 576.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-412",
+   "q": "Fiyatı 45 TL olan bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "42",
+    "49",
+    "51",
+    "63",
+    "70"
+   ],
+   "answer": 3,
+   "explanation": "45 × 140/100 = 63 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-413",
+   "q": "1 ile 38 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "3",
+    "6",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "1–38 arası 12 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-414",
+   "q": "Ali'nin yaşı Veli'nin yaşının 2 katıdır. Yaşları toplamı 15 ise Ali kaç yaşındadır?",
+   "choices": [
+    "6",
+    "10",
+    "11",
+    "12",
+    "14"
+   ],
+   "answer": 1,
+   "explanation": "Veli 5, Ali 10.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-415",
+   "q": "a/b = 8/5 ve a + b = 52 ise a × b kaçtır?",
+   "choices": [
+    "448",
+    "560",
+    "640",
+    "768",
+    "1120"
+   ],
+   "answer": 2,
+   "explanation": "a = 32, b = 20, çarpım 640.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-416",
+   "q": "15 ve 22 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "264",
+    "289",
+    "330",
+    "371",
+    "396"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(15,22) = 330.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-417",
+   "q": "500 TL anaparanın yıllık %30 basit faizle 5 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "471",
+    "750",
+    "1029",
+    "1124",
+    "1311"
+   ],
+   "answer": 1,
+   "explanation": "500 × 30 × 5 / 100 = 750 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-418",
+   "q": "2/8 + 1/3 işleminin sonucu kaçtır?",
+   "choices": [
+    "7/12",
+    "5/6",
+    "13/12",
+    "71/60",
+    "19/12"
+   ],
+   "answer": 0,
+   "explanation": "2/8 + 1/3 = 7/12.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-419",
+   "q": "a/b = 3/7 ve a + b = 20 ise a × b kaçtır?",
+   "choices": [
+    "36",
+    "74",
+    "84",
+    "108",
+    "126"
+   ],
+   "answer": 2,
+   "explanation": "a = 6, b = 14, çarpım 84.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-420",
+   "q": "1 ile 41 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "10",
+    "11",
+    "13",
+    "15",
+    "19"
+   ],
+   "answer": 2,
+   "explanation": "1–41 arası 13 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-421",
+   "q": "1500 TL anaparanın yıllık %20 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "900",
+    "1050",
+    "1200",
+    "1350",
+    "1800"
+   ],
+   "answer": 2,
+   "explanation": "1500 × 20 × 4 / 100 = 1200 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-422",
+   "q": "48, 10, 47 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "19",
+    "21",
+    "35",
+    "43",
+    "56"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 105, 3 sayı: 35.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-423",
+   "q": "Dikdörtgenin kenarları 13 cm ve 4 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "42",
+    "52",
+    "64",
+    "70",
+    "78"
+   ],
+   "answer": 1,
+   "explanation": "13×4 = 52 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-424",
+   "q": "Saatte 340 km hızla giden bir araç 3 saatte kaç km yol alır?",
+   "choices": [
+    "255",
+    "612",
+    "1020",
+    "1147",
+    "1401"
+   ],
+   "answer": 2,
+   "explanation": "340 × 3 = 1020 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-425",
+   "q": "11 ve 3 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "15",
+    "25",
+    "33",
+    "41",
+    "49"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(11,3) = 33.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-426",
+   "q": "Bir işi A musluğu tek başına 8 saatte, B musluğu tek başına 8 saatte doldurmaktadır. İkisi birlikte açılırsa havuz kaç saatte dolar?",
+   "choices": [
+    "17/5",
+    "7/2",
+    "19/5",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "1/8 + 1/8, birlikte 4 saat.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-427",
+   "q": "Etiket fiyatı 140 TL olan bir ürüne %40 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "21",
+    "36",
+    "76",
+    "84",
+    "100"
+   ],
+   "answer": 3,
+   "explanation": "140 × 60/100 = 84 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-428",
+   "q": "3/3 + 1/4 işleminin sonucu kaçtır?",
+   "choices": [
+    "5/4",
+    "29/20",
+    "9/4",
+    "11/4",
+    "13/4"
+   ],
+   "answer": 0,
+   "explanation": "3/3 + 1/4 = 5/4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-429",
+   "q": "Saatte 140 km hızla giden bir araç 3 saatte kaç km yol alır?",
+   "choices": [
+    "336",
+    "420",
+    "504",
+    "524",
+    "546"
+   ],
+   "answer": 1,
+   "explanation": "140 × 3 = 420 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-430",
+   "q": "14 ve 4 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "22",
+    "28",
+    "34",
+    "35",
+    "43"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(14,4) = 28.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-431",
+   "q": "Saatte 180 km hızla giden bir araç 3 saatte kaç km yol alır?",
+   "choices": [
+    "270",
+    "405",
+    "432",
+    "540",
+    "810"
+   ],
+   "answer": 3,
+   "explanation": "180 × 3 = 540 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-432",
+   "q": "Dikdörtgenin kenarları 4 cm ve 11 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "22",
+    "28",
+    "36",
+    "44",
+    "55"
+   ],
+   "answer": 3,
+   "explanation": "4×11 = 44 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-433",
+   "q": "10 ve 25 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "2",
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(10,25) = 5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-434",
+   "q": "Dikdörtgenin kenarları 18 cm ve 23 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "72",
+    "82",
+    "98",
+    "102",
+    "142"
+   ],
+   "answer": 1,
+   "explanation": "2×(18+23) = 82 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-435",
+   "q": "Bir torbada 12 kırmızı ve 7 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "5/38",
+    "41/95",
+    "12/19",
+    "79/95",
+    "67/76"
+   ],
+   "answer": 2,
+   "explanation": "12/(12+7) = 12/19.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-436",
+   "q": "531 sayısının 5 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "531 = 5×106 + 1.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-437",
+   "q": "8x + 13 = 45 denkleminde x kaçtır?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "8x = 32, x = 4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-438",
+   "q": "950 TL anaparanın yıllık %10 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "285",
+    "304",
+    "380",
+    "456",
+    "532"
+   ],
+   "answer": 2,
+   "explanation": "950 × 10 × 4 / 100 = 380 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-439",
+   "q": "6, 49, 8 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "15",
+    "16",
+    "21",
+    "23",
+    "31"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 63, 3 sayı: 21.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-440",
+   "q": "Dikdörtgenin kenarları 15 cm ve 18 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "171",
+    "203",
+    "270",
+    "324",
+    "337"
+   ],
+   "answer": 2,
+   "explanation": "15×18 = 270 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-441",
+   "q": "Dikdörtgenin kenarları 12 cm ve 19 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "44",
+    "55",
+    "56",
+    "62",
+    "69"
+   ],
+   "answer": 3,
+   "explanation": "2×(12+19) = 62 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-442",
+   "q": "Saatte 340 km hızla giden bir araç 5 saatte kaç km yol alır?",
+   "choices": [
+    "680",
+    "1190",
+    "1276",
+    "1360",
+    "1700"
+   ],
+   "answer": 4,
+   "explanation": "340 × 5 = 1700 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-443",
+   "q": "Bir torbada 10 kırmızı ve 14 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/60",
+    "1/6",
+    "13/60",
+    "5/12",
+    "11/12"
+   ],
+   "answer": 3,
+   "explanation": "10/(10+14) = 5/12.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-444",
+   "q": "a/b = 4/2 ve a + b = 30 ise a × b kaçtır?",
+   "choices": [
+    "100",
+    "140",
+    "200",
+    "220",
+    "350"
+   ],
+   "answer": 2,
+   "explanation": "a = 20, b = 10, çarpım 200.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-445",
+   "q": "Ali'nin yaşı Veli'nin yaşının 3 katıdır. Yaşları toplamı 44 ise Ali kaç yaşındadır?",
+   "choices": [
+    "21",
+    "29",
+    "33",
+    "39",
+    "49"
+   ],
+   "answer": 2,
+   "explanation": "Veli 11, Ali 33.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-446",
+   "q": "Etiket fiyatı 220 TL olan bir ürüne %40 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "33",
+    "66",
+    "132",
+    "210",
+    "231"
+   ],
+   "answer": 2,
+   "explanation": "220 × 60/100 = 132 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-447",
+   "q": "30 sayısının %25'i kaçtır?",
+   "choices": [
+    "5,5",
+    "6,5",
+    "7,5",
+    "8,5",
+    "9,5"
+   ],
+   "answer": 2,
+   "explanation": "30 × 25/100 = 7,5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-448",
+   "q": "14 ve 13 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "146",
+    "182",
+    "204",
+    "248",
+    "317"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(14,13) = 182.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-449",
+   "q": "Dikdörtgenin kenarları 16 cm ve 4 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "32",
+    "64",
+    "82",
+    "88",
+    "96"
+   ],
+   "answer": 1,
+   "explanation": "16×4 = 64 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-450",
+   "q": "Dikdörtgenin kenarları 19 cm ve 7 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "81",
+    "100",
+    "107",
+    "133",
+    "159"
+   ],
+   "answer": 3,
+   "explanation": "19×7 = 133 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-451",
+   "q": "8x + 24 = 160 denkleminde x kaçtır?",
+   "choices": [
+    "13",
+    "15",
+    "17",
+    "18",
+    "19"
+   ],
+   "answer": 2,
+   "explanation": "8x = 136, x = 17.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-452",
+   "q": "Bir torbada 3 kırmızı ve 7 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/20",
+    "3/10",
+    "11/20",
+    "7/10",
+    "4/5"
+   ],
+   "answer": 1,
+   "explanation": "3/(3+7) = 3/10.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-453",
+   "q": "Bir torbada 13 kırmızı ve 4 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/68",
+    "9/34",
+    "31/85",
+    "13/17",
+    "82/85"
+   ],
+   "answer": 3,
+   "explanation": "13/(13+4) = 13/17.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-454",
+   "q": "1 ile 37 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "9",
+    "10",
+    "11",
+    "12",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "1–37 arası 12 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-455",
+   "q": "892 sayısının 5 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "892 = 5×178 + 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-456",
+   "q": "Fiyatı 70 TL olan bir ürüne %50 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "75",
+    "85",
+    "105",
+    "118",
+    "131"
+   ],
+   "answer": 2,
+   "explanation": "70 × 150/100 = 105 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-457",
+   "q": "100 sayısının %60'i kaçtır?",
+   "choices": [
+    "30",
+    "40",
+    "60",
+    "70",
+    "90"
+   ],
+   "answer": 2,
+   "explanation": "100 × 60/100 = 60.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-458",
+   "q": "1 ile 19 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "1–19 arası 8 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-459",
+   "q": "Dikdörtgenin kenarları 13 cm ve 5 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "29",
+    "36",
+    "44",
+    "45",
+    "57"
+   ],
+   "answer": 1,
+   "explanation": "2×(13+5) = 36 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-460",
+   "q": "Saatte 160 km hızla giden bir araç 5 saatte kaç km yol alır?",
+   "choices": [
+    "500",
+    "640",
+    "720",
+    "800",
+    "1100"
+   ],
+   "answer": 3,
+   "explanation": "160 × 5 = 800 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-461",
+   "q": "2x + 22 = 56 denkleminde x kaçtır?",
+   "choices": [
+    "13",
+    "14",
+    "17",
+    "19",
+    "21"
+   ],
+   "answer": 2,
+   "explanation": "2x = 34, x = 17.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-462",
+   "q": "19 ve 24 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "285",
+    "342",
+    "365",
+    "456",
+    "627"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(19,24) = 456.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-463",
+   "q": "Etiket fiyatı 40 TL olan bir ürüne %25 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "24",
+    "30",
+    "33",
+    "36",
+    "37"
+   ],
+   "answer": 1,
+   "explanation": "40 × 75/100 = 30 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-464",
+   "q": "Bir torbada 14 kırmızı ve 5 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "4/57",
+    "9/38",
+    "23/57",
+    "14/19",
+    "75/76"
+   ],
+   "answer": 3,
+   "explanation": "14/(14+5) = 14/19.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-465",
+   "q": "Dikdörtgenin kenarları 4 cm ve 10 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "40",
+    "44",
+    "48",
+    "50",
+    "56"
+   ],
+   "answer": 0,
+   "explanation": "4×10 = 40 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-466",
+   "q": "a/b = 6/5 ve a + b = 77 ise a × b kaçtır?",
+   "choices": [
+    "1176",
+    "1287",
+    "1470",
+    "1836",
+    "2058"
+   ],
+   "answer": 2,
+   "explanation": "a = 42, b = 35, çarpım 1470.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-467",
+   "q": "Saatte 180 km hızla giden bir araç 5 saatte kaç km yol alır?",
+   "choices": [
+    "720",
+    "900",
+    "990",
+    "1125",
+    "1236"
+   ],
+   "answer": 1,
+   "explanation": "180 × 5 = 900 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-468",
+   "q": "1000 TL anaparanın yıllık %40 basit faizle 1 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "320",
+    "350",
+    "400",
+    "500",
+    "640"
+   ],
+   "answer": 2,
+   "explanation": "1000 × 40 × 1 / 100 = 400 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-469",
+   "q": "650 TL anaparanın yıllık %30 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "390",
+    "429",
+    "468",
+    "487",
+    "534"
+   ],
+   "answer": 0,
+   "explanation": "650 × 30 × 2 / 100 = 390 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-470",
+   "q": "6 ve 28 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(6,28) = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-471",
+   "q": "1 ile 48 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "12",
+    "15",
+    "16",
+    "17",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "1–48 arası 15 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-472",
+   "q": "Dikdörtgenin kenarları 11 cm ve 7 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "39",
+    "70",
+    "77",
+    "95",
+    "107"
+   ],
+   "answer": 2,
+   "explanation": "11×7 = 77 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-473",
+   "q": "Etiket fiyatı 520 TL olan bir ürüne %50 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "65",
+    "260",
+    "338",
+    "356",
+    "390"
+   ],
+   "answer": 1,
+   "explanation": "520 × 50/100 = 260 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-474",
+   "q": "312 sayısının 5 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "312 = 5×62 + 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-475",
+   "q": "1 ile 15 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "4",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "1–15 arası 6 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-476",
+   "q": "Etiket fiyatı 440 TL olan bir ürüne %25 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "84",
+    "166",
+    "264",
+    "330",
+    "396"
+   ],
+   "answer": 3,
+   "explanation": "440 × 75/100 = 330 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-477",
+   "q": "9 ve 14 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "76",
+    "81",
+    "111",
+    "126",
+    "157"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(9,14) = 126.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-478",
+   "q": "Saatte 140 km hızla giden bir araç 8 saatte kaç km yol alır?",
+   "choices": [
+    "1120",
+    "1260",
+    "1344",
+    "1400",
+    "1680"
+   ],
+   "answer": 0,
+   "explanation": "140 × 8 = 1120 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-479",
+   "q": "1 ile 39 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "6",
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "1–39 arası 12 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-480",
+   "q": "Dikdörtgenin kenarları 9 cm ve 13 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "11",
+    "28",
+    "44",
+    "54",
+    "55"
+   ],
+   "answer": 2,
+   "explanation": "2×(9+13) = 44 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-481",
+   "q": "a/b = 3/2 ve a + b = 10 ise a × b kaçtır?",
+   "choices": [
+    "18",
+    "24",
+    "30",
+    "33",
+    "42"
+   ],
+   "answer": 1,
+   "explanation": "a = 6, b = 4, çarpım 24.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-482",
+   "q": "Etiket fiyatı 540 TL olan bir ürüne %40 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "243",
+    "244",
+    "324",
+    "405",
+    "452"
+   ],
+   "answer": 2,
+   "explanation": "540 × 60/100 = 324 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-483",
+   "q": "Etiket fiyatı 420 TL olan bir ürüne %50 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "106",
+    "147",
+    "210",
+    "294",
+    "336"
+   ],
+   "answer": 2,
+   "explanation": "420 × 50/100 = 210 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-484",
+   "q": "3/4 + 1/8 işleminin sonucu kaçtır?",
+   "choices": [
+    "19/40",
+    "7/8",
+    "59/40",
+    "23/8",
+    "31/8"
+   ],
+   "answer": 1,
+   "explanation": "3/4 + 1/8 = 7/8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-485",
+   "q": "Saatte 110 km hızla giden bir araç 8 saatte kaç km yol alır?",
+   "choices": [
+    "660",
+    "770",
+    "880",
+    "968",
+    "1100"
+   ],
+   "answer": 2,
+   "explanation": "110 × 8 = 880 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-486",
+   "q": "5^2 işleminin sonucu kaçtır?",
+   "choices": [
+    "13",
+    "15",
+    "19",
+    "25",
+    "43"
+   ],
+   "answer": 3,
+   "explanation": "5^2 = 25.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-487",
+   "q": "40 sayısının %20'i kaçtır?",
+   "choices": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "40 × 20/100 = 8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-488",
+   "q": "Saatte 140 km hızla giden bir araç 4 saatte kaç km yol alır?",
+   "choices": [
+    "280",
+    "504",
+    "560",
+    "728",
+    "980"
+   ],
+   "answer": 2,
+   "explanation": "140 × 4 = 560 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-489",
+   "q": "5x + 5 = 35 denkleminde x kaçtır?",
+   "choices": [
+    "3",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "5x = 30, x = 6.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-490",
+   "q": "434 sayısının 11 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "2",
+    "3",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "434 = 11×39 + 5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-491",
+   "q": "750 TL anaparanın yıllık %30 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "114",
+    "338",
+    "450",
+    "562",
+    "585"
+   ],
+   "answer": 2,
+   "explanation": "750 × 30 × 2 / 100 = 450 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-492",
+   "q": "4x + 8 = 80 denkleminde x kaçtır?",
+   "choices": [
+    "10",
+    "12",
+    "15",
+    "18",
+    "30"
+   ],
+   "answer": 3,
+   "explanation": "4x = 72, x = 18.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-493",
+   "q": "10 ve 15 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "2",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "EBOB(10,15) = 5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-494",
+   "q": "Etiket fiyatı 140 TL olan bir ürüne %30 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "71",
+    "98",
+    "107",
+    "125",
+    "136"
+   ],
+   "answer": 1,
+   "explanation": "140 × 70/100 = 98 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-495",
+   "q": "33, 48, 37, 30 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "10",
+    "28",
+    "37",
+    "41",
+    "55"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 148, 4 sayı: 37.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-496",
+   "q": "a/b = 7/7 ve a + b = 84 ise a × b kaçtır?",
+   "choices": [
+    "882",
+    "1544",
+    "1764",
+    "2646",
+    "3087"
+   ],
+   "answer": 2,
+   "explanation": "a = 42, b = 42, çarpım 1764.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-497",
+   "q": "Saatte 80 km hızla giden bir araç 5 saatte kaç km yol alır?",
+   "choices": [
+    "250",
+    "300",
+    "400",
+    "560",
+    "600"
+   ],
+   "answer": 2,
+   "explanation": "80 × 5 = 400 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-498",
+   "q": "7^4 işleminin sonucu kaçtır?",
+   "choices": [
+    "1201",
+    "1501",
+    "1681",
+    "2401",
+    "3361"
+   ],
+   "answer": 3,
+   "explanation": "7^4 = 2401.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-499",
+   "q": "Dikdörtgenin kenarları 10 cm ve 6 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "24",
+    "48",
+    "53",
+    "60",
+    "84"
+   ],
+   "answer": 3,
+   "explanation": "10×6 = 60 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-500",
+   "q": "6x + 10 = 34 denkleminde x kaçtır?",
+   "choices": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "6x = 24, x = 4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-501",
+   "q": "Saatte 100 km hızla giden bir araç 3 saatte kaç km yol alır?",
+   "choices": [
+    "150",
+    "180",
+    "210",
+    "300",
+    "390"
+   ],
+   "answer": 3,
+   "explanation": "100 × 3 = 300 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-502",
+   "q": "700 TL anaparanın yıllık %40 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "336",
+    "392",
+    "560",
+    "672",
+    "840"
+   ],
+   "answer": 2,
+   "explanation": "700 × 40 × 2 / 100 = 560 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-503",
+   "q": "Fiyatı 20 TL olan bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "18",
+    "24",
+    "26",
+    "27",
+    "33"
+   ],
+   "answer": 1,
+   "explanation": "20 × 120/100 = 24 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-504",
+   "q": "Bir torbada 3 kırmızı ve 11 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "3/14",
+    "13/28",
+    "43/70",
+    "5/7",
+    "27/28"
+   ],
+   "answer": 0,
+   "explanation": "3/(3+11) = 3/14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-505",
+   "q": "19 ve 9 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "103",
+    "137",
+    "171",
+    "188",
+    "213"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(19,9) = 171.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-506",
+   "q": "1 ile 29 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "7",
+    "8",
+    "10",
+    "11",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "1–29 arası 10 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-507",
+   "q": "4/4 + 1/4 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/4",
+    "17/20",
+    "21/20",
+    "5/4",
+    "13/4"
+   ],
+   "answer": 3,
+   "explanation": "4/4 + 1/4 = 5/4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-508",
+   "q": "8x + 29 = 101 denkleminde x kaçtır?",
+   "choices": [
+    "3",
+    "6",
+    "7",
+    "9",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "8x = 72, x = 9.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-509",
+   "q": "Fiyatı 70 TL olan bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "74",
+    "98",
+    "146",
+    "155",
+    "170"
+   ],
+   "answer": 1,
+   "explanation": "70 × 140/100 = 98 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-510",
+   "q": "8 ve 22 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "0",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "EBOB(8,22) = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-511",
+   "q": "7x + 10 = 122 denkleminde x kaçtır?",
+   "choices": [
+    "13",
+    "14",
+    "16",
+    "19",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "7x = 112, x = 16.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-512",
+   "q": "8x + 21 = 109 denkleminde x kaçtır?",
+   "choices": [
+    "9",
+    "11",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "8x = 88, x = 11.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-513",
+   "q": "2/4 + 1/2 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/4",
+    "1/3",
+    "2/3",
+    "1",
+    "7/5"
+   ],
+   "answer": 3,
+   "explanation": "2/4 + 1/2 = 1.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-514",
+   "q": "Saatte 70 km hızla giden bir araç 8 saatte kaç km yol alır?",
+   "choices": [
+    "448",
+    "560",
+    "630",
+    "672",
+    "700"
+   ],
+   "answer": 1,
+   "explanation": "70 × 8 = 560 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-515",
+   "q": "Fiyatı 30 TL olan bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "18",
+    "22",
+    "33",
+    "36",
+    "40"
+   ],
+   "answer": 3,
+   "explanation": "30 × 120/100 = 36 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-516",
+   "q": "Fiyatı 25 TL olan bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "14",
+    "21",
+    "23",
+    "35",
+    "47"
+   ],
+   "answer": 3,
+   "explanation": "25 × 140/100 = 35 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-517",
+   "q": "3 ve 17 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "15",
+    "51",
+    "61",
+    "69",
+    "75"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(3,17) = 51.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-518",
+   "q": "8x + 7 = 103 denkleminde x kaçtır?",
+   "choices": [
+    "6",
+    "10",
+    "12",
+    "13",
+    "15"
+   ],
+   "answer": 2,
+   "explanation": "8x = 96, x = 12.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-519",
+   "q": "5/7 + 1/6 işleminin sonucu kaçtır?",
+   "choices": [
+    "101/210",
+    "53/84",
+    "37/42",
+    "17/14",
+    "29/21"
+   ],
+   "answer": 2,
+   "explanation": "5/7 + 1/6 = 37/42.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-520",
+   "q": "35 ve 25 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "EBOB(35,25) = 5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-521",
+   "q": "Bir torbada 10 kırmızı ve 6 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "9/40",
+    "7/24",
+    "5/8",
+    "33/40",
+    "7/8"
+   ],
+   "answer": 2,
+   "explanation": "10/(10+6) = 5/8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-522",
+   "q": "12 ve 33 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(12,33) = 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-523",
+   "q": "Dikdörtgenin kenarları 5 cm ve 29 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "34",
+    "60",
+    "68",
+    "81",
+    "85"
+   ],
+   "answer": 2,
+   "explanation": "2×(5+29) = 68 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-524",
+   "q": "6x + 3 = 105 denkleminde x kaçtır?",
+   "choices": [
+    "9",
+    "14",
+    "17",
+    "18",
+    "21"
+   ],
+   "answer": 2,
+   "explanation": "6x = 102, x = 17.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-525",
+   "q": "Etiket fiyatı 140 TL olan bir ürüne %25 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "79",
+    "105",
+    "131",
+    "135",
+    "183"
+   ],
+   "answer": 1,
+   "explanation": "140 × 75/100 = 105 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-526",
+   "q": "50 ve 6 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(50,6) = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-527",
+   "q": "Dikdörtgenin kenarları 12 cm ve 7 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "21",
+    "63",
+    "84",
+    "100",
+    "126"
+   ],
+   "answer": 2,
+   "explanation": "12×7 = 84 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-528",
+   "q": "1650 TL anaparanın yıllık %40 basit faizle 1 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "528",
+    "660",
+    "726",
+    "742",
+    "1056"
+   ],
+   "answer": 1,
+   "explanation": "1650 × 40 × 1 / 100 = 660 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-529",
+   "q": "Etiket fiyatı 560 TL olan bir ürüne %50 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "252",
+    "280",
+    "315",
+    "336",
+    "490"
+   ],
+   "answer": 1,
+   "explanation": "560 × 50/100 = 280 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-530",
+   "q": "Dikdörtgenin kenarları 11 cm ve 19 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "53",
+    "131",
+    "157",
+    "209",
+    "269"
+   ],
+   "answer": 3,
+   "explanation": "11×19 = 209 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-531",
+   "q": "Etiket fiyatı 560 TL olan bir ürüne %10 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "404",
+    "441",
+    "504",
+    "554",
+    "693"
+   ],
+   "answer": 2,
+   "explanation": "560 × 90/100 = 504 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-532",
+   "q": "4 ve 5 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "8",
+    "15",
+    "18",
+    "20",
+    "26"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(4,5) = 20.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-533",
+   "q": "Dikdörtgenin kenarları 19 cm ve 23 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "36",
+    "68",
+    "84",
+    "92",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "2×(19+23) = 84 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-534",
+   "q": "Bir torbada 7 kırmızı ve 5 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/4",
+    "1/3",
+    "7/12",
+    "5/6",
+    "59/60"
+   ],
+   "answer": 2,
+   "explanation": "7/(7+5) = 7/12.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-535",
+   "q": "15 ve 12 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "30",
+    "36",
+    "48",
+    "53",
+    "60"
+   ],
+   "answer": 4,
+   "explanation": "EKOK(15,12) = 60.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-536",
+   "q": "20 sayısının %80'i kaçtır?",
+   "choices": [
+    "7",
+    "10",
+    "16",
+    "19",
+    "22"
+   ],
+   "answer": 2,
+   "explanation": "20 × 80/100 = 16.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-537",
+   "q": "1 ile 45 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "12",
+    "13",
+    "14",
+    "16",
+    "17"
+   ],
+   "answer": 2,
+   "explanation": "1–45 arası 14 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-538",
+   "q": "52 ve 40 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(52,40) = 4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-539",
+   "q": "Etiket fiyatı 400 TL olan bir ürüne %10 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "216",
+    "270",
+    "288",
+    "360",
+    "630"
+   ],
+   "answer": 3,
+   "explanation": "400 × 90/100 = 360 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-540",
+   "q": "Dikdörtgenin kenarları 12 cm ve 11 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "24",
+    "28",
+    "46",
+    "51",
+    "68"
+   ],
+   "answer": 2,
+   "explanation": "2×(12+11) = 46 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-541",
+   "q": "20 sayısının %75'i kaçtır?",
+   "choices": [
+    "9",
+    "11",
+    "13",
+    "15",
+    "19"
+   ],
+   "answer": 3,
+   "explanation": "20 × 75/100 = 15.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-542",
+   "q": "117 sayısının 11 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "117 = 11×10 + 7.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-543",
+   "q": "Etiket fiyatı 200 TL olan bir ürüne %40 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "30",
+    "90",
+    "120",
+    "132",
+    "192"
+   ],
+   "answer": 2,
+   "explanation": "200 × 60/100 = 120 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-544",
+   "q": "1 ile 9 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "1–9 arası 4 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-545",
+   "q": "a/b = 5/7 ve a + b = 48 ise a × b kaçtır?",
+   "choices": [
+    "280",
+    "560",
+    "616",
+    "672",
+    "784"
+   ],
+   "answer": 1,
+   "explanation": "a = 20, b = 28, çarpım 560.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-546",
+   "q": "40 ve 50 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "4",
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "EBOB(40,50) = 10.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-547",
+   "q": "150 TL anaparanın yıllık %20 basit faizle 1 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "12",
+    "21",
+    "30",
+    "33",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "150 × 20 × 1 / 100 = 30 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-548",
+   "q": "540 sayısının 11 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "540 = 11×49 + 1.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-549",
+   "q": "Dikdörtgenin kenarları 7 cm ve 27 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "29",
+    "50",
+    "68",
+    "80",
+    "119"
+   ],
+   "answer": 2,
+   "explanation": "2×(7+27) = 68 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-550",
+   "q": "Dikdörtgenin kenarları 15 cm ve 14 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "54",
+    "168",
+    "210",
+    "288",
+    "366"
+   ],
+   "answer": 2,
+   "explanation": "15×14 = 210 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-551",
+   "q": "a/b = 8/7 ve a + b = 60 ise a × b kaçtır?",
+   "choices": [
+    "538",
+    "784",
+    "807",
+    "896",
+    "1254"
+   ],
+   "answer": 3,
+   "explanation": "a = 32, b = 28, çarpım 896.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-552",
+   "q": "13 ve 24 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "156",
+    "234",
+    "250",
+    "312",
+    "343"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(13,24) = 312.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-553",
+   "q": "a/b = 6/6 ve a + b = 60 ise a × b kaçtır?",
+   "choices": [
+    "564",
+    "900",
+    "1012",
+    "1260",
+    "1350"
+   ],
+   "answer": 1,
+   "explanation": "a = 30, b = 30, çarpım 900.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-554",
+   "q": "90 sayısının %30'i kaçtır?",
+   "choices": [
+    "19",
+    "23",
+    "27",
+    "31",
+    "35"
+   ],
+   "answer": 2,
+   "explanation": "90 × 30/100 = 27.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-555",
+   "q": "a/b = 8/5 ve a + b = 78 ise a × b kaçtır?",
+   "choices": [
+    "576",
+    "1152",
+    "1440",
+    "1620",
+    "2520"
+   ],
+   "answer": 2,
+   "explanation": "a = 48, b = 30, çarpım 1440.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-556",
+   "q": "4^5 işleminin sonucu kaçtır?",
+   "choices": [
+    "768",
+    "820",
+    "1024",
+    "1330",
+    "1408"
+   ],
+   "answer": 2,
+   "explanation": "4^5 = 1024.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-557",
+   "q": "Saatte 350 km hızla giden bir araç 8 saatte kaç km yol alır?",
+   "choices": [
+    "1680",
+    "2800",
+    "3360",
+    "3500",
+    "3850"
+   ],
+   "answer": 1,
+   "explanation": "350 × 8 = 2800 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-558",
+   "q": "Dikdörtgenin kenarları 11 cm ve 12 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "106",
+    "132",
+    "148",
+    "158",
+    "184"
+   ],
+   "answer": 1,
+   "explanation": "11×12 = 132 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-559",
+   "q": "100 TL anaparanın yıllık %40 basit faizle 5 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "80",
+    "100",
+    "140",
+    "200",
+    "280"
+   ],
+   "answer": 3,
+   "explanation": "100 × 40 × 5 / 100 = 200 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-560",
+   "q": "Bir torbada 8 kırmızı ve 7 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "2/15",
+    "1/3",
+    "8/15",
+    "11/15",
+    "47/60"
+   ],
+   "answer": 2,
+   "explanation": "8/(8+7) = 8/15.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-561",
+   "q": "Fiyatı 50 TL olan bir ürüne %50 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "48",
+    "75",
+    "84",
+    "89",
+    "90"
+   ],
+   "answer": 1,
+   "explanation": "50 × 150/100 = 75 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-562",
+   "q": "16 ve 3 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "44",
+    "48",
+    "66",
+    "75",
+    "84"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(16,3) = 48.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-563",
+   "q": "a/b = 4/8 ve a + b = 24 ise a × b kaçtır?",
+   "choices": [
+    "32",
+    "53",
+    "116",
+    "128",
+    "160"
+   ],
+   "answer": 3,
+   "explanation": "a = 8, b = 16, çarpım 128.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-564",
+   "q": "Dikdörtgenin kenarları 6 cm ve 17 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "27",
+    "72",
+    "78",
+    "102",
+    "138"
+   ],
+   "answer": 3,
+   "explanation": "6×17 = 102 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-565",
+   "q": "4x + 11 = 47 denkleminde x kaçtır?",
+   "choices": [
+    "7",
+    "9",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "4x = 36, x = 9.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-566",
+   "q": "Dikdörtgenin kenarları 8 cm ve 24 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "48",
+    "52",
+    "58",
+    "64",
+    "82"
+   ],
+   "answer": 3,
+   "explanation": "2×(8+24) = 64 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-567",
+   "q": "28 ve 36 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(28,36) = 4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-568",
+   "q": "403 sayısının 11 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "4",
+    "5",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "403 = 11×36 + 7.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-569",
+   "q": "13 ve 12 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "63",
+    "117",
+    "125",
+    "126",
+    "156"
+   ],
+   "answer": 4,
+   "explanation": "EKOK(13,12) = 156.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-570",
+   "q": "2/2 + 1/3 işleminin sonucu kaçtır?",
+   "choices": [
+    "5/6",
+    "13/12",
+    "4/3",
+    "11/6",
+    "10/3"
+   ],
+   "answer": 2,
+   "explanation": "2/2 + 1/3 = 4/3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-571",
+   "q": "a/b = 6/3 ve a + b = 18 ise a × b kaçtır?",
+   "choices": [
+    "18",
+    "58",
+    "72",
+    "81",
+    "99"
+   ],
+   "answer": 2,
+   "explanation": "a = 12, b = 6, çarpım 72.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-572",
+   "q": "Dikdörtgenin kenarları 19 cm ve 14 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "107",
+    "134",
+    "214",
+    "240",
+    "266"
+   ],
+   "answer": 4,
+   "explanation": "19×14 = 266 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-573",
+   "q": "70 sayısının %5'i kaçtır?",
+   "choices": [
+    "0,5",
+    "3,5",
+    "4,5",
+    "5,5",
+    "6,5"
+   ],
+   "answer": 1,
+   "explanation": "70 × 5/100 = 3,5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-574",
+   "q": "Saatte 260 km hızla giden bir araç 7 saatte kaç km yol alır?",
+   "choices": [
+    "1638",
+    "1820",
+    "2002",
+    "2274",
+    "2730"
+   ],
+   "answer": 1,
+   "explanation": "260 × 7 = 1820 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-575",
+   "q": "Dikdörtgenin kenarları 28 cm ve 6 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "29",
+    "62",
+    "68",
+    "102",
+    "107"
+   ],
+   "answer": 2,
+   "explanation": "2×(28+6) = 68 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-576",
+   "q": "3 ve 13 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "36",
+    "39",
+    "47",
+    "57",
+    "66"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(3,13) = 39.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-577",
+   "q": "5/2 + 1/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "67/28",
+    "37/14",
+    "81/28",
+    "139/42",
+    "51/14"
+   ],
+   "answer": 1,
+   "explanation": "5/2 + 1/7 = 37/14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-578",
+   "q": "Dikdörtgenin kenarları 14 cm ve 20 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "52",
+    "62",
+    "68",
+    "76",
+    "84"
+   ],
+   "answer": 2,
+   "explanation": "2×(14+20) = 68 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-579",
+   "q": "6/4 + 1/5 işleminin sonucu kaçtır?",
+   "choices": [
+    "11/10",
+    "13/10",
+    "17/10",
+    "71/30",
+    "16/5"
+   ],
+   "answer": 2,
+   "explanation": "6/4 + 1/5 = 17/10.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-580",
+   "q": "Ali'nin yaşı Veli'nin yaşının 4 katıdır. Yaşları toplamı 40 ise Ali kaç yaşındadır?",
+   "choices": [
+    "23",
+    "24",
+    "32",
+    "41",
+    "44"
+   ],
+   "answer": 2,
+   "explanation": "Veli 8, Ali 32.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-581",
+   "q": "20 sayısının %5'i kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "20 × 5/100 = 1.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-582",
+   "q": "300 TL anaparanın yıllık %20 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "72",
+    "96",
+    "120",
+    "135",
+    "192"
+   ],
+   "answer": 2,
+   "explanation": "300 × 20 × 2 / 100 = 120 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-583",
+   "q": "28 ve 40 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "2",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "EBOB(28,40) = 4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-584",
+   "q": "Saatte 330 km hızla giden bir araç 3 saatte kaç km yol alır?",
+   "choices": [
+    "990",
+    "1113",
+    "1236",
+    "1359",
+    "1386"
+   ],
+   "answer": 0,
+   "explanation": "330 × 3 = 990 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-585",
+   "q": "2/7 + 1/5 işleminin sonucu kaçtır?",
+   "choices": [
+    "3/35",
+    "33/140",
+    "17/35",
+    "69/70",
+    "52/35"
+   ],
+   "answer": 2,
+   "explanation": "2/7 + 1/5 = 17/35.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-586",
+   "q": "Bir torbada 6 kırmızı ve 11 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/51",
+    "7/68",
+    "6/17",
+    "47/85",
+    "29/34"
+   ],
+   "answer": 2,
+   "explanation": "6/(6+11) = 6/17.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-587",
+   "q": "7/2 + 1/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "51/14",
+    "269/70",
+    "167/42",
+    "123/28",
+    "93/14"
+   ],
+   "answer": 0,
+   "explanation": "7/2 + 1/7 = 51/14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-588",
+   "q": "Dikdörtgenin kenarları 18 cm ve 9 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "66",
+    "162",
+    "182",
+    "194",
+    "282"
+   ],
+   "answer": 1,
+   "explanation": "18×9 = 162 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-589",
+   "q": "Ali'nin yaşı Veli'nin yaşının 4 katıdır. Yaşları toplamı 20 ise Ali kaç yaşındadır?",
+   "choices": [
+    "7",
+    "10",
+    "13",
+    "16",
+    "17"
+   ],
+   "answer": 3,
+   "explanation": "Veli 4, Ali 16.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-590",
+   "q": "Dikdörtgenin kenarları 7 cm ve 17 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "77",
+    "108",
+    "119",
+    "147",
+    "165"
+   ],
+   "answer": 2,
+   "explanation": "7×17 = 119 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-591",
+   "q": "4^4 işleminin sonucu kaçtır?",
+   "choices": [
+    "192",
+    "256",
+    "307",
+    "320",
+    "358"
+   ],
+   "answer": 1,
+   "explanation": "4^4 = 256.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-592",
+   "q": "Bir torbada 7 kırmızı ve 11 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "17/90",
+    "7/18",
+    "71/90",
+    "8/9",
+    "89/90"
+   ],
+   "answer": 1,
+   "explanation": "7/(7+11) = 7/18.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-593",
+   "q": "Dikdörtgenin kenarları 11 cm ve 8 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "22",
+    "66",
+    "71",
+    "88",
+    "96"
+   ],
+   "answer": 3,
+   "explanation": "11×8 = 88 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-594",
+   "q": "1000 TL anaparanın yıllık %10 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "50",
+    "160",
+    "175",
+    "180",
+    "200"
+   ],
+   "answer": 4,
+   "explanation": "1000 × 10 × 2 / 100 = 200 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-595",
+   "q": "400 TL anaparanın yıllık %30 basit faizle 5 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "375",
+    "600",
+    "660",
+    "675",
+    "960"
+   ],
+   "answer": 1,
+   "explanation": "400 × 30 × 5 / 100 = 600 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-596",
+   "q": "Bir torbada 14 kırmızı ve 9 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "5/46",
+    "19/69",
+    "33/92",
+    "14/23",
+    "79/92"
+   ],
+   "answer": 3,
+   "explanation": "14/(14+9) = 14/23.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-597",
+   "q": "a/b = 4/2 ve a + b = 48 ise a × b kaçtır?",
+   "choices": [
+    "206",
+    "308",
+    "410",
+    "512",
+    "640"
+   ],
+   "answer": 3,
+   "explanation": "a = 32, b = 16, çarpım 512.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-598",
+   "q": "258 sayısının 11 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "2",
+    "4",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "258 = 11×23 + 5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-599",
+   "q": "8/2 + 1/5 işleminin sonucu kaçtır?",
+   "choices": [
+    "79/20",
+    "21/5",
+    "68/15",
+    "47/10",
+    "57/10"
+   ],
+   "answer": 1,
+   "explanation": "8/2 + 1/5 = 21/5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-600",
+   "q": "4x + 17 = 45 denkleminde x kaçtır?",
+   "choices": [
+    "4",
+    "6",
+    "7",
+    "8",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "4x = 28, x = 7.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-601",
+   "q": "8/2 + 1/2 işleminin sonucu kaçtır?",
+   "choices": [
+    "5/2",
+    "9/2",
+    "5",
+    "51/10",
+    "11/2"
+   ],
+   "answer": 1,
+   "explanation": "8/2 + 1/2 = 9/2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-602",
+   "q": "Dikdörtgenin kenarları 29 cm ve 19 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "69",
+    "96",
+    "108",
+    "153",
+    "168"
+   ],
+   "answer": 1,
+   "explanation": "2×(29+19) = 96 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-603",
+   "q": "Dikdörtgenin kenarları 13 cm ve 12 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "39",
+    "125",
+    "126",
+    "156",
+    "201"
+   ],
+   "answer": 3,
+   "explanation": "13×12 = 156 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-604",
+   "q": "6, 26, 15, 23, 20 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "10",
+    "14",
+    "18",
+    "19",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 90, 5 sayı: 18.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-605",
+   "q": "Bir torbada 13 kırmızı ve 6 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "8/95",
+    "33/76",
+    "13/19",
+    "84/95",
+    "71/76"
+   ],
+   "answer": 2,
+   "explanation": "13/(13+6) = 13/19.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-606",
+   "q": "a/b = 6/8 ve a + b = 84 ise a × b kaçtır?",
+   "choices": [
+    "693",
+    "1038",
+    "1212",
+    "1728",
+    "2592"
+   ],
+   "answer": 3,
+   "explanation": "a = 36, b = 48, çarpım 1728.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-607",
+   "q": "8x + 9 = 145 denkleminde x kaçtır?",
+   "choices": [
+    "9",
+    "14",
+    "17",
+    "19",
+    "23"
+   ],
+   "answer": 2,
+   "explanation": "8x = 136, x = 17.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-608",
+   "q": "2x + 26 = 56 denkleminde x kaçtır?",
+   "choices": [
+    "6",
+    "12",
+    "14",
+    "15",
+    "17"
+   ],
+   "answer": 3,
+   "explanation": "2x = 30, x = 15.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-609",
+   "q": "22 ve 6 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "42",
+    "50",
+    "58",
+    "66",
+    "82"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(22,6) = 66.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-610",
+   "q": "Etiket fiyatı 440 TL olan bir ürüne %40 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "212",
+    "264",
+    "297",
+    "316",
+    "462"
+   ],
+   "answer": 1,
+   "explanation": "440 × 60/100 = 264 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-611",
+   "q": "1050 TL anaparanın yıllık %30 basit faizle 3 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "709",
+    "827",
+    "945",
+    "1181",
+    "1227"
+   ],
+   "answer": 2,
+   "explanation": "1050 × 30 × 3 / 100 = 945 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-612",
+   "q": "Dikdörtgenin kenarları 12 cm ve 10 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "30",
+    "75",
+    "96",
+    "120",
+    "144"
+   ],
+   "answer": 3,
+   "explanation": "12×10 = 120 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-613",
+   "q": "Saatte 230 km hızla giden bir araç 6 saatte kaç km yol alır?",
+   "choices": [
+    "690",
+    "966",
+    "1380",
+    "1518",
+    "1932"
+   ],
+   "answer": 2,
+   "explanation": "230 × 6 = 1380 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-614",
+   "q": "Dikdörtgenin kenarları 26 cm ve 18 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "64",
+    "66",
+    "77",
+    "88",
+    "105"
+   ],
+   "answer": 3,
+   "explanation": "2×(26+18) = 88 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-615",
+   "q": "2/6 + 1/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/7",
+    "10/21",
+    "61/84",
+    "17/21",
+    "103/84"
+   ],
+   "answer": 1,
+   "explanation": "2/6 + 1/7 = 10/21.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-616",
+   "q": "3x + 8 = 26 denkleminde x kaçtır?",
+   "choices": [
+    "3",
+    "4",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "3x = 18, x = 6.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-617",
+   "q": "a/b = 2/3 ve a + b = 15 ise a × b kaçtır?",
+   "choices": [
+    "15",
+    "24",
+    "54",
+    "64",
+    "93"
+   ],
+   "answer": 2,
+   "explanation": "a = 6, b = 9, çarpım 54.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-618",
+   "q": "Dikdörtgenin kenarları 13 cm ve 20 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "40",
+    "54",
+    "66",
+    "78",
+    "114"
+   ],
+   "answer": 2,
+   "explanation": "2×(13+20) = 66 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-619",
+   "q": "Dikdörtgenin kenarları 6 cm ve 9 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "12",
+    "18",
+    "23",
+    "24",
+    "30"
+   ],
+   "answer": 4,
+   "explanation": "2×(6+9) = 30 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-620",
+   "q": "3x + 2 = 38 denkleminde x kaçtır?",
+   "choices": [
+    "11",
+    "12",
+    "15",
+    "16",
+    "21"
+   ],
+   "answer": 1,
+   "explanation": "3x = 36, x = 12.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-621",
+   "q": "1700 TL anaparanın yıllık %10 basit faizle 3 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "306",
+    "408",
+    "459",
+    "510",
+    "612"
+   ],
+   "answer": 3,
+   "explanation": "1700 × 10 × 3 / 100 = 510 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-622",
+   "q": "Fiyatı 15 TL olan bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "6",
+    "10",
+    "14",
+    "18",
+    "27"
+   ],
+   "answer": 3,
+   "explanation": "15 × 120/100 = 18 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-623",
+   "q": "Saatte 300 km hızla giden bir araç 7 saatte kaç km yol alır?",
+   "choices": [
+    "1576",
+    "1680",
+    "2100",
+    "2940",
+    "3360"
+   ],
+   "answer": 2,
+   "explanation": "300 × 7 = 2100 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-624",
+   "q": "1100 TL anaparanın yıllık %40 basit faizle 3 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "1188",
+    "1320",
+    "1584",
+    "1815",
+    "1980"
+   ],
+   "answer": 1,
+   "explanation": "1100 × 40 × 3 / 100 = 1320 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-625",
+   "q": "3/4 + 1/4 işleminin sonucu kaçtır?",
+   "choices": [
+    "3/5",
+    "1",
+    "4/3",
+    "5/3",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "3/4 + 1/4 = 1.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-626",
+   "q": "Dikdörtgenin kenarları 10 cm ve 5 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "38",
+    "40",
+    "50",
+    "65",
+    "80"
+   ],
+   "answer": 2,
+   "explanation": "10×5 = 50 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-627",
+   "q": "Etiket fiyatı 140 TL olan bir ürüne %50 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "19",
+    "70",
+    "77",
+    "84",
+    "98"
+   ],
+   "answer": 1,
+   "explanation": "140 × 50/100 = 70 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-628",
+   "q": "43, 33, 12, 40 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "20",
+    "24",
+    "26",
+    "32",
+    "41"
+   ],
+   "answer": 3,
+   "explanation": "Toplam 128, 4 sayı: 32.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-629",
+   "q": "Dikdörtgenin kenarları 17 cm ve 10 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "68",
+    "128",
+    "136",
+    "170",
+    "187"
+   ],
+   "answer": 3,
+   "explanation": "17×10 = 170 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-630",
+   "q": "Bir torbada 9 kırmızı ve 13 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "5/66",
+    "23/110",
+    "9/22",
+    "67/110",
+    "10/11"
+   ],
+   "answer": 2,
+   "explanation": "9/(9+13) = 9/22.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-631",
+   "q": "Etiket fiyatı 440 TL olan bir ürüne %20 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "176",
+    "352",
+    "387",
+    "422",
+    "528"
+   ],
+   "answer": 1,
+   "explanation": "440 × 80/100 = 352 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-632",
+   "q": "Dikdörtgenin kenarları 21 cm ve 7 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "23",
+    "42",
+    "56",
+    "70",
+    "71"
+   ],
+   "answer": 2,
+   "explanation": "2×(21+7) = 56 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-633",
+   "q": "90 sayısının %15'i kaçtır?",
+   "choices": [
+    "7,5",
+    "11,5",
+    "13,5",
+    "15,5",
+    "19,5"
+   ],
+   "answer": 2,
+   "explanation": "90 × 15/100 = 13,5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-634",
+   "q": "6x + 2 = 68 denkleminde x kaçtır?",
+   "choices": [
+    "9",
+    "10",
+    "11",
+    "12",
+    "15"
+   ],
+   "answer": 2,
+   "explanation": "6x = 66, x = 11.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-635",
+   "q": "5 ve 20 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "10",
+    "20",
+    "22",
+    "26",
+    "32"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(5,20) = 20.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-636",
+   "q": "32 ve 38 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "EBOB(32,38) = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-637",
+   "q": "a/b = 6/6 ve a + b = 84 ise a × b kaçtır?",
+   "choices": [
+    "1412",
+    "1544",
+    "1764",
+    "1940",
+    "2205"
+   ],
+   "answer": 2,
+   "explanation": "a = 42, b = 42, çarpım 1764.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-638",
+   "q": "a/b = 5/8 ve a + b = 91 ise a × b kaçtır?",
+   "choices": [
+    "1372",
+    "1568",
+    "1764",
+    "1960",
+    "2352"
+   ],
+   "answer": 3,
+   "explanation": "a = 35, b = 56, çarpım 1960.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-639",
+   "q": "Bir torbada 10 kırmızı ve 11 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/7",
+    "19/84",
+    "10/21",
+    "71/105",
+    "61/84"
+   ],
+   "answer": 2,
+   "explanation": "10/(10+11) = 10/21.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-640",
+   "q": "1450 TL anaparanın yıllık %10 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "182",
+    "254",
+    "290",
+    "377",
+    "464"
+   ],
+   "answer": 2,
+   "explanation": "1450 × 10 × 2 / 100 = 290 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-641",
+   "q": "a/b = 6/4 ve a + b = 50 ise a × b kaçtır?",
+   "choices": [
+    "240",
+    "420",
+    "525",
+    "600",
+    "720"
+   ],
+   "answer": 3,
+   "explanation": "a = 30, b = 20, çarpım 600.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-642",
+   "q": "Bir torbada 14 kırmızı ve 11 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "3/50",
+    "4/25",
+    "14/25",
+    "19/25",
+    "81/100"
+   ],
+   "answer": 2,
+   "explanation": "14/(14+11) = 14/25.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-643",
+   "q": "1600 TL anaparanın yıllık %10 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "192",
+    "240",
+    "320",
+    "440",
+    "560"
+   ],
+   "answer": 2,
+   "explanation": "1600 × 10 × 2 / 100 = 320 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-644",
+   "q": "Saatte 130 km hızla giden bir araç 6 saatte kaç km yol alır?",
+   "choices": [
+    "546",
+    "683",
+    "780",
+    "974",
+    "1248"
+   ],
+   "answer": 2,
+   "explanation": "130 × 6 = 780 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-645",
+   "q": "38 ve 34 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(38,34) = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-646",
+   "q": "110 sayısının %40'i kaçtır?",
+   "choices": [
+    "23",
+    "37",
+    "44",
+    "51",
+    "65"
+   ],
+   "answer": 2,
+   "explanation": "110 × 40/100 = 44.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-647",
+   "q": "747 sayısının 11 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "4",
+    "6",
+    "7",
+    "8",
+    "10"
+   ],
+   "answer": 4,
+   "explanation": "747 = 11×67 + 10.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-648",
+   "q": "a/b = 5/8 ve a + b = 26 ise a × b kaçtır?",
+   "choices": [
+    "64",
+    "112",
+    "140",
+    "160",
+    "280"
+   ],
+   "answer": 3,
+   "explanation": "a = 10, b = 16, çarpım 160.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-649",
+   "q": "Dikdörtgenin kenarları 29 cm ve 27 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "46",
+    "84",
+    "112",
+    "140",
+    "178"
+   ],
+   "answer": 2,
+   "explanation": "2×(29+27) = 112 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-650",
+   "q": "6/7 + 1/6 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/42",
+    "5/14",
+    "43/42",
+    "257/210",
+    "53/21"
+   ],
+   "answer": 2,
+   "explanation": "6/7 + 1/6 = 43/42.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-651",
+   "q": "a/b = 4/7 ve a + b = 44 ise a × b kaçtır?",
+   "choices": [
+    "448",
+    "560",
+    "626",
+    "672",
+    "784"
+   ],
+   "answer": 0,
+   "explanation": "a = 16, b = 28, çarpım 448.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-652",
+   "q": "Dikdörtgenin kenarları 11 cm ve 18 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "149",
+    "174",
+    "198",
+    "247",
+    "315"
+   ],
+   "answer": 2,
+   "explanation": "11×18 = 198 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-653",
+   "q": "256 sayısının 11 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "256 = 11×23 + 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-654",
+   "q": "1350 TL anaparanın yıllık %40 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "540",
+    "1620",
+    "2160",
+    "3024",
+    "3456"
+   ],
+   "answer": 2,
+   "explanation": "1350 × 40 × 4 / 100 = 2160 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-655",
+   "q": "Dikdörtgenin kenarları 10 cm ve 20 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "15",
+    "42",
+    "60",
+    "74",
+    "96"
+   ],
+   "answer": 2,
+   "explanation": "2×(10+20) = 60 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-656",
+   "q": "6/7 + 1/2 işleminin sonucu kaçtır?",
+   "choices": [
+    "5/14",
+    "19/14",
+    "45/28",
+    "13/7",
+    "137/70"
+   ],
+   "answer": 1,
+   "explanation": "6/7 + 1/2 = 19/14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-657",
+   "q": "a/b = 3/4 ve a + b = 49 ise a × b kaçtır?",
+   "choices": [
+    "294",
+    "442",
+    "588",
+    "646",
+    "661"
+   ],
+   "answer": 2,
+   "explanation": "a = 21, b = 28, çarpım 588.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-658",
+   "q": "6^2 işleminin sonucu kaçtır?",
+   "choices": [
+    "15",
+    "36",
+    "39",
+    "40",
+    "42"
+   ],
+   "answer": 1,
+   "explanation": "6^2 = 36.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-659",
+   "q": "17 ve 7 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "108",
+    "119",
+    "130",
+    "165",
+    "177"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(17,7) = 119.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-660",
+   "q": "1 ile 25 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "3",
+    "6",
+    "7",
+    "9",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "1–25 arası 9 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-661",
+   "q": "a/b = 7/5 ve a + b = 96 ise a × b kaçtır?",
+   "choices": [
+    "1120",
+    "1400",
+    "1680",
+    "2240",
+    "2520"
+   ],
+   "answer": 3,
+   "explanation": "a = 56, b = 40, çarpım 2240.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-662",
+   "q": "7/2 + 1/3 işleminin sonucu kaçtır?",
+   "choices": [
+    "37/12",
+    "10/3",
+    "103/30",
+    "23/6",
+    "35/6"
+   ],
+   "answer": 3,
+   "explanation": "7/2 + 1/3 = 23/6.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-663",
+   "q": "600 TL anaparanın yıllık %30 basit faizle 1 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "162",
+    "180",
+    "198",
+    "246",
+    "288"
+   ],
+   "answer": 1,
+   "explanation": "600 × 30 × 1 / 100 = 180 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-664",
+   "q": "6x + 23 = 71 denkleminde x kaçtır?",
+   "choices": [
+    "2",
+    "5",
+    "7",
+    "8",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "6x = 48, x = 8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-665",
+   "q": "4/8 + 1/8 işleminin sonucu kaçtır?",
+   "choices": [
+    "9/40",
+    "5/8",
+    "23/24",
+    "9/8",
+    "17/8"
+   ],
+   "answer": 1,
+   "explanation": "4/8 + 1/8 = 5/8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-666",
+   "q": "4x + 1 = 37 denkleminde x kaçtır?",
+   "choices": [
+    "6",
+    "8",
+    "9",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "4x = 36, x = 9.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-667",
+   "q": "Fiyatı 75 TL olan bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "36",
+    "68",
+    "72",
+    "90",
+    "123"
+   ],
+   "answer": 3,
+   "explanation": "75 × 120/100 = 90 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-668",
+   "q": "6x + 10 = 58 denkleminde x kaçtır?",
+   "choices": [
+    "2",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 4,
+   "explanation": "6x = 48, x = 8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-669",
+   "q": "a/b = 8/4 ve a + b = 72 ise a × b kaçtır?",
+   "choices": [
+    "692",
+    "864",
+    "1152",
+    "1497",
+    "2016"
+   ],
+   "answer": 2,
+   "explanation": "a = 48, b = 24, çarpım 1152.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-670",
+   "q": "18 ve 23 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "208",
+    "291",
+    "414",
+    "455",
+    "496"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(18,23) = 414.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-671",
+   "q": "12 ve 23 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "111",
+    "195",
+    "276",
+    "310",
+    "344"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(12,23) = 276.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-672",
+   "q": "5/2 + 1/8 işleminin sonucu kaçtır?",
+   "choices": [
+    "47/24",
+    "55/24",
+    "21/8",
+    "79/24",
+    "37/8"
+   ],
+   "answer": 2,
+   "explanation": "5/2 + 1/8 = 21/8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-673",
+   "q": "1 ile 17 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "4",
+    "6",
+    "7",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "1–17 arası 7 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-674",
+   "q": "1 ile 18 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "1–18 arası 7 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-675",
+   "q": "Etiket fiyatı 420 TL olan bir ürüne %20 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "84",
+    "237",
+    "252",
+    "336",
+    "588"
+   ],
+   "answer": 3,
+   "explanation": "420 × 80/100 = 336 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-676",
+   "q": "Fiyatı 90 TL olan bir ürüne %50 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "103",
+    "119",
+    "135",
+    "189",
+    "201"
+   ],
+   "answer": 2,
+   "explanation": "90 × 150/100 = 135 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-677",
+   "q": "Bir torbada 8 kırmızı ve 11 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "2/95",
+    "13/76",
+    "8/19",
+    "78/95",
+    "35/38"
+   ],
+   "answer": 2,
+   "explanation": "8/(8+11) = 8/19.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-678",
+   "q": "Dikdörtgenin kenarları 3 cm ve 18 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "24",
+    "34",
+    "36",
+    "54",
+    "74"
+   ],
+   "answer": 3,
+   "explanation": "3×18 = 54 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-679",
+   "q": "3 ve 20 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "45",
+    "48",
+    "60",
+    "75",
+    "96"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(3,20) = 60.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-680",
+   "q": "38 ve 28 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(38,28) = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-681",
+   "q": "Fiyatı 100 TL olan bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "90",
+    "120",
+    "135",
+    "150",
+    "168"
+   ],
+   "answer": 1,
+   "explanation": "100 × 120/100 = 120 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-682",
+   "q": "Bir torbada 12 kırmızı ve 14 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "11/52",
+    "6/13",
+    "31/39",
+    "56/65",
+    "25/26"
+   ],
+   "answer": 1,
+   "explanation": "12/(12+14) = 6/13.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-683",
+   "q": "30 sayısının %75'i kaçtır?",
+   "choices": [
+    "10,5",
+    "18,5",
+    "22,5",
+    "30,5",
+    "34,5"
+   ],
+   "answer": 2,
+   "explanation": "30 × 75/100 = 22,5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-684",
+   "q": "1500 TL anaparanın yıllık %40 basit faizle 3 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "1260",
+    "1350",
+    "1800",
+    "2250",
+    "3150"
+   ],
+   "answer": 2,
+   "explanation": "1500 × 40 × 3 / 100 = 1800 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-685",
+   "q": "Bir torbada 7 kırmızı ve 13 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/60",
+    "3/20",
+    "7/20",
+    "17/20",
+    "19/20"
+   ],
+   "answer": 2,
+   "explanation": "7/(7+13) = 7/20.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-686",
+   "q": "11, 26, 47, 6, 11, 43 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "15",
+    "20",
+    "24",
+    "28",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 144, 6 sayı: 24.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-687",
+   "q": "Etiket fiyatı 80 TL olan bir ürüne %25 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "60",
+    "66",
+    "81",
+    "84",
+    "105"
+   ],
+   "answer": 0,
+   "explanation": "80 × 75/100 = 60 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-688",
+   "q": "Dikdörtgenin kenarları 14 cm ve 12 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "84",
+    "168",
+    "189",
+    "234",
+    "267"
+   ],
+   "answer": 1,
+   "explanation": "14×12 = 168 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-689",
+   "q": "8x + 11 = 99 denkleminde x kaçtır?",
+   "choices": [
+    "5",
+    "7",
+    "11",
+    "13",
+    "15"
+   ],
+   "answer": 2,
+   "explanation": "8x = 88, x = 11.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-690",
+   "q": "Dikdörtgenin kenarları 23 cm ve 25 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "96",
+    "105",
+    "114",
+    "134",
+    "168"
+   ],
+   "answer": 0,
+   "explanation": "2×(23+25) = 96 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-691",
+   "q": "6 ve 19 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "30",
+    "86",
+    "92",
+    "114",
+    "158"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(6,19) = 114.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-692",
+   "q": "19 ve 11 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "189",
+    "209",
+    "229",
+    "261",
+    "269"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(19,11) = 209.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-693",
+   "q": "Bir torbada 13 kırmızı ve 3 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/16",
+    "7/48",
+    "33/80",
+    "23/48",
+    "13/16"
+   ],
+   "answer": 4,
+   "explanation": "13/(13+3) = 13/16.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-694",
+   "q": "700 TL anaparanın yıllık %30 basit faizle 3 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "552",
+    "630",
+    "787",
+    "819",
+    "1008"
+   ],
+   "answer": 1,
+   "explanation": "700 × 30 × 3 / 100 = 630 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-695",
+   "q": "Dikdörtgenin kenarları 9 cm ve 6 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "9",
+    "18",
+    "30",
+    "42",
+    "44"
+   ],
+   "answer": 2,
+   "explanation": "2×(9+6) = 30 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-696",
+   "q": "893 sayısının 5 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "893 = 5×178 + 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-697",
+   "q": "a/b = 8/8 ve a + b = 64 ise a × b kaçtır?",
+   "choices": [
+    "616",
+    "1024",
+    "1228",
+    "1536",
+    "1792"
+   ],
+   "answer": 1,
+   "explanation": "a = 32, b = 32, çarpım 1024.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-698",
+   "q": "Fiyatı 115 TL olan bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "81",
+    "161",
+    "181",
+    "221",
+    "241"
+   ],
+   "answer": 1,
+   "explanation": "115 × 140/100 = 161 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-699",
+   "q": "Bir torbada 5 kırmızı ve 14 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "6/95",
+    "5/19",
+    "29/38",
+    "82/95",
+    "53/57"
+   ],
+   "answer": 1,
+   "explanation": "5/(5+14) = 5/19.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-700",
+   "q": "333 sayısının 5 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "333 = 5×66 + 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-701",
+   "q": "1 ile 35 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "7",
+    "8",
+    "9",
+    "11",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "1–35 arası 11 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-702",
+   "q": "10 ve 32 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "0",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "EBOB(10,32) = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-703",
+   "q": "8x + 2 = 74 denkleminde x kaçtır?",
+   "choices": [
+    "3",
+    "7",
+    "9",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "8x = 72, x = 9.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-704",
+   "q": "Saatte 210 km hızla giden bir araç 8 saatte kaç km yol alır?",
+   "choices": [
+    "1260",
+    "1680",
+    "1848",
+    "1890",
+    "2940"
+   ],
+   "answer": 1,
+   "explanation": "210 × 8 = 1680 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-705",
+   "q": "8/4 + 1/2 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/2",
+    "3/2",
+    "11/6",
+    "5/2",
+    "27/10"
+   ],
+   "answer": 3,
+   "explanation": "8/4 + 1/2 = 5/2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-706",
+   "q": "6x + 11 = 77 denkleminde x kaçtır?",
+   "choices": [
+    "9",
+    "11",
+    "13",
+    "15",
+    "17"
+   ],
+   "answer": 1,
+   "explanation": "6x = 66, x = 11.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-707",
+   "q": "750 TL anaparanın yıllık %30 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "360",
+    "450",
+    "900",
+    "1012",
+    "1236"
+   ],
+   "answer": 2,
+   "explanation": "750 × 30 × 4 / 100 = 900 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-708",
+   "q": "Dikdörtgenin kenarları 20 cm ve 17 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "38",
+    "46",
+    "74",
+    "81",
+    "92"
+   ],
+   "answer": 2,
+   "explanation": "2×(20+17) = 74 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-709",
+   "q": "1550 TL anaparanın yıllık %20 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "620",
+    "1240",
+    "1395",
+    "1736",
+    "2170"
+   ],
+   "answer": 1,
+   "explanation": "1550 × 20 × 4 / 100 = 1240 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-710",
+   "q": "3/2 + 1/5 işleminin sonucu kaçtır?",
+   "choices": [
+    "7/10",
+    "17/10",
+    "27/10",
+    "37/10",
+    "47/10"
+   ],
+   "answer": 1,
+   "explanation": "3/2 + 1/5 = 17/10.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-711",
+   "q": "Bir torbada 4 kırmızı ve 7 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "5/44",
+    "4/11",
+    "27/44",
+    "23/33",
+    "19/22"
+   ],
+   "answer": 1,
+   "explanation": "4/(4+7) = 4/11.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-712",
+   "q": "1700 TL anaparanın yıllık %40 basit faizle 3 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "1224",
+    "1632",
+    "1785",
+    "2040",
+    "3060"
+   ],
+   "answer": 3,
+   "explanation": "1700 × 40 × 3 / 100 = 2040 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-713",
+   "q": "a/b = 5/3 ve a + b = 40 ise a × b kaçtır?",
+   "choices": [
+    "96",
+    "150",
+    "189",
+    "375",
+    "450"
+   ],
+   "answer": 3,
+   "explanation": "a = 25, b = 15, çarpım 375.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-714",
+   "q": "51 ve 39 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "EBOB(51,39) = 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-715",
+   "q": "950 TL anaparanın yıllık %40 basit faizle 1 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "266",
+    "380",
+    "474",
+    "521",
+    "665"
+   ],
+   "answer": 1,
+   "explanation": "950 × 40 × 1 / 100 = 380 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-716",
+   "q": "Etiket fiyatı 160 TL olan bir ürüne %25 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "75",
+    "96",
+    "120",
+    "150",
+    "156"
+   ],
+   "answer": 2,
+   "explanation": "160 × 75/100 = 120 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-717",
+   "q": "Etiket fiyatı 200 TL olan bir ürüne %30 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "35",
+    "112",
+    "140",
+    "168",
+    "224"
+   ],
+   "answer": 2,
+   "explanation": "200 × 70/100 = 140 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-718",
+   "q": "Saatte 70 km hızla giden bir araç 2 saatte kaç km yol alır?",
+   "choices": [
+    "112",
+    "140",
+    "168",
+    "182",
+    "191"
+   ],
+   "answer": 1,
+   "explanation": "70 × 2 = 140 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-719",
+   "q": "356 sayısının 9 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "2",
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "356 = 9×39 + 5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-720",
+   "q": "Fiyatı 40 TL olan bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "20",
+    "50",
+    "56",
+    "65",
+    "80"
+   ],
+   "answer": 1,
+   "explanation": "40 × 125/100 = 50 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-721",
+   "q": "Etiket fiyatı 240 TL olan bir ürüne %10 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "153",
+    "162",
+    "216",
+    "270",
+    "302"
+   ],
+   "answer": 2,
+   "explanation": "240 × 90/100 = 216 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-722",
+   "q": "Dikdörtgenin kenarları 7 cm ve 7 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "23",
+    "28",
+    "31",
+    "34",
+    "37"
+   ],
+   "answer": 1,
+   "explanation": "2×(7+7) = 28 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-723",
+   "q": "226 sayısının 5 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "226 = 5×45 + 1.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-724",
+   "q": "550 TL anaparanın yıllık %20 basit faizle 5 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "414",
+    "550",
+    "686",
+    "715",
+    "770"
+   ],
+   "answer": 1,
+   "explanation": "550 × 20 × 5 / 100 = 550 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-725",
+   "q": "300 TL anaparanın yıllık %40 basit faizle 5 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "240",
+    "480",
+    "600",
+    "750",
+    "1050"
+   ],
+   "answer": 2,
+   "explanation": "300 × 40 × 5 / 100 = 600 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-726",
+   "q": "Dikdörtgenin kenarları 16 cm ve 13 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "156",
+    "208",
+    "228",
+    "249",
+    "260"
+   ],
+   "answer": 1,
+   "explanation": "16×13 = 208 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-727",
+   "q": "Bir torbada 4 kırmızı ve 9 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "3/52",
+    "4/13",
+    "33/65",
+    "59/65",
+    "38/39"
+   ],
+   "answer": 1,
+   "explanation": "4/(4+9) = 4/13.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-728",
+   "q": "100 sayısının %40'i kaçtır?",
+   "choices": [
+    "19",
+    "26",
+    "33",
+    "40",
+    "47"
+   ],
+   "answer": 3,
+   "explanation": "100 × 40/100 = 40.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-729",
+   "q": "54 ve 24 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "3",
+    "4",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(54,24) = 6.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-730",
+   "q": "Dikdörtgenin kenarları 20 cm ve 8 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "23",
+    "42",
+    "56",
+    "66",
+    "67"
+   ],
+   "answer": 2,
+   "explanation": "2×(20+8) = 56 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-731",
+   "q": "1 ile 53 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "7",
+    "16",
+    "20",
+    "22",
+    "28"
+   ],
+   "answer": 1,
+   "explanation": "1–53 arası 16 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-732",
+   "q": "Dikdörtgenin kenarları 17 cm ve 4 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "50",
+    "52",
+    "56",
+    "60",
+    "68"
+   ],
+   "answer": 4,
+   "explanation": "17×4 = 68 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-733",
+   "q": "23 ve 13 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "122",
+    "225",
+    "241",
+    "299",
+    "373"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(23,13) = 299.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-734",
+   "q": "90 sayısının %20'i kaçtır?",
+   "choices": [
+    "9",
+    "12",
+    "18",
+    "21",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "90 × 20/100 = 18.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-735",
+   "q": "7 ve 6 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "32",
+    "42",
+    "50",
+    "52",
+    "72"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(7,6) = 42.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-736",
+   "q": "Dikdörtgenin kenarları 7 cm ve 17 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "48",
+    "52",
+    "54",
+    "57",
+    "60"
+   ],
+   "answer": 0,
+   "explanation": "2×(7+17) = 48 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-737",
+   "q": "200 TL anaparanın yıllık %30 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "60",
+    "144",
+    "180",
+    "240",
+    "288"
+   ],
+   "answer": 3,
+   "explanation": "200 × 30 × 4 / 100 = 240 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-738",
+   "q": "1 ile 20 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "8",
+    "10",
+    "11",
+    "12",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "1–20 arası 8 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-739",
+   "q": "20 sayısının %15'i kaçtır?",
+   "choices": [
+    "0",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "20 × 15/100 = 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-740",
+   "q": "Dikdörtgenin kenarları 19 cm ve 8 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "76",
+    "122",
+    "152",
+    "167",
+    "182"
+   ],
+   "answer": 2,
+   "explanation": "19×8 = 152 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-741",
+   "q": "Saatte 120 km hızla giden bir araç 5 saatte kaç km yol alır?",
+   "choices": [
+    "420",
+    "450",
+    "540",
+    "600",
+    "675"
+   ],
+   "answer": 3,
+   "explanation": "120 × 5 = 600 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-742",
+   "q": "Bir torbada 14 kırmızı ve 8 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "3/22",
+    "10/33",
+    "17/44",
+    "7/11",
+    "32/33"
+   ],
+   "answer": 3,
+   "explanation": "14/(14+8) = 7/11.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-743",
+   "q": "34, 6, 10, 44, 36 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "14",
+    "26",
+    "29",
+    "31",
+    "32"
+   ],
+   "answer": 1,
+   "explanation": "Toplam 130, 5 sayı: 26.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-744",
+   "q": "7/7 + 1/4 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/4",
+    "17/20",
+    "11/12",
+    "5/4",
+    "7/4"
+   ],
+   "answer": 3,
+   "explanation": "7/7 + 1/4 = 5/4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-745",
+   "q": "Fiyatı 80 TL olan bir ürüne %10 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "66",
+    "88",
+    "110",
+    "122",
+    "154"
+   ],
+   "answer": 1,
+   "explanation": "80 × 110/100 = 88 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-746",
+   "q": "500 TL anaparanın yıllık %10 basit faizle 1 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "14",
+    "30",
+    "50",
+    "60",
+    "62"
+   ],
+   "answer": 2,
+   "explanation": "500 × 10 × 1 / 100 = 50 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-747",
+   "q": "515 sayısının 7 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "515 = 7×73 + 4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-748",
+   "q": "Bir torbada 12 kırmızı ve 4 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/12",
+    "3/20",
+    "7/20",
+    "11/20",
+    "3/4"
+   ],
+   "answer": 4,
+   "explanation": "12/(12+4) = 3/4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-749",
+   "q": "Dikdörtgenin kenarları 11 cm ve 18 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "25",
+    "37",
+    "58",
+    "72",
+    "73"
+   ],
+   "answer": 2,
+   "explanation": "2×(11+18) = 58 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-750",
+   "q": "1000 TL anaparanın yıllık %10 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "160",
+    "280",
+    "400",
+    "480",
+    "700"
+   ],
+   "answer": 2,
+   "explanation": "1000 × 10 × 4 / 100 = 400 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-751",
+   "q": "a/b = 4/3 ve a + b = 56 ise a × b kaçtır?",
+   "choices": [
+    "672",
+    "768",
+    "960",
+    "996",
+    "1227"
+   ],
+   "answer": 1,
+   "explanation": "a = 32, b = 24, çarpım 768.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-752",
+   "q": "40 sayısının %10'i kaçtır?",
+   "choices": [
+    "1",
+    "2",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "40 × 10/100 = 4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-753",
+   "q": "Dikdörtgenin kenarları 9 cm ve 25 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "34",
+    "44",
+    "60",
+    "68",
+    "119"
+   ],
+   "answer": 3,
+   "explanation": "2×(9+25) = 68 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-754",
+   "q": "40 sayısının %60'i kaçtır?",
+   "choices": [
+    "16",
+    "20",
+    "24",
+    "32",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "40 × 60/100 = 24.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-755",
+   "q": "2/8 + 1/4 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/2",
+    "5/6",
+    "1",
+    "3/2",
+    "7/2"
+   ],
+   "answer": 0,
+   "explanation": "2/8 + 1/4 = 1/2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-756",
+   "q": "Dikdörtgenin kenarları 28 cm ve 21 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "26",
+    "80",
+    "98",
+    "125",
+    "134"
+   ],
+   "answer": 2,
+   "explanation": "2×(28+21) = 98 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-757",
+   "q": "Dikdörtgenin kenarları 15 cm ve 26 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "34",
+    "82",
+    "98",
+    "106",
+    "112"
+   ],
+   "answer": 1,
+   "explanation": "2×(15+26) = 82 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-758",
+   "q": "4x + 18 = 74 denkleminde x kaçtır?",
+   "choices": [
+    "8",
+    "11",
+    "13",
+    "14",
+    "17"
+   ],
+   "answer": 3,
+   "explanation": "4x = 56, x = 14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-759",
+   "q": "20, 23, 24, 26, 22 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "19",
+    "21",
+    "23",
+    "25",
+    "33"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 115, 5 sayı: 23.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-760",
+   "q": "Saatte 170 km hızla giden bir araç 4 saatte kaç km yol alır?",
+   "choices": [
+    "272",
+    "510",
+    "544",
+    "680",
+    "748"
+   ],
+   "answer": 3,
+   "explanation": "170 × 4 = 680 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-761",
+   "q": "6/2 + 1/4 işleminin sonucu kaçtır?",
+   "choices": [
+    "31/12",
+    "35/12",
+    "3",
+    "13/4",
+    "15/4"
+   ],
+   "answer": 3,
+   "explanation": "6/2 + 1/4 = 13/4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-762",
+   "q": "2/2 + 1/8 işleminin sonucu kaçtır?",
+   "choices": [
+    "21/40",
+    "5/8",
+    "37/40",
+    "9/8",
+    "53/40"
+   ],
+   "answer": 3,
+   "explanation": "2/2 + 1/8 = 9/8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-763",
+   "q": "7^5 işleminin sonucu kaçtır?",
+   "choices": [
+    "4204",
+    "6724",
+    "16807",
+    "20167",
+    "25209"
+   ],
+   "answer": 2,
+   "explanation": "7^5 = 16807.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-764",
+   "q": "Etiket fiyatı 360 TL olan bir ürüne %40 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "135",
+    "189",
+    "216",
+    "259",
+    "270"
+   ],
+   "answer": 2,
+   "explanation": "360 × 60/100 = 216 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-765",
+   "q": "Dikdörtgenin kenarları 11 cm ve 29 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "40",
+    "60",
+    "64",
+    "80",
+    "90"
+   ],
+   "answer": 3,
+   "explanation": "2×(11+29) = 80 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-766",
+   "q": "Ali'nin yaşı Veli'nin yaşının 4 katıdır. Yaşları toplamı 50 ise Ali kaç yaşındadır?",
+   "choices": [
+    "16",
+    "28",
+    "30",
+    "40",
+    "52"
+   ],
+   "answer": 3,
+   "explanation": "Veli 10, Ali 40.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-767",
+   "q": "8/4 + 1/6 işleminin sonucu kaçtır?",
+   "choices": [
+    "7/6",
+    "47/30",
+    "13/6",
+    "29/12",
+    "77/30"
+   ],
+   "answer": 2,
+   "explanation": "8/4 + 1/6 = 13/6.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-768",
+   "q": "16 ve 6 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "30",
+    "36",
+    "42",
+    "48",
+    "84"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(16,6) = 48.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-769",
+   "q": "5/5 + 1/8 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/8",
+    "19/24",
+    "9/8",
+    "61/40",
+    "17/8"
+   ],
+   "answer": 2,
+   "explanation": "5/5 + 1/8 = 9/8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-770",
+   "q": "2/4 + 1/4 işleminin sonucu kaçtır?",
+   "choices": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "7/4",
+    "11/4"
+   ],
+   "answer": 2,
+   "explanation": "2/4 + 1/4 = 3/4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-771",
+   "q": "a/b = 8/7 ve a + b = 120 ise a × b kaçtır?",
+   "choices": [
+    "2688",
+    "3226",
+    "3584",
+    "4658",
+    "5376"
+   ],
+   "answer": 2,
+   "explanation": "a = 64, b = 56, çarpım 3584.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-772",
+   "q": "Etiket fiyatı 540 TL olan bir ürüne %50 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "108",
+    "171",
+    "189",
+    "270",
+    "297"
+   ],
+   "answer": 3,
+   "explanation": "540 × 50/100 = 270 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-773",
+   "q": "15 ve 24 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "60",
+    "72",
+    "90",
+    "96",
+    "120"
+   ],
+   "answer": 4,
+   "explanation": "EKOK(15,24) = 120.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-774",
+   "q": "24 ve 57 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(24,57) = 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-775",
+   "q": "Etiket fiyatı 220 TL olan bir ürüne %20 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "88",
+    "110",
+    "132",
+    "176",
+    "242"
+   ],
+   "answer": 3,
+   "explanation": "220 × 80/100 = 176 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-776",
+   "q": "1 ile 36 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "7",
+    "9",
+    "11",
+    "12",
+    "17"
+   ],
+   "answer": 2,
+   "explanation": "1–36 arası 11 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-777",
+   "q": "2/4 + 1/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "13/42",
+    "9/14",
+    "8/7",
+    "39/28",
+    "23/14"
+   ],
+   "answer": 1,
+   "explanation": "2/4 + 1/7 = 9/14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-778",
+   "q": "Etiket fiyatı 580 TL olan bir ürüne %30 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "305",
+    "366",
+    "406",
+    "486",
+    "526"
+   ],
+   "answer": 2,
+   "explanation": "580 × 70/100 = 406 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-779",
+   "q": "Saatte 130 km hızla giden bir araç 4 saatte kaç km yol alır?",
+   "choices": [
+    "260",
+    "416",
+    "468",
+    "520",
+    "910"
+   ],
+   "answer": 3,
+   "explanation": "130 × 4 = 520 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-780",
+   "q": "a/b = 6/4 ve a + b = 20 ise a × b kaçtır?",
+   "choices": [
+    "60",
+    "72",
+    "87",
+    "96",
+    "115"
+   ],
+   "answer": 3,
+   "explanation": "a = 12, b = 8, çarpım 96.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-781",
+   "q": "5x + 15 = 25 denkleminde x kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "5x = 10, x = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-782",
+   "q": "Saatte 240 km hızla giden bir araç 3 saatte kaç km yol alır?",
+   "choices": [
+    "540",
+    "720",
+    "864",
+    "1080",
+    "1152"
+   ],
+   "answer": 1,
+   "explanation": "240 × 3 = 720 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-783",
+   "q": "Dikdörtgenin kenarları 7 cm ve 5 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "12",
+    "18",
+    "24",
+    "26",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "2×(7+5) = 24 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-784",
+   "q": "Saatte 380 km hızla giden bir araç 8 saatte kaç km yol alır?",
+   "choices": [
+    "1900",
+    "2280",
+    "3040",
+    "3952",
+    "4256"
+   ],
+   "answer": 2,
+   "explanation": "380 × 8 = 3040 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-785",
+   "q": "7/4 + 1/4 işleminin sonucu kaçtır?",
+   "choices": [
+    "1",
+    "4/3",
+    "2",
+    "11/5",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "7/4 + 1/4 = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-786",
+   "q": "3/4 + 1/6 işleminin sonucu kaçtır?",
+   "choices": [
+    "11/12",
+    "67/60",
+    "7/6",
+    "91/60",
+    "23/12"
+   ],
+   "answer": 0,
+   "explanation": "3/4 + 1/6 = 11/12.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-787",
+   "q": "32 ve 26 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "0",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "EBOB(32,26) = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-788",
+   "q": "51 ve 27 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "EBOB(51,27) = 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-789",
+   "q": "5x + 29 = 49 denkleminde x kaçtır?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "5x = 20, x = 4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-790",
+   "q": "Dikdörtgenin kenarları 5 cm ve 24 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "44",
+    "58",
+    "69",
+    "72",
+    "86"
+   ],
+   "answer": 1,
+   "explanation": "2×(5+24) = 58 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-791",
+   "q": "3/6 + 1/8 işleminin sonucu kaçtır?",
+   "choices": [
+    "7/24",
+    "5/8",
+    "7/8",
+    "23/24",
+    "13/8"
+   ],
+   "answer": 1,
+   "explanation": "3/6 + 1/8 = 5/8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-792",
+   "q": "Bir torbada 9 kırmızı ve 9 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/6",
+    "1/4",
+    "1/2",
+    "7/10",
+    "5/6"
+   ],
+   "answer": 2,
+   "explanation": "9/(9+9) = 1/2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-793",
+   "q": "23 ve 22 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "203",
+    "506",
+    "632",
+    "695",
+    "758"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(23,22) = 506.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-794",
+   "q": "a/b = 7/5 ve a + b = 36 ise a × b kaçtır?",
+   "choices": [
+    "159",
+    "198",
+    "237",
+    "315",
+    "354"
+   ],
+   "answer": 3,
+   "explanation": "a = 21, b = 15, çarpım 315.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-795",
+   "q": "7x + 24 = 66 denkleminde x kaçtır?",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "7x = 42, x = 6.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-796",
+   "q": "323 sayısının 9 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "2",
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 4,
+   "explanation": "323 = 9×35 + 8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-797",
+   "q": "1650 TL anaparanın yıllık %40 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "2112",
+    "2640",
+    "3168",
+    "3300",
+    "3696"
+   ],
+   "answer": 1,
+   "explanation": "1650 × 40 × 4 / 100 = 2640 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-798",
+   "q": "12 ve 22 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "66",
+    "93",
+    "132",
+    "158",
+    "171"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(12,22) = 132.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-799",
+   "q": "Bir işi A musluğu tek başına 6 saatte, B musluğu tek başına 30 saatte doldurmaktadır. İkisi birlikte açılırsa havuz kaç saatte dolar?",
+   "choices": [
+    "4",
+    "9/2",
+    "5",
+    "11/2",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "1/6 + 1/30, birlikte 5 saat.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-800",
+   "q": "4/5 + 1/8 işleminin sonucu kaçtır?",
+   "choices": [
+    "29/40",
+    "37/40",
+    "57/40",
+    "61/40",
+    "117/40"
+   ],
+   "answer": 1,
+   "explanation": "4/5 + 1/8 = 37/40.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-801",
+   "q": "Dikdörtgenin kenarları 8 cm ve 4 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "24",
+    "32",
+    "36",
+    "38",
+    "44"
+   ],
+   "answer": 1,
+   "explanation": "8×4 = 32 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-802",
+   "q": "150 TL anaparanın yıllık %30 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "24",
+    "79",
+    "81",
+    "90",
+    "144"
+   ],
+   "answer": 3,
+   "explanation": "150 × 30 × 2 / 100 = 90 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-803",
+   "q": "Saatte 80 km hızla giden bir araç 3 saatte kaç km yol alır?",
+   "choices": [
+    "96",
+    "180",
+    "240",
+    "360",
+    "420"
+   ],
+   "answer": 2,
+   "explanation": "80 × 3 = 240 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-804",
+   "q": "350 TL anaparanın yıllık %10 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "106",
+    "140",
+    "157",
+    "182",
+    "191"
+   ],
+   "answer": 1,
+   "explanation": "350 × 10 × 4 / 100 = 140 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-805",
+   "q": "13 ve 7 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "47",
+    "69",
+    "91",
+    "102",
+    "113"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(13,7) = 91.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-806",
+   "q": "7x + 24 = 38 denkleminde x kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "7x = 14, x = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-807",
+   "q": "6/7 + 1/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "2/3",
+    "1",
+    "8/5",
+    "7/4",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "6/7 + 1/7 = 1.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-808",
+   "q": "17 ve 21 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "144",
+    "268",
+    "357",
+    "392",
+    "499"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(17,21) = 357.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-809",
+   "q": "Dikdörtgenin kenarları 5 cm ve 5 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "7",
+    "19",
+    "25",
+    "37",
+    "40"
+   ],
+   "answer": 2,
+   "explanation": "5×5 = 25 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-810",
+   "q": "50 sayısının %25'i kaçtır?",
+   "choices": [
+    "10,5",
+    "12,5",
+    "14,5",
+    "16,5",
+    "18,5"
+   ],
+   "answer": 1,
+   "explanation": "50 × 25/100 = 12,5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-811",
+   "q": "1 ile 14 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "1–14 arası 6 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-812",
+   "q": "2x + 4 = 10 denkleminde x kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "2x = 6, x = 3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-813",
+   "q": "8x + 4 = 100 denkleminde x kaçtır?",
+   "choices": [
+    "10",
+    "11",
+    "12",
+    "18",
+    "21"
+   ],
+   "answer": 2,
+   "explanation": "8x = 96, x = 12.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-814",
+   "q": "15 ve 5 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "EBOB(15,5) = 5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-815",
+   "q": "2x + 28 = 42 denkleminde x kaçtır?",
+   "choices": [
+    "4",
+    "5",
+    "7",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "2x = 14, x = 7.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-816",
+   "q": "Dikdörtgenin kenarları 18 cm ve 11 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "37",
+    "44",
+    "48",
+    "51",
+    "58"
+   ],
+   "answer": 4,
+   "explanation": "2×(18+11) = 58 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-817",
+   "q": "4 ve 22 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "28",
+    "29",
+    "32",
+    "44",
+    "48"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(4,22) = 44.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-818",
+   "q": "Saatte 110 km hızla giden bir araç 6 saatte kaç km yol alır?",
+   "choices": [
+    "396",
+    "414",
+    "462",
+    "660",
+    "726"
+   ],
+   "answer": 3,
+   "explanation": "110 × 6 = 660 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-819",
+   "q": "1 ile 24 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "6",
+    "8",
+    "9",
+    "10",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "1–24 arası 9 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-820",
+   "q": "Bir torbada 13 kırmızı ve 11 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/24",
+    "41/120",
+    "13/24",
+    "7/8",
+    "113/120"
+   ],
+   "answer": 2,
+   "explanation": "13/(13+11) = 13/24.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-821",
+   "q": "Etiket fiyatı 380 TL olan bir ürüne %10 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "87",
+    "138",
+    "342",
+    "468",
+    "546"
+   ],
+   "answer": 2,
+   "explanation": "380 × 90/100 = 342 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-822",
+   "q": "a/b = 5/5 ve a + b = 20 ise a × b kaçtır?",
+   "choices": [
+    "25",
+    "100",
+    "112",
+    "120",
+    "160"
+   ],
+   "answer": 1,
+   "explanation": "a = 10, b = 10, çarpım 100.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-823",
+   "q": "300 TL anaparanın yıllık %20 basit faizle 5 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "75",
+    "300",
+    "374",
+    "480",
+    "525"
+   ],
+   "answer": 1,
+   "explanation": "300 × 20 × 5 / 100 = 300 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-824",
+   "q": "711 sayısının 5 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "711 = 5×142 + 1.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-825",
+   "q": "Dikdörtgenin kenarları 27 cm ve 7 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "51",
+    "52",
+    "68",
+    "85",
+    "107"
+   ],
+   "answer": 2,
+   "explanation": "2×(27+7) = 68 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-826",
+   "q": "a/b = 7/3 ve a + b = 30 ise a × b kaçtır?",
+   "choices": [
+    "135",
+    "189",
+    "225",
+    "235",
+    "263"
+   ],
+   "answer": 1,
+   "explanation": "a = 21, b = 9, çarpım 189.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-827",
+   "q": "Etiket fiyatı 380 TL olan bir ürüne %30 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "68",
+    "213",
+    "214",
+    "266",
+    "332"
+   ],
+   "answer": 3,
+   "explanation": "380 × 70/100 = 266 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-828",
+   "q": "1 ile 8 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "1–8 arası 4 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-829",
+   "q": "11 ve 19 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "149",
+    "169",
+    "209",
+    "229",
+    "313"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(11,19) = 209.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-830",
+   "q": "677 sayısının 7 ile bölümünden kalan kaçtır?",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "677 = 7×96 + 5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-831",
+   "q": "5/6 + 1/5 işleminin sonucu kaçtır?",
+   "choices": [
+    "13/30",
+    "47/60",
+    "31/30",
+    "43/30",
+    "61/30"
+   ],
+   "answer": 2,
+   "explanation": "5/6 + 1/5 = 31/30.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-832",
+   "q": "Dikdörtgenin kenarları 14 cm ve 17 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "144",
+    "180",
+    "215",
+    "238",
+    "285"
+   ],
+   "answer": 3,
+   "explanation": "14×17 = 238 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-833",
+   "q": "a/b = 6/5 ve a + b = 88 ise a × b kaçtır?",
+   "choices": [
+    "1200",
+    "1344",
+    "1920",
+    "2112",
+    "3360"
+   ],
+   "answer": 2,
+   "explanation": "a = 48, b = 40, çarpım 1920.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-834",
+   "q": "19 ve 7 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "81",
+    "133",
+    "165",
+    "181",
+    "185"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(19,7) = 133.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-835",
+   "q": "5 ve 16 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "56",
+    "80",
+    "110",
+    "112",
+    "140"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(5,16) = 80.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-836",
+   "q": "Fiyatı 90 TL olan bir ürüne %10 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "27",
+    "42",
+    "87",
+    "99",
+    "147"
+   ],
+   "answer": 3,
+   "explanation": "90 × 110/100 = 99 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-837",
+   "q": "21 ve 12 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "64",
+    "68",
+    "84",
+    "104",
+    "126"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(21,12) = 84.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-838",
+   "q": "Dikdörtgenin kenarları 17 cm ve 16 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "110",
+    "204",
+    "272",
+    "326",
+    "408"
+   ],
+   "answer": 2,
+   "explanation": "17×16 = 272 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-839",
+   "q": "Etiket fiyatı 180 TL olan bir ürüne %20 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "90",
+    "144",
+    "162",
+    "216",
+    "228"
+   ],
+   "answer": 1,
+   "explanation": "180 × 80/100 = 144 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-840",
+   "q": "1 ile 56 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "16",
+    "17",
+    "19",
+    "22",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "1–56 arası 16 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-841",
+   "q": "38, 41, 37, 12 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "8",
+    "24",
+    "26",
+    "32",
+    "44"
+   ],
+   "answer": 3,
+   "explanation": "Toplam 128, 4 sayı: 32.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-842",
+   "q": "950 TL anaparanın yıllık %40 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "304",
+    "684",
+    "760",
+    "912",
+    "1064"
+   ],
+   "answer": 2,
+   "explanation": "950 × 40 × 2 / 100 = 760 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-843",
+   "q": "a/b = 8/7 ve a + b = 90 ise a × b kaçtır?",
+   "choices": [
+    "1008",
+    "2016",
+    "2822",
+    "3024",
+    "3528"
+   ],
+   "answer": 1,
+   "explanation": "a = 48, b = 42, çarpım 2016.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-844",
+   "q": "Etiket fiyatı 460 TL olan bir ürüne %40 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "276",
+    "303",
+    "310",
+    "357",
+    "378"
+   ],
+   "answer": 0,
+   "explanation": "460 × 60/100 = 276 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-845",
+   "q": "Dikdörtgenin kenarları 10 cm ve 6 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "26",
+    "29",
+    "32",
+    "35",
+    "41"
+   ],
+   "answer": 2,
+   "explanation": "2×(10+6) = 32 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-846",
+   "q": "Bir torbada 4 kırmızı ve 8 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/3",
+    "8/15",
+    "7/12",
+    "2/3",
+    "11/15"
+   ],
+   "answer": 0,
+   "explanation": "4/(4+8) = 1/3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-847",
+   "q": "6 ve 16 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "24",
+    "36",
+    "39",
+    "48",
+    "60"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(6,16) = 48.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-848",
+   "q": "8/8 + 1/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "10/21",
+    "26/35",
+    "8/7",
+    "54/35",
+    "15/7"
+   ],
+   "answer": 2,
+   "explanation": "8/8 + 1/7 = 8/7.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-849",
+   "q": "a/b = 2/7 ve a + b = 63 ise a × b kaçtır?",
+   "choices": [
+    "431",
+    "482",
+    "601",
+    "686",
+    "822"
+   ],
+   "answer": 3,
+   "explanation": "a = 14, b = 49, çarpım 686.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-850",
+   "q": "400 TL anaparanın yıllık %40 basit faizle 3 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "240",
+    "432",
+    "480",
+    "576",
+    "600"
+   ],
+   "answer": 2,
+   "explanation": "400 × 40 × 3 / 100 = 480 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-851",
+   "q": "Dikdörtgenin kenarları 5 cm ve 22 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "24",
+    "41",
+    "48",
+    "54",
+    "80"
+   ],
+   "answer": 3,
+   "explanation": "2×(5+22) = 54 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-852",
+   "q": "30 sayısının %15'i kaçtır?",
+   "choices": [
+    "1,5",
+    "2,5",
+    "4,5",
+    "6,5",
+    "7,5"
+   ],
+   "answer": 2,
+   "explanation": "30 × 15/100 = 4,5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-853",
+   "q": "2x + 28 = 44 denkleminde x kaçtır?",
+   "choices": [
+    "4",
+    "7",
+    "8",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "2x = 16, x = 8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-854",
+   "q": "800 TL anaparanın yıllık %10 basit faizle 1 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "80",
+    "88",
+    "90",
+    "112",
+    "140"
+   ],
+   "answer": 0,
+   "explanation": "800 × 10 × 1 / 100 = 80 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-855",
+   "q": "Dikdörtgenin kenarları 5 cm ve 4 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "5",
+    "18",
+    "20",
+    "24",
+    "28"
+   ],
+   "answer": 2,
+   "explanation": "5×4 = 20 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-856",
+   "q": "Saatte 380 km hızla giden bir araç 2 saatte kaç km yol alır?",
+   "choices": [
+    "665",
+    "760",
+    "836",
+    "1140",
+    "1330"
+   ],
+   "answer": 1,
+   "explanation": "380 × 2 = 760 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-857",
+   "q": "a/b = 3/6 ve a + b = 54 ise a × b kaçtır?",
+   "choices": [
+    "520",
+    "648",
+    "776",
+    "777",
+    "1035"
+   ],
+   "answer": 1,
+   "explanation": "a = 18, b = 36, çarpım 648.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-858",
+   "q": "Dikdörtgenin kenarları 9 cm ve 13 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "75",
+    "103",
+    "117",
+    "140",
+    "150"
+   ],
+   "answer": 2,
+   "explanation": "9×13 = 117 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-859",
+   "q": "45 ve 36 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "6",
+    "7",
+    "9",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(45,36) = 9.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-860",
+   "q": "700 TL anaparanın yıllık %30 basit faizle 1 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "132",
+    "158",
+    "210",
+    "252",
+    "366"
+   ],
+   "answer": 2,
+   "explanation": "700 × 30 × 1 / 100 = 210 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-861",
+   "q": "Dikdörtgenin kenarları 10 cm ve 9 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "17",
+    "30",
+    "34",
+    "38",
+    "50"
+   ],
+   "answer": 3,
+   "explanation": "2×(10+9) = 38 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-862",
+   "q": "6/2 + 1/8 işleminin sonucu kaçtır?",
+   "choices": [
+    "13/8",
+    "17/8",
+    "25/8",
+    "27/8",
+    "29/8"
+   ],
+   "answer": 2,
+   "explanation": "6/2 + 1/8 = 25/8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-863",
+   "q": "a/b = 3/2 ve a + b = 35 ise a × b kaçtır?",
+   "choices": [
+    "222",
+    "294",
+    "352",
+    "366",
+    "513"
+   ],
+   "answer": 1,
+   "explanation": "a = 21, b = 14, çarpım 294.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-864",
+   "q": "6x + 16 = 118 denkleminde x kaçtır?",
+   "choices": [
+    "8",
+    "17",
+    "19",
+    "21",
+    "26"
+   ],
+   "answer": 1,
+   "explanation": "6x = 102, x = 17.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-865",
+   "q": "14, 45, 43 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "22",
+    "26",
+    "28",
+    "34",
+    "40"
+   ],
+   "answer": 3,
+   "explanation": "Toplam 102, 3 sayı: 34.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-866",
+   "q": "17 ve 6 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "77",
+    "90",
+    "102",
+    "112",
+    "138"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(17,6) = 102.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-867",
+   "q": "Saatte 240 km hızla giden bir araç 4 saatte kaç km yol alır?",
+   "choices": [
+    "384",
+    "768",
+    "960",
+    "1080",
+    "1320"
+   ],
+   "answer": 2,
+   "explanation": "240 × 4 = 960 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-868",
+   "q": "12 ve 21 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "36",
+    "52",
+    "63",
+    "84",
+    "100"
+   ],
+   "answer": 3,
+   "explanation": "EKOK(12,21) = 84.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-869",
+   "q": "1 ile 27 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "3",
+    "6",
+    "9",
+    "10",
+    "15"
+   ],
+   "answer": 2,
+   "explanation": "1–27 arası 9 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-870",
+   "q": "Bir torbada 8 kırmızı ve 12 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "2/5",
+    "3/5",
+    "11/15",
+    "4/5",
+    "9/10"
+   ],
+   "answer": 0,
+   "explanation": "8/(8+12) = 2/5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-871",
+   "q": "Dikdörtgenin kenarları 6 cm ve 8 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "7",
+    "13",
+    "28",
+    "35",
+    "49"
+   ],
+   "answer": 2,
+   "explanation": "2×(6+8) = 28 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-872",
+   "q": "Dikdörtgenin kenarları 16 cm ve 6 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "69",
+    "87",
+    "96",
+    "105",
+    "114"
+   ],
+   "answer": 2,
+   "explanation": "16×6 = 96 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-873",
+   "q": "1500 TL anaparanın yıllık %10 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "300",
+    "360",
+    "450",
+    "480",
+    "600"
+   ],
+   "answer": 4,
+   "explanation": "1500 × 10 × 4 / 100 = 600 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-874",
+   "q": "Dikdörtgenin kenarları 8 cm ve 10 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "40",
+    "70",
+    "80",
+    "96",
+    "110"
+   ],
+   "answer": 2,
+   "explanation": "8×10 = 80 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-875",
+   "q": "48, 13, 39, 11, 24 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "15",
+    "21",
+    "22",
+    "23",
+    "27"
+   ],
+   "answer": 4,
+   "explanation": "Toplam 135, 5 sayı: 27.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-876",
+   "q": "Dikdörtgenin kenarları 4 cm ve 12 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "48",
+    "54",
+    "60",
+    "66",
+    "72"
+   ],
+   "answer": 0,
+   "explanation": "4×12 = 48 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-877",
+   "q": "7x + 12 = 138 denkleminde x kaçtır?",
+   "choices": [
+    "10",
+    "14",
+    "18",
+    "20",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "7x = 126, x = 18.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-878",
+   "q": "7/8 + 1/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "29/56",
+    "57/56",
+    "71/56",
+    "113/56",
+    "169/56"
+   ],
+   "answer": 1,
+   "explanation": "7/8 + 1/7 = 57/56.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-879",
+   "q": "6/4 + 1/2 işleminin sonucu kaçtır?",
+   "choices": [
+    "7/5",
+    "2",
+    "11/5",
+    "13/5",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "6/4 + 1/2 = 2.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-880",
+   "q": "3/7 + 1/2 işleminin sonucu kaçtır?",
+   "choices": [
+    "23/70",
+    "3/7",
+    "19/28",
+    "13/14",
+    "33/28"
+   ],
+   "answer": 3,
+   "explanation": "3/7 + 1/2 = 13/14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-881",
+   "q": "Dikdörtgenin kenarları 26 cm ve 20 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "56",
+    "74",
+    "83",
+    "92",
+    "101"
+   ],
+   "answer": 3,
+   "explanation": "2×(26+20) = 92 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-882",
+   "q": "Saatte 260 km hızla giden bir araç 8 saatte kaç km yol alır?",
+   "choices": [
+    "832",
+    "1664",
+    "2080",
+    "2496",
+    "2860"
+   ],
+   "answer": 2,
+   "explanation": "260 × 8 = 2080 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-883",
+   "q": "150 TL anaparanın yıllık %40 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "144",
+    "180",
+    "216",
+    "240",
+    "336"
+   ],
+   "answer": 3,
+   "explanation": "150 × 40 × 4 / 100 = 240 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-884",
+   "q": "100 sayısının %25'i kaçtır?",
+   "choices": [
+    "13",
+    "17",
+    "21",
+    "25",
+    "29"
+   ],
+   "answer": 3,
+   "explanation": "100 × 25/100 = 25.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-885",
+   "q": "8/4 + 1/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "61/35",
+    "38/21",
+    "53/28",
+    "15/7",
+    "36/7"
+   ],
+   "answer": 3,
+   "explanation": "8/4 + 1/7 = 15/7.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-886",
+   "q": "Saatte 290 km hızla giden bir araç 6 saatte kaç km yol alır?",
+   "choices": [
+    "870",
+    "1089",
+    "1306",
+    "1740",
+    "2784"
+   ],
+   "answer": 3,
+   "explanation": "290 × 6 = 1740 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-887",
+   "q": "Saatte 130 km hızla giden bir araç 7 saatte kaç km yol alır?",
+   "choices": [
+    "229",
+    "364",
+    "910",
+    "1137",
+    "1274"
+   ],
+   "answer": 2,
+   "explanation": "130 × 7 = 910 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-888",
+   "q": "a/b = 6/2 ve a + b = 32 ise a × b kaçtır?",
+   "choices": [
+    "135",
+    "173",
+    "192",
+    "230",
+    "240"
+   ],
+   "answer": 2,
+   "explanation": "a = 24, b = 8, çarpım 192.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-889",
+   "q": "Dikdörtgenin kenarları 15 cm ve 5 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "30",
+    "66",
+    "75",
+    "82",
+    "90"
+   ],
+   "answer": 2,
+   "explanation": "15×5 = 75 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-890",
+   "q": "7/4 + 1/8 işleminin sonucu kaçtır?",
+   "choices": [
+    "7/8",
+    "29/24",
+    "51/40",
+    "15/8",
+    "19/8"
+   ],
+   "answer": 3,
+   "explanation": "7/4 + 1/8 = 15/8.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-891",
+   "q": "Dikdörtgenin kenarları 26 cm ve 7 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "42",
+    "66",
+    "72",
+    "82",
+    "90"
+   ],
+   "answer": 1,
+   "explanation": "2×(26+7) = 66 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-892",
+   "q": "Saatte 50 km hızla giden bir araç 7 saatte kaç km yol alır?",
+   "choices": [
+    "280",
+    "315",
+    "350",
+    "436",
+    "611"
+   ],
+   "answer": 2,
+   "explanation": "50 × 7 = 350 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-893",
+   "q": "Saatte 70 km hızla giden bir araç 5 saatte kaç km yol alır?",
+   "choices": [
+    "89",
+    "140",
+    "350",
+    "393",
+    "436"
+   ],
+   "answer": 2,
+   "explanation": "70 × 5 = 350 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-894",
+   "q": "6x + 15 = 99 denkleminde x kaçtır?",
+   "choices": [
+    "8",
+    "12",
+    "14",
+    "17",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "6x = 84, x = 14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-895",
+   "q": "18 ve 20 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "45",
+    "180",
+    "198",
+    "246",
+    "315"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(18,20) = 180.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-896",
+   "q": "5x + 28 = 83 denkleminde x kaçtır?",
+   "choices": [
+    "10",
+    "11",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "5x = 55, x = 11.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-897",
+   "q": "24 ve 12 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "choices": [
+    "6",
+    "10",
+    "12",
+    "13",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "EBOB(24,12) = 12.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-898",
+   "q": "Dikdörtgenin kenarları 6 cm ve 5 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "9",
+    "21",
+    "23",
+    "30",
+    "37"
+   ],
+   "answer": 3,
+   "explanation": "6×5 = 30 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-899",
+   "q": "Fiyatı 110 TL olan bir ürüne %10 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "49",
+    "121",
+    "136",
+    "181",
+    "211"
+   ],
+   "answer": 1,
+   "explanation": "110 × 110/100 = 121 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-900",
+   "q": "4/2 + 1/5 işleminin sonucu kaçtır?",
+   "choices": [
+    "6/5",
+    "17/10",
+    "11/5",
+    "49/20",
+    "43/15"
+   ],
+   "answer": 2,
+   "explanation": "4/2 + 1/5 = 11/5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-901",
+   "q": "a/b = 6/8 ve a + b = 56 ise a × b kaçtır?",
+   "choices": [
+    "768",
+    "864",
+    "921",
+    "960",
+    "1344"
+   ],
+   "answer": 0,
+   "explanation": "a = 24, b = 32, çarpım 768.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-902",
+   "q": "Dikdörtgenin kenarları 10 cm ve 18 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "72",
+    "90",
+    "180",
+    "202",
+    "315"
+   ],
+   "answer": 2,
+   "explanation": "10×18 = 180 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-903",
+   "q": "3/6 + 1/7 işleminin sonucu kaçtır?",
+   "choices": [
+    "31/70",
+    "9/14",
+    "8/7",
+    "23/14",
+    "15/7"
+   ],
+   "answer": 1,
+   "explanation": "3/6 + 1/7 = 9/14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-904",
+   "q": "Dikdörtgenin kenarları 9 cm ve 6 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "39",
+    "44",
+    "54",
+    "67",
+    "80"
+   ],
+   "answer": 2,
+   "explanation": "9×6 = 54 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-905",
+   "q": "Fiyatı 65 TL olan bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "21",
+    "71",
+    "78",
+    "87",
+    "105"
+   ],
+   "answer": 2,
+   "explanation": "65 × 120/100 = 78 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-906",
+   "q": "650 TL anaparanın yıllık %20 basit faizle 1 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "78",
+    "117",
+    "130",
+    "156",
+    "178"
+   ],
+   "answer": 2,
+   "explanation": "650 × 20 × 1 / 100 = 130 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-907",
+   "q": "Saatte 160 km hızla giden bir araç 6 saatte kaç km yol alır?",
+   "choices": [
+    "768",
+    "864",
+    "960",
+    "1200",
+    "1344"
+   ],
+   "answer": 2,
+   "explanation": "160 × 6 = 960 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-908",
+   "q": "350 TL anaparanın yıllık %40 basit faizle 5 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "560",
+    "700",
+    "910",
+    "961",
+    "980"
+   ],
+   "answer": 1,
+   "explanation": "350 × 40 × 5 / 100 = 700 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-909",
+   "q": "Dikdörtgenin kenarları 16 cm ve 19 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "54",
+    "56",
+    "70",
+    "78",
+    "121"
+   ],
+   "answer": 2,
+   "explanation": "2×(16+19) = 70 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-910",
+   "q": "a/b = 8/5 ve a + b = 26 ise a × b kaçtır?",
+   "choices": [
+    "120",
+    "128",
+    "144",
+    "160",
+    "176"
+   ],
+   "answer": 3,
+   "explanation": "a = 16, b = 10, çarpım 160.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-911",
+   "q": "1750 TL anaparanın yıllık %40 basit faizle 4 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "2800",
+    "3080",
+    "3150",
+    "3360",
+    "3850"
+   ],
+   "answer": 0,
+   "explanation": "1750 × 40 × 4 / 100 = 2800 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-912",
+   "q": "5x + 27 = 112 denkleminde x kaçtır?",
+   "choices": [
+    "9",
+    "17",
+    "19",
+    "25",
+    "29"
+   ],
+   "answer": 1,
+   "explanation": "5x = 85, x = 17.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-913",
+   "q": "a/b = 8/5 ve a + b = 39 ise a × b kaçtır?",
+   "choices": [
+    "225",
+    "315",
+    "360",
+    "432",
+    "504"
+   ],
+   "answer": 2,
+   "explanation": "a = 24, b = 15, çarpım 360.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-914",
+   "q": "20 ve 8 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "25",
+    "40",
+    "44",
+    "48",
+    "50"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(20,8) = 40.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-915",
+   "q": "4x + 16 = 88 denkleminde x kaçtır?",
+   "choices": [
+    "12",
+    "18",
+    "21",
+    "22",
+    "26"
+   ],
+   "answer": 1,
+   "explanation": "4x = 72, x = 18.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-916",
+   "q": "Dikdörtgenin kenarları 4 cm ve 17 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "60",
+    "68",
+    "86",
+    "94",
+    "107"
+   ],
+   "answer": 1,
+   "explanation": "4×17 = 68 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-917",
+   "q": "1250 TL anaparanın yıllık %20 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "400",
+    "450",
+    "500",
+    "624",
+    "700"
+   ],
+   "answer": 2,
+   "explanation": "1250 × 20 × 2 / 100 = 500 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-918",
+   "q": "Bir torbada 8 kırmızı ve 4 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "1/15",
+    "1/6",
+    "1/3",
+    "5/12",
+    "2/3"
+   ],
+   "answer": 4,
+   "explanation": "8/(8+4) = 2/3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-919",
+   "q": "Saatte 200 km hızla giden bir araç 7 saatte kaç km yol alır?",
+   "choices": [
+    "350",
+    "1400",
+    "1540",
+    "1680",
+    "1960"
+   ],
+   "answer": 1,
+   "explanation": "200 × 7 = 1400 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-920",
+   "q": "70 sayısının %20'i kaçtır?",
+   "choices": [
+    "8",
+    "12",
+    "14",
+    "16",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "70 × 20/100 = 14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-921",
+   "q": "1 ile 16 arasındaki (sınırlar dahil) asal sayıların sayısı kaçtır?",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "1–16 arası 6 asal sayı vardır.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-922",
+   "q": "Etiket fiyatı 400 TL olan bir ürüne %40 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "180",
+    "192",
+    "240",
+    "312",
+    "336"
+   ],
+   "answer": 2,
+   "explanation": "400 × 60/100 = 240 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-923",
+   "q": "a/b = 2/8 ve a + b = 50 ise a × b kaçtır?",
+   "choices": [
+    "100",
+    "250",
+    "320",
+    "350",
+    "400"
+   ],
+   "answer": 4,
+   "explanation": "a = 10, b = 40, çarpım 400.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-924",
+   "q": "4/2 + 1/3 işleminin sonucu kaçtır?",
+   "choices": [
+    "5/6",
+    "4/3",
+    "7/3",
+    "31/12",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "4/2 + 1/3 = 7/3.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-925",
+   "q": "2/8 + 1/2 işleminin sonucu kaçtır?",
+   "choices": [
+    "3/20",
+    "1/4",
+    "11/20",
+    "3/4",
+    "13/12"
+   ],
+   "answer": 3,
+   "explanation": "2/8 + 1/2 = 3/4.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-926",
+   "q": "350 TL anaparanın yıllık %40 basit faizle 1 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "98",
+    "105",
+    "140",
+    "168",
+    "245"
+   ],
+   "answer": 2,
+   "explanation": "350 × 40 × 1 / 100 = 140 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-927",
+   "q": "a/b = 7/2 ve a + b = 54 ise a × b kaçtır?",
+   "choices": [
+    "126",
+    "504",
+    "630",
+    "704",
+    "804"
+   ],
+   "answer": 1,
+   "explanation": "a = 42, b = 12, çarpım 504.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-928",
+   "q": "Etiket fiyatı 240 TL olan bir ürüne %30 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "69",
+    "126",
+    "168",
+    "184",
+    "216"
+   ],
+   "answer": 2,
+   "explanation": "240 × 70/100 = 168 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-929",
+   "q": "7 ve 14 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "5",
+    "14",
+    "15",
+    "16",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "EKOK(7,14) = 14.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-930",
+   "q": "90 sayısının %40'i kaçtır?",
+   "choices": [
+    "18",
+    "24",
+    "36",
+    "48",
+    "54"
+   ],
+   "answer": 2,
+   "explanation": "90 × 40/100 = 36.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-931",
+   "q": "Dikdörtgenin kenarları 28 cm ve 24 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "26",
+    "64",
+    "84",
+    "104",
+    "143"
+   ],
+   "answer": 3,
+   "explanation": "2×(28+24) = 104 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-932",
+   "q": "Dikdörtgenin kenarları 4 cm ve 19 cm ise alanı kaç cm²'dir?",
+   "choices": [
+    "19",
+    "55",
+    "76",
+    "83",
+    "91"
+   ],
+   "answer": 2,
+   "explanation": "4×19 = 76 cm².",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-933",
+   "q": "a/b = 7/3 ve a + b = 80 ise a × b kaçtır?",
+   "choices": [
+    "840",
+    "1008",
+    "1344",
+    "1512",
+    "2016"
+   ],
+   "answer": 2,
+   "explanation": "a = 56, b = 24, çarpım 1344.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-934",
+   "q": "8x + 8 = 144 denkleminde x kaçtır?",
+   "choices": [
+    "11",
+    "14",
+    "17",
+    "19",
+    "23"
+   ],
+   "answer": 2,
+   "explanation": "8x = 136, x = 17.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-935",
+   "q": "Dikdörtgenin kenarları 9 cm ve 29 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "58",
+    "76",
+    "83",
+    "94",
+    "103"
+   ],
+   "answer": 1,
+   "explanation": "2×(9+29) = 76 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-936",
+   "q": "Bir torbada 12 kırmızı ve 8 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+   "choices": [
+    "4/15",
+    "7/20",
+    "2/5",
+    "3/5",
+    "14/15"
+   ],
+   "answer": 3,
+   "explanation": "12/(12+8) = 3/5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-937",
+   "q": "Dikdörtgenin kenarları 8 cm ve 7 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "24",
+    "27",
+    "30",
+    "36",
+    "39"
+   ],
+   "answer": 2,
+   "explanation": "2×(8+7) = 30 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-938",
+   "q": "Saatte 60 km hızla giden bir araç 8 saatte kaç km yol alır?",
+   "choices": [
+    "336",
+    "360",
+    "384",
+    "480",
+    "624"
+   ],
+   "answer": 3,
+   "explanation": "60 × 8 = 480 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-939",
+   "q": "Fiyatı 110 TL olan bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "66",
+    "100",
+    "132",
+    "158",
+    "165"
+   ],
+   "answer": 2,
+   "explanation": "110 × 120/100 = 132 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-940",
+   "q": "30, 10, 35 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "15",
+    "19",
+    "25",
+    "31",
+    "34"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 75, 3 sayı: 25.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-941",
+   "q": "Etiket fiyatı 100 TL olan bir ürüne %40 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "39",
+    "60",
+    "74",
+    "90",
+    "105"
+   ],
+   "answer": 1,
+   "explanation": "100 × 60/100 = 60 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-942",
+   "q": "a/b = 5/3 ve a + b = 16 ise a × b kaçtır?",
+   "choices": [
+    "30",
+    "54",
+    "60",
+    "67",
+    "90"
+   ],
+   "answer": 2,
+   "explanation": "a = 10, b = 6, çarpım 60.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-943",
+   "q": "6x + 16 = 112 denkleminde x kaçtır?",
+   "choices": [
+    "4",
+    "10",
+    "16",
+    "18",
+    "19"
+   ],
+   "answer": 2,
+   "explanation": "6x = 96, x = 16.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-944",
+   "q": "2x + 4 = 24 denkleminde x kaçtır?",
+   "choices": [
+    "4",
+    "7",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "2x = 20, x = 10.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-945",
+   "q": "Fiyatı 130 TL olan bir ürüne %50 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "78",
+    "147",
+    "176",
+    "195",
+    "243"
+   ],
+   "answer": 3,
+   "explanation": "130 × 150/100 = 195 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-946",
+   "q": "100 sayısının %15'i kaçtır?",
+   "choices": [
+    "9",
+    "11",
+    "13",
+    "15",
+    "19"
+   ],
+   "answer": 3,
+   "explanation": "100 × 15/100 = 15.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-947",
+   "q": "27, 17, 16, 43, 44, 9 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "8",
+    "20",
+    "26",
+    "28",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 156, 6 sayı: 26.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-948",
+   "q": "Dikdörtgenin kenarları 17 cm ve 8 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "26",
+    "38",
+    "45",
+    "50",
+    "62"
+   ],
+   "answer": 3,
+   "explanation": "2×(17+8) = 50 cm.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-949",
+   "q": "100 TL anaparanın yıllık %10 basit faizle 2 yıl sonundaki faizi kaç TL'dir?",
+   "choices": [
+    "10",
+    "12",
+    "16",
+    "20",
+    "22"
+   ],
+   "answer": 3,
+   "explanation": "100 × 10 × 2 / 100 = 20 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-950",
+   "q": "Fiyatı 70 TL olan bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "21",
+    "36",
+    "52",
+    "74",
+    "84"
+   ],
+   "answer": 4,
+   "explanation": "70 × 120/100 = 84 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-951",
+   "q": "60 sayısının %60'i kaçtır?",
+   "choices": [
+    "18",
+    "24",
+    "36",
+    "42",
+    "54"
+   ],
+   "answer": 2,
+   "explanation": "60 × 60/100 = 36.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-952",
+   "q": "2x + 19 = 53 denkleminde x kaçtır?",
+   "choices": [
+    "5",
+    "11",
+    "16",
+    "17",
+    "29"
+   ],
+   "answer": 3,
+   "explanation": "2x = 34, x = 17.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-953",
+   "q": "Fiyatı 30 TL olan bir ürüne %10 zam yapılırsa yeni fiyat kaç TL olur?",
+   "choices": [
+    "9",
+    "21",
+    "25",
+    "33",
+    "41"
+   ],
+   "answer": 3,
+   "explanation": "30 × 110/100 = 33 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-954",
+   "q": "23, 27, 29, 5 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "16",
+    "19",
+    "21",
+    "23",
+    "27"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 84, 4 sayı: 21.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-955",
+   "q": "Etiket fiyatı 200 TL olan bir ürüne %50 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "25",
+    "70",
+    "80",
+    "100",
+    "175"
+   ],
+   "answer": 3,
+   "explanation": "200 × 50/100 = 100 TL.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-956",
+   "q": "Saatte 340 km hızla giden bir araç 2 saatte kaç km yol alır?",
+   "choices": [
+    "476",
+    "510",
+    "544",
+    "680",
+    "850"
+   ],
+   "answer": 3,
+   "explanation": "340 × 2 = 680 km.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-957",
+   "q": "46, 18, 17, 20, 14, 47 sayılarının aritmetik ortalaması kaçtır?",
+   "choices": [
+    "15",
+    "17",
+    "27",
+    "30",
+    "32"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 162, 6 sayı: 27.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-958",
+   "q": "4 ve 6 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "9",
+    "11",
+    "12",
+    "15",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "EKOK(4,6) = 12.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-959",
+   "q": "2x + 6 = 16 denkleminde x kaçtır?",
+   "choices": [
+    "2",
+    "3",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "2x = 10, x = 5.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
   }
  ]
 }
