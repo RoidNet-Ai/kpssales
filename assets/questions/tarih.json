@@ -2086,6 +2086,146 @@
    "answer": 3,
    "explanation": "Anadolu Selçuklu Devleti ilk olarak İznik'te kurulmuş, sonra başkent Konya olmuştur.",
    "source": "Resmi kurum sayfası · konya.gov.tr/konya-tarihi"
+  },
+  {
+   "id": "th-181",
+   "q": "Erzurum Kongresi hangi tarihte sona ermiştir?",
+   "choices": [
+    "4 Ağustos 1919",
+    "7 Ağustos 1919",
+    "28 Ocak 1920",
+    "23 Temmuz 1919",
+    "12 Eylül 1919"
+   ],
+   "answer": 1,
+   "explanation": "Kültür Portalı kronolojisi: Erzurum Kongresi 23 Temmuz-7 Ağustos 1919 tarihleri arasında toplanmıştır.",
+   "source": "Resmi kurum sayfası · kulturportali.gov.tr/portal/kronoloji4"
+  },
+  {
+   "id": "th-182",
+   "q": "Sivas Kongresi hangi tarihte sona ermiştir?",
+   "choices": [
+    "23 Temmuz 1919",
+    "4 Eylül 1919",
+    "7 Ağustos 1919",
+    "28 Ocak 1920",
+    "12 Eylül 1919"
+   ],
+   "answer": 4,
+   "explanation": "Kültür Portalı kronolojisi: Sivas Kongresi 4-12 Eylül 1919 tarihleri arasında toplanmıştır.",
+   "source": "Resmi kurum sayfası · kulturportali.gov.tr/portal/kronoloji4"
+  },
+  {
+   "id": "th-183",
+   "q": "Misak-ı Millî, Son Osmanlı Mebusan Meclisi'nde hangi tarihte kabul edilmiştir?",
+   "choices": [
+    "23 Nisan 1920",
+    "12 Eylül 1919",
+    "28 Ocak 1920",
+    "16 Mart 1920",
+    "7 Ağustos 1919"
+   ],
+   "answer": 2,
+   "explanation": "Kültür Portalı kronolojisi: Son Osmanlı Mebusan Meclisi'nde Misak-ı Millî'nin kabulü 28 Ocak 1920'dir.",
+   "source": "Resmi kurum sayfası · kulturportali.gov.tr/portal/kronoloji4"
+  },
+  {
+   "id": "th-184",
+   "q": "Mustafa Kemal, TBMM'nin başkanlığına hangi tarihte seçilmiştir?",
+   "choices": [
+    "29 Ekim 1923",
+    "23 Nisan 1920",
+    "24 Nisan 1920",
+    "21 Nisan 1920",
+    "11 Ekim 1922"
+   ],
+   "answer": 2,
+   "explanation": "Kültür ve Turizm Bakanlığı kronolojisi: TBMM 23 Nisan 1920'de açıldı, 24 Nisan 1920'de Mustafa Kemal başkan seçildi.",
+   "source": "Resmi kurum sayfası · ktb.gov.tr/TR-96327/1920.html"
+  },
+  {
+   "id": "th-185",
+   "q": "Mudanya görüşmelerinde Mustafa Kemal Paşa, Başkomutanlık adına Türk delegesi olarak kimi atamıştır?",
+   "choices": [
+    "Refet Paşa ve Rauf Bey birlikte",
+    "Fevzi Paşa",
+    "Kâzım Karabekir Paşa",
+    "İsmet Paşa (Batı Cephesi Komutanı)",
+    "Ali Fuat Paşa"
+   ],
+   "answer": 3,
+   "explanation": "Nutuk'un bugünkü dil metni: Mudanya Konferansı'na Başkomutanlık adına Batı Cephesi Orduları Komutanı İsmet Paşa delege atanmıştır.",
+   "source": "Resmi kurum sayfası · nutuk.gov.tr/nutuk/bugunku-dille-nutuk/bolum/300"
+  },
+  {
+   "id": "th-186",
+   "q": "Atatürk soyadını Mustafa Kemal'e veren kanun TBMM'de hangi tarihte kabul edilmiştir?",
+   "choices": [
+    "24 Kasım 1934",
+    "21 Haziran 1934",
+    "1 Kasım 1928",
+    "29 Ekim 1923",
+    "17 Şubat 1926"
+   ],
+   "answer": 0,
+   "explanation": "TBMM kanun metni (2587 sayılı): Kemal öz adlı Cumhur Reisimize Atatürk soyadı verilmiştir; kabul tarihi 24 Kasım 1934.",
+   "source": "Resmi kurum sayfası · www5.tbmm.gov.tr (kanun 2587)"
+  },
+  {
+   "id": "th-187",
+   "q": "Türk harflerinin kabulüne ilişkin kanunun numarası ve kabul tarihi hangisidir?",
+   "choices": [
+    "743 sayılı, 1 Kasım 1928",
+    "2587 sayılı, 24 Kasım 1934",
+    "743 sayılı, 17 Şubat 1926",
+    "1353 sayılı, 1 Kasım 1929",
+    "1353 sayılı, 1 Kasım 1928"
+   ],
+   "answer": 4,
+   "explanation": "MEB sayfası: 1 Kasım 1928'de Latin esaslı Türk harfleri 1353 sayılı kanunla kabul edilmiştir.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/belirligunler/10kasim/makaleler/harf.htm"
+  },
+  {
+   "id": "th-188",
+   "q": "743 sayılı Türk Kanunu Medenisi hangi tarihte kabul edilmiştir?",
+   "choices": [
+    "29 Ekim 1923",
+    "24 Kasım 1934",
+    "17 Şubat 1926",
+    "4 Nisan 1926",
+    "1 Kasım 1928"
+   ],
+   "answer": 2,
+   "explanation": "Mevzuat Bilgi Sistemi: 743 sayılı Türk Kanunu Medenisi'nin kabul tarihi 17/2/1926'dır (Resmî Gazete: 4/4/1926).",
+   "source": "Resmi kurum sayfası · mevzuat.gov.tr/mevzuatmetin/5.3.743.pdf"
+  },
+  {
+   "id": "th-189",
+   "q": "Cumhuriyet'in ilk hükümeti hangi tarihte ve kimin başkanlığında kurulmuştur?",
+   "choices": [
+    "29 Ekim 1923, Mustafa Kemal",
+    "30 Ekim 1923, İsmet İnönü",
+    "29 Ekim 1923, Ali Fethi",
+    "30 Ekim 1923, Fethi Okyar",
+    "13 Ekim 1923, İsmet İnönü"
+   ],
+   "answer": 1,
+   "explanation": "TCCB sayfası: Cumhuriyet 29 Ekim 1923'te ilan edildi; 30 Ekim 1923'te İsmet İnönü tarafından ilk hükûmet kuruldu.",
+   "source": "Resmi kurum sayfası · tccb.gov.tr/cumhurbaskanlarimiz/kemal_ataturk/"
+  },
+  {
+   "id": "th-190",
+   "q": "Lozan Barış Konferansı'nda Irak sınırı sorunu nasıl sonuçlanmıştır?",
+   "choices": [
+    "Belirlenemedi, Türkiye ile İngiltere arasındaki ikili görüşmelere bırakıldı",
+    "Sorun Milletler Cemiyeti'ne bırakıldı",
+    "Sınır Fransa'nın arabuluculuğuyla çizildi",
+    "Musul Türkiye'ye bırakıldı",
+    "Musul'da halk oylaması yapılmasına karar verildi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EBA T.C. İnkılap Tarihi kitabı: Musul sorunu nedeniyle Irak sınırı Lozan'da belirlenemedi; sorun Türkiye ile İngiltere arasında ikili görüşmelere bırakıldı.",
+   "source": "Resmi kurum sayfası · ogmmateryal.eba.gov.tr (12. sınıf İnkılap Tarihi, 2. ünite)"
   }
  ]
 }

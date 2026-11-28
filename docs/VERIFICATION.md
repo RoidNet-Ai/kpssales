@@ -131,3 +131,6 @@ Yeni eklenen 13 tarih ve coğrafya sorusu (Büyük Taarruz, Başkomutanlık, Sak
 - Turkce: 39 original grammar and paragraph questions (tr-102 onward). No external claims; each hand-audited for a single defensible answer.
 - Vatandaslik vt-084..091 checked against the opened Anayasa text (m. 11, 12, 15, 38, 54, 55, 57, 66). vt-092..094 (m. 74, 83) checked against the opened TBMM English article pages (www5.tbmm.gov.tr anayasaeng.maddeler p3=74 and 83).
 - Cografya cg-109..114: pages opened via search: igdir.ktb.gov.tr (Kucuk Agri 3896 m), MEB EBA 10. sinif cografya (Akdeniz kiyisi 1577 km), mfa.gov.tr (Iran siniri 560 km), trade.gov.tr (8 komsu), csb.gov.tr (2025 su yili yagis: Rize en fazla, Sanliurfa en az; yila ozgu veri).
+
+## Pass 5f (Nov 28, tarih th-181..190, Turkce tr-143..156)
+Tarih items use official pages opened via search results: kulturportali.gov.tr kronoloji4 (Erzurum/Sivas/Misak-i Milli dates), ktb.gov.tr 1920 kronoloji, nutuk.gov.tr bolum 300, TBMM kanun 2587, meb.gov.tr harf page, mevzuat.gov.tr 743, tccb.gov.tr, EBA Inkilap Tarihi. Turkce: original grammar/meaning items, no external claims; the yazim item (bircok) is from TDK rules not opened here.
