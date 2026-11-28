@@ -164,3 +164,5 @@ All from the opened MGM page Turkiye Iklim Siniflandirmasi (mgm.gov.tr/FILES/gen
 
 ## Pass 5p
 12 Türkçe (tr-156+ range) on yazım kuralları, each rule read on the opened tdk.gov.tr pages: ki and da/de, büyük harf, kısaltmalar.
+## Pass 5q (vatandaşlık vt-133..156, Nov 28 night)
+24 questions on Anayasa m. 10, 13, 17, 21, 23, 24, 30, 33, 34, 36, 40, 42, 46, 50, 51, 58, 59, 61, 62, 63, 67, 68. Each fact was read in the opened Anayasa text at anayasa.gov.tr/tr/mevzuat/anayasa/ (the page text was cut at about m. 68 by the fetch limit, so nothing beyond it was used). Dedupe: checked exact question text and ID against the existing 122 items; ID and choice uniqueness audited by script. Answers are Turkish constitution text as printed there; questions avoid details the text does not state.

@@ -1708,6 +1708,342 @@
    "answer": 1,
    "explanation": "6216 sayılı Kanun m. 38/6: Anayasaya aykırılığı ileri sürülen hükümlerin hangi maddelere aykırı olduğu ve gerekçeleri belirtilmelidir.",
    "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/kanun/ (6216 sayılı Kanun)"
+  },
+  {
+   "id": "vt-133",
+   "q": "Anayasa m. 10'a göre kadınlar ve erkekler eşit haklara sahiptir; bu eşitliğin yaşama geçmesini sağlamakla yükümlü olan kimdir?",
+   "choices": [
+    "Sivil toplum kuruluşları",
+    "İşverenler",
+    "Yalnızca TBMM",
+    "Yalnızca mahkemeler",
+    "Devlet"
+   ],
+   "answer": 4,
+   "explanation": "m. 10 ek fıkrası: Devlet, bu eşitliğin yaşama geçmesini sağlamakla yükümlüdür.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 10)"
+  },
+  {
+   "id": "vt-134",
+   "q": "Anayasa m. 10'a göre hiçbir kişiye, aileye, zümreye veya sınıfa ne tanınamaz?",
+   "choices": [
+    "Vatandaşlık",
+    "Hak",
+    "İmtiyaz",
+    "Dokunulmazlık",
+    "Güvence"
+   ],
+   "answer": 2,
+   "explanation": "m. 10: Hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 10)"
+  },
+  {
+   "id": "vt-135",
+   "q": "Anayasa m. 13'e göre temel hak ve hürriyetlerin sınırlanması hangi ilkeye aykırı olamaz?",
+   "choices": [
+    "Ölçülülük ilkesi",
+    "Kıyas ilkesi",
+    "Rekabet ilkesi",
+    "Önceden izin ilkesi",
+    "Kademeli yetki ilkesi"
+   ],
+   "answer": 0,
+   "explanation": "m. 13: Sınırlamalar, Anayasanın sözüne ve ruhuna, demokratik toplum düzeninin ve lâik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamaz.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 13)"
+  },
+  {
+   "id": "vt-136",
+   "q": "Anayasa m. 17'ye göre kişi, rızası olmadan hangi işlemlere tâbi tutulamaz?",
+   "choices": [
+    "Vergi incelemesi",
+    "Bilimsel ve tıbbî deneyler",
+    "Sağlık taraması",
+    "Aşılama programları",
+    "Nüfus sayımı"
+   ],
+   "answer": 1,
+   "explanation": "m. 17: Kişi, rızası olmadan bilimsel ve tıbbî deneylere tâbi tutulamaz.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 17)"
+  },
+  {
+   "id": "vt-137",
+   "q": "Anayasa m. 21'e göre gecikmesinde sakınca bulunan hâllerde konuta girilmesi için yetkili merciin verdiği karar kaç saat içinde görevli hâkimin onayına sunulur?",
+   "choices": [
+    "Kırksekiz saat",
+    "Yirmidört saat",
+    "Altı saat",
+    "Yetmişiki saat",
+    "Oniki saat"
+   ],
+   "answer": 1,
+   "explanation": "m. 21: Yetkili merciin kararı yirmidört saat içinde görevli hâkimin onayına sunulur.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 21)"
+  },
+  {
+   "id": "vt-138",
+   "q": "Anayasa m. 23'e göre vatandaşın yurt dışına çıkma hürriyeti hangi şartla sınırlanabilir?",
+   "choices": [
+    "İdarenin takdiriyle",
+    "Suç soruşturması veya kovuşturması sebebiyle hâkim kararıyla",
+    "Valilik kararıyla",
+    "Bakanlık genelgesiyle",
+    "Yalnızca olağanüstü hâlde"
+   ],
+   "answer": 1,
+   "explanation": "m. 23: Vatandaşın yurt dışına çıkma hürriyeti, ancak suç soruşturması veya kovuşturması sebebiyle hâkim kararına bağlı olarak sınırlanabilir.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 23)"
+  },
+  {
+   "id": "vt-139",
+   "q": "Anayasa m. 23'e göre vatandaş için aşağıdakilerden hangisi yapılamaz?",
+   "choices": [
+    "Seçime katılamaz",
+    "Yurt içinde seyahat edemez",
+    "Sınır dışı edilemez",
+    "Vergi ödemez",
+    "Memur olamaz"
+   ],
+   "answer": 2,
+   "explanation": "m. 23: Vatandaş sınır dışı edilemez ve yurda girme hakkından yoksun bırakılamaz.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 23)"
+  },
+  {
+   "id": "vt-140",
+   "q": "Anayasa m. 24'e göre din kültürü ve ahlâk öğretimi hangi kurumlarda zorunlu dersler arasında yer alır?",
+   "choices": [
+    "Yalnızca imam hatip okullarında",
+    "Yalnızca özel okullarda",
+    "Okul öncesi kurumlarda",
+    "İlk ve ortaöğretim kurumlarında",
+    "Yalnızca üniversitelerde"
+   ],
+   "answer": 3,
+   "explanation": "m. 24: Din kültürü ve ahlâk öğretimi ilk ve ortaöğretim kurumlarında okutulan zorunlu dersler arasında yer alır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 24)"
+  },
+  {
+   "id": "vt-141",
+   "q": "Anayasa m. 30'a göre kanuna uygun şekilde kurulan basımevi ve basın araçları hangi gerekçeyle zapt ve müsadere edilemez?",
+   "choices": [
+    "Suç aleti olduğu gerekçesiyle",
+    "Sahibinin talebiyle",
+    "Ruhsatsız olduğu gerekçesiyle",
+    "Vergi borcu gerekçesiyle",
+    "Yayın içeriği gerekçesiyle"
+   ],
+   "answer": 0,
+   "explanation": "m. 30: Basın işletmesi olarak kurulan basımevi ve eklentileri ile basın araçları, suç aleti olduğu gerekçesiyle zapt ve müsadere edilemez.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 30)"
+  },
+  {
+   "id": "vt-142",
+   "q": "Anayasa m. 33'e göre dernekler, kanunun öngördüğü hâllerde kimin kararıyla kapatılabilir veya faaliyetten alıkonulabilir?",
+   "choices": [
+    "Belediye başkanının kararıyla",
+    "Valinin kararıyla",
+    "İçişleri Bakanının kararıyla",
+    "Hâkim kararıyla",
+    "Cumhurbaşkanının kararıyla"
+   ],
+   "answer": 3,
+   "explanation": "m. 33: Dernekler, kanunun öngördüğü hallerde hâkim kararıyla kapatılabilir veya faaliyetten alıkonulabilir.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 33)"
+  },
+  {
+   "id": "vt-143",
+   "q": "Anayasa m. 34'e göre toplantı ve gösteri yürüyüşü düzenleme hakkı hangi şekilde kullanılır?",
+   "choices": [
+    "Yalnızca gündüz saatlerinde",
+    "Kolluk eşliğinde izinle",
+    "Önceden izin almadan, silahsız ve saldırısız",
+    "Yalnızca silahsız fakat izinle",
+    "Valilikten izin alınarak"
+   ],
+   "answer": 2,
+   "explanation": "m. 34: Herkes, önceden izin almadan, silahsız ve saldırısız toplantı ve gösteri yürüyüşü düzenleme hakkına sahiptir.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 34)"
+  },
+  {
+   "id": "vt-144",
+   "q": "Anayasa m. 36'ya göre hiçbir mahkeme hangi davaya bakmaktan kaçınamaz?",
+   "choices": [
+    "Yüksek maliyetli davaya",
+    "Kamu davasına",
+    "Görev ve yetkisi içindeki davaya",
+    "Yabancı unsurlu davaya",
+    "Siyasi nitelikli davaya"
+   ],
+   "answer": 2,
+   "explanation": "m. 36: Hiçbir mahkeme, görev ve yetkisi içindeki davaya bakmaktan kaçınamaz.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 36)"
+  },
+  {
+   "id": "vt-145",
+   "q": "Anayasa m. 40'a göre Devlet, işlemlerinde ilgili kişilerin neyi belirtmek zorundadır?",
+   "choices": [
+    "Hangi avukata gideceğini",
+    "Tanık sayısını",
+    "Dava konusunun değerini",
+    "Mahkeme masraflarını",
+    "Hangi kanun yollarına ve mercilere, hangi sürelerde başvuracağını"
+   ],
+   "answer": 4,
+   "explanation": "m. 40 ek fıkrası: Devlet, işlemlerinde ilgili kişilerin hangi kanun yolları ve mercilere başvuracağını ve sürelerini belirtmek zorundadır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 40)"
+  },
+  {
+   "id": "vt-146",
+   "q": "Anayasa m. 42'ye göre ilköğretim kimler için zorunludur ve Devlet okullarında nasıldır?",
+   "choices": [
+    "Tüm vatandaşlar için zorunlu, ücretli",
+    "Tüm vatandaşlar için isteğe bağlı, parasız",
+    "Yalnızca erkekler için zorunlu, ücretli",
+    "Kız ve erkek bütün vatandaşlar için zorunlu, Devlet okullarında parasız",
+    "Yalnızca kız çocuklar için zorunlu, parasız"
+   ],
+   "answer": 3,
+   "explanation": "m. 42: İlköğretim, kız ve erkek bütün vatandaşlar için zorunludur ve Devlet okullarında parasızdır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 42)"
+  },
+  {
+   "id": "vt-147",
+   "q": "Anayasa m. 46'ya göre kamulaştırma yapılırken Devlet ve kamu tüzel kişilerinin hangi şartı yerine getirmesi gerekir?",
+   "choices": [
+    "Gerçek karşılıkları peşin ödemek",
+    "Yalnızca sembolik bedel ödemek",
+    "Bedel ödemeden el koymak",
+    "Bedeli mal sahibinin belirlemesi",
+    "Bedeli on yıl içinde ödemek"
+   ],
+   "answer": 0,
+   "explanation": "m. 46: Kamulaştırma, gerçek karşılıkları peşin ödemek şartıyla yapılır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 46)"
+  },
+  {
+   "id": "vt-148",
+   "q": "Anayasa m. 50'ye göre kimse hangi işlerde çalıştırılamaz?",
+   "choices": [
+    "Yaşına, cinsiyetine ve gücüne uymayan işlerde",
+    "Mevsimlik işlerde",
+    "Haftalık tatil günlerinde yalnızca",
+    "Kendi mesleği dışındaki işlerde",
+    "Evden yapılan işlerde"
+   ],
+   "answer": 0,
+   "explanation": "m. 50: Kimse, yaşına, cinsiyetine ve gücüne uymayan işlerde çalıştırılamaz.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 50)"
+  },
+  {
+   "id": "vt-149",
+   "q": "Anayasa m. 51'e göre sendikalar ve sendika üyeliği hakkında aşağıdakilerden hangisi doğrudur?",
+   "choices": [
+    "Sendika üyeliği zorunludur",
+    "Hiç kimse bir sendikaya üye olmaya ya da üyelikten ayrılmaya zorlanamaz",
+    "Sendika kurmak için önceden izin gerekir",
+    "Memurlar sendika kuramaz",
+    "Sendika üyeliğinden ayrılmak yasaktır"
+   ],
+   "answer": 1,
+   "explanation": "m. 51: Önceden izin almaksızın sendika kurulabilir; hiç kimse bir sendikaya üye olmaya ya da üyelikten ayrılmaya zorlanamaz.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 51)"
+  },
+  {
+   "id": "vt-150",
+   "q": "Anayasa m. 58'e göre Devlet gençleri aşağıdakilerden hangisinden korumak için gerekli tedbirleri alır?",
+   "choices": [
+    "Sosyal medya kullanımı",
+    "Spor faaliyetleri",
+    "Alkol düşkünlüğü, uyuşturucu maddeler, suçluluk, kumar ve cehalet",
+    "Yalnızca yabancı dil eksikliği",
+    "Askerlik hizmeti"
+   ],
+   "answer": 2,
+   "explanation": "m. 58: Devlet, gençleri alkol düşkünlüğünden, uyuşturucu maddelerden, suçluluk, kumar ve benzeri kötü alışkanlıklardan ve cehaletten korumak için gerekli tedbirleri alır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 58)"
+  },
+  {
+   "id": "vt-151",
+   "q": "Anayasa m. 59'a göre spor federasyonlarının spor faaliyetlerinin yönetimine ve disiplinine ilişkin kararlarına karşı hangi yola başvurulabilir?",
+   "choices": [
+    "Yalnızca zorunlu tahkim",
+    "Danıştay'a doğrudan dava",
+    "Cumhurbaşkanlığına itiraz",
+    "Sayıştay'a başvuru",
+    "Asliye hukuk mahkemesi"
+   ],
+   "answer": 0,
+   "explanation": "m. 59: Bu kararlara karşı ancak zorunlu tahkim yoluna başvurulabilir; tahkim kurulu kararları kesindir.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 59)"
+  },
+  {
+   "id": "vt-152",
+   "q": "Anayasa m. 61'e göre Devlet aşağıdakilerden hangisini özellikle korur?",
+   "choices": [
+    "Üniversite öğrencileri",
+    "Yalnızca yabancı yatırımcılar",
+    "Büyük sermaye sahipleri",
+    "Yalnızca emekli memurlar",
+    "Harp ve vazife şehitlerinin dul ve yetimleri ile malûl ve gaziler"
+   ],
+   "answer": 4,
+   "explanation": "m. 61: Devlet, harp ve vazife şehitlerinin dul ve yetimleriyle, malûl ve gazileri korur.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 61)"
+  },
+  {
+   "id": "vt-153",
+   "q": "Anayasa m. 62'ye göre Devlet, yabancı ülkelerde çalışan Türk vatandaşları için hangi konularda tedbir alır?",
+   "choices": [
+    "Yalnızca oy kullanma",
+    "Aile birliği, çocukların eğitimi, kültürel ihtiyaçlar, sosyal güvenlik ve anavatanla bağların korunması",
+    "Yalnızca konut kredisi",
+    "Yalnızca askerlik ertelemesi",
+    "Yalnızca vergi muafiyeti"
+   ],
+   "answer": 1,
+   "explanation": "m. 62: Devlet, aile birliğinin, çocukların eğitiminin, kültürel ihtiyaçların ve sosyal güvenliğin sağlanması, anavatanla bağların korunması ve dönüşlerde yardımcı olunması için tedbir alır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 62)"
+  },
+  {
+   "id": "vt-154",
+   "q": "Anayasa m. 63'e göre Devlet hangi varlıkların ve değerlerin korunmasını sağlar?",
+   "choices": [
+    "Yalnızca sanat eserleri",
+    "Yalnızca tarım arazileri",
+    "Yalnızca ormanlar",
+    "Tarih, kültür ve tabiat varlıkları",
+    "Yalnızca müzeler"
+   ],
+   "answer": 3,
+   "explanation": "m. 63: Devlet, tarih, kültür ve tabiat varlıklarının ve değerlerinin korunmasını sağlar.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 63)"
+  },
+  {
+   "id": "vt-155",
+   "q": "Aşağıdakilerden hangisi Anayasa m. 67'ye göre seçimlerin dayandığı esaslardan biri değildir?",
+   "choices": [
+    "Serbest",
+    "Gizli",
+    "Çok dereceli",
+    "Eşit",
+    "Genel oy"
+   ],
+   "answer": 2,
+   "explanation": "m. 67: Seçimler serbest, eşit, gizli, tek dereceli, genel oy, açık sayım ve döküm esaslarına göre yapılır.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 67)"
+  },
+  {
+   "id": "vt-156",
+   "q": "Anayasa m. 68'e göre siyasî parti üyesi olabilmek için en az kaç yaşını doldurmuş olmak gerekir?",
+   "choices": [
+    "21",
+    "20",
+    "16",
+    "18",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "m. 68: Parti üyesi olabilmek için onsekiz yaşını doldurmuş olmak gerekir.",
+   "source": "Resmi kurum sayfası · anayasa.gov.tr/tr/mevzuat/anayasa/ (m. 68)"
   }
  ]
 }
