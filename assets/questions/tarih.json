@@ -2226,6 +2226,300 @@
    "answer": 0,
    "explanation": "MEB EBA T.C. İnkılap Tarihi kitabı: Musul sorunu nedeniyle Irak sınırı Lozan'da belirlenemedi; sorun Türkiye ile İngiltere arasında ikili görüşmelere bırakıldı.",
    "source": "Resmi kurum sayfası · ogmmateryal.eba.gov.tr (12. sınıf İnkılap Tarihi, 2. ünite)"
+  },
+  {
+   "id": "th-191",
+   "q": "\"Hâkimiyet-i Milliye\" gazetesi hangi tarihte Ankara'da kurulmuştur?",
+   "choices": [
+    "1 Mart 1921",
+    "19 Mayıs 1919",
+    "28 Ocak 1920",
+    "10 Ocak 1920",
+    "23 Nisan 1920"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 10 Ocak 1920'de \"Hâkimiyet-i Milliye\" gazetesi Ankara'da kuruldu.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-192",
+   "q": "Halkçılık programı, Mustafa Kemal Paşa tarafından TBMM'de hangi tarihte okunmuştur?",
+   "choices": [
+    "24 Nisan 1920",
+    "5 Şubat 1937",
+    "29 Ekim 1923",
+    "13 Eylül 1920",
+    "10 Ağustos 1920"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 13 Eylül 1920'de Halkçılık programı TBMM'de okundu.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-193",
+   "q": "TBMM kuvvetleri Kars'ı düşman işgalinden hangi tarihte kurtarmıştır?",
+   "choices": [
+    "29 Eylül 1920",
+    "23 Nisan 1920",
+    "30 Ekim 1920",
+    "2 Aralık 1920",
+    "13 Eylül 1920"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk kronolojisi: 30 Ekim 1920'de TBMM kuvvetleri Kars'ı kurtardı (Sarıkamış 29 Eylül 1920'de kurtarılmıştı).",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-195",
+   "q": "\"Türkiye İktisat Kongresi\" hangi şehirde ve hangi yıl toplanmıştır?",
+   "choices": [
+    "İzmir, 1925",
+    "Ankara, 1920",
+    "Ankara, 1923",
+    "İzmir, 1923",
+    "İstanbul, 1923"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 17 Şubat 1923'te Mustafa Kemal Paşa'nın emriyle İzmir'de Türkiye İktisat Kongresi toplandı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-196",
+   "q": "Teşkilât-ı Esasiye Kanunu olarak bilinen yeni Anayasa hangi tarihte kabul edilmiştir?",
+   "choices": [
+    "20 Nisan 1924",
+    "29 Ekim 1923",
+    "10 Nisan 1928",
+    "3 Mart 1924",
+    "20 Ocak 1921"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk kronolojisi: 20 Nisan 1924'te yeni Anayasa (Teşkilât-ı Esasiye Kanunu) kabul edildi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-197",
+   "q": "Eğitimi birleştiren yasa ve halifeliğin kaldırılması hangi tarihte gerçekleşmiştir?",
+   "choices": [
+    "2 Eylül 1925",
+    "20 Nisan 1924",
+    "26 Aralık 1925",
+    "3 Mart 1924",
+    "25 Kasım 1925"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 3 Mart 1924'te eğitimi birleştiren yasa kabul edildi ve halifelik kaldırıldı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-198",
+   "q": "Tekke, zaviye ve türbeler hangi tarihte kapatılmıştır?",
+   "choices": [
+    "25 Kasım 1925",
+    "3 Mart 1924",
+    "30 Kasım 1925",
+    "2 Eylül 1925",
+    "26 Aralık 1925"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 2 Eylül 1925'te tekke, zaviye ve türbeler kapatıldı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-199",
+   "q": "Şapka Kanunu hangi tarihte onaylanarak yürürlüğe girmiştir?",
+   "choices": [
+    "25 Kasım 1925",
+    "30 Kasım 1925",
+    "27 Ağustos 1925",
+    "2 Eylül 1925",
+    "26 Aralık 1925"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk kronolojisi: 25 Kasım 1925'te Şapka Kanunu onaylanarak yürürlüğe girdi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-200",
+   "q": "Uluslararası saat ve takvimin kabul edildiği yasa hangi tarihte çıkarılmıştır?",
+   "choices": [
+    "25 Kasım 1925",
+    "17 Şubat 1926",
+    "24 Mayıs 1928",
+    "26 Aralık 1925",
+    "1 Kasım 1928"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 26 Aralık 1925'te bir yasa çıkarılarak uluslararası saat ve takvim kabul edildi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-201",
+   "q": "Türkiye'de ilk nüfus sayımı hangi yılda yapılmış ve nüfus yaklaşık kaç milyon bulunmuştur?",
+   "choices": [
+    "1927, 18 milyon",
+    "1927, 13 milyon 650 bin",
+    "1927, 10 milyon",
+    "1935, 16 milyon",
+    "1923, 13 milyon 650 bin"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk kronolojisi: 28 Ekim 1927'de Türkiye'de ilk kez nüfus sayımı yapıldı; nüfus 13 milyon 650 bin olarak belirlendi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-202",
+   "q": "Anayasa değişikliğiyle Türkiye Cumhuriyeti Devleti'ni laik bir devlet haline getiren düzenleme hangi tarihte yapılmıştır?",
+   "choices": [
+    "20 Nisan 1924",
+    "29 Ekim 1923",
+    "5 Şubat 1937",
+    "10 Nisan 1928",
+    "5 Aralık 1934"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 10 Nisan 1928'de Anayasa değişikliği yapılarak Türkiye Cumhuriyeti Devleti laik bir devlet haline getirildi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-203",
+   "q": "Uluslararası rakamların kullanılmasıyla ilgili yasa hangi tarihte çıkarılmıştır?",
+   "choices": [
+    "26 Aralık 1925",
+    "28 Mayıs 1928",
+    "1 Kasım 1928",
+    "10 Nisan 1928",
+    "24 Mayıs 1928"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk kronolojisi: 24 Mayıs 1928'de uluslararası rakamların kullanılmasıyla ilgili yasa çıkarıldı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-204",
+   "q": "Türk Tarih Kurumu hangi tarihte Atatürk'ün emriyle kurulmuştur?",
+   "choices": [
+    "12 Temmuz 1932",
+    "12 Nisan 1928",
+    "12 Nisan 1931",
+    "14 Haziran 1935",
+    "15 Nisan 1931"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk kronolojisi: 12 Nisan 1931'de Atatürk'ün emriyle Türk Tarih Kurumu kuruldu.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-205",
+   "q": "Türk kadınlarına köy ihtiyar heyetlerine seçme ve seçilme hakkı hangi tarihte tanınmıştır?",
+   "choices": [
+    "5 Aralık 1934",
+    "3 Nisan 1930",
+    "26 Ekim 1933",
+    "29 Ekim 1933",
+    "5 Şubat 1937"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk kronolojisi: 26 Ekim 1933'te Türk kadınlarına köy ihtiyar heyetlerine seçilme ve seçme hakkı tanındı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-206",
+   "q": "Türk kadınlarına milletvekili seçme ve seçilme hakkı veren Anayasa değişikliği hangi tarihte yapılmıştır?",
+   "choices": [
+    "26 Ekim 1933",
+    "24 Kasım 1934",
+    "5 Şubat 1937",
+    "5 Aralık 1934",
+    "21 Haziran 1934"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 5 Aralık 1934'te Anayasa değişikliği yapılarak Türk kadınlarına milletvekili seçme ve seçilme hakkı verildi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-207",
+   "q": "Montreux Boğazlar Sözleşmesi hangi tarihte imzalanmıştır?",
+   "choices": [
+    "11 Ekim 1922",
+    "20 Temmuz 1936",
+    "24 Temmuz 1923",
+    "27 Ocak 1937",
+    "9 Ekim 1936"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk kronolojisi: 20 Temmuz 1936'da Montreux Boğazlar Sözleşmesi imzalandı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-208",
+   "q": "Cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik ve devrimcilik ilkelerinin Anayasa'ya konulduğu tarih hangisidir?",
+   "choices": [
+    "20 Nisan 1924",
+    "27 Ocak 1937",
+    "5 Aralık 1934",
+    "10 Nisan 1928",
+    "5 Şubat 1937"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk kronolojisi: 5 Şubat 1937'de TBMM kararıyla bu altı ilke Anayasa'ya kondu.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-209",
+   "q": "Menemen'de Cumhuriyet'e karşı ayaklanmada şehit edilen öğretmen yedeksubay kimdir?",
+   "choices": [
+    "Kubilay",
+    "Ali Şevket",
+    "Mustafa Fehmi",
+    "Sarı Mehmet",
+    "Şeyh Sait"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk kronolojisi: 3 Nisan 1930'da Menemen'de Cumhuriyet'e karşı ayaklanma yapıldı; öğretmen yedeksubay Kubilay şehit edildi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-210",
+   "q": "Doğu'da Şeyh Sait isyanı hangi tarihte başlamıştır?",
+   "choices": [
+    "13 Şubat 1925",
+    "3 Nisan 1930",
+    "2 Eylül 1925",
+    "13 Mayıs 1925",
+    "20 Nisan 1924"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk kronolojisi: 13 Şubat 1925'te Doğu'da Şeyh Sait isyanı başladı; 13 Mayıs 1925'te kesin olarak bastırıldı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-211",
+   "q": "Atatürk'ün vefat ettiği tarih ve saat hangisidir?",
+   "choices": [
+    "10 Kasım 1939, saat 09.05",
+    "29 Ekim 1938, saat 09.05",
+    "10 Kasım 1938, saat 12.00",
+    "10 Kasım 1938, saat 09.05",
+    "10 Kasım 1937, saat 09.05"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 10 Kasım 1938'de saat dokuzu beş geçe Atatürk hayata veda etti.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-212",
+   "q": "Hatay'ın bağımsızlığı Milletler Cemiyeti tarafından hangi tarihte kabul edilmiştir?",
+   "choices": [
+    "9 Ekim 1936",
+    "5 Şubat 1937",
+    "27 Ocak 1937",
+    "2 Eylül 1938",
+    "5 Temmuz 1938"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk kronolojisi: 27 Ocak 1937'de Hatay'ın bağımsızlığı Milletler Cemiyeti tarafından kabul edildi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
   }
  ]
 }

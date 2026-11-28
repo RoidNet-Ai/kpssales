@@ -140,3 +140,6 @@ Opened official pages: samsun.gov.tr and samsun.csb.gov.tr (Kizilirmak), bursa.a
 
 ## Pass 5h (vatandaslik vt-095..100)
 Opened: TBMM Anayasa 2020 baski (m.80, via search excerpt), ysk.gov.tr YSK Tanitim Kitabi (YSK uye sayisi, 7062/4), anayasa.gov.tr genel-kurul page (7 gun / 15 gun), TBMM English m.79 page. Note: the English TBMM page can predate 2017 changes, so only the YSK composition and no-appeal rule were used from it,.
+
+## Pass 5i (tarih th-191..210)
+All items from the opened MEB Ataturk kronolojisi page (meb.gov.tr/ataturk/Hayati/Kronoloji), read in full for 1920-1938. Dropped one item (Gumru) because the page and Kars 1921 made the answer ambiguous. Removed explanatory details that the page does not state.
