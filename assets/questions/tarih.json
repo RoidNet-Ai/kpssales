@@ -2520,6 +2520,286 @@
    "answer": 2,
    "explanation": "MEB Atatürk kronolojisi: 27 Ocak 1937'de Hatay'ın bağımsızlığı Milletler Cemiyeti tarafından kabul edildi.",
    "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-213",
+   "q": "Mustafa Kemal'in Samsun'a hareket ettiği vapur hangisidir?",
+   "choices": [
+    "Kılıç Ali Vapuru",
+    "Giresun Vapuru",
+    "Gülcemal Vapuru",
+    "Reşit Paşa Vapuru",
+    "Bandırma Vapuru"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk kronolojisi: 16 Mayıs 1919'da Mustafa Kemal, Bandırma Vapuru'yla İstanbul'dan Samsun'a hareket etti.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-214",
+   "q": "Mustafa Kemal Samsun'a çıkmadan önce hangi göreve atanmıştır?",
+   "choices": [
+    "2. Ordu Komutanlığı",
+    "Genelkurmay Başkanlığı",
+    "Yıldırım Orduları Komutanlığı",
+    "Harbiye Nazırlığı",
+    "9. Ordu Müfettişliği"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk kronolojisi: 20 Nisan 1919'da 9. Ordu Müfettişliği'ne atandı; 30 Nisan 1919'da müfettiş olarak Anadolu'ya tayin edildi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-215",
+   "q": "Mustafa Kemal Paşa, Havza'da yayımladığı genelge ile hangi tarihte Kurtuluş Savaşı'nı başlattığını duyurmuştur?",
+   "choices": [
+    "28 Mayıs 1919",
+    "4 Eylül 1919",
+    "23 Temmuz 1919",
+    "19 Mayıs 1919",
+    "21 Haziran 1919"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk kronolojisi: 28 Mayıs 1919'da Havza'da yayımladığı genelge ile Kurtuluş Savaşı'nı başlattı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-216",
+   "q": "Amasya Genelgesi hangi tarihlerde yayımlanmıştır?",
+   "choices": [
+    "23 Temmuz 1919",
+    "21/22 Haziran 1919",
+    "4 Eylül 1919",
+    "28 Mayıs 1919",
+    "20/22 Ekim 1919"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk kronolojisi: 21/22 Haziran 1919'da Amasya'da millî mücadeleyi başlatan Amasya Genelgesi yayımlandı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-217",
+   "q": "Mustafa Kemal Paşa askerlik mesleğinden hangi tarihte istifa etmiştir?",
+   "choices": [
+    "7 Kasım 1919",
+    "23 Temmuz 1919",
+    "19 Mayıs 1919",
+    "3 Temmuz 1919",
+    "8 Temmuz 1919"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk kronolojisi: 8 Temmuz 1919'da çok sevdiği askerlik mesleğinden istifa etti.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-218",
+   "q": "Amasya Protokolü hangi tarihlerde imzalanmıştır?",
+   "choices": [
+    "27 Aralık 1919",
+    "7 Kasım 1919",
+    "12 Eylül 1919",
+    "21/22 Haziran 1919",
+    "20/22 Ekim 1919"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk kronolojisi: 20/22 Ekim 1919'da Amasya'da İstanbul Hükümeti temsilcileriyle görüşülüp Amasya Protokolü imzalandı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-219",
+   "q": "Mustafa Kemal, Temsil Heyeti ile birlikte Ankara'ya hangi tarihte gelmiştir?",
+   "choices": [
+    "19 Mayıs 1920",
+    "27 Aralık 1919",
+    "23 Nisan 1920",
+    "7 Kasım 1919",
+    "28 Aralık 1919"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk kronolojisi: 27 Aralık 1919'da Mustafa Kemal Paşa, Temsil Heyeti ile Sivas üzerinden Ankara'ya geldi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-220",
+   "q": "Mustafa Kemal 1919'da hangi ilden milletvekili seçilmiştir?",
+   "choices": [
+    "Erzurum",
+    "Samsun",
+    "Amasya",
+    "Ankara",
+    "Sivas"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk kronolojisi: 7 Kasım 1919'da Mustafa Kemal, Erzurum'dan milletvekili seçildi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-221",
+   "q": "Mustafa Kemal'in doğduğu şehir ve doğum tarihi hangisidir?",
+   "choices": [
+    "İstanbul, 19 Mayıs 1881",
+    "Selanik, 19 Mayıs 1881",
+    "Edirne, 19 Mayıs 1881",
+    "Manastır, 19 Mayıs 1881",
+    "Selanik, 19 Mayıs 1919"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk kronolojisi: 19 Mayıs 1881'de Selanik'te Kasımiye Mahallesi'ndeki evde doğdu.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-222",
+   "q": "Mustafa Kemal'e \"Kemal\" adını veren kişi kimdir?",
+   "choices": [
+    "Şemsi Efendi",
+    "Babası Ali Rıza Efendi",
+    "Fethi Okyar",
+    "Matematik öğretmeni Mustafa",
+    "Annesi Zübeyde Hanım"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 1893'te Selanik Askeri Rüştiyesi'nde aynı adı taşıyan matematik öğretmeni Mustafa, sınıf birincisi küçük Mustafa'nın adını \"Mustafa Kemal\" olarak değiştirdi.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-223",
+   "q": "Mustafa Kemal Harp Okulu'ndan hangi yıl mezun olmuştur?",
+   "choices": [
+    "1909",
+    "1899",
+    "1905",
+    "1902",
+    "1881"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 13 Mart 1899'da Harp Okulu'na girdi; 10 Şubat 1902'de mezun oldu.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-224",
+   "q": "Mustafa Kemal, Harp Akademisi'nden hangi rütbeyle mezun olmuştur?",
+   "choices": [
+    "Yarbay",
+    "Kurmay Albay",
+    "Binbaşı",
+    "Teğmen",
+    "Kurmay Yüzbaşı"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk kronolojisi: 11 Ocak 1905'te Harp Akademisi'nden Kurmay Yüzbaşı rütbesiyle mezun oldu.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-225",
+   "q": "Mustafa Kemal'in arkadaşlarıyla Şam'da kurduğu cemiyet hangisidir?",
+   "choices": [
+    "Vatan ve Hürriyet Cemiyeti",
+    "İttihat ve Terakki Cemiyeti",
+    "Karakol Cemiyeti",
+    "Teali-i İslam Cemiyeti",
+    "Müdafaa-i Hukuk Cemiyeti"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk kronolojisi: 1906'da arkadaşlarıyla Şam'da \"Vatan ve Hürriyet Cemiyeti\"ni kurdu.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-226",
+   "q": "Mustafa Kemal, 31 Mart Olayı sırasında Hareket Ordusu'nda hangi görevi yürütmüştür?",
+   "choices": [
+    "Kurmaybaşkanı",
+    "Ordu Komutanı",
+    "Tümen Komutanı",
+    "Harekât Şubesi Müdürü",
+    "Kolordu Komutanı"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk kronolojisi: 13 Nisan 1909'da Mahmut Şevket Paşa komutasındaki Hareket Ordusu İstanbul'a yürürken Mustafa Kemal bu ordunun kurmaybaşkanıydı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-227",
+   "q": "Mustafa Kemal, Trablusgarp Savaşı'nda hangi yerlerde İtalyanlara karşı savunma savaşlarına katılmıştır?",
+   "choices": [
+    "Tobruk ve Trablus",
+    "Derne ve Bingazi",
+    "Bingazi ve Trablus",
+    "Tobruk ve Derne",
+    "Mısrata ve Garyan"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 5 Ekim 1911'de Tobruk'ta ve Derne'de İtalyanlara karşı savunma savaşlarına katıldı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-228",
+   "q": "Mustafa Kemal 1915'te Eceabat (Maydos)'ta hangi komutanlığa atanmıştır?",
+   "choices": [
+    "19. Tümen Komutanlığı",
+    "7. Ordu Komutanlığı",
+    "16. Kolordu Komutanlığı",
+    "5. Ordu Komutanlığı",
+    "Anafartalar Grup Komutanlığı"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk kronolojisi: 2 Şubat 1915'te Eceabat'ta bulunan 19. Tümen Komutanlığı'na atandı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-229",
+   "q": "Mustafa Kemal komutasındaki Türk birlikleri, Arıburnu'ndaki çıkarmayı hangi tarihte durdurmuştur?",
+   "choices": [
+    "10 Ağustos 1915",
+    "18 Mart 1915",
+    "19 Aralık 1915",
+    "17 Ağustos 1915",
+    "25 Nisan 1915"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk kronolojisi: 25 Nisan 1915'te Arıburnu'nda çıkarma yapan İngiliz ve Anzakların saldırılarını durdurdu.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-230",
+   "q": "Kireçtepe Zaferi hangi tarihte kazanılmıştır?",
+   "choices": [
+    "10 Ağustos 1915",
+    "19 Aralık 1915",
+    "25 Nisan 1915",
+    "17 Ağustos 1915",
+    "21 Ağustos 1915"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 17 Ağustos 1915'te Kireçtepe Zaferi kazanıldı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-231",
+   "q": "İkinci Anafartalar Zaferi hangi tarihte kazanılmıştır?",
+   "choices": [
+    "10 Ağustos 1915",
+    "18 Mart 1915",
+    "17 Ağustos 1915",
+    "21 Ağustos 1915",
+    "19 Aralık 1915"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 21 Ağustos 1915'te ikinci Anafartalar Zaferi kazanıldı.",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-232",
+   "q": "Mustafa Kemal'in 1918'de Fethi Bey (Okyar) ile birlikte İstanbul'da çıkardığı gazete hangisidir?",
+   "choices": [
+    "Hâkimiyet-i Milliye",
+    "Sabah",
+    "Tanin",
+    "Minber",
+    "İkdam"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk kronolojisi: 21 Kasım 1918'de Fethi Bey'le İstanbul'da Minber Gazetesi'ni çıkardı (kronolojide yazım \"Mimber\" biçimindedir).",
+   "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
   }
  ]
 }

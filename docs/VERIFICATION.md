@@ -143,3 +143,6 @@ Opened: TBMM Anayasa 2020 baski (m.80, via search excerpt), ysk.gov.tr YSK Tanit
 
 ## Pass 5i (tarih th-191..210)
 All items from the opened MEB Ataturk kronolojisi page (meb.gov.tr/ataturk/Hayati/Kronoloji), read in full for 1920-1938. Dropped one item (Gumru) because the page and Kars 1921 made the answer ambiguous. Removed explanatory details that the page does not state.
+
+## Pass 5j (tarih th-211..230)
+20 items from the opened MEB Ataturk kronolojisi page, 1881-1919 section (read in full). Spelling of the Minber newspaper follows common usage; the page writes Mimber.
