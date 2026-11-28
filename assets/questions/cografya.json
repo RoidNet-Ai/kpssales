@@ -1624,6 +1624,202 @@
    "answer": 3,
    "explanation": "MGM Türkiye İklim Sınıflandırması: Yarı-kurak Orta Anadolu ikliminde ortalama yıllık yağış 350-500 mm arasındadır; yağışların çoğu ilkbaharda düşer.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
+  },
+  {
+   "id": "cg-131",
+   "q": "DSİ sayfasına göre Türkiye'nin akarsu havza sayısı kaçtır?",
+   "choices": [
+    "13",
+    "19",
+    "21",
+    "25",
+    "30"
+   ],
+   "answer": 3,
+   "explanation": "DSİ: Ülkemiz 25 akarsu havzasından oluşmaktadır.",
+   "source": "Resmi kurum sayfası · dsi.gov.tr/sayfa/detay/754"
+  },
+  {
+   "id": "cg-132",
+   "q": "DSİ sayfasına göre Türkiye'nin yüzey alanının yaklaşık yüzde kaçı Avrupa kıtasında (Trakya) yer alır?",
+   "choices": [
+    "%1",
+    "%3",
+    "%10",
+    "%15",
+    "%25"
+   ],
+   "answer": 1,
+   "explanation": "DSİ: Yüzey alanının %3'ü Avrupa kıtasında (Trakya), geri kalanı Asya kıtasında (Anadolu) yer alır.",
+   "source": "Resmi kurum sayfası · dsi.gov.tr/sayfa/detay/754"
+  },
+  {
+   "id": "cg-133",
+   "q": "DSİ sayfasında, Türkiye'de kalan kısmı 1 263 km olarak verilen akarsu hangisidir?",
+   "choices": [
+    "Kızılırmak",
+    "Sakarya",
+    "Aras",
+    "Dicle",
+    "Fırat"
+   ],
+   "answer": 4,
+   "explanation": "DSİ: Fırat'ın Türkiye'de kalan kısmı 1 263 km'dir.",
+   "source": "Resmi kurum sayfası · dsi.gov.tr/sayfa/detay/754"
+  },
+  {
+   "id": "cg-134",
+   "q": "DSİ sayfasına göre aşağıdakilerden hangisi Türkiye'de doğup başka ülkelerin kıyılarından denize dökülen akarsulardan biridir?",
+   "choices": [
+    "Sakarya",
+    "Gediz",
+    "Seyhan",
+    "Büyük Menderes",
+    "Çoruh"
+   ],
+   "answer": 4,
+   "explanation": "DSİ: Fırat, Dicle, Çoruh, Kura ve Aras sınırlarımız içinde doğup başka ülkelerin kıyılarından denize dökülen akarsulardır.",
+   "source": "Resmi kurum sayfası · dsi.gov.tr/sayfa/detay/754"
+  },
+  {
+   "id": "cg-135",
+   "q": "Fırat ve Dicle nehirleri hangi su kütlesine dökülür?",
+   "choices": [
+    "Karadeniz",
+    "Akdeniz",
+    "Hazar Gölü",
+    "Ege Denizi",
+    "Basra Körfezi"
+   ],
+   "answer": 4,
+   "explanation": "MEB ders notu: Fırat ve Dicle Basra Körfezine dökülür.",
+   "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
+  },
+  {
+   "id": "cg-136",
+   "q": "Aras, Kura ve Arpaçay nehirleri hangi su kütlesine dökülür?",
+   "choices": [
+    "Karadeniz",
+    "Van Gölü",
+    "Basra Körfezi",
+    "Akdeniz",
+    "Hazar Gölü"
+   ],
+   "answer": 4,
+   "explanation": "MEB ders notu: Aras, Kura ve Arpaçay Hazar Gölüne dökülen akarsularımızdır.",
+   "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
+  },
+  {
+   "id": "cg-137",
+   "q": "Meriç, Gediz ve Büyük Menderes akarsuları hangi denize dökülür?",
+   "choices": [
+    "Karadeniz",
+    "Akdeniz",
+    "Marmara Denizi",
+    "Hazar Gölü",
+    "Ege Denizi"
+   ],
+   "answer": 4,
+   "explanation": "MEB ders notu: Meriç, Bakırçay, Gediz, Büyük ve Küçük Menderes Ege Denizine dökülür.",
+   "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
+  },
+  {
+   "id": "cg-138",
+   "q": "Susurluk ve Nilüfer çayları hangi denize dökülür?",
+   "choices": [
+    "Hazar Gölü",
+    "Akdeniz",
+    "Ege Denizi",
+    "Karadeniz",
+    "Marmara Denizi"
+   ],
+   "answer": 4,
+   "explanation": "MEB ders notu: Marmara Denizine dökülen akarsularımız Susurluk ve Nilüfer çaylarıdır.",
+   "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
+  },
+  {
+   "id": "cg-139",
+   "q": "Seyhan, Ceyhan ve Göksu akarsuları hangi denize dökülür?",
+   "choices": [
+    "Karadeniz",
+    "Akdeniz",
+    "Hazar Gölü",
+    "Marmara Denizi",
+    "Ege Denizi"
+   ],
+   "answer": 1,
+   "explanation": "MEB ders notu: Seyhan, Ceyhan, Göksu, Manavgat, Dalaman ve Asi Akdeniz'e dökülür.",
+   "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
+  },
+  {
+   "id": "cg-140",
+   "q": "Türkiye'nin en kuzey ucu aşağıdakilerden hangisidir?",
+   "choices": [
+    "Zonguldak, Kozlu",
+    "Samsun, Bafra Burnu",
+    "Sinop, İnceburun",
+    "Rize, Hopa",
+    "Kırklareli, Kıyıköy"
+   ],
+   "answer": 2,
+   "explanation": "MEB ders notu: Türkiye'nin en kuzey uç noktası Sinop, İnceburun'dur.",
+   "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
+  },
+  {
+   "id": "cg-141",
+   "q": "Türkiye'nin en batı ucu aşağıdakilerden hangisidir?",
+   "choices": [
+    "İzmir, Çeşme",
+    "Kırklareli, İğneada",
+    "Edirne, Meriç",
+    "Çanakkale, Gökçeada Avlaka Burnu",
+    "Muğla, Datça"
+   ],
+   "answer": 3,
+   "explanation": "MEB ders notu: En batı uç nokta Gökçeada, Avlaka Burnu'dur.",
+   "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
+  },
+  {
+   "id": "cg-142",
+   "q": "Türkiye'nin en güney ucu aşağıdakilerden hangisidir?",
+   "choices": [
+    "Antalya, Kaş",
+    "Hatay, Beysun Köyü",
+    "Şırnak, Cizre",
+    "Mersin, Anamur",
+    "Muğla, Marmaris"
+   ],
+   "answer": 1,
+   "explanation": "MEB ders notu: En güney uç nokta Hatay, Beysun Köyü'dür.",
+   "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
+  },
+  {
+   "id": "cg-143",
+   "q": "Türkiye'de ortak saat olarak yerel saati kullanılan meridyen kaç derece doğu boylamıdır?",
+   "choices": [
+    "26°",
+    "30°",
+    "35°",
+    "40°",
+    "45°"
+   ],
+   "answer": 4,
+   "explanation": "MEB ders notu: 3. saat diliminin merkez meridyeni olan 45° doğu boylamının yerel saati ortak saat olarak kullanılır; bu boylama en yakın il Iğdır'dır.",
+   "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
+  },
+  {
+   "id": "cg-144",
+   "q": "Türkiye'de güneyden kuzeye gidildikçe aşağıdakilerden hangisi artar?",
+   "choices": [
+    "Gölge boyu",
+    "Çizgisel hız",
+    "Deniz suyu tuzluluğu",
+    "Sıcaklık ortalaması",
+    "Güneş ışınlarının düşme açısı"
+   ],
+   "answer": 0,
+   "explanation": "MEB ders notu: Güneyden kuzeye gidildikçe güneş ışınlarının düşme açısı, sıcaklık, tuzluluk ve çizgisel hız azalır, gölge boyu uzar.",
+   "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
   }
  ]
 }

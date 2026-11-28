@@ -155,3 +155,6 @@ All from the opened MGM page Turkiye Iklim Siniflandirmasi (mgm.gov.tr/FILES/gen
 
 ## Pass 5m
 11 vatandaşlık (vt-117..127) on AYM norm denetimi/iptal davası/bireysel başvuru, each fact read in the opened anayasa.gov.tr pages (norm-denetimi, 6216 sayılı Kanun m.3,35-38, İçtüzük m.64).
+
+## Pass 5n
+14 cografya (cg-117+ range) from opened DSİ page (dsi.gov.tr/sayfa/detay/754) and MEB ders notu PDF (orgm.meb.gov.tr cografya2.pdf): basins, river outlets, extreme points, standard meridian. The MEB PDF is a teaching note, not a legal text.
