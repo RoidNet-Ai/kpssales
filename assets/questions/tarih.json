@@ -2800,6 +2800,146 @@
    "answer": 3,
    "explanation": "MEB Atatürk kronolojisi: 21 Kasım 1918'de Fethi Bey'le İstanbul'da Minber Gazetesi'ni çıkardı (kronolojide yazım \"Mimber\" biçimindedir).",
    "source": "Resmi kurum sayfası · meb.gov.tr/ataturk/Hayati/Kronoloji"
+  },
+  {
+   "id": "th-233",
+   "q": "1921 Teşkilat-ı Esasiye Kanunu'nun 1. maddesindeki \"Hâkimiyet bilakaydüşart milletindir\" ifadesi hangi ilkeyi anayasal bir esas olarak getirmiştir?",
+   "choices": [
+    "Millî egemenlik",
+    "Halifelik yetkisi",
+    "Kuvvetler ayrılığı",
+    "Devletçilik",
+    "Padişah egemenliği"
+   ],
+   "answer": 0,
+   "explanation": "TBMM yayını: 1. madde, egemenliğin kayıtsız şartsız millette olduğunu hükme bağlayarak millî egemenlik ilkesini koymuştur.",
+   "source": "TBMM yayını · 1921 Teşkilât-ı Esâsiye Kanunu kitabı (cdn.tbmm.gov.tr)"
+  },
+  {
+   "id": "th-234",
+   "q": "TBMM sayfasına göre 1921 Teşkilat-ı Esasiye Kanunu kaç maddeden oluşur?",
+   "choices": [
+    "12",
+    "24",
+    "50",
+    "105",
+    "177"
+   ],
+   "answer": 1,
+   "explanation": "TBMM sayfası: 1921 Anayasası sadece 24 maddeden oluşan kısa bir metindir (çerçeve anayasa).",
+   "source": "Resmi kurum sayfası · tbmm.gov.tr/anayasa/yirmi-bir-teskilati-esasiye-kanunu"
+  },
+  {
+   "id": "th-235",
+   "q": "1921 Teşkilat-ı Esasiye Kanunu'nun benimsediği hükûmet sistemi hangisidir?",
+   "choices": [
+    "Mutlak monarşi",
+    "Kuvvetler ayrılığına dayalı başkanlık sistemi",
+    "Yarı başkanlık sistemi",
+    "Meşruti monarşi",
+    "Kuvvetler birliğine dayalı Meclis hükûmeti"
+   ],
+   "answer": 4,
+   "explanation": "TBMM sayfası: 1921 Anayasası kuvvetler birliğine dayalı Meclis hükûmeti sistemini benimsemiştir.",
+   "source": "Resmi kurum sayfası · tbmm.gov.tr/anayasa/yirmi-bir-teskilati-esasiye-kanunu"
+  },
+  {
+   "id": "th-236",
+   "q": "1921 Teşkilat-ı Esasiye Kanunu hangi nedenle \"esnek (yumuşak) anayasa\" olarak nitelenir?",
+   "choices": [
+    "Çok sayıda maddeden oluşması",
+    "Kanunlar gibi görüşülmesi, nitelikli çoğunluk aranmaması ve katılaştırma tekniği içermemesi",
+    "Halk oylamasıyla kabul edilmesi",
+    "Yargı organını ayrıntılı düzenlemesi",
+    "Cumhurbaşkanlığı makamını içermesi"
+   ],
+   "answer": 1,
+   "explanation": "TBMM sayfası: Genel usule göre görüşülmesi, nitelikli çoğunluk aranmaması ve değişiklikle ilgili katılaştırma tekniği içermemesi nedeniyle esnek anayasa sayılır.",
+   "source": "Resmi kurum sayfası · tbmm.gov.tr/anayasa/yirmi-bir-teskilati-esasiye-kanunu"
+  },
+  {
+   "id": "th-237",
+   "q": "1921 Teşkilat-ı Esasiye Kanunu'na göre TBMM üyeleri kaç senede bir seçilir?",
+   "choices": [
+    "1 sene",
+    "2 sene",
+    "4 sene",
+    "5 sene",
+    "6 sene"
+   ],
+   "answer": 1,
+   "explanation": "TBMM yayını: 5. madde, Meclis üyelerinin iki senede bir seçileceğini hükme bağlamıştır.",
+   "source": "TBMM yayını · 1921 Teşkilât-ı Esâsiye Kanunu kitabı (cdn.tbmm.gov.tr)"
+  },
+  {
+   "id": "th-238",
+   "q": "I. Meclis 1 Nisan 1923'te aldığı kararla hangi sonucu doğurmuştur?",
+   "choices": [
+    "Seçimlerin yenilenmesine karar verilmiştir",
+    "Saltanat kaldırılmıştır",
+    "Halifelik kaldırılmıştır",
+    "Lozan Antlaşması imzalanmıştır",
+    "Cumhuriyet ilan edilmiştir"
+   ],
+   "answer": 0,
+   "explanation": "TBMM sayfası: 369 numaralı karar anayasanın ek maddesini kaldırmış ve seçimlerin yenilenmesini kararlaştırmıştır.",
+   "source": "Resmi kurum sayfası · tbmm.gov.tr/anayasa/yirmi-dort-teskilati-esasiye-kanunu"
+  },
+  {
+   "id": "th-239",
+   "q": "29 Ekim 1923'te kabul edilen 364 sayılı Kanunla anayasaya hangi hüküm getirilmiştir?",
+   "choices": [
+    "Kadınlara seçme ve seçilme hakkı verildiği",
+    "Devletin laik olduğu",
+    "Latin harflerinin kabul edildiği",
+    "Halifeliğin kaldırıldığı",
+    "Devletin yönetim şeklinin Cumhuriyet olduğu"
+   ],
+   "answer": 4,
+   "explanation": "TBMM sayfası: 364 sayılı Kanunla Anayasa değiştirilmiş ve devletin yönetim şeklinin Cumhuriyet olduğu ilan edilmiştir.",
+   "source": "Resmi kurum sayfası · tbmm.gov.tr/anayasa/yirmi-dort-teskilati-esasiye-kanunu"
+  },
+  {
+   "id": "th-240",
+   "q": "1924 Teşkilat-ı Esasiye Kanunu'nun kabulünde ilk kez hangi ilke uygulanmıştır?",
+   "choices": [
+    "Üçte iki nitelikli çoğunluk",
+    "Oybirliği",
+    "Beşte üç çoğunluk",
+    "Salt çoğunluk",
+    "Halk oylaması"
+   ],
+   "answer": 0,
+   "explanation": "TBMM sayfası: 1924 Anayasasının kabulünde ilk kez üçte iki nitelikli çoğunluk ilkesi uygulanmıştır.",
+   "source": "Resmi kurum sayfası · tbmm.gov.tr/anayasa/yirmi-dort-teskilati-esasiye-kanunu"
+  },
+  {
+   "id": "th-241",
+   "q": "1924 Teşkilat-ı Esasiye Kanunu yürürlükte kaldığı sürede kaç kez değişiklik görmüştür?",
+   "choices": [
+    "3",
+    "5",
+    "7",
+    "11",
+    "20"
+   ],
+   "answer": 3,
+   "explanation": "TBMM sayfası: 1924 Anayasası yürürlükte kaldığı sürede 11 kez değişiklik görmüştür.",
+   "source": "Resmi kurum sayfası · tbmm.gov.tr/anayasa/yirmi-dort-teskilati-esasiye-kanunu"
+  },
+  {
+   "id": "th-242",
+   "q": "10 Ocak 1945 tarihli 4695 sayılı Kanunla 1924 Anayasası'nda hangi değişiklik yapılmıştır?",
+   "choices": [
+    "Anayasa tamamen yürürlükten kalkmıştır",
+    "Laiklik anayasaya girmiştir",
+    "Dili Türkçeleştirilmiş ve adı \"Anayasa\" olmuştur",
+    "Kadınlara milletvekilliği hakkı verilmiştir",
+    "Cumhuriyet ilan edilmiştir"
+   ],
+   "answer": 2,
+   "explanation": "TBMM sayfası: 4695 sayılı Kanunla Anayasanın dili tamamen Türkçeleştirilmiş, Teşkilatı Esasiye Kanunu 'Anayasa' adını almıştır.",
+   "source": "Resmi kurum sayfası · tbmm.gov.tr/anayasa/yirmi-dort-teskilati-esasiye-kanunu"
   }
  ]
 }
