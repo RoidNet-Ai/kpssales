@@ -1400,6 +1400,90 @@
    "answer": 1,
    "explanation": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı haberi: en az yağış 182,8 mm ile Şanlıurfa'da ölçüldü. Bu, o su yılına özgü bir veridir.",
    "source": "Resmi kurum sayfası · csb.gov.tr (2025 su yılı yağış)"
+  },
+  {
+   "id": "cg-115",
+   "q": "Kızılırmak, Sivas'ın hangi ilçesindeki Kızıldağ'dan doğar?",
+   "choices": [
+    "Şarkışla",
+    "İmranlı",
+    "Zara",
+    "Gürün",
+    "Suşehri"
+   ],
+   "answer": 1,
+   "explanation": "Samsun Valiliği sayfası: Kızılırmak, Sivas'ın İmranlı ilçesinde 3.000 m yükseklikteki Kızıldağ'dan doğar.",
+   "source": "Resmi kurum sayfası · samsun.gov.tr/kizilirmak-deltasi-kus-cenneti-ve-mandacilik1"
+  },
+  {
+   "id": "cg-116",
+   "q": "Kızılırmak'ın Karadeniz'e döküldüğü yerde oluşturduğu delta hangi ilin sınırlarında yer alır?",
+   "choices": [
+    "Samsun",
+    "Sinop",
+    "Zonguldak",
+    "Ordu",
+    "Kastamonu"
+   ],
+   "answer": 0,
+   "explanation": "Çevre Şehircilik İl Müdürlüğü: Nehir, Samsun il sınırlarında yer alan Kızılırmak Deltası'nı oluşturur (Bafra ilçesi).",
+   "source": "Resmi kurum sayfası · samsun.csb.gov.tr (Kızılırmak Deltası)"
+  },
+  {
+   "id": "cg-117",
+   "q": "Kızılırmak'ın uzunluğu resmî kurum sayfalarında yaklaşık kaç kilometre olarak verilmiştir?",
+   "choices": [
+    "730 km",
+    "950 km",
+    "1.355 km",
+    "1.810 km",
+    "2.200 km"
+   ],
+   "answer": 2,
+   "explanation": "Samsun Valiliği ve Samsun Çevre Şehircilik İl Müdürlüğü sayfaları: Kızılırmak 1.355 km'dir.",
+   "source": "Resmi kurum sayfası · samsun.gov.tr / samsun.csb.gov.tr"
+  },
+  {
+   "id": "cg-118",
+   "q": "AFAD sayfasına göre Kuzey Anadolu Fay Hattı doğuda hangi yerleşim yeri çevresinden başlar?",
+   "choices": [
+    "Tunceli Merkez",
+    "Erzincan",
+    "Van Gölü kıyısı",
+    "Bingöl Merkez",
+    "Karlıova"
+   ],
+   "answer": 4,
+   "explanation": "AFAD (Bursa İl Müdürlüğü) deprem sözlüğü: Fay hattı doğuda Karlıova ile batıda Mudurnu Vadisi arasında doğu-batı doğrultusunda uzanır.",
+   "source": "Resmi kurum sayfası · bursa.afad.gov.tr/deprem-sozlugu"
+  },
+  {
+   "id": "cg-119",
+   "q": "Atatürk Barajı ve HES'in açılışı hangi tarihte yapılmıştır?",
+   "choices": [
+    "30 Ağustos 1995",
+    "25 Temmuz 1992",
+    "25 Temmuz 2000",
+    "29 Ekim 1983",
+    "19 Mayıs 1990"
+   ],
+   "answer": 1,
+   "explanation": "DSİ haberi: Atatürk Barajı 25 Temmuz 1992'de düzenlenen merasimle açılmıştır.",
+   "source": "Resmi kurum sayfası · dsi.gov.tr/Haber/Detay/13076"
+  },
+  {
+   "id": "cg-120",
+   "q": "TÜİK Adrese Dayalı Nüfus Kayıt Sistemi sonuçlarına göre 31 Aralık 2025 itibarıyla Türkiye nüfusu yaklaşık kaç milyondur?",
+   "choices": [
+    "82 milyon",
+    "84 milyon",
+    "86 milyon",
+    "88 milyon",
+    "90 milyon"
+   ],
+   "answer": 2,
+   "explanation": "TÜİK, 9 Şubat 2026: Türkiye nüfusu 86 milyon 92 bin 168 kişi olmuştur. Bu zamana bağlı bir veridir.",
+   "source": "Resmi kurum sayfası · veriportali.tuik.gov.tr/tr/press/53899"
   }
  ]
 }

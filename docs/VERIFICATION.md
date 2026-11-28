@@ -134,3 +134,6 @@ Yeni eklenen 13 tarih ve coğrafya sorusu (Büyük Taarruz, Başkomutanlık, Sak
 
 ## Pass 5f (Nov 28, tarih th-181..190, Turkce tr-143..156)
 Tarih items use official pages opened via search results: kulturportali.gov.tr kronoloji4 (Erzurum/Sivas/Misak-i Milli dates), ktb.gov.tr 1920 kronoloji, nutuk.gov.tr bolum 300, TBMM kanun 2587, meb.gov.tr harf page, mevzuat.gov.tr 743, tccb.gov.tr, EBA Inkilap Tarihi. Turkce: original grammar/meaning items, no external claims; the yazim item (bircok) is from TDK rules not opened here.
+
+## Pass 5g (cografya cg-115..120)
+Opened official pages: samsun.gov.tr and samsun.csb.gov.tr (Kizilirmak), bursa.afad.gov.tr deprem sozlugu (KAF), dsi.gov.tr Haber 13076 (Ataturk Baraji 1992), veriportali.tuik.gov.tr press 53899 (nufus 2025, zamana bagli).
