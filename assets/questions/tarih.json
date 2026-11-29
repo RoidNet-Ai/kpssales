@@ -4466,6 +4466,622 @@
    "answer": 1,
    "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Hassa Ordusu.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-355",
+   "q": "Osmanlı Devleti'nin Yükselme Dönemi hangi yıllar arasındadır (MEB kaynağı)?",
+   "choices": [
+    "1699-1789",
+    "1579-1699",
+    "1453-1579",
+    "1789-1922",
+    "1299-1453"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: 1453-1579.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-356",
+   "q": "Fatih Sultan Mehmet şiirlerinde hangi mahlası kullanmıştır?",
+   "choices": [
+    "Baki",
+    "Şeyhi",
+    "Nedim",
+    "Avni",
+    "Fuzuli"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Avni.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-357",
+   "q": "Aşağıdakilerden hangisi Fatih Sultan Mehmet'e ders veren âlimlerdendir?",
+   "choices": [
+    "Hacı Bektaş",
+    "Akşemsettin",
+    "Nizâmülmülk",
+    "Kaşgarlı Mahmut",
+    "Gazalî"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Akşemsettin.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-358",
+   "q": "İstanbul hangi tarihte fethedilmiştir?",
+   "choices": [
+    "29 Mayıs 1453",
+    "1 Mayıs 1461",
+    "6 Nisan 1453",
+    "23 Haziran 1473",
+    "29 Mayıs 1451"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: 29 Mayıs 1453.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-359",
+   "q": "Fatih, İstanbul'un fethi öncesinde Anadolu Hisarı'nın karşısına hangi hisarı yaptırmıştır?",
+   "choices": [
+    "Kilidülbahir",
+    "Rumeli Hisarı (Boğazkesen)",
+    "Anadolu Kavağı",
+    "Kızkulesi",
+    "Yedikule Hisarı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Rumeli Hisarı (Boğazkesen).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-360",
+   "q": "İstanbul kuşatmasında surları aşmak için Edirne'de döktürülen büyük toplara ne ad verilmiştir?",
+   "choices": [
+    "Şahi",
+    "Balyemez",
+    "Arrade",
+    "Mancınık",
+    "Darbzen"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Şahi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-361",
+   "q": "Fatih'in gemileri bir gecede karadan indirdiği yer neresidir?",
+   "choices": [
+    "Marmara",
+    "Haliç",
+    "İzmit Körfezi",
+    "Çanakkale",
+    "Boğaz"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Haliç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-362",
+   "q": "İstanbul'un fethinden sonra Osmanlı başkenti nereden nereye taşınmıştır?",
+   "choices": [
+    "Bursa'dan Edirne'ye",
+    "İznik'ten Bursa'ya",
+    "Edirne'den Bursa'ya",
+    "Edirne'den İstanbul'a",
+    "İstanbul'dan Ankara'ya"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Edirne'den İstanbul'a.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-363",
+   "q": "İstanbul'un fethiyle II. Mehmet'in aldığı unvan hangisidir?",
+   "choices": [
+    "Yıldırım",
+    "Gazi",
+    "Yavuz",
+    "Kanuni",
+    "Fatih (ve Kayser-i Rum)"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Fatih (ve Kayser-i Rum).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-364",
+   "q": "İstanbul'un fethinin dünya tarihi açısından sonuçlarından biri hangisidir?",
+   "choices": [
+    "Yeni Çağ kapanmış, Orta Çağ başlamıştır",
+    "Feodal sistem güçlenmiştir",
+    "Orta Çağ kapanmış, Yeni Çağ başlamıştır",
+    "Haçlı Seferleri başlamıştır",
+    "Rönesans sona ermiştir"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Orta Çağ kapanmış, Yeni Çağ başlamıştır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-365",
+   "q": "İstanbul'un fethiyle Avrupalılar neden yeni ticaret yolları aramaya başlamıştır?",
+   "choices": [
+    "Baharat bittiği için",
+    "Bizans yıkılmadığı için",
+    "Karadeniz kapandığı için",
+    "Venedik yıkıldığı için",
+    "Ticaret yolları Osmanlı denetimine geçtiği için"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Ticaret yolları Osmanlı denetimine geçtiği için.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-366",
+   "q": "Fatih'ten önce İstanbul'u kuşatıp alamayan padişahlardan biri hangisidir?",
+   "choices": [
+    "Yavuz Selim",
+    "Osman Bey",
+    "I. Murad",
+    "Yıldırım Bayezid",
+    "Orhan Bey"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Yıldırım Bayezid.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-367",
+   "q": "Fatih döneminde İstanbul'un fethinden sonra ilk sefer hangi bölgeye yapılmıştır?",
+   "choices": [
+    "Mora",
+    "Bosna",
+    "Sırbistan",
+    "Eflak",
+    "Arnavutluk"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Sırbistan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-368",
+   "q": "Fatih döneminde Eflak-Boğdan hangi statüyle Osmanlı'ya bağlanmıştır?",
+   "choices": [
+    "Eyalet",
+    "Hanlık",
+    "Osmanlı'ya bağlı beylik",
+    "Paşalık",
+    "Sancak"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Osmanlı'ya bağlı beylik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-369",
+   "q": "Kırım Hanlığı'nın Osmanlı'ya bağlanmasıyla Karadeniz hakkında ne söylenebilir?",
+   "choices": [
+    "Karadeniz bir Türk gölü hâline gelmiştir",
+    "Karadeniz'de Haçlı donanması kurulmuştur",
+    "Karadeniz Venedik gölü olmuştur",
+    "Karadeniz kapanmıştır",
+    "Karadeniz Bizans'ta kalmıştır"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Karadeniz bir Türk gölü hâline gelmiştir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-370",
+   "q": "Fatih döneminde Osmanlı'nın İtalya'ya düzenlediği sefer hangisidir?",
+   "choices": [
+    "Rodos",
+    "Otranto",
+    "Venedik",
+    "Messina",
+    "Napoli"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Otranto.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-371",
+   "q": "Fatih döneminde kuşatılıp fethedilemeyen ada hangisidir?",
+   "choices": [
+    "Limni",
+    "Midilli",
+    "Eğriboz",
+    "İmroz",
+    "Rodos"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Rodos.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-372",
+   "q": "Osmanlı ile Venedik arasındaki 1463 savaşı kaç yıl sürmüştür?",
+   "choices": [
+    "100",
+    "7",
+    "3",
+    "30",
+    "16"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: 16.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-373",
+   "q": "Trabzon Rum İmparatorluğu'na hangi yılda son verilmiştir?",
+   "choices": [
+    "1466",
+    "1453",
+    "1473",
+    "1481",
+    "1461"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: 1461.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-374",
+   "q": "Akkoyunlu hükümdarı Uzun Hasan hangi savaşta yenilmiştir?",
+   "choices": [
+    "Otlukbeli Savaşı (1473)",
+    "Ridaniye Savaşı",
+    "Mohaç Savaşı",
+    "Çaldıran Savaşı",
+    "Preveze Savaşı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Otlukbeli Savaşı (1473).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-375",
+   "q": "Otlukbeli Savaşı sonucunda Osmanlı hangi bölgede tam kontrol sağlamıştır?",
+   "choices": [
+    "Balkanlar",
+    "Mısır",
+    "Kafkasya",
+    "Irak",
+    "Fırat'ın batısındaki Anadolu toprakları"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Fırat'ın batısındaki Anadolu toprakları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-376",
+   "q": "Fatih döneminde Amasra hangi devletten alınmıştır?",
+   "choices": [
+    "Cenevizliler",
+    "Venedikliler",
+    "Memlükler",
+    "Bizans",
+    "Candaroğulları"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Cenevizliler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-377",
+   "q": "Fatih döneminde Sinop hangi beylikten alınmıştır?",
+   "choices": [
+    "Germiyanoğulları",
+    "Candaroğulları",
+    "Dulkadiroğulları",
+    "Aydınoğulları",
+    "Karamanoğulları"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Candaroğulları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-378",
+   "q": "Fatih döneminde ilk altın para bastırılan kurum hangisidir?",
+   "choices": [
+    "Sahn-ı Seman",
+    "Tersane",
+    "Darphane (Simkeşhane)",
+    "Enderun",
+    "Divan-ı Hümayun"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Darphane (Simkeşhane).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-379",
+   "q": "Fatih döneminde yaptırılan saray hangisidir?",
+   "choices": [
+    "Edirne Sarayı",
+    "Beylerbeyi Sarayı",
+    "Yıldız Sarayı",
+    "Dolmabahçe Sarayı",
+    "Topkapı Sarayı"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Topkapı Sarayı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-380",
+   "q": "Fatih döneminde İstanbul'daki büyük medreselere ne ad verilmiştir?",
+   "choices": [
+    "Nizamiye Medreseleri",
+    "Darüşşifa",
+    "Sahn-ı Seman Medreseleri",
+    "Tetimme Medreseleri",
+    "Süleymaniye Medreseleri"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Sahn-ı Seman Medreseleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-381",
+   "q": "Sahn-ı Seman medreselerinin hazırlık medreselerine ne ad verilmiştir?",
+   "choices": [
+    "Enderun",
+    "Sıbyan",
+    "Tetimme",
+    "Rüştiye",
+    "Müstensih"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Tetimme.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-382",
+   "q": "Fatih döneminde hazırlanan kanunname hangisidir?",
+   "choices": [
+    "Düstur",
+    "Mecelle",
+    "Kanunname-i Ali Osman",
+    "Kanun-ı Esasi",
+    "Ceza Kanunu"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Kanunname-i Ali Osman.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-383",
+   "q": "Fatih döneminde divana hangi görevli atanmıştır?",
+   "choices": [
+    "Defterdar",
+    "Reisülküttap",
+    "Nişancı",
+    "Kaptan-ı derya",
+    "Kazasker"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Nişancı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-384",
+   "q": "Fatih döneminde divana başkanlık etmeye hangi görevli başlamıştır?",
+   "choices": [
+    "Nişancı",
+    "Padişah",
+    "Defterdar",
+    "Sadrazam",
+    "Kazasker"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Sadrazam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-385",
+   "q": "Fatih döneminde ilk kez uygulanan, kişinin malına devlet tarafından el konması sistemine ne denir?",
+   "choices": [
+    "Mukataa",
+    "Timar",
+    "Müsadere",
+    "İltizam",
+    "Cizye"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Müsadere.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-386",
+   "q": "Osmanlı Devleti'nden ticari ayrıcalık ve elçi bulundurma hakkı elde eden ilk devlet hangisidir?",
+   "choices": [
+    "Venedik",
+    "Hollanda",
+    "Cenova",
+    "İngiltere",
+    "Fransa"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Venedik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-387",
+   "q": "Fatih'in ölümünün ardından taht için kavga eden şehzadeler kimlerdir?",
+   "choices": [
+    "Selim ve Korkut",
+    "II. Bayezid ve Cem Sultan",
+    "Murat ve Mehmet",
+    "Bayezid ve Selim",
+    "Mustafa ve Cem"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: II. Bayezid ve Cem Sultan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-388",
+   "q": "Cem Sultan, Bayezid'e yenildikten sonra hangi devlete sığınmıştır?",
+   "choices": [
+    "Memlük Devleti",
+    "Akkoyunlular",
+    "Safevi Devleti",
+    "Venedik",
+    "Karamanoğulları"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Memlük Devleti.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-389",
+   "q": "Cem Sultan olayının Osmanlı'ya etkilerinden biri hangisidir?",
+   "choices": [
+    "Yeniçeri Ocağı kurulmuştur",
+    "Batıdaki fetihler durmuştur",
+    "Osmanlı Mısır'ı almıştır",
+    "Başkent taşınmıştır",
+    "Fetihler hızlanmıştır"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Batıdaki fetihler durmuştur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-390",
+   "q": "II. Bayezid döneminde 1484'te alınan kaleler hangileridir?",
+   "choices": [
+    "Rodos ve Girit",
+    "Belgrad ve Budin",
+    "Nesâ ve Serahs",
+    "Kili ve Akkerman",
+    "Sinop ve Amasra"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Kili ve Akkerman.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-391",
+   "q": "Kili ve Akkerman'ın alınmasıyla Osmanlı hangi ülkeyle sınır komşusu olmuştur?",
+   "choices": [
+    "Venedik",
+    "Macaristan",
+    "Avusturya",
+    "Lehistan",
+    "Rusya"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Lehistan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-392",
+   "q": "Osmanlı-Memlük ilişkilerinin bozulma sebeplerinden biri hangisidir?",
+   "choices": [
+    "Haçlı Seferleri",
+    "Kıbrıs'ın fethi",
+    "Boğazlar sorunu",
+    "Hicaz su yolları sorunu",
+    "Rodos kuşatması"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Hicaz su yolları sorunu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-393",
+   "q": "1485'te başlayan Osmanlı-Memlük savaşı kaç yılında sona ermiştir?",
+   "choices": [
+    "1517",
+    "1491",
+    "1512",
+    "1481",
+    "1487"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: 1491.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-394",
+   "q": "1485-1491 Osmanlı-Memlük savaşı nasıl sonuçlanmıştır?",
+   "choices": [
+    "Osmanlı Mısır'ı almıştır",
+    "Savaş Cem Sultan'ın ölümüyle bitmiştir",
+    "Taraflar birbirine üstünlük sağlayamadığı için barış yapılmıştır",
+    "Memlükler İstanbul'u kuşatmıştır",
+    "Osmanlı yenilgiyi kabul etmiştir"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Taraflar birbirine üstünlük sağlayamadığı için barış yapılmıştır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-395",
+   "q": "Yükselme dönemi padişahlarından hangisi 1512-1520 yılları arasında hüküm sürmüştür?",
+   "choices": [
+    "III. Murat",
+    "II. Selim",
+    "Kanuni Sultan Süleyman",
+    "Yavuz Sultan Selim",
+    "II. Bayezid"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Yavuz Sultan Selim.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-396",
+   "q": "Yükselme dönemi padişahlarından hangisi 1520-1566 yılları arasında hüküm sürmüştür?",
+   "choices": [
+    "Yavuz Sultan Selim",
+    "III. Murat",
+    "II. Selim",
+    "II. Bayezid",
+    "Kanuni Sultan Süleyman"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Kanuni Sultan Süleyman.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-397",
+   "q": "İstanbul'un fethi için Fatih'in Venedik, Sırbistan ve Eflak ile antlaşma yapmasının amacı nedir?",
+   "choices": [
+    "Bizans'a yardıma gelebilecek Haçlı ordusunu engellemek",
+    "Boğazları kapatmak",
+    "Ticaret vergisi almak",
+    "Donanmayı genişletmek",
+    "Anadolu birliğini sağlamak"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Bizans'a yardıma gelebilecek Haçlı ordusunu engellemek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
+  },
+  {
+   "id": "th-398",
+   "q": "Fatih'in İstanbul kuşatması için oluşturduğu donanma yaklaşık kaç gemiden oluşmuştur?",
+   "choices": [
+    "50-100",
+    "350-400",
+    "700-800",
+    "1000",
+    "100-150"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: 350-400.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf (MEB EKPSS Osmanlı Devleti Yükselme Dönemi)"
   }
  ]
 }

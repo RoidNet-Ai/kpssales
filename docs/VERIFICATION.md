@@ -192,3 +192,6 @@ Questions from orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.p
 
 ## Pass 6h (tarih, Türk-İslam tarihi)
 +49 questions from the MEB EKPSS Türk-İslam Tarihi PDF (orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf): Talas, Karahanlı, Gazneli, ilk eserler, Büyük Selçuklu devlet teşkilatı. Facts stated on the pages read; the ambiguous "kurucu" question was dropped.
+
+## Pass 6i (tarih, Osmanlı Yükselme Dönemi)
++44 questions from the MEB EKPSS Osmanlı Yükselme Dönemi PDF (orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf): Fatih dönemi, İstanbul fethi, II. Bayezid, Cem Sultan, Osmanlı-Memlük. Facts stated on the pages read.
