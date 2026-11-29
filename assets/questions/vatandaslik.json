@@ -4578,6 +4578,468 @@
    "answer": 0,
    "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Parlamenter sistem.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
+  },
+  {
+   "id": "vt-338",
+   "q": "1961 Anayasası'nda ilk kez anayasaya giren hak hangisidir?",
+   "choices": [
+    "Grev hakkı",
+    "Yaşama hakkı",
+    "Dilekçe hakkı",
+    "Mülkiyet hakkı",
+    "Seçme ve seçilme hakkı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Grev hakkı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-339",
+   "q": "1971 değişikliği ile Bakanlar Kurulu'na hangi yetki verilmiştir?",
+   "choices": [
+    "Af ilan etme",
+    "Yasa teklif etme",
+    "Anayasa değiştirme",
+    "Referandum yapma",
+    "Kanun hükmünde kararname (KHK) çıkarma"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Kanun hükmünde kararname (KHK) çıkarma.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-340",
+   "q": "Askeri Yüksek İdare Mahkemesi (AYİM) hangi yılda kurulmuştur?",
+   "choices": [
+    "1924",
+    "1961",
+    "2001",
+    "1982",
+    "1972"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 1972.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-341",
+   "q": "Devlet Güvenlik Mahkemeleri (DGM) hangi yılda kapatılmıştır?",
+   "choices": [
+    "1995",
+    "2007",
+    "2001",
+    "1982",
+    "2004"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 2004.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-342",
+   "q": "1971-1973 değişiklikleriyle hangi hak kaldırılmıştır?",
+   "choices": [
+    "Yaşama hakkı",
+    "Dernek kurma hakkı",
+    "Kişi dokunulmazlığı",
+    "Seçme hakkı",
+    "Memurların sendika hakkı"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Memurların sendika hakkı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-344",
+   "q": "1982 Anayasası hangi olayın ardından hazırlanmıştır?",
+   "choices": [
+    "31 Mart Vakası",
+    "12 Eylül 1980 askeri darbesi",
+    "Kurtuluş Savaşı",
+    "12 Mart 1971 muhtırası",
+    "27 Mayıs 1960 darbesi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 12 Eylül 1980 askeri darbesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-345",
+   "q": "1982 Anayasası'nı hazırlayan organ hangisidir?",
+   "choices": [
+    "Millî Güvenlik Konseyi (MGK)",
+    "Danıştay",
+    "Türkiye Büyük Millet Meclisi",
+    "Millî Birlik Komitesi",
+    "Anayasa Mahkemesi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Millî Güvenlik Konseyi (MGK).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-346",
+   "q": "Kurucu Meclis'in sivil kanadını hangi organ oluşturmuştur?",
+   "choices": [
+    "Danışma Meclisi",
+    "Cumhuriyet Senatosu",
+    "Bakanlar Kurulu",
+    "Millî Güvenlik Konseyi",
+    "Millet Meclisi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Danışma Meclisi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-347",
+   "q": "1982 Anayasası nasıl yürürlüğe girmiştir?",
+   "choices": [
+    "Cumhurbaşkanı onayıyla",
+    "Danışma Meclisi kararıyla",
+    "TBMM oylamasıyla",
+    "Kurucu Meclis hazırladıktan sonra referandumla kabul edilmiştir",
+    "Doğrudan MGK kararıyla"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Kurucu Meclis hazırladıktan sonra referandumla kabul edilmiştir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-348",
+   "q": "1982 Anayasası'na göre yasama yetkisi kime aittir?",
+   "choices": [
+    "Bakanlar Kurulu'na",
+    "Bağımsız mahkemelere",
+    "Cumhurbaşkanı'na",
+    "Türkiye Büyük Millet Meclisi'ne",
+    "Cumhuriyet Senatosu'na"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Türkiye Büyük Millet Meclisi'ne.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-349",
+   "q": "1982 Anayasası'nda 1961 Anayasası'ndaki hangi organ kaldırılmıştır?",
+   "choices": [
+    "Cumhuriyet Senatosu",
+    "Anayasa Mahkemesi",
+    "Millî Güvenlik Kurulu",
+    "Yüksek Seçim Kurulu",
+    "Danıştay"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Cumhuriyet Senatosu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-350",
+   "q": "1982 Anayasası'na göre yargı yetkisi kime aittir?",
+   "choices": [
+    "Bağımsız mahkemelere",
+    "Bakanlar Kurulu'na",
+    "TBMM'ye",
+    "Anayasa Mahkemesi'ne",
+    "Cumhurbaşkanı'na"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Bağımsız mahkemelere.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-351",
+   "q": "1982 Anayasası hangi demokrasi anlayışını benimsemiştir?",
+   "choices": [
+    "Konsensüs demokrasisi",
+    "Çoğulcu demokrasi",
+    "Çoğunlukçu demokrasi",
+    "Doğrudan demokrasi",
+    "Meclis hükümeti"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Çoğunlukçu demokrasi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-352",
+   "q": "1982 Anayasası'nda siyasi güç ile hürriyet dengesinde ağırlık hangisine verilmiştir?",
+   "choices": [
+    "Yasamaya",
+    "Eşit ağırlık verilmiştir",
+    "Siyasi güce",
+    "Hürriyete",
+    "Yargıya"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Siyasi güce.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-353",
+   "q": "1982 Anayasası'nda siyasi parti grubu oluşturmak için en az kaç milletvekili gerekir?",
+   "choices": [
+    "50",
+    "20",
+    "15",
+    "30",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 20.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-354",
+   "q": "1961 Anayasası'nda yasama organı nasıl düzenlenmiştir?",
+   "choices": [
+    "Üç meclisten oluşur",
+    "Cumhuriyet Senatosu ve Millet Meclisi olarak çift başlıdır",
+    "Bakanlar Kurulu yasama yapar",
+    "Yalnızca Millî Güvenlik Kurulu'ndan oluşur",
+    "Tek başlıdır"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Cumhuriyet Senatosu ve Millet Meclisi olarak çift başlıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-355",
+   "q": "1982 Anayasası'nda yasama organı nasıl düzenlenmiştir?",
+   "choices": [
+    "Üç kanatlıdır",
+    "Senato ile birliktedir",
+    "Danışma Meclisi'ne aittir",
+    "TBMM olarak tek başlıdır",
+    "Çift başlıdır"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: TBMM olarak tek başlıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-356",
+   "q": "Aşağıdakilerden hangisi 1961 Anayasası'nın özelliğidir?",
+   "choices": [
+    "Siyasi partilere yer verilmemiştir",
+    "Çoğunlukçu demokrasi benimsenmiştir",
+    "Siyasi partilere yer verilmiştir",
+    "Yasama tek başlıdır",
+    "Yürütme güçlendirilmiştir"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Siyasi partilere yer verilmiştir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-357",
+   "q": "Aşağıdakilerden hangisi 1982 Anayasası'nın özelliğidir?",
+   "choices": [
+    "Yürütmeyi güçlendirmiştir",
+    "Yasama çift başlıdır",
+    "Yargıyı güçlendirmiştir",
+    "Anayasa değişikliğinde onay safhası yoktur",
+    "Çoğulcu demokrasiyi benimsemiştir"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Yürütmeyi güçlendirmiştir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-358",
+   "q": "1961 Anayasası'nda anayasa değişikliği onayı kime aittir?",
+   "choices": [
+    "Yalnızca Cumhurbaşkanı",
+    "TBMM onaylar, ayrı bir onay safhası yoktur",
+    "Yalnızca halk",
+    "Anayasa Mahkemesi",
+    "Cumhurbaşkanı ve halk paylaşır"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: TBMM onaylar, ayrı bir onay safhası yoktur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-359",
+   "q": "1982 Anayasası'nda anayasa değişikliği onayı kimler arasında paylaştırılmıştır?",
+   "choices": [
+    "Cumhurbaşkanı ve halk",
+    "Anayasa Mahkemesi ve Cumhurbaşkanı",
+    "TBMM ve Danıştay",
+    "Bakanlar Kurulu ve halk",
+    "Yalnızca TBMM"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Cumhurbaşkanı ve halk.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-360",
+   "q": "1995 değişikliği ile milletvekili sayısı kaçtan kaça çıkarılmıştır?",
+   "choices": [
+    "500'den 600'e",
+    "450'den 550'ye",
+    "450'den 600'e",
+    "400'den 500'e",
+    "350'den 450'ye"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 450'den 550'ye.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-361",
+   "q": "1995 değişikliği ile seçmen yaşı kaçtan kaça indirilmiştir?",
+   "choices": [
+    "22'den 18'e",
+    "20'den 18'e",
+    "21'den 18'e",
+    "25'ten 20'ye",
+    "22'den 19'a"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 22'den 18'e.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-362",
+   "q": "Adil yargılama hakkı anayasaya hangi değişiklikle girmiştir?",
+   "choices": [
+    "2002",
+    "1995",
+    "2004",
+    "2001",
+    "2007"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 2001.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-363",
+   "q": "Kadınlara kendi soy isimlerini kullanma hakkı hangi değişiklikle verilmiştir?",
+   "choices": [
+    "1995",
+    "2001",
+    "2002",
+    "2007",
+    "2004"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 2002.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-364",
+   "q": "İdam cezasının kaldırılması ve kadın-erkek eşitliğinin anayasaya girmesi hangi değişiklikte gerçekleşmiştir?",
+   "choices": [
+    "2004",
+    "2002",
+    "1995",
+    "2007",
+    "2001"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 2004.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-365",
+   "q": "Cumhurbaşkanını halkın 5+5 yıllığına seçmesi ilkesi hangi değişiklikle benimsenmiştir?",
+   "choices": [
+    "2004",
+    "2001",
+    "2002",
+    "2007",
+    "1995"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 2007.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-366",
+   "q": "2007 değişikliği ile genel seçimler kaç yıla düşürülmüştür?",
+   "choices": [
+    "7 yıl",
+    "4 yıl",
+    "6 yıl",
+    "3 yıl",
+    "5 yıl"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 5 yıl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-367",
+   "q": "1982 Anayasası'nın değiştirilemez hükümleri arasında hangi madde vardır?",
+   "choices": [
+    "1. madde (Devletin şekli: Cumhuriyet)",
+    "104. madde",
+    "90. madde",
+    "19. madde",
+    "10. madde"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 1. madde (Devletin şekli: Cumhuriyet).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-368",
+   "q": "Anayasa'nın 2. maddesine göre Türkiye Cumhuriyeti'nin nitelikleri arasında aşağıdakilerden hangisi yoktur?",
+   "choices": [
+    "İnsan haklarına saygılı",
+    "Lâik",
+    "Sosyal hukuk devleti",
+    "Demokratik",
+    "Federatif devlet"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Federatif devlet.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-369",
+   "q": "Türkiye Cumhuriyeti'nin başkenti neresidir (Anayasa m. 3)?",
+   "choices": [
+    "Ankara",
+    "İstanbul",
+    "Sivas",
+    "İzmir",
+    "Bursa"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Ankara.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-370",
+   "q": "Türkiye Cumhuriyeti'nin millî marşı hangisidir?",
+   "choices": [
+    "İzmir Marşı",
+    "İstiklâl Marşı",
+    "Onuncu Yıl Marşı",
+    "Ordu Marşı",
+    "Gençlik Marşı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: İstiklâl Marşı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
+  },
+  {
+   "id": "vt-371",
+   "q": "1982 Anayasası'nda Cumhurbaşkanı ve Meclis Başkanı seçimlerinin kolaylaştırılması neyi sağlamak için alınmış bir tedbirdir?",
+   "choices": [
+    "Parlamenter sistemin daha kolay işlemesini",
+    "Halkın doğrudan yönetimini",
+    "Yerel yönetimleri",
+    "Federal yapıyı",
+    "Yargı bağımsızlığını"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Parlamenter sistemin daha kolay işlemesini.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans, 1961-1982 Anayasa karşılaştırması)"
   }
  ]
 }

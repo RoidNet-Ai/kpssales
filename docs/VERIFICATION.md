@@ -183,3 +183,6 @@ New screen lib/features/flashcards: Leitner boxes (0/1/3/7/14/30 days) over non-
 
 ## Pass 6e (vatandaşlık, anayasa tarihi)
 +34 questions from the MEB EKPSS Vatandaşlık (Lisans) book, orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (sections: anayasa çeşitleri, iktidar çeşitleri, Türk anayasa tarihi). Every fact is stated on the pages read (first ~55k chars of the PDF).
+
+## Pass 6f (vatandaşlık, 1961-1982 karşılaştırma ve değişiklikler)
++33 questions from the same MEB EKPSS Vatandaşlık (Lisans) PDF: 1971-73 değişiklikleri, 1982 Anayasası özellikleri, 1961-1982 farkları, 1995-2007 değişiklikleri, m.1-3. Facts stated on the pages read.
