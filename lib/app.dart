@@ -9,6 +9,7 @@ import 'core/update/app_update_service.dart';
 import 'core/theme/app_theme.dart';
 import 'features/about/disclaimer_page.dart';
 import 'features/exam/exam_page.dart';
+import 'features/flashcards/flashcards_page.dart';
 import 'features/home/home_page.dart';
 import 'features/onboarding/onboarding_page.dart';
 import 'features/paywall/paywall_page.dart';
@@ -69,6 +70,10 @@ final _router = GoRouter(
     GoRoute(
       path: '/search',
       builder: (_, _) => const SearchPage(),
+    ),
+    GoRoute(
+      path: '/flashcards',
+      builder: (_, _) => const FlashcardsPage(),
     ),
     GoRoute(
       path: '/stats',
