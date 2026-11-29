@@ -9702,6 +9702,286 @@
    "answer": 3,
    "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: TİKA.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-730",
+   "q": "Kurultay genellikle yılda kaç kez toplanırdı?",
+   "choices": [
+    "Bir kez",
+    "Üç kez",
+    "Dört kez",
+    "Her ay",
+    "İki kez"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Üç kez.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-731",
+   "q": "Kurultay üyelerine ne ad verilirdi?",
+   "choices": [
+    "Aygucı",
+    "Toygun",
+    "Yabgu",
+    "Buyruk",
+    "Tarkan"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Toygun.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-732",
+   "q": "Kurultay hangi gruplardan oluşurdu?",
+   "choices": [
+    "Yalnızca ordu komutanları",
+    "Yalnızca tüccarlar",
+    "Yalnızca kağan ve hatun",
+    "Yalnızca din adamları",
+    "Kağan, hanedan üyeleri, hatun, aygucı ve boy beyleri"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Kağan, hanedan üyeleri, hatun, aygucı ve boy beyleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-733",
+   "q": "Eski Türklerde aileler birleşerek neyi oluşturur (MEB Lisans metni)?",
+   "choices": [
+    "Budun",
+    "Yurt",
+    "Devlet",
+    "Urug",
+    "Uluş"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Urug.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-734",
+   "q": "Eski Türk toplum yapısında urugların birleşmesiyle ne oluşur?",
+   "choices": [
+    "Urug",
+    "Aile",
+    "Devlet",
+    "Kurultay",
+    "Boy"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Boy.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-735",
+   "q": "Eski Türk toplum yapısında boyların birleşmesiyle ne oluşur?",
+   "choices": [
+    "Aile",
+    "Yurt",
+    "Budun (millet)",
+    "Töre",
+    "Urug"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Budun (millet).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-736",
+   "q": "Türk töresinin oluşumunda aşağıdakilerden hangisi etkili değildir?",
+   "choices": [
+    "Kut anlayışı",
+    "Yabancı devletlerin emirleri",
+    "Kağanın iradesi",
+    "Kurultay kararları",
+    "Toplumda oluşan gelenekler"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Yabancı devletlerin emirleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-737",
+   "q": "İlk Türk devletlerinde hukukun temelini ve kaynağını ne oluşturmuştur?",
+   "choices": [
+    "Roma hukuku",
+    "Fermanlar",
+    "Töreler",
+    "Kanunnameler",
+    "Şeriat"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Töreler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-738",
+   "q": "Türkler tarihte ilk kez kullandıkları hangi giysi eşyalarını at üzerinde rahat etmek için kullanmıştır?",
+   "choices": [
+    "Entari ve şalvar",
+    "Pantolon, deri kemer ve potin",
+    "Kaftan ve cübbe",
+    "Kürk ve çizme",
+    "Tunik ve sandalet"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Pantolon, deri kemer ve potin.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-739",
+   "q": "Uygurların mimaride ilerlemesinin nedeni nedir?",
+   "choices": [
+    "Kök Türk mirası",
+    "Çin hâkimiyeti",
+    "Hristiyanlığı kabulleri",
+    "Arap etkisi",
+    "Yerleşik hayata geçmeleri"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Yerleşik hayata geçmeleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-740",
+   "q": "Uygur Devleti'ne ait bilgilerden hangisi yanlıştır (MEB Lisans testi)?",
+   "choices": [
+    "Kutluk Bilge Kül Kağan tarafından kurulmuştur",
+    "İlk millî alfabeyi kullanan Türk devletidir",
+    "Kırgızlar tarafından yıkılmıştır",
+    "Merkezi Karabalgasun'dur",
+    "Mani dini savaşçı özelliklerini zayıflatmıştır"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: İlk millî alfabeyi kullanan Türk devletidir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-741",
+   "q": "Tarihte bilinen ilk Türk alfabesi hangisidir?",
+   "choices": [
+    "Kiril Alfabesi",
+    "Kök Türk Alfabesi",
+    "Uygur Alfabesi",
+    "Latin Alfabesi",
+    "Arap Alfabesi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Kök Türk Alfabesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-742",
+   "q": "Uygurlar milli benliklerini korumaya çalıştıklarının kanıtı olarak neyi gösterebilir?",
+   "choices": [
+    "Tapınak yapımı",
+    "Kendilerine özgü alfabe oluşturmaları",
+    "Mani dinini kabulleri",
+    "Mimaride ilerlemeleri",
+    "Yerleşik hayata geçmeleri"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Kendilerine özgü alfabe oluşturmaları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-743",
+   "q": "Mete Han'ın iç politikası aşağıdakilerden hangisini kapsar?",
+   "choices": [
+    "Çin'e yerleşmek",
+    "Ordunun küçültülmesi",
+    "Halkın refahı, huzuru ve törenin adil uygulanması",
+    "Vergilerin artırılması",
+    "Kurultayın kaldırılması"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Halkın refahı, huzuru ve törenin adil uygulanması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-744",
+   "q": "Büyük Hun Devleti'nin özelliklerinden biri olmayan seçenek hangisidir?",
+   "choices": [
+    "Türk topluluklarını tek bayrak altında toplamıştır",
+    "Doğu ve Batı Hunları olarak ikiye ayrılmıştır",
+    "Bilinen ilk hükümdarı Teoman'dır",
+    "Çin'e yerleşip yönetim merkezini Çin'e taşımıştır",
+    "Düzenli ordu kurmuştur"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Çin'e yerleşip yönetim merkezini Çin'e taşımıştır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-745",
+   "q": "Orhun Yazıtları hangi döneme aittir?",
+   "choices": [
+    "Uygur Devleti",
+    "Karahanlılar",
+    "Avrupa Hun Devleti",
+    "Asya Hun Devleti",
+    "II. Kök Türk Devleti"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: II. Kök Türk Devleti.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-746",
+   "q": "Bilge Kağan kitabesindeki \"Fakir milleti zengin kıldım. Az milleti çok kıldım.\" sözü hangi anlayışı gösterir?",
+   "choices": [
+    "Cihan hâkimiyeti",
+    "Mutlakiyet",
+    "Feodalite",
+    "Sömürgecilik",
+    "Sosyal devlet anlayışı"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Sosyal devlet anlayışı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-747",
+   "q": "Orta Asya'nın yükseltisi yaklaşık kaç metre arasındaki bir yayladır (MEB metni)?",
+   "choices": [
+    "3.000 - 4.000 metre",
+    "500 - 800 metre",
+    "1.200 - 1.400 metre",
+    "200 - 400 metre",
+    "2.000 - 2.500 metre"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: 1.200 - 1.400 metre.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-748",
+   "q": "Kavimler Göçü'nün sebebi olarak gösterilen Hun lideri kimdir (MEB Lisans testi)?",
+   "choices": [
+    "Bumin",
+    "Balamir",
+    "Teoman",
+    "Attila",
+    "Mete"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Balamir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
+  },
+  {
+   "id": "th-749",
+   "q": "Orta Asya'da hayvancılığın yaygın olmasının nedeni nedir?",
+   "choices": [
+    "Verimli topraklar",
+    "Bol yağış",
+    "Sulama imkânı",
+    "Deniz kıyısı olması",
+    "Sert karasal iklim ve verimsiz topraklar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Sert karasal iklim ve verimsiz topraklar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletlerinde yönetim, ekonomik ve sosyal hayat, Uygurlar)"
   }
  ]
 }
