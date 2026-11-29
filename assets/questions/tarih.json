@@ -9254,6 +9254,454 @@
    "answer": 4,
    "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Otuz-Ogurlar'dan bir grup.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-698",
+   "q": "Sakalar (İskitler) için aşağıdakilerden hangisi söylenebilir?",
+   "choices": [
+    "Müslüman olmuştur",
+    "Anadolu'da kurulmuştur",
+    "Uygur'un devamıdır",
+    "İlk Türk topluluğudur",
+    "İlk Türk devletidir"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: İlk Türk topluluğudur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-699",
+   "q": "Bozkırın kuyumcuları olarak bilinen topluluk hangisidir?",
+   "choices": [
+    "Avarlar",
+    "Sakalar (İskitler)",
+    "Hunlar",
+    "Kırgızlar",
+    "Uygurlar"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Sakalar (İskitler).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-700",
+   "q": "Hun sözcüğü ne anlama gelir?",
+   "choices": [
+    "Güç",
+    "Bozkır",
+    "Miğfer",
+    "Kut",
+    "Halk"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Halk.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-701",
+   "q": "Asya Hun Devleti için kullanılan diğer ad nedir?",
+   "choices": [
+    "Ötügen Devleti",
+    "Büyük Hun Devleti",
+    "Doğu Hun",
+    "Kutluk Devleti",
+    "Tuna Hun"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Büyük Hun Devleti.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-702",
+   "q": "Asya Hun hükümdarlarının unvanı olan Şan-yü veya Tan-hu ne anlama gelir?",
+   "choices": [
+    "Güç ve kuvvet",
+    "Dünya merkezi",
+    "Büyüklük ve genişlik",
+    "Tanrı'nın eli",
+    "Halk"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Büyüklük ve genişlik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-703",
+   "q": "Mete Han kimi tahttan indirerek Hunların başına geçmiştir?",
+   "choices": [
+    "Babası Tuman (Teoman)'ı",
+    "Amcası Ho-han-yeh'i",
+    "Attila'yı",
+    "Kardeşi Çi-çi'yi",
+    "Oğlu İlek'i"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Babası Tuman (Teoman)'ı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-704",
+   "q": "Mete Han MÖ kaç yılında Hunların başına geçmiştir?",
+   "choices": [
+    "MÖ 54",
+    "MÖ 36",
+    "MÖ 155",
+    "MÖ 220",
+    "MÖ 209"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: MÖ 209.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-705",
+   "q": "Mete Han'ın ordu sisteminde en büyük askerî birlik nedir?",
+   "choices": [
+    "Tümen (on bin kişi)",
+    "Binlik",
+    "Yüzlük",
+    "Orta",
+    "Onluk"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Tümen (on bin kişi).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-706",
+   "q": "Bilinen ilk düzenli ordu hangi sisteme göre kurulmuştur?",
+   "choices": [
+    "Kapıkulu sistemi",
+    "Yüzlü sistem",
+    "İkta sistemi",
+    "Tımar sistemi",
+    "Onlu sistem"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Onlu sistem.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-707",
+   "q": "Mete Han'dan sonra Hunların zayıflamasında etkili olan gelişme nedir?",
+   "choices": [
+    "Çinli prenseslerle evlilikler ve Çinli ajanların entrikaları",
+    "Kök Türk baskısı",
+    "Salgın hastalık",
+    "İpek Yolu'nun kapanması",
+    "Roma saldırısı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Çinli prenseslerle evlilikler ve Çinli ajanların entrikaları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-708",
+   "q": "Hun Devleti MÖ 54'te hangi iki parçaya ayrılmıştır?",
+   "choices": [
+    "Asya ve Avrupa Hunları",
+    "Ak ve Kara Hunlar",
+    "Büyük ve Küçük Hunlar",
+    "Doğu ve Batı Hunları",
+    "Kuzey ve Güney Hunları"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Doğu ve Batı Hunları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-709",
+   "q": "Çin hâkimiyetine girmek isteyen Hun hükümdarı kimdir?",
+   "choices": [
+    "Mete Han",
+    "Çi-çi",
+    "Ho-han-yeh",
+    "Attila",
+    "Teoman"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Ho-han-yeh.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-710",
+   "q": "Bağımsızlık yanlısı Batı Hunları'nın önderi kimdir?",
+   "choices": [
+    "Çi-çi",
+    "Mete Han",
+    "Balamir",
+    "Ho-han-yeh",
+    "Teoman"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Çi-çi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-711",
+   "q": "Batı Hunları'na Çin MÖ kaç yılında son vermiştir?",
+   "choices": [
+    "MÖ 36",
+    "MÖ 209",
+    "MÖ 54",
+    "MÖ 220",
+    "MS 155"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: MÖ 36.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-712",
+   "q": "Kuzey Hunları hangi yıldan itibaren Moğolistan'ı terk etmek zorunda kalmıştır?",
+   "choices": [
+    "54",
+    "216",
+    "552",
+    "375",
+    "155"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: 155.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-713",
+   "q": "Kuzey Hunları hangi topluluğun baskısıyla Moğolistan'ı terk etmiştir?",
+   "choices": [
+    "Uygurlar",
+    "Kırgızlar",
+    "Çinliler",
+    "Sienpiler",
+    "Avarlar"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Sienpiler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-714",
+   "q": "Savlar ne anlama gelir?",
+   "choices": [
+    "Yazıtlar",
+    "Şiirler",
+    "Ağıtlar",
+    "Destanlar",
+    "Atasözleri"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Atasözleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-715",
+   "q": "Sagu ne anlama gelir?",
+   "choices": [
+    "Bilmece",
+    "Destan",
+    "Şiir",
+    "Atasözü",
+    "Ölenler için söylenen ağıt"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Ölenler için söylenen ağıt.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-716",
+   "q": "Koşuk ne anlama gelir?",
+   "choices": [
+    "Şiir",
+    "Mektup",
+    "Ağıt",
+    "Atasözü",
+    "Destan"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Şiir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-717",
+   "q": "Kavimler Göçü hangi yılda Germen kavimlerinin Roma topraklarına girmesiyle gerçekleşmiştir (MEB metni)?",
+   "choices": [
+    "476",
+    "552",
+    "376",
+    "375",
+    "395"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: 376.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-718",
+   "q": "Germen kavimleri Roma'nın hangi nehirler hattındaki sınırlarına yığılmıştır?",
+   "choices": [
+    "Ren-Tuna",
+    "Tuna-Dinyester",
+    "Seyhun-Ceyhun",
+    "Elbe-Volga",
+    "Ren-Rhone"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Ren-Tuna.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-719",
+   "q": "Uldız hangi dış politika hattını belirlemiştir?",
+   "choices": [
+    "Çin ile ittifakı",
+    "Hint seferini",
+    "Hun dış politikasının ana hatlarını",
+    "Kök Türk ilişkisini",
+    "Roma'ya bağlılığı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Hun dış politikasının ana hatlarını.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-720",
+   "q": "Margos (Konstantia) Barışı'na göre Bizans'ın yıllık vergisi kaç libreye çıkarılmıştır?",
+   "choices": [
+    "500 libre",
+    "1050 libre",
+    "350 libre",
+    "2100 libre",
+    "750 libre"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: 750 libre.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-721",
+   "q": "Margos Barışı'nda Bizans'ın ödediği vergi ne kadar artırılmıştır?",
+   "choices": [
+    "İki katına",
+    "Üç katına",
+    "Beş katına",
+    "Yarıya",
+    "Aynı kalmıştır"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: İki katına.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-722",
+   "q": "Anatolios Barışı'nda Bizans'ın vergisi ne kadar artırılmıştır?",
+   "choices": [
+    "İki katına",
+    "Üç katına",
+    "Kaldırılmıştır",
+    "Yarıya",
+    "Dört katına"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Üç katına.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-723",
+   "q": "Anatolios Barışı'na göre Hun sınır şehri Niş'te ne kurulacaktır?",
+   "choices": [
+    "Kale",
+    "Liman",
+    "Karargâh",
+    "Okul",
+    "Pazar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Pazar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-724",
+   "q": "Attila'dan sonra başa geçen oğulları kimlerdir?",
+   "choices": [
+    "Rua, Karaton ve Uldız",
+    "Kültigin, Bilge ve Tonyukuk",
+    "İlek, Dengizik ve İrnek",
+    "Teoman, Mete ve Tuman",
+    "Bumin, Mukan ve İstemi"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: İlek, Dengizik ve İrnek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-725",
+   "q": "I. Kök Türk Devleti hangi devletin yıkılmasıyla kurulmuştur?",
+   "choices": [
+    "Avar Devleti",
+    "Sabirler",
+    "Avrupa Hun Devleti",
+    "Asya Hun Devleti",
+    "Uygur Devleti"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Avar Devleti.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-726",
+   "q": "MEB tarih2 metnine göre I. Kök Türk Devleti'nin en güçlü dönemi hangi hükümdar zamanıdır?",
+   "choices": [
+    "Bumin Kağan",
+    "Kutluk Kağan",
+    "Bilge Kağan",
+    "Mukan Kağan",
+    "İstemi Yabgu"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Mukan Kağan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-727",
+   "q": "I. Kök Türk Devleti İpek Yolu için hangi devletlerle mücadele etmiştir?",
+   "choices": [
+    "Akhunlar ve Sasaniler",
+    "Bizans ve Araplar",
+    "Çin ve Tibet",
+    "Hazarlar ve Bulgarlar",
+    "Avarlar ve Uygurlar"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Akhunlar ve Sasaniler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-728",
+   "q": "Tonyukuk hangi unvanı almıştır?",
+   "choices": [
+    "Şan-yü",
+    "Apa Tarkan",
+    "İlteriş",
+    "Yabgu",
+    "Kara Han"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Apa Tarkan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
+  },
+  {
+   "id": "th-729",
+   "q": "Orhun Abideleri'nin bulunduğu alanı Orhun Müzesi hâline getiren kurum hangisidir?",
+   "choices": [
+    "UNESCO",
+    "Kültür Bakanlığı",
+    "TDK",
+    "TİKA",
+    "TRT"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: TİKA.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İlk Türk devletleri: Hunlar, Kavimler Göçü, Kök Türkler)"
   }
  ]
 }

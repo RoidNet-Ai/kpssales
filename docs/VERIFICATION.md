@@ -219,3 +219,6 @@ Removed 241 duplicate stems (238 ales_sayisal copies of matematik stems, 2 turkc
 
 ## Pass 6p
 38 tarih questions from MEB EKPSS tarih2.pdf (Lisans: Turk adi, Orta Asya kultur merkezleri, goc tablosu). Facts only from opened page text.
+
+## Pass 6q
+34 tarih questions from MEB EKPSS tarih2.pdf (Asya Hun, Kavimler Gocu, Avrupa Hun, Kok Turk). Note tarih1 names Bumin as most brilliant I. Kok Turk ruler while tarih2 names Mukan; the tarih2 item is worded as per tarih2 and the tarih1 item as per tarih1.
