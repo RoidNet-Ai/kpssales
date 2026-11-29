@@ -6202,6 +6202,566 @@
    "answer": 4,
    "explanation": "MEB EKPSS Avrupadaki gelişmeler metnine göre doğru cevap: Ham maddeye ve yeni pazarlara ihtiyaç arttığı için.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/avrupadakigelismelerinodetkileri/files/downloads/avrupadakigelismelerinodetkileri.pdf (MEB EKPSS Avrupadaki Bazı Gelişmelerin Osmanlı Üzerindeki Etkileri)"
+  },
+  {
+   "id": "th-480",
+   "q": "MEB EKPSS metnine göre Türklerin ilk anayurdu neresidir?",
+   "choices": [
+    "Mezopotamya",
+    "Orta Asya (Türkistan)",
+    "Balkanlar",
+    "Anadolu",
+    "Kafkasya"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Orta Asya (Türkistan).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-481",
+   "q": "Orta Asya'da kurulan ilk Türk devleti hangisidir?",
+   "choices": [
+    "Karahanlılar",
+    "Uygur Devleti",
+    "Avrupa Hun Devleti",
+    "Asya Hun Devleti",
+    "I. Kök Türk Devleti"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Asya Hun Devleti.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-482",
+   "q": "Asya Hun Devleti'nin merkezi neresidir?",
+   "choices": [
+    "Karakurum",
+    "Ordu-Balık",
+    "Balasagun",
+    "Kaşgar",
+    "Ötügen"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Ötügen.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-483",
+   "q": "Bilinen ilk Asya Hun hükümdarı kimdir?",
+   "choices": [
+    "Bilge Kağan",
+    "Bumin Kağan",
+    "Teoman",
+    "Attila",
+    "Mete Han"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Teoman.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-484",
+   "q": "Asya Hun Devleti'nin en güçlü dönemi hangi hükümdar zamanındadır?",
+   "choices": [
+    "Mete Han",
+    "Balamir",
+    "Teoman",
+    "Kutluk Kağan",
+    "Attila"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Mete Han.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-485",
+   "q": "Orduda ilk defa onlu sistemi kuran hükümdar kimdir?",
+   "choices": [
+    "Bumin Kağan",
+    "Uldız",
+    "Attila",
+    "Mete Han",
+    "Bilge Kağan"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Mete Han.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-486",
+   "q": "Mete Han hangi ticaret yolunun denetimini ele geçirmiştir?",
+   "choices": [
+    "Kervan Yolu",
+    "Baharat Yolu",
+    "Hac Yolu",
+    "İpek Yolu",
+    "Kral Yolu"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: İpek Yolu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-487",
+   "q": "Asya Hun Devleti'nde kullanılan ikili sistemin amacı nedir?",
+   "choices": [
+    "Vergileri artırmak",
+    "Orduyu küçültmek",
+    "Dini birliği sağlamak",
+    "Çin'e bağlanmak",
+    "Geniş ülke topraklarını doğu ve batı olarak daha kolay yönetmek"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Geniş ülke topraklarını doğu ve batı olarak daha kolay yönetmek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-488",
+   "q": "Kavimler Göçü hangi yılda başlamıştır?",
+   "choices": [
+    "552",
+    "395",
+    "476",
+    "216",
+    "375"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: 375.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-489",
+   "q": "Kavimler Göçü hangi Türk topluluğunun batıya hareketiyle başlamıştır?",
+   "choices": [
+    "Uygurlar",
+    "Avarlar",
+    "Kök Türkler",
+    "Karluklar",
+    "Hunlar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Hunlar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-490",
+   "q": "Kavimler Göçü'nün sonuçlarından biri hangisidir?",
+   "choices": [
+    "Orta Çağ'ın sona ermesi",
+    "Çin Seddi'nin yapılması",
+    "Haçlı Seferleri'nin başlaması",
+    "Roma İmparatorluğu'nun doğu ve batı olarak ikiye ayrılması",
+    "Roma'nın birleşmesi"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Roma İmparatorluğu'nun doğu ve batı olarak ikiye ayrılması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-491",
+   "q": "Kavimler Göçü ile hangi çağ sona ermiş, hangisi başlamıştır?",
+   "choices": [
+    "Tunç Çağı sona ermiştir",
+    "Yeni Çağ sona ermiş, Yakın Çağ başlamıştır",
+    "Orta Çağ sona ermiş, Yeni Çağ başlamıştır",
+    "Hiçbir çağ değişmemiştir",
+    "İlk Çağ sona ermiş, Orta Çağ başlamıştır"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: İlk Çağ sona ermiş, Orta Çağ başlamıştır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-492",
+   "q": "Avrupa Hun Devleti'ni 375'te Tuna boylarında kuran lider kimdir?",
+   "choices": [
+    "Balamir",
+    "Uldız",
+    "Attila",
+    "Rua",
+    "Karaton"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Balamir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-493",
+   "q": "Anadolu'ya ilk Türk akınları hangi Avrupa Hun hükümdarı zamanında yapılmıştır?",
+   "choices": [
+    "Karaton",
+    "Balamir",
+    "Attila",
+    "Uldız",
+    "Rua"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Uldız.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-494",
+   "q": "Avrupa Hun Devleti'nin en parlak dönemi hangi hükümdar zamanındadır?",
+   "choices": [
+    "Uldız",
+    "Attila",
+    "Karaton",
+    "Rua",
+    "Balamir"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Attila.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-495",
+   "q": "Avrupalıların Attila için kullandığı ifade hangisidir?",
+   "choices": [
+    "Roma'nın Efendisi",
+    "Cihan Hâkimi",
+    "Tanrı'nın Kılıcı",
+    "Tanrı'nın Kırbacı",
+    "Barbarların Kralı"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Tanrı'nın Kırbacı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-496",
+   "q": "Attila zamanındaki Hun-Germen mücadelelerini anlatan destan hangisidir?",
+   "choices": [
+    "Ergenekon",
+    "Nibelungen Destanı",
+    "Oğuz Kağan",
+    "Manas",
+    "Şu"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Nibelungen Destanı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-497",
+   "q": "Nibelungen Destanı'nda Attila hangi adla anılmıştır?",
+   "choices": [
+    "Etzel",
+    "Balamir",
+    "Rua",
+    "Karaton",
+    "Uldız"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Etzel.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-498",
+   "q": "Veraset (babadan oğula geçme) sistemini başlatan Hun hükümdarı kimdir?",
+   "choices": [
+    "Attila",
+    "Mete Han",
+    "Teoman",
+    "Balamir",
+    "Bumin Kağan"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Attila.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-499",
+   "q": "Attila'nın Doğu Roma ile yaptığı, 447'de imzalanan antlaşma hangisidir?",
+   "choices": [
+    "Nişabur Barışı",
+    "Margos Barışı",
+    "Kadeş Antlaşması",
+    "Anatolios Barışı",
+    "Verdun Antlaşması"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Anatolios Barışı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-500",
+   "q": "Türk adını taşıyan ilk Türk devleti hangisidir?",
+   "choices": [
+    "I. Kök Türk Devleti",
+    "II. Kök Türk Devleti",
+    "Asya Hun Devleti",
+    "Uygur Devleti",
+    "Avrupa Hun Devleti"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: I. Kök Türk Devleti.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-501",
+   "q": "I. Kök Türk Devleti'ni kuran hükümdar kimdir?",
+   "choices": [
+    "Kutluk Kağan",
+    "Mete Han",
+    "Bumin Kağan",
+    "Bilge Kağan",
+    "Tonyukuk"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Bumin Kağan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-502",
+   "q": "Bumin Kağan ülkeyi ikili teşkilata uygun olarak kiminle birlikte yönetmiştir?",
+   "choices": [
+    "Kültigin",
+    "Tonyukuk",
+    "Bilge Kağan",
+    "Kardeşi İstemi Yabgu",
+    "Teoman"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Kardeşi İstemi Yabgu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-503",
+   "q": "I. Kök Türk Devleti'nin en parlak dönemi hangi hükümdar zamanındadır?",
+   "choices": [
+    "Bilge Kağan",
+    "Kültigin",
+    "Bumin Kağan",
+    "Kutluk Kağan",
+    "İstemi Yabgu"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Bumin Kağan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-504",
+   "q": "II. Kök Türk Devleti'ni 682'de kuran hükümdar kimdir?",
+   "choices": [
+    "Kutluk Kağan",
+    "Bumin Kağan",
+    "Bilge Kağan",
+    "Kültigin",
+    "Tonyukuk"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Kutluk Kağan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-505",
+   "q": "Kutluk Kağan'ın aldığı İlteriş unvanı ne anlama gelir?",
+   "choices": [
+    "Devleti derleyip toparlayan",
+    "Cihan hâkimi",
+    "Ülkeyi yıkan",
+    "Bilge",
+    "Savaşçı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Devleti derleyip toparlayan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-506",
+   "q": "II. Kök Türk Devleti'nin en güçlü dönemi hangi hükümdar zamanındadır?",
+   "choices": [
+    "Bilge Kağan",
+    "Mete Han",
+    "Bumin Kağan",
+    "Kültigin",
+    "Kutluk Kağan"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Bilge Kağan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-507",
+   "q": "Bilge Kağan devleti kimlerin desteğiyle yönetmiştir?",
+   "choices": [
+    "Balamir ve Uldız",
+    "Yolluğ Tigin ve Bumin",
+    "Mete Han ve Attila",
+    "Kardeşi Kültigin ve vezir Tonyukuk",
+    "İstemi Yabgu ve Teoman"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Kardeşi Kültigin ve vezir Tonyukuk.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-508",
+   "q": "Orhun Abideleri kimler adına dikilmiştir?",
+   "choices": [
+    "Bumin, İstemi ve Kutluk",
+    "Mete Han, Teoman ve Attila",
+    "Uldız, Balamir ve Rua",
+    "Bilge Kağan, Kültigin ve Tonyukuk",
+    "Yolluğ Tigin, Bumin ve Mete"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Bilge Kağan, Kültigin ve Tonyukuk.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-509",
+   "q": "Kültigin ve Bilge Kağan abidelerini kim yazmıştır?",
+   "choices": [
+    "Kutluk Kağan",
+    "Tonyukuk",
+    "Kültigin",
+    "Yolluğ Tigin",
+    "Bumin Kağan"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Yolluğ Tigin.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-510",
+   "q": "Tonyukuk Kitabesi'ni kim yazmıştır?",
+   "choices": [
+    "Kutluk Kağan",
+    "Bilge Kağan",
+    "Yolluğ Tigin",
+    "Kültigin",
+    "Tonyukuk'un kendisi"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Tonyukuk'un kendisi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-511",
+   "q": "Orhun Abideleri hangi ülke topraklarındadır?",
+   "choices": [
+    "Rusya",
+    "Özbekistan",
+    "Çin",
+    "Moğolistan",
+    "Kazakistan"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Moğolistan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-512",
+   "q": "Hukuk alanında Türklerde cezalar için ne söylenebilir (MEB metni)?",
+   "choices": [
+    "Uzun süreli hapis yaygındır",
+    "Cezalar yazılı kanunla düzenlenmiştir",
+    "Ceza uygulanmaz",
+    "Cezalar kısa süreli uygulanmıştır, uzun süreli hapis cezası yoktur",
+    "Cezalar yıllarca ertelenir"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Cezalar kısa süreli uygulanmıştır, uzun süreli hapis cezası yoktur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-513",
+   "q": "Türklerde edebiyatta hangi kültür gelişmiştir?",
+   "choices": [
+    "Yazılı kültür",
+    "Kilise kültürü",
+    "Saray kültürü",
+    "Sözlü kültür",
+    "Matbu kültür"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Sözlü kültür.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-514",
+   "q": "Türklerde toprak mülkiyeti anlayışı için ne söylenebilir?",
+   "choices": [
+    "Vergiye bağlıdır",
+    "Yalnızca hükümdara aittir",
+    "Gelişmemiştir",
+    "Dini kurallara bağlıdır",
+    "Çok gelişmiştir"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Gelişmemiştir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-515",
+   "q": "Türkler hangi şekilde teşkilatlanmıştır?",
+   "choices": [
+    "Derebeylik",
+    "Boylar federasyonu",
+    "Cumhuriyet",
+    "Mutlak krallık",
+    "Şehir devletleri"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Boylar federasyonu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-516",
+   "q": "Uygur Devleti hangi yıl kurulmuştur?",
+   "choices": [
+    "744",
+    "682",
+    "630",
+    "840",
+    "552"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: 744.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-517",
+   "q": "Asya Hun Devleti'nin yıkılış yılı nedir?",
+   "choices": [
+    "469",
+    "216",
+    "375",
+    "220",
+    "552"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: 216.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-518",
+   "q": "Çinliler Hun akınlarından korunmak için ne yapmıştır?",
+   "choices": [
+    "İpek Yolu'nu kapatmıştır",
+    "Orduyu dağıtmıştır",
+    "Çin Seddi'ni inşa etmiştir",
+    "Vergiyi artırmıştır",
+    "Ötügen'i almıştır"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Çin Seddi'ni inşa etmiştir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
+  },
+  {
+   "id": "th-519",
+   "q": "Mete Han Çin topraklarına neden Türkleri yerleştirmemiştir?",
+   "choices": [
+    "Roma baskısı yüzünden",
+    "Vergi almak için",
+    "Çin iklimi uygun olmadığı için",
+    "Türklerin millî kültürlerini kaybedip yok olmalarını önlemek için",
+    "Barış gereği"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Türklerin millî kültürlerini kaybedip yok olmalarını önlemek için.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İslamiyet Öncesi Türk Tarihi)"
   }
  ]
 }
