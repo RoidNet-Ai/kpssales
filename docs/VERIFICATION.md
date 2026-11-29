@@ -171,3 +171,6 @@ All from the opened MGM page Turkiye Iklim Siniflandirmasi (mgm.gov.tr/FILES/gen
 45 items from the opened MEB page orgm.meb.gov.tr/ekpssmebozel/.../ataturkilkeleri.pdf (read in full). Two items I drafted were dropped because the page gives no single year for them (Teşvik-i Sanayi appears under two years; the 'Devletin dini İslam'dır' removal has no year).
 ## Flashcards
 New screen lib/features/flashcards: Leitner boxes (0/1/3/7/14/30 days) over non-generated questions, state in SharedPreferences. Puan calculator not built: no official ÖSYM coefficient table found on osym.gov.tr pages opened (KPSS puan türleri duyuru and 2026 kılavuz page list no formulas).
+
+## Pass 6b (cografya cg-145.., Nov 29)
+34 items from the opened MGM page mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf (hava kütleleri, karasal alt tipleri, Akdeniz, Marmara; sıcaklık, yağış ve oran değerleri as printed there, 'MGM metnine göre').

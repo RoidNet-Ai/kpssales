@@ -1820,6 +1820,482 @@
    "answer": 0,
    "explanation": "MEB ders notu: Güneyden kuzeye gidildikçe güneş ışınlarının düşme açısı, sıcaklık, tuzluluk ve çizgisel hız azalır, gölge boyu uzar.",
    "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
+  },
+  {
+   "id": "cg-145",
+   "q": "MGM metnine göre Türkiye hangi iki kuşak arasında yer alır?",
+   "choices": [
+    "Kutup kuşağı ile ılıman kuşak",
+    "Soğuk kuşak ile subtropikal kuşak",
+    "Ekvatoral kuşak ile ılıman kuşak",
+    "Ilıman kuşak ile subtropikal kuşak",
+    "Tropikal kuşak ile ekvatoral kuşak"
+   ],
+   "answer": 3,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Ilıman kuşak ile subtropikal kuşak.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-146",
+   "q": "Türkiye kış aylarında hangi hava kütlelerinin etkisi altındadır?",
+   "choices": [
+    "Ekvatoral hava kütleleri",
+    "Yalnızca mT hava kütlesi",
+    "Kutupsal hava kütleleri",
+    "Yalnızca cT hava kütlesi",
+    "Tropikal hava kütleleri"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Kutupsal hava kütleleri.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-147",
+   "q": "Türkiye yaz aylarında hangi hava kütlelerinin etkisi altındadır?",
+   "choices": [
+    "Yalnızca cP hava kütlesi",
+    "Tropikal hava kütleleri",
+    "Arktik hava kütleleri",
+    "Kutupsal hava kütleleri",
+    "Yalnızca mP hava kütlesi"
+   ],
+   "answer": 1,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Tropikal hava kütleleri.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-148",
+   "q": "Sibirya üzerinden gelen cP hava kütlesinin özelliği hangisidir?",
+   "choices": [
+    "Deniz karakterli, soğuk ve nemli",
+    "Karasal karakterli, sıcak ve nemli",
+    "Karasal karakterli, soğuk ve kuru",
+    "Karasal karakterli, sıcak ve kuru",
+    "Deniz karakterli, sıcak ve nemli"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karasal karakterli, soğuk ve kuru.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-149",
+   "q": "cP hava kütlesi kış aylarında hangi olaylara neden olur?",
+   "choices": [
+    "Muson yağışları",
+    "Çamur yağışı",
+    "Sıcak hava dalgası",
+    "Tropikal fırtına",
+    "Sis ve ayaz"
+   ],
+   "answer": 4,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Sis ve ayaz.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-150",
+   "q": "Atlas Okyanusundan gelen hava kütlesi hangisidir?",
+   "choices": [
+    "mT",
+    "cA",
+    "mP",
+    "cT",
+    "cP"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: mP.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-151",
+   "q": "Kuzey Afrika üzerinden gelen karasal sıcak ve kuru hava kütlesi hangisidir?",
+   "choices": [
+    "cP",
+    "mT",
+    "mA",
+    "mP",
+    "cT"
+   ],
+   "answer": 4,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: cT.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-152",
+   "q": "Zaman zaman görülen çamur yağışları hangi hava kütlesinin etkisinin sonucudur?",
+   "choices": [
+    "mP",
+    "cP",
+    "cT",
+    "mT",
+    "mA"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: cT.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-153",
+   "q": "Sıcak ve nemli karakterli olup batı bölgelerimizde oldukça fazla yağış bırakan hava kütlesi hangisidir?",
+   "choices": [
+    "cT",
+    "cA",
+    "mT",
+    "cP",
+    "mP"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: mT.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-154",
+   "q": "MGM metnine göre Türkiye'de ayırt edilen iklim tiplerinden biri değildir?",
+   "choices": [
+    "Karadeniz iklimi",
+    "Muson iklimi",
+    "Marmara (geçiş) iklimi",
+    "Karasal iklim",
+    "Akdeniz iklimi"
+   ],
+   "answer": 1,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Muson iklimi.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-155",
+   "q": "Karasal iklimin dört alt tipinden biri değildir?",
+   "choices": [
+    "Güneydoğu Anadolu Karasal İklimi",
+    "Karadeniz Karasal İklimi",
+    "Doğu Anadolu Karasal İklimi",
+    "Trakya Karasal İklimi",
+    "İç Anadolu Karasal İklimi"
+   ],
+   "answer": 1,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karadeniz Karasal İklimi.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-156",
+   "q": "Karasal iklim Türkiye'nin hangi bölgelerinde hüküm sürer?",
+   "choices": [
+    "İç, Doğu ve Güneydoğu Anadolu bölgeleri ile Trakya'nın iç kısmı",
+    "Yalnızca Ege kıyıları",
+    "Yalnızca Karadeniz kıyıları",
+    "Yalnızca Marmara kıyıları",
+    "Yalnızca Akdeniz kıyıları"
+   ],
+   "answer": 0,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: İç, Doğu ve Güneydoğu Anadolu bölgeleri ile Trakya'nın iç kısmı.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-157",
+   "q": "Karasal iklimde yağışlar genellikle hangi mevsimlerde gerçekleşir?",
+   "choices": [
+    "İlkbahar ve kış",
+    "Yalnızca yaz ve sonbahar",
+    "Yalnızca sonbahar",
+    "Tüm yıl eşit",
+    "Yaz"
+   ],
+   "answer": 0,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: İlkbahar ve kış.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-158",
+   "q": "Güneydoğu Anadolu Karasal İkliminin Ocak ayı ortalama sıcaklığı MGM metnine göre kaç °C'dir?",
+   "choices": [
+    "6,4",
+    "−4,2",
+    "2,8",
+    "−0,7",
+    "3,7"
+   ],
+   "answer": 4,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 3,7.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-159",
+   "q": "Güneydoğu Anadolu Karasal İkliminin Temmuz ayı ortalama sıcaklığı MGM metnine göre kaç °C'dir?",
+   "choices": [
+    "29,8",
+    "23,9",
+    "22",
+    "26,8",
+    "24,2"
+   ],
+   "answer": 0,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 29,8.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-160",
+   "q": "Doğu Anadolu Karasal İkliminin Ocak ayı ortalama sıcaklığı MGM metnine göre kaç °C'dir?",
+   "choices": [
+    "−0,7",
+    "6,4",
+    "−4,2",
+    "3,7",
+    "2,8"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: −4,2.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-161",
+   "q": "Doğu Anadolu Karasal İkliminin yıllık ortalama sıcaklığı MGM metnine göre kaç °C'dir?",
+   "choices": [
+    "16,4",
+    "13,2",
+    "10,8",
+    "16,3",
+    "10,2"
+   ],
+   "answer": 4,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 10,2.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-162",
+   "q": "İç Anadolu Karasal İkliminin Ocak ayı ortalama sıcaklığı MGM metnine göre kaç °C'dir?",
+   "choices": [
+    "−0,7",
+    "3,7",
+    "−4,2",
+    "2,8",
+    "6,4"
+   ],
+   "answer": 0,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: −0,7.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-163",
+   "q": "İç Anadolu Karasal İkliminde ortalama yıllık toplam yağış MGM metnine göre kaç mm'dir?",
+   "choices": [
+    "559,7",
+    "579,4",
+    "565,7",
+    "725,9",
+    "413,8"
+   ],
+   "answer": 4,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 413,8.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-164",
+   "q": "Trakya Karasal İkliminin ortalama yıllık toplam yağışı MGM metnine göre kaç mm'dir?",
+   "choices": [
+    "725,9",
+    "565,7",
+    "579,4",
+    "559,7",
+    "413,8"
+   ],
+   "answer": 3,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 559,7.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-165",
+   "q": "Trakya Karasal İkliminde yaz yağışlarının yıllık toplam içindeki payı MGM metnine göre yüzde kaçtır?",
+   "choices": [
+    "17,6",
+    "14,7",
+    "9,5",
+    "5,7",
+    "2,6"
+   ],
+   "answer": 0,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 17,6.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-166",
+   "q": "Güneydoğu Anadolu Karasal İkliminde yaz yağışlarının yıllık toplam içindeki payı yüzde kaçtır?",
+   "choices": [
+    "14,7",
+    "17,6",
+    "2,6",
+    "9,5",
+    "5,7"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 2,6.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-167",
+   "q": "Akdeniz iklimi MGM metnine göre hangi özellikleri taşır?",
+   "choices": [
+    "Yazları serin ve yağışlı",
+    "Kışları çok soğuk ve karlı",
+    "Yazları sıcak ve kurak, kışları ılık ve yağışlı",
+    "Yazları sıcak ve nemli, kışları kurak",
+    "Her mevsim yağışlı"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Yazları sıcak ve kurak, kışları ılık ve yağışlı.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-168",
+   "q": "Akdeniz ikliminin Ocak ayı ortalama sıcaklığı MGM metnine göre yaklaşık kaç °C'dir?",
+   "choices": [
+    "6,4",
+    "3,7",
+    "2,8",
+    "−0,7",
+    "−4,2"
+   ],
+   "answer": 0,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 6,4.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-169",
+   "q": "Akdeniz iklimi bölgesinde ortalama yıllık toplam yağış MGM metnine göre kaç mm'dir?",
+   "choices": [
+    "579,4",
+    "413,8",
+    "725,9",
+    "565,7",
+    "559,7"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 725,9.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-170",
+   "q": "Akdeniz kıyı kuşağının doğal bitkisini hangileri oluşturur?",
+   "choices": [
+    "Kızıl çam ve makiler",
+    "Çayırlar",
+    "Bozkırlar",
+    "Kayın ormanları",
+    "Çalı bozkırı"
+   ],
+   "answer": 0,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Kızıl çam ve makiler.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-171",
+   "q": "Akdeniz ikliminin yüksek kesimlerinde hangi ağaçlar hâkimdir?",
+   "choices": [
+    "Meşe",
+    "Makiler",
+    "Karaçam, sedir ve köknar",
+    "Muz",
+    "Kızıl çam"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karaçam, sedir ve köknar.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-172",
+   "q": "Marmara (geçiş) iklimi hangi iklimler arasında bir geçiş özelliği gösterir?",
+   "choices": [
+    "Ekvatoral ve Akdeniz",
+    "Tundra ve karasal",
+    "Step ve çöl",
+    "Karasal, Karadeniz ve Akdeniz iklimleri",
+    "Muson ve karasal"
+   ],
+   "answer": 3,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karasal, Karadeniz ve Akdeniz iklimleri.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-173",
+   "q": "Marmara iklimi Marmara Bölgesi'nin hangi kesiminde görülür?",
+   "choices": [
+    "Yalnızca kuzey kesiminde",
+    "Yalnızca Doğu Marmara kıyısında",
+    "Yalnızca Çanakkale'de",
+    "Yalnızca Trakya'da",
+    "Güney kesiminde (kuzey Ege'yi de içine alacak şekilde)"
+   ],
+   "answer": 4,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Güney kesiminde (kuzey Ege'yi de içine alacak şekilde).",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-174",
+   "q": "MGM metnine göre Kuzey Anadolu Dağları ve Toros sıradağları iklim üzerinde ne etki yapar?",
+   "choices": [
+    "Rüzgârı keser",
+    "Deniz etkilerinin iç kesimlere girmesini engeller",
+    "Yağışları artırır",
+    "Karasallığı azaltır",
+    "Sıcaklığı sabitler"
+   ],
+   "answer": 1,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Deniz etkilerinin iç kesimlere girmesini engeller.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-175",
+   "q": "Türkiye'nin iç kesimlerinde karasal iklim özelliklerinin görülmesinin nedeni hangisidir?",
+   "choices": [
+    "Ekvatora yakınlık",
+    "Enlem farkı",
+    "Muson rüzgârları",
+    "Okyanus akıntıları",
+    "Dağların deniz etkisini engellemesi"
+   ],
+   "answer": 4,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Dağların deniz etkisini engellemesi.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-176",
+   "q": "İklimin temel elemanlarından biri değildir?",
+   "choices": [
+    "Sıcaklık",
+    "Basınç",
+    "Nispi nem",
+    "Rakım gruplandırması",
+    "Yağış"
+   ],
+   "answer": 3,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Rakım gruplandırması.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-177",
+   "q": "MGM metnine göre hava durumu ile iklim arasındaki fark nedir?",
+   "choices": [
+    "Hava durumu kısa süreli, iklim uzun süreli ortalama hava şartlarıdır",
+    "İkisi aynı",
+    "Hava durumu uzun, iklim kısa süreli",
+    "İklim yalnızca sıcaklığı gösterir",
+    "Hava durumu yalnızca yağıştır"
+   ],
+   "answer": 0,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Hava durumu kısa süreli, iklim uzun süreli ortalama hava şartlarıdır.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-178",
+   "q": "İklimi inceleyen bilim dalı hangisidir?",
+   "choices": [
+    "Biyocoğrafya",
+    "Hidroloji",
+    "Klimatoloji",
+    "Jeomorfoloji",
+    "Kartografya"
+   ],
+   "answer": 2,
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Klimatoloji.",
+   "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   }
  ]
 }
