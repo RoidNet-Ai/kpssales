@@ -2102,20 +2102,6 @@
    "source": "Dil bilgisi (özgün soru)"
   },
   {
-   "id": "tr-153",
-   "q": "Aşağıdakilerden hangisi belirtisiz isim tamlamasıdır?",
-   "choices": [
-    "Çocuğun ayakkabısı",
-    "Okulun bahçesi",
-    "Gelen misafir",
-    "Okul bahçesi",
-    "Kırmızı kalem"
-   ],
-   "answer": 3,
-   "explanation": "Tamlayan eki almayan \"Okul\" ve tamlanan eki almış \"bahçesi\": belirtisiz isim tamlamasıdır.",
-   "source": "Dil bilgisi (özgün soru)"
-  },
-  {
    "id": "tr-154",
    "q": "Aşağıdakilerden hangisi sıfat tamlamasıdır?",
    "choices": [
@@ -2228,20 +2214,6 @@
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
   },
   {
-   "id": "tr-162",
-   "q": "Aşağıdakilerin hangisinde büyük harf kullanımı TDK kuralına uygundur?",
-   "choices": [
-    "Konya İLİ",
-    "konya İli",
-    "konya ili",
-    "Konya ili",
-    "Konya İli"
-   ],
-   "answer": 3,
-   "explanation": "TDK: Özel ada dâhil olmayıp tamlama kuran şehir, il, ilçe, belde, köy gibi sözler küçük harfle başlar.",
-   "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
-  },
-  {
    "id": "tr-163",
    "q": "Aşağıdakilerden hangisinde kitap adı TDK kuralına uygun yazılmıştır?",
    "choices": [
@@ -2338,6 +2310,34 @@
    "answer": 4,
    "explanation": "TDK: Kısaltılan kelime ünvan ise ilk harf büyük olur: Prof. (Profesör), Dr. (Doktor), Av. (Avukat).",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/"
+  },
+  {
+   "id": "tr-170",
+   "q": "Aşağıdakilerden hangisinde birleşik sözcük TDK yazım kurallarına uygun yazılmıştır?",
+   "choices": [
+    "birçok",
+    "bir çok",
+    "Bir çok",
+    "bir-çok",
+    "bir çok,"
+   ],
+   "answer": 0,
+   "explanation": "TDK yazım kurallarına göre doğru yazım: birçok.",
+   "source": "Resmi kurum sayfası · yazim.tdk.gov.tr/content/06-birlesik-kelimelerin-yazilisi.html (TDK Yazım Kılavuzu)"
+  },
+  {
+   "id": "tr-171",
+   "q": "TDK Yazım Kılavuzu'na göre belirsizlik sözcüklerinden hangisi doğru yazılmıştır?",
+   "choices": [
+    "Bir kaç",
+    "birkaç",
+    "bir_kaç",
+    "bir-kaç",
+    "bir kaç"
+   ],
+   "answer": 1,
+   "explanation": "Birkaç, gelenekleşmiş olarak bitişik yazılır.",
+   "source": "Resmi kurum sayfası · yazim.tdk.gov.tr/content/06-birlesik-kelimelerin-yazilisi.html (TDK Yazım Kılavuzu)"
   }
  ]
 }

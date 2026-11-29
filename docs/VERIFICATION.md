@@ -201,3 +201,6 @@ Questions from orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.p
 
 ## Pass 6k (tarih, Avrupa gelişmeleri)
 +36 questions from the MEB EKPSS Avrupa gelişmelerinin Osmanlı etkileri PDF (orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/avrupadakigelismelerinodetkileri/files/downloads/avrupadakigelismelerinodetkileri.pdf): coğrafi keşifler, Rönesans, Reform, Aydınlanma, Sanayi İnkılabı. Facts stated on the pages read.
+
+## Dedupe pass
+Removed 241 duplicate stems (238 ales_sayisal copies of matematik stems, 2 turkce, 1 matematik; earliest kept in file order matematik, ales_sayisal, turkce, ...). Replaced 238 in ales_sayisal and 1 in matematik with new generated (tagged) unique computed items from new templates (ortalama, yas, EKOK/EBOB, ardisik toplam, cember, kare, yamuk, isci, yuzde) and 2 turkce questions from yazim.tdk.gov.tr/content/06-birlesik-kelimelerin-yazilisi.html. Guard test: no duplicate stems.

@@ -7986,22 +7986,6 @@
    "generated": true
   },
   {
-   "id": "mt-500",
-   "q": "Babanın yaşı oğlunun yaşının 3 katıdır. 10 yıl önce babanın ve oğlunun yaşları toplamı -4 olduğuna göre babanın şimdiki yaşı kaçtır?",
-   "choices": [
-    "4",
-    "6",
-    "8",
-    "10",
-    "12"
-   ],
-   "answer": 4,
-   "explanation": "Oğul x ise baba 3x. 10 yıl önce toplam: 3x + x − 20 = -4 ⇒ 4x = 16 ⇒ x = 4. Baba = 12.",
-   "source": "Temel matematik kuralları",
-   "fixed": true,
-   "generated": true
-  },
-  {
    "id": "mt-501",
    "q": "Ardışık 3 tam sayının toplamı 21'dür. Bu sayıların en büyüğü kaçtır?",
    "choices": [
