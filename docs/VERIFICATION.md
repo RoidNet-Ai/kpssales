@@ -207,3 +207,6 @@ Removed 241 duplicate stems (238 ales_sayisal copies of matematik stems, 2 turkc
 
 ## Pass 6l
 40 tarih questions from MEB EKPSS tarih1.pdf (Islamiyet oncesi Turk tarihi: Hun, Kok Turk, Orhun). Facts only from opened page text.
+
+## Pass 6m
+57 tarih questions from MEB EKPSS tarih1.pdf (Uygur, ilk Turk devletlerinde yonetim/sosyal hayat, Avar/Bulgar/Hazar/Macar/Pecenek/Kipcak/Oguz). Facts only from opened page text.
