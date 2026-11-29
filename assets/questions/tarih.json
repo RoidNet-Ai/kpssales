@@ -3780,6 +3780,692 @@
    "answer": 4,
    "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Yabancı okulların Millî Eğitim Bakanlığına bağlanması.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri 2, MEB)"
+  },
+  {
+   "id": "th-305",
+   "q": "Türk tarihi için dönüm noktası sayılan, Abbasiler ile Çinliler arasında yapılan savaş hangisidir?",
+   "choices": [
+    "Talas Savaşı (751)",
+    "Malazgirt Savaşı",
+    "Katvan Savaşı",
+    "Pasinler Savaşı",
+    "Dandanakan Savaşı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Talas Savaşı (751).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-306",
+   "q": "Talas Savaşı'nda Abbasiler kiminle ittifak kurarak Çin'e karşı zafer kazanmıştır?",
+   "choices": [
+    "Franklarla",
+    "Karahitaylarla",
+    "Gaznelilerle",
+    "Bizanslarla",
+    "Türklerle"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Türklerle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-307",
+   "q": "İslamiyet'i kabul eden ilk Türk boyu hangisidir?",
+   "choices": [
+    "Uygurlar",
+    "Kırgızlar",
+    "Karluklar",
+    "Peçenekler",
+    "Oğuzlar"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Karluklar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-308",
+   "q": "Avrupa'da kurulan ilk Türk-İslam devleti hangisidir?",
+   "choices": [
+    "Karahanlılar",
+    "İtil Volga Bulgarları",
+    "Selçuklular",
+    "Harzemşahlar",
+    "Gazneliler"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: İtil Volga Bulgarları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-309",
+   "q": "Orta Asya'da kurulan ilk Türk-İslam devleti hangisidir?",
+   "choices": [
+    "Gazneliler",
+    "Harzemşahlar",
+    "Karahanlılar",
+    "İtil Volga Bulgarları",
+    "Büyük Selçuklular"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Karahanlılar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-310",
+   "q": "Karahanlı Devleti hangi yıl kurulmuştur?",
+   "choices": [
+    "840",
+    "963",
+    "1040",
+    "751",
+    "1071"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: 840.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-311",
+   "q": "Karahanlı Devleti'nin merkezi neresidir?",
+   "choices": [
+    "Balasagun",
+    "Nişabur",
+    "Rey",
+    "Gazne",
+    "Bağdat"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Balasagun.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-312",
+   "q": "İslamiyet'i kabul eden ilk Karahanlı hükümdarı kimdir?",
+   "choices": [
+    "Gazneli Mahmut",
+    "Bilge Kül Kadir Han",
+    "Uluğ Kara Buğra Han",
+    "Satuk Buğra Han",
+    "Yusuf Kadir Han"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Satuk Buğra Han.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-313",
+   "q": "Satuk Buğra Han Müslüman olduktan sonra hangi adı almıştır?",
+   "choices": [
+    "Abdülkerim",
+    "Abdülaziz",
+    "Abdülmecit",
+    "Abdülhamit",
+    "Abdullah"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Abdülkerim.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-314",
+   "q": "İlk medreseyi kuran Türk-İslam devleti hangisidir (MEB kaynağı)?",
+   "choices": [
+    "Harzemşahlar",
+    "Eyyubiler",
+    "Gazneliler",
+    "Karahanlılar",
+    "Türkiye Selçukluları"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Karahanlılar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-315",
+   "q": "Karahanlılarda Ribat adı verilen yapı hangisidir?",
+   "choices": [
+    "İlk kervansaray",
+    "İlk gözlemevi",
+    "İlk kütüphane",
+    "İlk hastane",
+    "İlk medrese"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: İlk kervansaray.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-316",
+   "q": "Bimarhane adı verilen ilk hastaneleri hangi devlet yapmıştır?",
+   "choices": [
+    "Büyük Selçuklular",
+    "Gazneliler",
+    "Memlükler",
+    "Harzemşahlar",
+    "Karahanlılar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Karahanlılar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-317",
+   "q": "Karahanlı Devleti hangi yılda Doğu ve Batı olmak üzere ikiye ayrılmıştır?",
+   "choices": [
+    "963",
+    "1071",
+    "1040",
+    "1042",
+    "1212"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: 1042.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-318",
+   "q": "Gazneli Devleti'ni 963'te kuran kişi kimdir?",
+   "choices": [
+    "Sebük Tegin",
+    "Hüsrev Melik",
+    "Alp Tegin",
+    "Gazneli Mahmut",
+    "Sultan Mesut"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Alp Tegin.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-319",
+   "q": "Gazneli Devleti'nin en parlak dönemini hangi hükümdar yaşatmıştır?",
+   "choices": [
+    "Gazneli Mahmut",
+    "Sebük Tegin",
+    "Hüsrev Melik",
+    "Alp Tegin",
+    "Sultan Mesut"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Gazneli Mahmut.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-320",
+   "q": "Gazneli Mahmut Hindistan'a kaç sefer düzenlemiştir (MEB kaynağı)?",
+   "choices": [
+    "7",
+    "12",
+    "20",
+    "27",
+    "17"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: 17.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-321",
+   "q": "Tarihte ilk kez sultan unvanını kullanan hükümdar kimdir?",
+   "choices": [
+    "Melikşah",
+    "Alparslan",
+    "Tuğrul Bey",
+    "Sultan Sencer",
+    "Gazneli Mahmut"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Gazneli Mahmut.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-322",
+   "q": "Tarihte ilk kez Gulam (devşirme) sistemini uygulayan devlet hangisidir?",
+   "choices": [
+    "Osmanlılar",
+    "Büyük Selçuklular",
+    "Gazneliler",
+    "Karahanlılar",
+    "Memlükler"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Gazneliler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-323",
+   "q": "Şehnâme adlı eseri Gazneli Mahmut adına kim yazmıştır?",
+   "choices": [
+    "Nizâmülmülk",
+    "Firdevsi",
+    "Yusuf Has Hacip",
+    "Utbi",
+    "Kaşgarlı Mahmut"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Firdevsi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-324",
+   "q": "Gazneli Devleti'nin bilim, edebiyat ve saray dilleri sırasıyla hangileridir?",
+   "choices": [
+    "Türkçe, Farsça, Arapça",
+    "Farsça, Türkçe, Arapça",
+    "Türkçe, Arapça, Farsça",
+    "Arapça, Farsça, Türkçe",
+    "Arapça, Türkçe, Farsça"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Arapça, Farsça, Türkçe.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-325",
+   "q": "Gaznelilerin Selçuklulara yenilerek Hindistan'a çekildiği savaş hangisidir?",
+   "choices": [
+    "Malazgirt Savaşı",
+    "Dandanakan Savaşı (1040)",
+    "Nesâ Savaşı",
+    "Katvan Savaşı",
+    "Talas Savaşı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Dandanakan Savaşı (1040).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-326",
+   "q": "Türk-İslam edebiyatının günümüze ulaşan ilk eseri hangisidir?",
+   "choices": [
+    "Divanü Lugati't-Türk",
+    "Atabetü'l-Hakayık",
+    "Şehnâme",
+    "Divan-ı Hikmet",
+    "Kutadgu Bilig"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Kutadgu Bilig.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-327",
+   "q": "Kutadgu Bilig'in yazarı kimdir?",
+   "choices": [
+    "Kaşgarlı Mahmut",
+    "Firdevsi",
+    "Edip Ahmet Yükneki",
+    "Hoca Ahmet Yesevi",
+    "Yusuf Has Hacip"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Yusuf Has Hacip.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-328",
+   "q": "Kutadgu Bilig hangi hükümdara sunulmuştur?",
+   "choices": [
+    "Gazneli Mahmut",
+    "Alparslan",
+    "Melikşah",
+    "Uluğ Kara Buğra Han (Doğu Karahanlı)",
+    "Satuk Buğra Han"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Uluğ Kara Buğra Han (Doğu Karahanlı).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-329",
+   "q": "Türk tarihinin ilk sözlüğü sayılan eser hangisidir?",
+   "choices": [
+    "Dede Korkut Hikâyeleri",
+    "Divanü Lugati't-Türk",
+    "Divan-ı Hikmet",
+    "Atabetü'l-Hakayık",
+    "Kutadgu Bilig"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Divanü Lugati't-Türk.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-330",
+   "q": "Divanü Lugati't-Türk'ün yazarı kimdir?",
+   "choices": [
+    "Hoca Ahmet Yesevi",
+    "Kaşgarlı Mahmut",
+    "Yusuf Has Hacip",
+    "Nizâmülmülk",
+    "Edip Ahmet Yükneki"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Kaşgarlı Mahmut.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-331",
+   "q": "Divanü Lugati't-Türk hangi Abbasi halifesine sunulmuştur?",
+   "choices": [
+    "Me'mun",
+    "Mansur",
+    "Muktedi Billah",
+    "Harun Reşit",
+    "Mütevekkil"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Muktedi Billah.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-332",
+   "q": "Atabetü'l-Hakayık adlı eserin yazarı kimdir?",
+   "choices": [
+    "Hoca Ahmet Yesevi",
+    "Yusuf Has Hacip",
+    "Edip Ahmet Yükneki",
+    "Utbi",
+    "Kaşgarlı Mahmut"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Edip Ahmet Yükneki.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-333",
+   "q": "Türk tasavvuf tarihinin ilk edebî eseri sayılan Divan-ı Hikmet'in yazarı kimdir?",
+   "choices": [
+    "Mevlana",
+    "Kaşgarlı Mahmut",
+    "Yunus Emre",
+    "Hoca Ahmet Yesevi",
+    "Edip Ahmet Yükneki"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Hoca Ahmet Yesevi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-334",
+   "q": "Büyük Selçuklu Devleti hangi yıllar arasında varlığını sürdürmüştür (MEB kaynağı)?",
+   "choices": [
+    "1075-1308",
+    "1071-1157",
+    "1040-1157",
+    "840-1212",
+    "963-1187"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: 1040-1157.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-336",
+   "q": "Selçukluların Gaznelileri yendiği savaşlar hangileridir (1035 ve 1038)?",
+   "choices": [
+    "Dandanakan ve Malazgirt",
+    "Pasinler ve Nesâ",
+    "Serahs ve Katvan",
+    "Katvan ve Talas",
+    "Nesâ ve Serahs"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Nesâ ve Serahs.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-337",
+   "q": "Anadolu'ya keşif seferleri yapan Selçuklu beyi kimdir (1015-1021)?",
+   "choices": [
+    "Çağrı Bey",
+    "Alparslan",
+    "Tuğrul Bey",
+    "Sultan Sencer",
+    "Melikşah"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Çağrı Bey.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-338",
+   "q": "Malazgirt Savaşı'nın sonuçlarından biri aşağıdakilerden hangisidir?",
+   "choices": [
+    "Talas Savaşı yapılmıştır",
+    "Türkiye tarihi başlamıştır",
+    "Karahanlı Devleti kurulmuştur",
+    "Büyük Selçuklu Devleti yıkılmıştır",
+    "Gazneli Devleti yıkılmıştır"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Türkiye tarihi başlamıştır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-339",
+   "q": "Malazgirt Savaşı'ndan sonra Bizans'ın Avrupa'dan yardım istemesi hangi gelişmeyi başlatmıştır?",
+   "choices": [
+    "Moğol istilası",
+    "Haçlı Seferleri",
+    "Sanayi Devrimi",
+    "Rönesans",
+    "Reconquista"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Haçlı Seferleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-340",
+   "q": "Büyük Selçuklu Devleti'nin en parlak ve güçlü dönemi hangi hükümdar zamanında yaşanmıştır?",
+   "choices": [
+    "Sultan Sencer",
+    "Selçuk Bey",
+    "Tuğrul Bey",
+    "Melikşah",
+    "Alparslan"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Melikşah.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-341",
+   "q": "Büyük Selçuklu Devleti hangi savaştan sonra yıkılma sürecine girmiştir?",
+   "choices": [
+    "Nesâ Savaşı",
+    "Katvan Savaşı (1141)",
+    "Dandanakan Savaşı",
+    "Malazgirt Savaşı",
+    "Talas Savaşı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Katvan Savaşı (1141).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-342",
+   "q": "Büyük Selçuklu Devleti'nin son hükümdarı kimdir?",
+   "choices": [
+    "Tuğrul Bey",
+    "Sultan Sencer",
+    "Berkyaruk",
+    "Melikşah",
+    "Alparslan"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Sultan Sencer.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-343",
+   "q": "Sultan Sencer döneminde Katvan Savaşı'nda Selçukluları yenen devlet hangisidir?",
+   "choices": [
+    "Harzemşahlar",
+    "Bizans",
+    "Gazneliler",
+    "Karahanlılar",
+    "Karahitaylar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Karahitaylar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-344",
+   "q": "Büyük Selçuklu Devleti'nde Büyük Divan'ın (Divan-ı Saltanat) başında kim bulunurdu?",
+   "choices": [
+    "Kadıasker",
+    "Atabey",
+    "Vezir",
+    "Emir-i dad",
+    "Hâcibü'l-hüccâb"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Vezir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-345",
+   "q": "Büyük Selçuklu'da devletin iç ve dış yazışmalarını yapan divan hangisidir?",
+   "choices": [
+    "Divan-ı İstifa",
+    "Divan-ı İşraf",
+    "Divan-ı Berid",
+    "Divan-ı Arz",
+    "Divan-ı İnşa (Tuğra)"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Divan-ı İnşa (Tuğra).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-346",
+   "q": "Büyük Selçuklu'da mali işlerden sorumlu divan hangisidir?",
+   "choices": [
+    "Divan-ı İşraf",
+    "Divan-ı İnşa",
+    "Divan-ı İstifa",
+    "Divan-ı Berid",
+    "Divan-ı Arz"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Divan-ı İstifa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-347",
+   "q": "Büyük Selçuklu'da askerî işlerle ilgilenen divan hangisidir?",
+   "choices": [
+    "Divan-ı İstifa",
+    "Divan-ı Berid",
+    "Divan-ı İşraf",
+    "Divan-ı Arz",
+    "Divan-ı İnşa"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Divan-ı Arz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-348",
+   "q": "Büyük Selçuklu'da posta ve haberleşmeden sorumlu divan hangisidir?",
+   "choices": [
+    "Divan-ı Berid",
+    "Divan-ı İnşa",
+    "Divan-ı İşraf",
+    "Divan-ı Arz",
+    "Divan-ı İstifa"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Divan-ı Berid.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-349",
+   "q": "Büyük Selçuklu'da siyasi suçlara sultanın başkanlığında bakan mahkeme hangisidir?",
+   "choices": [
+    "Divan-ı İstifa",
+    "Divan-ı Mezalim",
+    "Divan-ı Arz",
+    "Divan-ı Berid",
+    "Divan-ı İnşa"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Divan-ı Mezalim.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-350",
+   "q": "Büyük Selçuklu'da örfi hukuka göre davalara kim bakardı?",
+   "choices": [
+    "Kadiü'l-kudat",
+    "Emir-i dad",
+    "Hâcibü'l-hüccâb",
+    "Müderris",
+    "Vezir"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Emir-i dad.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-351",
+   "q": "Bağdat'ta Nizamiye Medresesi'ni yaptıran Selçuklu veziri kimdir?",
+   "choices": [
+    "Kaşgarlı Mahmut",
+    "Nizâmülmülk",
+    "Gazalî",
+    "Yusuf Has Hacip",
+    "Çağrı Bey"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Nizâmülmülk.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-352",
+   "q": "Selçuklu medreselerinde ders veren âlimlerin en tanınmışlarından biri kimdir?",
+   "choices": [
+    "Ahmet Yesevi",
+    "Nizâmülmülk",
+    "Utbi",
+    "Gazalî",
+    "Firdevsi"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Gazalî.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-353",
+   "q": "Selçuklu medrese hocalarına ne ad verilirdi?",
+   "choices": [
+    "Mübaşir",
+    "Vezir",
+    "Müderris",
+    "Muid",
+    "Kadı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Müderris.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
+  },
+  {
+   "id": "th-354",
+   "q": "Büyük Selçuklu ordusunun her an sefere hazır, sipahilerden oluşan kuvvetine ne ad verilirdi?",
+   "choices": [
+    "İkta askerleri",
+    "Hassa Ordusu",
+    "Gönüllüler",
+    "Azaplar",
+    "Gulaman-ı Saray"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türk-İslam Tarihi metnine göre doğru cevap: Hassa Ordusu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf (MEB EKPSS Türk-İslam Tarihi)"
   }
  ]
 }

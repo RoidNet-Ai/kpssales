@@ -189,3 +189,6 @@ New screen lib/features/flashcards: Leitner boxes (0/1/3/7/14/30 days) over non-
 
 ## Pass 6g (vatandaşlık, MEB Ortaöğretim ve Ön Lisans kitabı)
 Questions from orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (numbered fact list: anayasa tarihi, TBMM, Cumhurbaşkanlığı, yargı organları, yerel yönetim). Facts the book states; items that contradict other items in the book (e.g. belediye kuruluşu) were skipped.
+
+## Pass 6h (tarih, Türk-İslam tarihi)
++49 questions from the MEB EKPSS Türk-İslam Tarihi PDF (orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/turkislamtarihi/files/downloads/turkislamtarihi.pdf): Talas, Karahanlı, Gazneli, ilk eserler, Büyük Selçuklu devlet teşkilatı. Facts stated on the pages read; the ambiguous "kurucu" question was dropped.
