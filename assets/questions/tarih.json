@@ -7560,6 +7560,706 @@
    "answer": 4,
    "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Oğuzlar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, İlk Türk Devletleri, Uygurlar ve diğer Türk toplulukları)"
+  },
+  {
+   "id": "th-577",
+   "q": "Sabirlerin siyasi varlığını kaybetmesine yol açan 576 yılındaki olay nedir?",
+   "choices": [
+    "Arap saldırısı",
+    "Çin saldırısı",
+    "Bizans saldırısı",
+    "Moğol saldırısı",
+    "Haçlı saldırısı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Bizans saldırısı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-578",
+   "q": "Hazar Devleti'nin temelini hangi topluluk oluşturmuştur?",
+   "choices": [
+    "Macarlar",
+    "Sabirler",
+    "Avarlar",
+    "Peçenekler",
+    "Kırgızlar"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Sabirler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-579",
+   "q": "Türgişler hangi devletle mücadele ederek Arapların Orta Asya'da hâkimiyetini engellemiştir?",
+   "choices": [
+    "Emeviler",
+    "Samaniler",
+    "Gazneliler",
+    "Bizans",
+    "Abbasiler"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Emeviler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-580",
+   "q": "Kendi adlarına para bastıran Türk topluluğu hangisidir?",
+   "choices": [
+    "Peçenekler",
+    "Başkırtlar",
+    "Türgişler",
+    "Kırgızlar",
+    "Karluklar"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Türgişler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-581",
+   "q": "840'ta Uygur Devleti'ni yıkarak Ötüken'de devlet kuran topluluk hangisidir?",
+   "choices": [
+    "Karluklar",
+    "Kırgızlar",
+    "Başkırtlar",
+    "Türgişler",
+    "Oğuzlar"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Kırgızlar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-582",
+   "q": "Kırgızlar hangi yılda bağımsız olmuştur?",
+   "choices": [
+    "1917",
+    "1980",
+    "1991",
+    "1945",
+    "1923"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: 1991.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-583",
+   "q": "Manas Destanı'nı hangi topluluk anlatır?",
+   "choices": [
+    "Kırgızlar",
+    "Türgişler",
+    "Karluklar",
+    "Başkırtlar",
+    "Uygurlar"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Kırgızlar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-584",
+   "q": "Karluk Hükümdarı Bilge Kül Kadir Kağan hangi unvanı almıştır?",
+   "choices": [
+    "Sultan",
+    "Hakan",
+    "Yabgu",
+    "Kara Han",
+    "İlteriş"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Kara Han.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-585",
+   "q": "Başkırtların yaşadığı bölgenin merkezi neresidir?",
+   "choices": [
+    "Ufa",
+    "Almatı",
+    "Kazan",
+    "Bişkek",
+    "Taşkent"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Ufa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-586",
+   "q": "Başkırtların aslı hangi Türk topluluğuna dayanır?",
+   "choices": [
+    "Hazarlar",
+    "Oğuzlar",
+    "Karluklar",
+    "Uygurlar",
+    "Kıpçaklar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Kıpçaklar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-587",
+   "q": "Anadolu'ya ilk Türk ilgisi hangi dönemde başlamıştır?",
+   "choices": [
+    "Hunlar dönemi",
+    "Osmanlı dönemi",
+    "Uygurlar dönemi",
+    "Kök Türkler dönemi",
+    "Selçuklular dönemi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Hunlar dönemi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-588",
+   "q": "Abbasilerin sınır boylarında Türkler için oluşturduğu şehirlere ne ad verilir?",
+   "choices": [
+    "Sevâhil",
+    "Avasım",
+    "Ribat",
+    "Kasaba",
+    "Medine"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Avasım.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-589",
+   "q": "Anadolu'ya yapılan Türk göçlerinin en etkili olanı hangisidir?",
+   "choices": [
+    "Moğol göçü",
+    "Avar göçü",
+    "Sabar göçü",
+    "Hun göçü",
+    "XI. yüzyıl başlarındaki Oğuz göçü"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: XI. yüzyıl başlarındaki Oğuz göçü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-590",
+   "q": "Horasan'daki Oğuzlar hangi iki siyasi güç arasında sıkışmıştır?",
+   "choices": [
+    "Moğollar ve Çinliler",
+    "Samaniler ve Harzemşahlar",
+    "Emeviler ve Abbasiler",
+    "Bizans ve Fatımîler",
+    "Karahanlılar ve Gazneliler"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Karahanlılar ve Gazneliler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-591",
+   "q": "Anadolu'ya keşif seferleri düzenlemeye karar veren Selçuk Bey'in torunları kimlerdir?",
+   "choices": [
+    "Alp Arslan ve Melikşah",
+    "Tuğrul ve Çağrı",
+    "Çaka ve Saltuk",
+    "Mesut ve Kılıçarslan",
+    "Süleyman Şah ve Mansur"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Tuğrul ve Çağrı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-592",
+   "q": "Aşağıdakilerden hangisi Oğuzların Anadolu'ya yönelme sebeplerinden biridir?",
+   "choices": [
+    "Anadolu'nun kurak olması",
+    "Bizans'ın güçlü olması",
+    "Anadolu'nun çölle çevrili olması",
+    "Anadolu'da Türk devleti bulunması",
+    "Anadolu'nun İpek Yolu üzerinde olması"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Anadolu'nun İpek Yolu üzerinde olması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-593",
+   "q": "İlk Türk akınlarının XI. yüzyılda amacı nedir?",
+   "choices": [
+    "Keşif ve ganimet",
+    "Ticaret",
+    "Yerleşme",
+    "Din yayma",
+    "Vergi toplama"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Keşif ve ganimet.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-594",
+   "q": "Alp Arslan'ın fethedilen yeri fetheden komutana verme uygulamasına ne ad verilir?",
+   "choices": [
+    "Kılıç hakkı",
+    "Yurtluk",
+    "Tımar",
+    "Ocaklık",
+    "İktâ"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Kılıç hakkı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-595",
+   "q": "Danişmentliler'i kuran kişi kimdir?",
+   "choices": [
+    "Mengücek Gazi",
+    "Danişment Ahmet Gazi",
+    "Çaka Bey",
+    "Artuk Bey",
+    "Saltuk Bey"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Danişment Ahmet Gazi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-596",
+   "q": "Anadolu'daki ilk medrese olan Yağıbasan Medresesi hangi ilde bulunur?",
+   "choices": [
+    "Erzurum",
+    "Tokat (Niksar)",
+    "Sivas",
+    "Kayseri",
+    "Amasya"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Tokat (Niksar).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-597",
+   "q": "Anadolu'da kurulan ilk Türk beylikleri arasında en güçlü olan hangisidir?",
+   "choices": [
+    "Mengücekliler",
+    "Danişmentliler",
+    "Çaka Beyliği",
+    "Artuklular",
+    "Saltuklular"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Danişmentliler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-598",
+   "q": "Anadolu'da kurulan ilk Türk beyliği hangisidir?",
+   "choices": [
+    "Artuklular",
+    "Danişmentliler",
+    "Saltuklular",
+    "Mengücekliler",
+    "Çaka Beyliği"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Saltuklular.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-599",
+   "q": "Saltuklular'ı kuran kişi kimdir?",
+   "choices": [
+    "Ebulkasım Saltuk Bey",
+    "Mengücek Gazi",
+    "Danişment Gazi",
+    "Artuk Bey",
+    "Çaka Bey"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Ebulkasım Saltuk Bey.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-600",
+   "q": "Saltuklular hangi merkezde kurulmuştur?",
+   "choices": [
+    "Erzincan",
+    "Sivas",
+    "Erzurum",
+    "İzmir",
+    "Diyarbakır"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Erzurum.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-601",
+   "q": "Mengücekliler hangi bölgede kurulmuştur?",
+   "choices": [
+    "Erzincan, Kemah, Divriği dolayları",
+    "Sivas ve Tokat",
+    "İzmir çevresi",
+    "Harput ve Mardin",
+    "Erzurum çevresi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Erzincan, Kemah, Divriği dolayları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-602",
+   "q": "Divriği Ulu Cami ve Darüşşifası hangi yılda UNESCO Dünya Miras Listesi'ne alınmıştır?",
+   "choices": [
+    "1972",
+    "1923",
+    "2000",
+    "1950",
+    "1985"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: 1985.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-603",
+   "q": "Anadolu'daki ilk külliye hangisidir?",
+   "choices": [
+    "Mama Hatun Kümbeti",
+    "Divriği Ulu Cami ve Darüşşifası",
+    "Kayseri Ulu Cami",
+    "Malabadi Köprüsü",
+    "Yağıbasan Medresesi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Divriği Ulu Cami ve Darüşşifası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-604",
+   "q": "Artuklular hangi çevrede kurulmuştur?",
+   "choices": [
+    "Erzurum",
+    "İzmir",
+    "Konya",
+    "Sivas",
+    "Harput, Diyarbakır, Mardin"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Harput, Diyarbakır, Mardin.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-605",
+   "q": "Robotik biliminin öncülerinden kabul edilen Artuklular dönemi bilim insanı kimdir?",
+   "choices": [
+    "Harezmi",
+    "Biruni",
+    "İbn-i Sina",
+    "El-Cezeri",
+    "Farabi"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: El-Cezeri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-606",
+   "q": "Malabadi Köprüsü hangi beyliğin eseridir?",
+   "choices": [
+    "Mengücekliler",
+    "Saltuklular",
+    "Artuklular",
+    "Danişmentliler",
+    "Çaka Beyliği"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Artuklular.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-607",
+   "q": "Denizcilikle uğraşan ilk Türk beyliği hangisidir?",
+   "choices": [
+    "Çaka Beyliği",
+    "Danişmentliler",
+    "Mengücekliler",
+    "Artuklular",
+    "Saltuklular"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Çaka Beyliği.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-608",
+   "q": "İlk Türk denizcisi kimdir?",
+   "choices": [
+    "Piri Reis",
+    "Çaka Bey",
+    "Barbaros",
+    "Saltuk Bey",
+    "Artuk Bey"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Çaka Bey.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-609",
+   "q": "Çaka Beyliği hangi çevrede kurulmuştur?",
+   "choices": [
+    "Sivas",
+    "İzmir",
+    "Kayseri",
+    "Erzurum",
+    "Mardin"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: İzmir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-610",
+   "q": "Türkiye Selçuklu Devleti'ni 1077'de resmen kuran kişi kimdir?",
+   "choices": [
+    "Melikşah",
+    "Tuğrul Bey",
+    "Kılıçarslan",
+    "Alp Arslan",
+    "Kutalmışoğlu Süleyman Şah"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Kutalmışoğlu Süleyman Şah.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-611",
+   "q": "Kutalmışoğlu Süleyman Şah 1075'te hangi şehri ele geçirmiştir?",
+   "choices": [
+    "Malatya",
+    "Sivas",
+    "İznik",
+    "Kayseri",
+    "Konya"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: İznik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-612",
+   "q": "Türkiye Selçuklu Devleti'nin ilk başkenti neresidir?",
+   "choices": [
+    "Konya",
+    "İznik",
+    "Erzurum",
+    "Kayseri",
+    "Sivas"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: İznik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-613",
+   "q": "Kılıçarslan döneminde başkent nereye taşınmıştır?",
+   "choices": [
+    "Konya",
+    "Kayseri",
+    "Sivas",
+    "Ankara",
+    "Bursa"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Konya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-614",
+   "q": "Türkiye Selçuklularında ilk Selçuklu parası kimin zamanında basılmıştır?",
+   "choices": [
+    "Süleyman Şah",
+    "Kılıçarslan",
+    "Gıyaseddin Keyhüsrev",
+    "Mesut",
+    "Alâeddin Keykubat"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Mesut.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-615",
+   "q": "Miryokefalon Savaşı hangi yılda yapılmıştır?",
+   "choices": [
+    "1176",
+    "1071",
+    "1243",
+    "1230",
+    "1077"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: 1176.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-616",
+   "q": "Miryokefalon Savaşı hangi devletler arasında yapılmıştır?",
+   "choices": [
+    "Harzemşahlar ve Selçuklular",
+    "Moğollar ve Selçuklular",
+    "Bizans ve Türkiye Selçukluları",
+    "Bizans ve Büyük Selçuklular",
+    "Haçlılar ve Selçuklular"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Bizans ve Türkiye Selçukluları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-617",
+   "q": "Miryokefalon Savaşı'nı hangi taraf kazanmıştır?",
+   "choices": [
+    "Danişmentliler",
+    "Türkiye Selçuklu Devleti",
+    "Haçlılar",
+    "Moğollar",
+    "Bizans"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Türkiye Selçuklu Devleti.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-618",
+   "q": "Miryokefalon sonucunda Bizans'ın hangi umudu sona ermiştir?",
+   "choices": [
+    "Haçlı ittifakı kurma umudu",
+    "Ticaret yapma umudu",
+    "Mısır'ı alma umudu",
+    "İstanbul'u savunma umudu",
+    "Anadolu'yu Türklerden geri alma umudu"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Anadolu'yu Türklerden geri alma umudu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-619",
+   "q": "Anadolu'ya Türkiye denmeye başlanması hangi savaşın sonuçlarındandır?",
+   "choices": [
+    "Dandanakan",
+    "Malazgirt",
+    "Miryokefalon",
+    "Kösedağ",
+    "Yassıçemen"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Miryokefalon.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-620",
+   "q": "Yassıçemen Savaşı hangi yılda yapılmıştır?",
+   "choices": [
+    "1071",
+    "1176",
+    "1402",
+    "1230",
+    "1243"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: 1230.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-621",
+   "q": "Yassıçemen Savaşı'nda hangi hükümdar yenilmiştir?",
+   "choices": [
+    "Alâeddin Keykubat",
+    "Kılıçarslan",
+    "Celaleddin Harzemşah",
+    "Mesut",
+    "Alp Arslan"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Celaleddin Harzemşah.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-622",
+   "q": "Yassıçemen Savaşı hangi Selçuklu hükümdarı döneminde olmuştur?",
+   "choices": [
+    "Mesut",
+    "Alâeddin Keykubat",
+    "Melikşah",
+    "II. Kılıçarslan",
+    "I. Kılıçarslan"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Alâeddin Keykubat.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-623",
+   "q": "Yassıçemen sonrası Harzemşah Devleti yıkılınca Türkiye Selçukluları kimlerle komşu olmuştur?",
+   "choices": [
+    "Bizans",
+    "Haçlılar",
+    "Çinliler",
+    "Memlûkler",
+    "Moğollar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Moğollar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-624",
+   "q": "Kösedağ Savaşı hangi yılda yapılmıştır?",
+   "choices": [
+    "1243",
+    "1402",
+    "1230",
+    "1176",
+    "1071"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: 1243.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-625",
+   "q": "Kösedağ Savaşı'nı kim kazanmıştır?",
+   "choices": [
+    "Moğollar",
+    "Bizans",
+    "Türkiye Selçukluları",
+    "Memlûkler",
+    "Haçlılar"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Moğollar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
+  },
+  {
+   "id": "th-626",
+   "q": "Kösedağ Savaşı'nın ardından Anadolu hangi döneme girmiştir?",
+   "choices": [
+    "Birinci Beylikler Dönemi",
+    "Selçuklu yükseliş dönemi",
+    "Cumhuriyet dönemi",
+    "İkinci Beylikler Dönemi",
+    "Osmanlı dönemi"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: İkinci Beylikler Dönemi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Tarihi: Anadolu beylikleri ve Türkiye Selçukluları)"
   }
  ]
 }
