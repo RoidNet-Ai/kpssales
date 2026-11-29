@@ -8722,6 +8722,538 @@
    "answer": 3,
    "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Keykubat.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Tarih, Türkiye Selçuklu Devleti kültür ve uygarlığı)"
+  },
+  {
+   "id": "th-660",
+   "q": "Türk sözcüğü Çin kaynaklarına göre ne anlama gelir?",
+   "choices": [
+    "Güç, kuvvet",
+    "Kanun ve nizam sahibi",
+    "Miğfer",
+    "Türemek",
+    "Olgunluk çağı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Miğfer.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-661",
+   "q": "Türk sözcüğüne verilen anlamlardan hangisi benimsenmiştir?",
+   "choices": [
+    "Güç, kuvvet",
+    "Olgunluk çağı",
+    "Türemek",
+    "Kanun ve nizam sahibi",
+    "Miğfer"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Güç, kuvvet.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-662",
+   "q": "Dîvânu Lugâti't-Türk'e göre Türk sözcüğünün anlamı nedir?",
+   "choices": [
+    "Olgunluk çağı",
+    "Kanun ve nizam sahibi",
+    "Miğfer",
+    "Türemek",
+    "Güç, kuvvet"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Olgunluk çağı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-663",
+   "q": "Türk sözcüğünü \"türemek\" olarak yorumlayan Danimarkalı bilgin kimdir?",
+   "choices": [
+    "Thomsen",
+    "Kaşgarlı Mahmut",
+    "Ziya Gökalp",
+    "Ögel",
+    "Wambery (Vamberi)"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Wambery (Vamberi).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-664",
+   "q": "Türk sözcüğünü \"kanun ve nizam sahibi\" olarak yorumlayan, ilk Türk sosyoloğu kabul edilen kişi kimdir?",
+   "choices": [
+    "Kaşgarlı Mahmut",
+    "Yusuf Has Hacib",
+    "Ziya Gökalp",
+    "Wambery",
+    "Namık Kemal"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Ziya Gökalp.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-665",
+   "q": "Türk adı hangi devletle resmî bir kimlik kazanmıştır?",
+   "choices": [
+    "Asya Hun Devleti",
+    "Kök Türk Devleti (552)",
+    "Uygur Devleti",
+    "Karahanlılar",
+    "Avrupa Hun Devleti"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Kök Türk Devleti (552).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-666",
+   "q": "Türkiye sözcüğü ilk kez hangi yüzyılda Bizans kaynaklarında Orta Asya için kullanılmıştır?",
+   "choices": [
+    "IX. yüzyıl",
+    "VI. yüzyıl",
+    "XII. yüzyıl",
+    "XV. yüzyıl",
+    "II. yüzyıl"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: VI. yüzyıl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-667",
+   "q": "Anadolu hangi yüzyıldan itibaren Türkiye olarak anılmaya başlamıştır?",
+   "choices": [
+    "XV. yüzyıl",
+    "XI. yüzyıl",
+    "IX. yüzyıl",
+    "VI. yüzyıl",
+    "XII. yüzyıl"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: XII. yüzyıl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-668",
+   "q": "Orta Asya'da tarihi MÖ 4000'lere dayanan kültür merkezlerini ortaya çıkarmaya yardım eden mezarlara ne ad verilir?",
+   "choices": [
+    "Kümbet",
+    "Kurgan",
+    "Yuğ",
+    "Otağ",
+    "Balbal"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Kurgan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-669",
+   "q": "At'ın ilk kez görüldüğü Orta Asya kültür merkezi hangisidir?",
+   "choices": [
+    "Tagar",
+    "Andronova",
+    "Karasuk",
+    "Afanesyova",
+    "Anav Kültürü"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Anav Kültürü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-670",
+   "q": "Anav Kültürü hangi şehrin güneydoğusundadır?",
+   "choices": [
+    "Semerkant",
+    "Bişkek",
+    "Buhara",
+    "Taşkent",
+    "Aşkabat"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Aşkabat.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-671",
+   "q": "Türklere ait en eski kültür merkezi olarak kabul edilen kültür hangisidir?",
+   "choices": [
+    "Afanesyova",
+    "Andronova",
+    "Karasuk",
+    "Anav",
+    "Tagar"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Afanesyova.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-672",
+   "q": "Afanesyova Kültürü hangi dağların güneybatısında, Minusinsk'te bulunur?",
+   "choices": [
+    "Kingan",
+    "Hindikuş",
+    "Altay-Sayan Dağları",
+    "Karanlık Dağlar",
+    "Ural"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Altay-Sayan Dağları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-673",
+   "q": "Afanesyova kültürünün daha geniş alana yayılmış ve gelişmiş hâli hangisidir?",
+   "choices": [
+    "Tagar",
+    "Andronova",
+    "Karakum",
+    "Anav",
+    "Karasuk"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Andronova.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-674",
+   "q": "Andronova Kültürü hangi dolaylarda bulunur?",
+   "choices": [
+    "Orhun",
+    "İdil",
+    "Seyhun",
+    "Amuderya",
+    "Yenisey"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Yenisey.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-675",
+   "q": "Dünyanın birçok bölgesinden daha erken demir madenini işleyen kültür hangisidir?",
+   "choices": [
+    "Karasuk",
+    "Tagar",
+    "Afanesyova",
+    "Andronova",
+    "Anav"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Karasuk.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-676",
+   "q": "Karasuk Kültürü adını hangi nehirden almıştır?",
+   "choices": [
+    "Karasuk Nehri (Yenisey'in bir kolu)",
+    "İdil Nehri",
+    "Seyhun Nehri",
+    "Orhun Nehri",
+    "Tuna Nehri"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Karasuk Nehri (Yenisey'in bir kolu).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-677",
+   "q": "Türk kültürlerinin gelişmiş ve sentezlenmiş hâli olan, mensuplarına Altaylılar da denen kültür hangisidir?",
+   "choices": [
+    "Anav",
+    "Afanesyova",
+    "Andronova",
+    "Karasuk",
+    "Tagar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Tagar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-678",
+   "q": "Otağ şeklinde ağaç evler hangi kültürün eserleri arasındadır?",
+   "choices": [
+    "Anav",
+    "Karasuk",
+    "Andronova",
+    "Tagar",
+    "Afanesyova"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Tagar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-679",
+   "q": "Anav Kültürü hangi tarihler arasındadır?",
+   "choices": [
+    "MÖ 700 - MÖ 300",
+    "MÖ 1200 - MÖ 700",
+    "MÖ 1700 - MÖ 1200",
+    "MÖ 4000 - MÖ 1000",
+    "MÖ 2500 - MÖ 1700"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: MÖ 4000 - MÖ 1000.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-680",
+   "q": "Afanesyova Kültürü hangi tarihler arasındadır?",
+   "choices": [
+    "MÖ 1700 - MÖ 1200",
+    "MÖ 2500 - MÖ 1700",
+    "MÖ 4000 - MÖ 1000",
+    "MÖ 1200 - MÖ 700",
+    "MÖ 700 - MÖ 300"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: MÖ 2500 - MÖ 1700.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-681",
+   "q": "Tagar Kültürü hangi tarihler arasındadır?",
+   "choices": [
+    "MÖ 1700 - MÖ 1200",
+    "MÖ 2500 - MÖ 1700",
+    "MÖ 1200 - MÖ 700",
+    "MÖ 700 - MÖ 300",
+    "MÖ 4000 - MÖ 1000"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: MÖ 700 - MÖ 300.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-682",
+   "q": "Konargöçerlik neye bağlı olarak mevsimlere göre yer değiştirmedir?",
+   "choices": [
+    "Dini inançlara",
+    "Vergilere",
+    "Coğrafi ve ekonomik şartlara",
+    "Savaşlara",
+    "Hükümdar emrine"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Coğrafi ve ekonomik şartlara.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-683",
+   "q": "Konargöçer Türklerin en önemli geçim kaynağı nedir?",
+   "choices": [
+    "Ticaret",
+    "Hayvancılık",
+    "Madencilik",
+    "Tarım",
+    "Balıkçılık"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Hayvancılık.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-684",
+   "q": "Türklerin en çok yetiştirdiği hayvanlar hangileridir?",
+   "choices": [
+    "Keçi, tavuk ve köpek",
+    "At, sığır ve koyun",
+    "Deve, katır ve eşek",
+    "At, deve ve keçi",
+    "Sığır, eşek ve domuz"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: At, sığır ve koyun.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-685",
+   "q": "Ak Hunlar (Eftalitler) hangi coğrafyaya göç etmiştir?",
+   "choices": [
+    "Kafkaslar",
+    "Avrupa",
+    "Balkanlar",
+    "Afganistan ve Kuzey Hindistan",
+    "Güney Rusya"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Afganistan ve Kuzey Hindistan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-686",
+   "q": "Ogurlar 461-465 yıllarında nereden nereye göç etmiştir?",
+   "choices": [
+    "Hazar'dan Anadolu'ya",
+    "Orhun'dan Avrupa'ya",
+    "Aral'dan Kafkaslara",
+    "Güneybatı Sibirya'dan Güney Rusya'ya",
+    "Karadeniz'den Balkanlara"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Güneybatı Sibirya'dan Güney Rusya'ya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-687",
+   "q": "Sabarlar hangi bölgeden Kafkaslara göç etmiştir?",
+   "choices": [
+    "Orhun bölgesinden",
+    "Güney Sibirya'dan",
+    "Karadeniz'in kuzeyinden",
+    "Aral Gölü'nün kuzeyinden",
+    "Hazar'ın güneyinden"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Aral Gölü'nün kuzeyinden.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-688",
+   "q": "Avarlar hangi yüzyılın ortalarında Batı Türkistan'dan Orta Avrupa'ya göç etmiştir?",
+   "choices": [
+    "IX. yüzyıl",
+    "II. yüzyıl",
+    "XI. yüzyıl",
+    "VI. yüzyıl",
+    "IV. yüzyıl"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: VI. yüzyıl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-689",
+   "q": "Bulgarlar hangi yıldan sonra Karadeniz kuzeyinden Balkanlar'a ve Volga kıyılarına göç etmiştir?",
+   "choices": [
+    "375",
+    "461",
+    "840",
+    "668",
+    "830"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: 668.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-690",
+   "q": "Macarlar hangi yıldan sonra Kafkasların kuzeyinden Orta Avrupa'ya göç etmiştir?",
+   "choices": [
+    "375",
+    "668",
+    "830",
+    "840",
+    "461"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: 830.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-691",
+   "q": "Uygurlar 840'ı takip eden yıllarda nereye göç etmiştir?",
+   "choices": [
+    "Avrupa'ya",
+    "Balkanlar'a",
+    "Anadolu'ya",
+    "Orhun bölgesinden İç Asya'ya",
+    "İran'a"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Orhun bölgesinden İç Asya'ya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-692",
+   "q": "Oğuzlar X. ve XI. yüzyılda göçle hangi bölgelere ulaşmıştır?",
+   "choices": [
+    "Seyhun kıyıları, İran ve Anadolu",
+    "Güney Rusya",
+    "Çin ve Moğolistan",
+    "Afganistan ve Hindistan",
+    "Balkanlar ve Macaristan"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Seyhun kıyıları, İran ve Anadolu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-693",
+   "q": "Aşağıdakilerden hangisi göçün sebeplerinden biri değildir?",
+   "choices": [
+    "İklim değişimi",
+    "Dış baskılar (Çin ve Moğol)",
+    "Hızlı nüfus artışı",
+    "Salgın hastalıklar",
+    "Matbaanın icadı"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Matbaanın icadı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-694",
+   "q": "Aşağıdakilerden hangisi göçün sonuçlarından biridir?",
+   "choices": [
+    "Yazılı edebiyat gelişmiştir",
+    "Türk devletleri tek merkezde toplanmıştır",
+    "Toprak mülkiyeti gelişmiştir",
+    "Türk tarihini bütünlük içinde incelemek zorlaşmıştır",
+    "Sosyal sınıflar oluşmuştur"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Türk tarihini bütünlük içinde incelemek zorlaşmıştır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-695",
+   "q": "Sözlü edebiyat ürünlerine örnek hangisidir?",
+   "choices": [
+    "Mesnevi",
+    "Destan, sav, sagu",
+    "Roman",
+    "Hikâye-i Rumî",
+    "Kitabe"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Destan, sav, sagu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-696",
+   "q": "Hazar Denizi adını hangi topluluktan almıştır?",
+   "choices": [
+    "Bulgarlar",
+    "Sabirler",
+    "Avarlar",
+    "Hazarlar",
+    "Peçenekler"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Hazarlar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
+  },
+  {
+   "id": "th-697",
+   "q": "Büyük Bulgar Devleti'nin yıkılmasından sonra 680'de İdil Bulgar Devleti'ni kim kurmuştur?",
+   "choices": [
+    "Boris Han",
+    "Attila",
+    "Han Kubrat",
+    "Asparuh",
+    "Otuz-Ogurlar'dan bir grup"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Otuz-Ogurlar'dan bir grup.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/tarih2.pdf (MEB EKPSS Lisans Tarih, İslamiyet Öncesi Türk Tarihi: Avrasya'da ilk Türk izleri, kültür merkezleri, göçler)"
   }
  ]
 }
