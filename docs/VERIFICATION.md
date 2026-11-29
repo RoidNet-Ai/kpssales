@@ -213,3 +213,6 @@ Removed 241 duplicate stems (238 ales_sayisal copies of matematik stems, 2 turkc
 
 ## Pass 6n
 52 tarih questions from MEB EKPSS tarih1.pdf (Turgis/Kirgiz/Karluk, Anadolu goc ve ilk beylikler, Turkiye Selcuklulari savaslari). Facts only from opened page text.
+
+## Pass 6o
+34 tarih questions from MEB EKPSS tarih1.pdf (Turkiye Selcuklu devlet yonetimi, ordu, sosyal ve ekonomik hayat, kultur). Facts only from opened page text.
