@@ -174,3 +174,6 @@ New screen lib/features/flashcards: Leitner boxes (0/1/3/7/14/30 days) over non-
 
 ## Pass 6b (cografya cg-145.., Nov 29)
 34 items from the opened MGM page mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf (hava kütleleri, karasal alt tipleri, Akdeniz, Marmara; sıcaklık, yağış ve oran değerleri as printed there, 'MGM metnine göre').
+
+## Pass 6c (tarih, Nov 29)
+15 definitional items from the opened MEB page orgm.meb.gov.tr/ekpssmebozel/.../ataturkilkeleri2.pdf (prose only; its bullet lists are column-scrambled in text extraction so no list-position facts were used).
