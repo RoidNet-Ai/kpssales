@@ -195,3 +195,6 @@ Questions from orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.p
 
 ## Pass 6i (tarih, Osmanlı Yükselme Dönemi)
 +44 questions from the MEB EKPSS Osmanlı Yükselme Dönemi PDF (orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odyukselmedonemi2/files/downloads/odyukselmedonemi2.pdf): Fatih dönemi, İstanbul fethi, II. Bayezid, Cem Sultan, Osmanlı-Memlük. Facts stated on the pages read.
+
+## Pass 6j (tarih, XVIII. yüzyıl)
++44 questions from the MEB EKPSS XVIII. Yüzyılda Osmanlı Devleti PDF (orgm.meb.gov.tr/ekpssmebozel/content/magazines/flipbook/tar/odgerilemedonemi2/files/downloads/odgerilemedonemi2.pdf): antlaşmalar, Lale Devri, III. Mustafa ve I. Mahmut ıslahatları, Napolyon Mısır. Facts stated on the pages read.
