@@ -177,3 +177,6 @@ New screen lib/features/flashcards: Leitner boxes (0/1/3/7/14/30 days) over non-
 
 ## Pass 6c (tarih, Nov 29)
 15 definitional items from the opened MEB page orgm.meb.gov.tr/ekpssmebozel/.../ataturkilkeleri2.pdf (prose only; its bullet lists are column-scrambled in text extraction so no list-position facts were used).
+
+## Pass 6d (cografya, Nov 29)
+41 items from the opened MEB EKPSS Coğrafya book (orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf, first ~55k characters: matematik konum, özel konum, meridyen/boylam, yerel saat, 21 Mart/21 Haziran/23 Eylül). 21 Aralık items were not written because that part of the text was not read.

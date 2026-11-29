@@ -2296,6 +2296,580 @@
    "answer": 2,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Klimatoloji.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
+  },
+  {
+   "id": "cg-179",
+   "q": "Türkiye hangi enlemler arasında yer alır?",
+   "choices": [
+    "30° - 36° kuzey enlemleri",
+    "36° - 42° güney enlemleri",
+    "42° - 48° kuzey enlemleri",
+    "26° - 45° kuzey enlemleri",
+    "36° - 42° kuzey enlemleri"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 36° - 42° kuzey enlemleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-180",
+   "q": "Türkiye hangi boylamlar arasında yer alır?",
+   "choices": [
+    "30° - 50° doğu boylamları",
+    "26° - 45° doğu boylamları",
+    "36° - 42° doğu boylamları",
+    "26° - 45° batı boylamları",
+    "20° - 40° doğu boylamları"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 26° - 45° doğu boylamları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-181",
+   "q": "Türkiye hangi yarım kürede yer alır (enlem bakımından)?",
+   "choices": [
+    "Güney Yarım Küre",
+    "Ekvator üzerinde",
+    "Hem kuzey hem güney",
+    "Kutup bölgesinde",
+    "Kuzey Yarım Küre"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Kuzey Yarım Küre.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-182",
+   "q": "Türkiye hangi enlem kuşağında yer aldığı için dört mevsimi belirgin yaşar?",
+   "choices": [
+    "Alçak enlemler",
+    "Dönenceler arası",
+    "Orta enlemler",
+    "Ekvatoral kuşak",
+    "Kutup enlemleri"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Orta enlemler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-183",
+   "q": "MEB metnine göre Türkiye'nin kuzeyi ile güneyi arasındaki kuş uçumu uzaklık kaç km'dir?",
+   "choices": [
+    "111",
+    "666",
+    "76",
+    "1050",
+    "1565"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 666.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-184",
+   "q": "MEB metnine göre Türkiye'nin doğusu ile batısı arasındaki yerel saat farkı kaç dakikadır?",
+   "choices": [
+    "111",
+    "60",
+    "40",
+    "66",
+    "76"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 76.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-185",
+   "q": "Türkiye hangi saat dilimlerinde yer alır?",
+   "choices": [
+    "Yalnızca 2. saat dilimi",
+    "2. ve 3. saat dilimleri",
+    "1. ve 2. saat dilimleri",
+    "Yalnızca 3. saat dilimi",
+    "3. ve 4. saat dilimleri"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 2. ve 3. saat dilimleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-186",
+   "q": "Her bir derecelik boylam arasındaki yerel saat farkı kaç dakikadır?",
+   "choices": [
+    "60",
+    "1",
+    "2",
+    "15",
+    "4"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 4.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-187",
+   "q": "Aynı boylam üzerindeki tüm noktalarda yerel saat nasıldır?",
+   "choices": [
+    "Kuzeye gidildikçe ileridir",
+    "Farklıdır",
+    "Aynıdır",
+    "Güneye gidildikçe ileridir",
+    "Enleme göre değişir"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Aynıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-188",
+   "q": "Güneş bir boylamın tam karşısında ise o boylamda yerel saat kaçtır?",
+   "choices": [
+    "00.00",
+    "12.00",
+    "18.00",
+    "14.00",
+    "06.00"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 12.00.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-189",
+   "q": "Bir boylamın daha doğusundaki boylamda yerel saat nasıldır?",
+   "choices": [
+    "Daha ileridir",
+    "Daha geridir",
+    "Aynıdır",
+    "12.00'dir",
+    "Gece yarısıdır"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Daha ileridir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-190",
+   "q": "30° doğu boylamında yerel saat 8.40 iken 15° doğu boylamında yerel saat kaçtır?",
+   "choices": [
+    "8.40",
+    "6.40",
+    "7.40",
+    "9.40",
+    "8.00"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 7.40.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-191",
+   "q": "28° doğu meridyenindeki Balıkesir'de yerel saat 14.00 iken 43° doğu meridyeni üzerindeki Ağrı'da yerel saat kaçtır?",
+   "choices": [
+    "14.00",
+    "16.00",
+    "13.00",
+    "15.00",
+    "15.30"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 15.00.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-192",
+   "q": "Başlangıç meridyeni hangi gözlemevinin bulunduğu yerden geçer?",
+   "choices": [
+    "İngiltere'deki Greenwich Gözlemevi",
+    "Pulkovo Gözlemevi",
+    "Roma Gözlemevi",
+    "Paris Gözlemevi",
+    "Kandilli Rasathanesi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: İngiltere'deki Greenwich Gözlemevi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-193",
+   "q": "Başlangıç meridyeninin doğusundaki kısma ne ad verilir?",
+   "choices": [
+    "Doğu Yarım Küre",
+    "Ekvatoral bölge",
+    "Güney Yarım Küre",
+    "Batı Yarım Küre",
+    "Kuzey Yarım Küre"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Doğu Yarım Küre.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-194",
+   "q": "Ardışık iki meridyen yayı arasındaki mesafe Ekvator çizgisi üzerinde yaklaşık kaç km'dir?",
+   "choices": [
+    "360",
+    "666",
+    "76",
+    "111",
+    "40"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 111.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-195",
+   "q": "Dünya üzerinde toplam kaç tane meridyen yayı vardır?",
+   "choices": [
+    "360",
+    "90",
+    "180",
+    "181",
+    "720"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 360.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-196",
+   "q": "Meridyenler Ekvator'dan kutuplara doğru gidildikçe aralarındaki mesafe nasıl değişir?",
+   "choices": [
+    "Ekvator'da sıfırdır",
+    "Değişmez",
+    "Artar",
+    "Azalır",
+    "Önce artar sonra azalır"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Azalır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-197",
+   "q": "Meridyen yaylarının boyları nasıldır?",
+   "choices": [
+    "Birbirine eşittir",
+    "Ekvator'da en kısadır",
+    "Kutuplarda en uzundur",
+    "Kuzeye gidildikçe kısalır",
+    "Enleme göre değişir"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Birbirine eşittir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-198",
+   "q": "Meridyen yayları nerede birleşir?",
+   "choices": [
+    "Hiçbir yerde birleşmez",
+    "Dönencelerde",
+    "Kutup noktalarında",
+    "Başlangıç meridyeninde",
+    "Ekvator'da"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Kutup noktalarında.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-199",
+   "q": "Bir meridyen yayını 180'e tamamlayan diğer yarım küredeki meridyene ne ad verilir?",
+   "choices": [
+    "Ekinoks",
+    "Başlangıç meridyeni",
+    "Dönence",
+    "Anti meridyen",
+    "Paralel"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Anti meridyen.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-200",
+   "q": "30° doğu meridyeninin anti meridyeni hangisidir?",
+   "choices": [
+    "180° meridyeni",
+    "60° batı meridyeni",
+    "150° batı meridyeni",
+    "30° batı meridyeni",
+    "150° doğu meridyeni"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 150° batı meridyeni.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-201",
+   "q": "Boylam nedir?",
+   "choices": [
+    "Bir yerin Ekvator'a uzaklığı",
+    "Bir yerin deniz seviyesinden yüksekliği",
+    "İki meridyen arası km",
+    "Paralel daire boyu",
+    "Bir yerin başlangıç meridyenine uzaklığının açı cinsinden değeridir"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Bir yerin başlangıç meridyenine uzaklığının açı cinsinden değeridir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-202",
+   "q": "Türkiye'nin matematik (mutlak) konumu aşağıdakilerden hangisini ifade eder?",
+   "choices": [
+    "Kıtalara göre konumunu",
+    "Yer şekillerine göre konumunu",
+    "Komşularına göre konumunu",
+    "Enlem ve boylam değerlerine göre konumunu",
+    "Denizlere göre konumunu"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Enlem ve boylam değerlerine göre konumunu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-203",
+   "q": "Türkiye'nin özel (göreceli) konumunun sağladığı katkılardan biri hangisidir?",
+   "choices": [
+    "Ada ülkesi olması",
+    "Asya, Afrika ve Avrupa kıtalarının birbirine en yakın olduğu yerde bulunması",
+    "Kutup bölgesinde yer alması",
+    "Ekvator'a yakın olması",
+    "Her iki yarım küre üzerinde olması"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Asya, Afrika ve Avrupa kıtalarının birbirine en yakın olduğu yerde bulunması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-204",
+   "q": "Türkiye'nin özel konumuna bağlı olarak hangisi avantajdır?",
+   "choices": [
+    "Tek denize kıyısı olması",
+    "Hiç komşusu olmaması",
+    "Ekvator'a yakın olması",
+    "Okyanuslara kıyısı olması",
+    "Orta Doğu enerji kaynaklarına sahip ülkelerle sınır komşusu olması"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Orta Doğu enerji kaynaklarına sahip ülkelerle sınır komşusu olması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-205",
+   "q": "MEB metnine göre Türkiye hangi tür ülkedir (denizlerle çevrili olması bakımından)?",
+   "choices": [
+    "Karalarla çevrili ülke",
+    "Ada ülkesi",
+    "Dört tarafı denizlerle çevrili",
+    "Üç tarafı denizlerle çevrili bir yarımada ülkesi",
+    "Okyanuslara kıyısı olan ülke"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Üç tarafı denizlerle çevrili bir yarımada ülkesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-206",
+   "q": "Türkiye'nin jeolojik olarak genç oluşumlu olmasının sonuçlarından biri hangisidir?",
+   "choices": [
+    "Düz arazi fazlalığı",
+    "Deprem riskinin fazla olması",
+    "Sıcak su kaynaklarının az olması",
+    "Depremsiz olması",
+    "Yer şekillerinin tek tip olması"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Deprem riskinin fazla olması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-207",
+   "q": "Türkiye'de aynı anda farklı iklim özelliklerinin etkili olmasının sonucu hangisidir?",
+   "choices": [
+    "Yalnızca bozkır",
+    "Tek tip bitki örtüsü",
+    "Tarım ürünü çeşitliliğinin fazla olması",
+    "Turizmin olmaması",
+    "Tarım ürününün az olması"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Tarım ürünü çeşitliliğinin fazla olması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-208",
+   "q": "Güneşin bir noktaya tam karşısında olduğu andan tekrar aynı noktanın karşısına gelmesine kadar geçen süre kaç saattir?",
+   "choices": [
+    "12",
+    "24",
+    "18",
+    "6",
+    "48"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 24.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-209",
+   "q": "21 Mart'ta hangi mevsim başlar (Kuzey Yarım Küre)?",
+   "choices": [
+    "Hiçbiri",
+    "Kış",
+    "İlkbahar",
+    "Sonbahar",
+    "Yaz"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: İlkbahar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-210",
+   "q": "21 Mart'ta gece ve gündüz süreleri nasıldır?",
+   "choices": [
+    "Gece en uzundur",
+    "Kuzeyde gece uzundur",
+    "Eşittir",
+    "Gündüz en uzundur",
+    "Gündüz kısadır"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Eşittir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-211",
+   "q": "21 Haziran'da Kuzey Yarım Küre'de hangi mevsim başlar?",
+   "choices": [
+    "Hiçbiri",
+    "Yaz",
+    "Kış",
+    "Sonbahar",
+    "İlkbahar"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Yaz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-212",
+   "q": "En uzun gündüz Kuzey Yarım Küre'de hangi tarihte yaşanır?",
+   "choices": [
+    "23 Eylül",
+    "21 Haziran",
+    "21 Mart",
+    "21 Aralık",
+    "1 Ocak"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 21 Haziran.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-213",
+   "q": "21 Haziran'da Güneş ışınlarının geliş açısı ve gölge boyu Türkiye'de nasıldır?",
+   "choices": [
+    "Geliş açısı en küçük, gölge en uzundur",
+    "Değişmez",
+    "Her ikisi de en büyüktür",
+    "Her ikisi de en küçüktür",
+    "Geliş açısı en büyük, gölge boyu en kısadır"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Geliş açısı en büyük, gölge boyu en kısadır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-214",
+   "q": "21 Haziran'da kuzeye doğru gittikçe gündüz süresi nasıl değişir?",
+   "choices": [
+    "Uzar",
+    "Sıfır olur",
+    "Gece uzar",
+    "Kısalır",
+    "Değişmez"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Uzar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-215",
+   "q": "23 Eylül'de hangi mevsim başlar (Kuzey Yarım Küre)?",
+   "choices": [
+    "İlkbahar",
+    "Kış",
+    "Hiçbiri",
+    "Yaz",
+    "Sonbahar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Sonbahar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-216",
+   "q": "23 Eylül'den sonra gece ve gündüz süreleri nasıl değişir?",
+   "choices": [
+    "Gece kısalır",
+    "Gündüz sabit kalır",
+    "Değişmez",
+    "Gündüzler uzar",
+    "Geceler gündüzlerden uzun hâle gelir"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Geceler gündüzlerden uzun hâle gelir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-217",
+   "q": "Kuzeye gidildikçe Güneş ışınlarının yere düşme açısı nasıl değişir?",
+   "choices": [
+    "Önce artar",
+    "Artar",
+    "Ekvator'da sıfırdır",
+    "Değişmez",
+    "Azalır"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Azalır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-218",
+   "q": "Kuzeye gidildikçe cisimlerin gölge boyu nasıl değişir?",
+   "choices": [
+    "Sıfırlanır",
+    "Kısalır",
+    "Değişmez",
+    "Kutupta kaybolur",
+    "Uzar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Uzar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-219",
+   "q": "Güney yönünden kuzey yönüne gidildikçe sıcaklık nasıl değişir?",
+   "choices": [
+    "Rakıma bağlı değişir",
+    "Artar",
+    "Enleme bağlı olarak azalır",
+    "Boylama bağlı artar",
+    "Değişmez"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Enleme bağlı olarak azalır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   }
  ]
 }
