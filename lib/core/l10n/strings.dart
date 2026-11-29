@@ -227,7 +227,7 @@ class Strings {
       'paywallSub': 'Ücretsiz sürümde temel çalışma ve günde bir deneme var. Pro sınırları kaldırır.',
       'paywallB1': 'Sınırsız deneme sınavı',
       'paywallB2': 'Hatalarından oluşan eksik konu çalışması',
-      'paywallB3': 'Reklamları kaldır',
+      'paywallB3': 'Geliştirmeye destek olur',
       'paywallB4': 'Her şey çevrimdışı çalışır',
       'plansUnavailable': 'Planlar yüklenemedi. Bağlantını kontrol edip tekrar dene.',
       'perWeek': 'Haftada {price}',

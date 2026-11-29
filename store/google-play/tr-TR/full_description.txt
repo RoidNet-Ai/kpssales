@@ -1,5 +1,5 @@
 📚 KPSS ve ALES için sade bir çalışma arkadaşı
-KPSS ALES Deneme ve Soru, sınava hazırlanırken her gün açıp birkaç soru çözmek, arada bir süreli deneme sınavına girmek ve yanlışlarını unutmadan tekrar etmek isteyenler için hazırlandı. Reklamla dolu listeler ya da dağınık PDF'ler yerine tek bir yerde konu konu KPSS soru çözebilir, ALES çalışabilir ve neyi ne kadar bildiğini görebilirsin. Uygulamadaki bütün sorular bu uygulama için özgün olarak yazıldı; ÖSYM sorularından alınmadı.
+KPSS ALES Deneme ve Soru, sınava hazırlanırken her gün açıp birkaç soru çözmek, arada bir süreli deneme sınavına girmek ve yanlışlarını unutmadan tekrar etmek isteyenler için hazırlandı. Dağınık PDF'ler yerine tek bir yerde konu konu KPSS soru çözebilir, ALES çalışabilir ve neyi ne kadar bildiğini görebilirsin. Uygulamadaki bütün sorular bu uygulama için özgün olarak yazıldı; ÖSYM sorularından alınmadı.
 
 🎯 Konu konu soru çözme
 Türkçe, Matematik, Tarih, Coğrafya ve Vatandaşlık konularında ayrı ayrı çalışabilirsin. Önce kısa ders notunu okuyup sonra o konunun sorularına geçmek istersen sıralama sana kalmış. Her sorunun altında doğru cevabın neden doğru olduğunu anlatan bir açıklama var, böylece yanlış yaptığında da ne öğrendiğini hemen görürsün. Aradığın bir konu ya da kelime varsa arama ekranından o soruya doğrudan gidebilir, önemli bulduğun soruları kaydedip sonra dönebilirsin.
