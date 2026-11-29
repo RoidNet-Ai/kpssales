@@ -30,6 +30,7 @@ class _QuizPageState extends ConsumerState<QuizPage> {
   late final Stopwatch _watch;
   Timer? _timer;
   int? _secondsLeft;
+  bool _finishing = false;
 
   @override
   void initState() {
@@ -46,8 +47,10 @@ class _QuizPageState extends ConsumerState<QuizPage> {
       _secondsLeft = limit;
       _timer = Timer.periodic(const Duration(seconds: 1), (t) {
         if (!mounted) return;
-        setState(() => _secondsLeft = (_secondsLeft ?? 1) - 1);
-        if ((_secondsLeft ?? 1) <= 0) _finish();
+        // Wall-clock based so time spent in the background still counts.
+        final left = limit - _watch.elapsed.inSeconds;
+        setState(() => _secondsLeft = left < 0 ? 0 : left);
+        if (left <= 0 && !_finishing) _finish();
       });
     }
   }
@@ -101,6 +104,8 @@ class _QuizPageState extends ConsumerState<QuizPage> {
   }
 
   Future<void> _finish() async {
+    if (_finishing) return;
+    _finishing = true;
     _timer?.cancel();
     final outcome = QuizOutcome(
       config: config,
