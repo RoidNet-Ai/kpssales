@@ -166,3 +166,8 @@ All from the opened MGM page Turkiye Iklim Siniflandirmasi (mgm.gov.tr/FILES/gen
 12 Türkçe (tr-156+ range) on yazım kuralları, each rule read on the opened tdk.gov.tr pages: ki and da/de, büyük harf, kısaltmalar.
 ## Pass 5q (vatandaşlık vt-133..156, Nov 28 night)
 24 questions on Anayasa m. 10, 13, 17, 21, 23, 24, 30, 33, 34, 36, 40, 42, 46, 50, 51, 58, 59, 61, 62, 63, 67, 68. Each fact was read in the opened Anayasa text at anayasa.gov.tr/tr/mevzuat/anayasa/ (the page text was cut at about m. 68 by the fetch limit, so nothing beyond it was used). Dedupe: checked exact question text and ID against the existing 122 items; ID and choice uniqueness audited by script. Answers are Turkish constitution text as printed there; questions avoid details the text does not state.
+
+## Pass 6a (tarih, Atatürk ilkeleri, Nov 29)
+45 items from the opened MEB page orgm.meb.gov.tr/ekpssmebozel/.../ataturkilkeleri.pdf (read in full). Two items I drafted were dropped because the page gives no single year for them (Teşvik-i Sanayi appears under two years; the 'Devletin dini İslam'dır' removal has no year).
+## Flashcards
+New screen lib/features/flashcards: Leitner boxes (0/1/3/7/14/30 days) over non-generated questions, state in SharedPreferences. Puan calculator not built: no official ÖSYM coefficient table found on osym.gov.tr pages opened (KPSS puan türleri duyuru and 2026 kılavuz page list no formulas).

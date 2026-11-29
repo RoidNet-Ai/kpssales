@@ -2940,6 +2940,636 @@
    "answer": 2,
    "explanation": "TBMM sayfası: 4695 sayılı Kanunla Anayasanın dili tamamen Türkçeleştirilmiş, Teşkilatı Esasiye Kanunu 'Anayasa' adını almıştır.",
    "source": "Resmi kurum sayfası · tbmm.gov.tr/anayasa/yirmi-dort-teskilati-esasiye-kanunu"
+  },
+  {
+   "id": "th-243",
+   "q": "Atatürkçü düşünce sisteminin dayanağı olan en temel ilke hangisidir?",
+   "choices": [
+    "Halkçılık",
+    "İnkılapçılık",
+    "Laiklik",
+    "Cumhuriyetçilik",
+    "Devletçilik"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Cumhuriyetçilik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-244",
+   "q": "Cumhuriyetçilik ilkesinin temel felsefesi hangisidir?",
+   "choices": [
+    "Hanedan hâkimiyeti",
+    "Din birliği",
+    "Millî egemenlik anlayışı",
+    "Devlet ekonomisi",
+    "Sınıf çatışması"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Millî egemenlik anlayışı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-245",
+   "q": "Aşağıdakilerden hangisi cumhuriyetçilik ilkesi doğrultusunda yapılan inkılaplardandır?",
+   "choices": [
+    "Türk Dil Kurumu'nun kurulması",
+    "Soyadı Kanunu",
+    "Halifeliğin kaldırılması",
+    "Kabotaj Kanunu",
+    "Sümerbank'ın kurulması"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Halifeliğin kaldırılması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-246",
+   "q": "Aşağıdakilerden hangisi cumhuriyetçilik ilkesi doğrultusunda yapılmıştır?",
+   "choices": [
+    "Teşvik-i Sanayi Kanunu",
+    "Aşar vergisinin kaldırılması",
+    "Medreselerin kapatılması",
+    "Gümrük Koruma Kanunu",
+    "Kadınlara seçme ve seçilme hakkı verilmesi"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Kadınlara seçme ve seçilme hakkı verilmesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-247",
+   "q": "Atatürk'ün cumhuriyet düşüncesini özetleyen sözü hangisidir?",
+   "choices": [
+    "Ne mutlu Türküm diyene",
+    "Muhtaç olduğun kudret damarlarındaki asil kandadır",
+    "Hürriyet ve istiklal benim karakterimdir",
+    "Hâkimiyet kayıtsız şartsız milletindir",
+    "Yurtta sulh, cihanda sulh"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Hâkimiyet kayıtsız şartsız milletindir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-248",
+   "q": "Atatürk'ün 'Ne mutlu Türküm diyene' sözü hangi ilkeyle ilgilidir?",
+   "choices": [
+    "Milliyetçilik",
+    "Laiklik",
+    "Halkçılık",
+    "Cumhuriyetçilik",
+    "Devletçilik"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Milliyetçilik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-249",
+   "q": "Atatürk milliyetçiliği için hangisi doğrudur?",
+   "choices": [
+    "Yalnızca dine dayanır",
+    "Yalnızca ırka dayanır",
+    "Yalnızca dile dayanır",
+    "Ayrıştırıcıdır",
+    "Ayrıştırıcı değil bütünleştiricidir"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Ayrıştırıcı değil bütünleştiricidir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-250",
+   "q": "Aşağıdakilerden hangisi milliyetçilik ilkesi doğrultusunda yapılan inkılaplardandır?",
+   "choices": [
+    "Medeni Kanun",
+    "Harf inkılabı",
+    "Tekke ve zaviyelerin kapatılması",
+    "Kıyafet Kanunu",
+    "Kapitülasyonların kaldırılması"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Kapitülasyonların kaldırılması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-251",
+   "q": "Türk Tarih Kurumu hangi yıl kurulmuştur (MEB Atatürk İlkeleri metnine göre)?",
+   "choices": [
+    "1934",
+    "1931",
+    "1929",
+    "1926",
+    "1923"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1931.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-252",
+   "q": "Türk Dil Kurumu hangi yıl kurulmuştur (MEB Atatürk İlkeleri metnine göre)?",
+   "choices": [
+    "1923",
+    "1932",
+    "1930",
+    "1936",
+    "1928"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1932.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-253",
+   "q": "Kabotaj Kanunu hangi yıl çıkarılmıştır?",
+   "choices": [
+    "1929",
+    "1924",
+    "1926",
+    "1930",
+    "1923"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1926.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-254",
+   "q": "Gümrük Koruma Kanunu hangi yıl çıkarılmıştır?",
+   "choices": [
+    "1926",
+    "1930",
+    "1929",
+    "1934",
+    "1923"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1929.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-255",
+   "q": "Reji İdaresi (Tütün Tekeli) hangi yıl kaldırılmıştır?",
+   "choices": [
+    "1923",
+    "1929",
+    "1930",
+    "1934",
+    "1925"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1929.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-256",
+   "q": "Türk Parasını Koruma Kanunu hangi yıl çıkarılmıştır?",
+   "choices": [
+    "1926",
+    "1923",
+    "1930",
+    "1929",
+    "1932"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1930.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-257",
+   "q": "İzmir İktisat Kongresi hangi yıl toplanmıştır?",
+   "choices": [
+    "1920",
+    "1925",
+    "1930",
+    "1923",
+    "1921"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1923.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-258",
+   "q": "İstiklal Marşı hangi yıl kabul edilmiştir?",
+   "choices": [
+    "1923",
+    "1921",
+    "1920",
+    "1922",
+    "1924"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1921.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-259",
+   "q": "Halkçılık ilkesine göre aşağıdakilerden hangisi esastır?",
+   "choices": [
+    "Sınıf ayrıcalıkları",
+    "Herkesin kanun önünde eşitliği ve hiçbir kişiye ayrıcalık tanınmaması",
+    "Tek parti yönetimi",
+    "Devletin her sektörde tekel olması",
+    "Dinî otoritenin yönetime katılması"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Herkesin kanun önünde eşitliği ve hiçbir kişiye ayrıcalık tanınmaması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-260",
+   "q": "Halkçılık ilkesi hangi iki ilkenin ortak sonucudur?",
+   "choices": [
+    "Laiklik ve devletçilik",
+    "Devletçilik ve inkılapçılık",
+    "Halkçılık ve laiklik",
+    "Cumhuriyetçilik ve milliyetçilik",
+    "Laiklik ve inkılapçılık"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Cumhuriyetçilik ve milliyetçilik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-261",
+   "q": "Aşar vergisi hangi yıl kaldırılmıştır?",
+   "choices": [
+    "1923",
+    "1926",
+    "1925",
+    "1924",
+    "1930"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1925.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-262",
+   "q": "Medeni Kanun hangi yıl kabul edilmiştir?",
+   "choices": [
+    "1934",
+    "1924",
+    "1925",
+    "1928",
+    "1926"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1926.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-264",
+   "q": "Okuma yazma seferberliği ve Millet Mekteplerinin açılması hangi yıl başlamıştır?",
+   "choices": [
+    "1934",
+    "1923",
+    "1928",
+    "1930",
+    "1925"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1928.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-265",
+   "q": "Kadınlara yönetime katılma hakkı hangi yıllar arasında tanınmıştır (MEB metnine göre)?",
+   "choices": [
+    "1940–1945",
+    "1936–1938",
+    "1920–1923",
+    "1930–1934",
+    "1924–1926"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1930–1934.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-266",
+   "q": "Devletçilik ilkesinin temel amacı hangisidir?",
+   "choices": [
+    "Özel sektörü yok etmek",
+    "Tek ekonomik görüşe bağlanmak",
+    "Ülke ekonomisini millî bir yapıya kavuşturarak güçlendirmek",
+    "Dış ticareti yasaklamak",
+    "Tarımı terk etmek"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Ülke ekonomisini millî bir yapıya kavuşturarak güçlendirmek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-267",
+   "q": "MEB metnine göre Atatürk'ün devletçilik anlayışı hangisidir?",
+   "choices": [
+    "Sosyalizm",
+    "Liberalizm",
+    "Serbest piyasacılık",
+    "Herhangi bir ekonomik görüşe bağlı olmayan, Türkiye'ye özgü ılımlı devletçilik",
+    "Tam merkezî planlama"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Herhangi bir ekonomik görüşe bağlı olmayan, Türkiye'ye özgü ılımlı devletçilik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-268",
+   "q": "Birinci Beş Yıllık Kalkınma Planı hangi yıl yapılmıştır?",
+   "choices": [
+    "1938",
+    "1933",
+    "1929",
+    "1930",
+    "1923"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1933.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-269",
+   "q": "Devletçilik ilkesinin uygulanmasını zorunlu kılan ilke hangisidir?",
+   "choices": [
+    "İnkılapçılık",
+    "Laiklik",
+    "Halkçılık",
+    "Cumhuriyetçilik",
+    "Milliyetçilik"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Halkçılık.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-270",
+   "q": "Aşağıdakilerden hangisi devletçilik ilkesi ile ilgili gelişmelerdendir?",
+   "choices": [
+    "Harf inkılabı",
+    "Halifeliğin kaldırılması",
+    "Tevhid-i Tedrisat",
+    "Sümerbank gibi fabrikaların devlet eliyle açılması",
+    "Saltanatın kaldırılması"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Sümerbank gibi fabrikaların devlet eliyle açılması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-271",
+   "q": "Cumhuriyetin ilk yıllarında sanayileşmenin özel sektöre bırakılmasına rağmen gerçekleşmemesinin nedeni hangisidir?",
+   "choices": [
+    "Hammadde bolluğu",
+    "Yüksek vergiler",
+    "Nüfus fazlalığı",
+    "Savaş",
+    "Sermayesizlik"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Sermayesizlik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-272",
+   "q": "Laiklik ilkesinin dar anlamdaki tanımı hangisidir?",
+   "choices": [
+    "Devletin her türlü din, inanç ve mezhep karşısında tarafsız kalması",
+    "Dinin yasaklanması",
+    "Dinî eğitimin kaldırılması",
+    "Dinin devlete hâkim olması",
+    "Yalnızca bir dinin korunması"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Devletin her türlü din, inanç ve mezhep karşısında tarafsız kalması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-273",
+   "q": "Medreselerin kapatılması hangi yıldadır?",
+   "choices": [
+    "1922",
+    "1923",
+    "1928",
+    "1925",
+    "1924"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1925.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-274",
+   "q": "Tekke, zaviye ve türbelerin kapatılması hangi yıldadır?",
+   "choices": [
+    "1925",
+    "1928",
+    "1923",
+    "1924",
+    "1926"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1925.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-275",
+   "q": "Halifeliğin kaldırılması hangi yıldadır?",
+   "choices": [
+    "1924",
+    "1925",
+    "1926",
+    "1923",
+    "1922"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1924.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-276",
+   "q": "Laikliğin 1924 Anayasası'na girmesi hangi yıldadır?",
+   "choices": [
+    "1934",
+    "1930",
+    "1924",
+    "1937",
+    "1928"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1937.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-278",
+   "q": "İnkılapçılık ilkesi neyi esas alır?",
+   "choices": [
+    "Atatürk ilkelerinin korunmasını ve yeni atılımlarla ilerlemeyi",
+    "Her değişikliğe kapalı olmayı",
+    "Yalnızca batıdan taklidi",
+    "Yalnızca ekonomik değişimi",
+    "Eski kurumları aynen sürdürmeyi"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Atatürk ilkelerinin korunmasını ve yeni atılımlarla ilerlemeyi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-279",
+   "q": "İnkılapçılık ilkesinin bütünleyici ilkesi hangisidir?",
+   "choices": [
+    "Devlet tekeli",
+    "Çağdaşlaşma ve Batılılaşma",
+    "Ekonomik kapanma",
+    "Dinî bütünleşme",
+    "Sınıf mücadelesi"
+   ],
+   "answer": 1,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Çağdaşlaşma ve Batılılaşma.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-280",
+   "q": "Atatürk'ün 'Hürriyet ve istiklal benim karakterimdir' sözü hangi temel esasla ilgilidir?",
+   "choices": [
+    "Millî tarih bilinci",
+    "Millî kültür",
+    "Bağımsızlık ve özgürlük",
+    "Çağdaşlaşma",
+    "Millî birlik"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Bağımsızlık ve özgürlük.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-281",
+   "q": "Atatürk, milleti nasıl tanımlamıştır?",
+   "choices": [
+    "Aynı toprakta doğanlar",
+    "Aynı dili konuşanlar",
+    "Aynı dinden olanlar",
+    "Zengin hatıra mirasına sahip, beraber yaşama konusunda ortak arzu ve istekte samimi insanların birleşmesinden meydana gelen cemiyet",
+    "Aynı ırktan insanlar topluluğu"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Zengin hatıra mirasına sahip, beraber yaşama konusunda ortak arzu ve istekte samimi insanların birleşmesinden meydana gelen cemiyet.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-282",
+   "q": "Atatürk'ün 'Büyük davamız en uygar ve en refaha kavuşmuş millet olarak varlığımızı yükseltmektir' sözü hangi temel esasla ilgilidir?",
+   "choices": [
+    "Çağdaşlaşma",
+    "Millî kültür",
+    "Millî tarih bilinci",
+    "Millî birlik",
+    "Millî egemenlik"
+   ],
+   "answer": 0,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Çağdaşlaşma.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-283",
+   "q": "Millî egemenlik nedir?",
+   "choices": [
+    "Egemenliğin dinî önderlere ait olması",
+    "Egemenliğin orduya ait olması",
+    "Egemenliğin bir sınıfa ait olması",
+    "Egemenliğin hükümdara ait olması",
+    "Egemenliğin millete ait olması"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Egemenliğin millete ait olması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-284",
+   "q": "Cumhuriyet yönetiminin esası aşağıdakilerden hangisidir?",
+   "choices": [
+    "Yöneticilerin atanması",
+    "Devlet başkanının hanedandan gelmesi",
+    "Halkın devlet başkanını ve temsilcilerini seçimle işbaşına getirmesi",
+    "Dinî liderlerin seçilmesi",
+    "Yöneticilerin ömür boyu görev yapması"
+   ],
+   "answer": 2,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Halkın devlet başkanını ve temsilcilerini seçimle işbaşına getirmesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-285",
+   "q": "Cumhuriyet'in ilanı hangi tarihte gerçekleşmiştir?",
+   "choices": [
+    "1 Kasım 1922",
+    "3 Mart 1924",
+    "23 Nisan 1920",
+    "29 Ekim 1923",
+    "30 Ağustos 1922"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 29 Ekim 1923.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-286",
+   "q": "Milliyetçilik ilkesine göre dini, dili ne olursa olsun kendini Türk sayan ve Türk olarak yaşayan herkes nedir?",
+   "choices": [
+    "Misafirdir",
+    "Azınlıktır",
+    "Muhacirdir",
+    "Yabancıdır",
+    "Türk'tür"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Türk'tür.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-287",
+   "q": "Aşağıdakilerden hangisi laiklik ilkesi doğrultusunda yapılan inkılaplardandır?",
+   "choices": [
+    "Türk Dil Kurumu'nun kurulması",
+    "Teşvik-i Sanayi Kanunu",
+    "Sümerbank'ın kurulması",
+    "Şer'iyye ve Evkaf Vekâleti'nin kaldırılması",
+    "Kabotaj Kanunu"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Şer'iyye ve Evkaf Vekâleti'nin kaldırılması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-288",
+   "q": "MEB metnine göre dinsel unvanların yasaklanması hangi yıldadır?",
+   "choices": [
+    "1924",
+    "1925",
+    "1928",
+    "1937",
+    "1934"
+   ],
+   "answer": 4,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: 1934.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
+  },
+  {
+   "id": "th-289",
+   "q": "1933'te devletin ekonomik hayata doğrudan girmesini sağlayan gelişme hangisidir?",
+   "choices": [
+    "İzmir İktisat Kongresi",
+    "Aşarın kaldırılması",
+    "Kabotaj Kanunu",
+    "I. Beş Yıllık Kalkınma Planı",
+    "Lozan Antlaşması"
+   ],
+   "answer": 3,
+   "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: I. Beş Yıllık Kalkınma Planı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel (Atatürk İlkeleri, MEB)"
   }
  ]
 }
