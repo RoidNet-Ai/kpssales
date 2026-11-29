@@ -174000,6 +174000,2230 @@
    "source": "Temel matematik kuralları",
    "fixed": true,
    "generated": true
+  },
+  {
+   "id": "as-10876",
+   "q": "Mehmet, Selin'den uzundur. Ali, Zeynep'den uzundur. Zeynep, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Ali",
+    "Selin",
+    "Zeynep",
+    "Ayşe"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Ali > Zeynep > Mehmet > Selin. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10877",
+   "q": "Ayşe, Mehmet'den uzundur. Mehmet, Elif'den uzundur. Ali, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Ali",
+    "Mehmet",
+    "Ayşe",
+    "Elif"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Ali > Ayşe > Mehmet > Elif. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10878",
+   "q": "Ali, Selin'den uzundur. Ayşe, Ali'den uzundur. Selin, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Ali",
+    "Selin",
+    "Mehmet",
+    "Elif"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Ayşe > Ali > Selin > Elif. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10879",
+   "q": "Ali, Ayşe'den uzundur. Selin, Mehmet'den uzundur. Ayşe, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Mehmet",
+    "Ayşe",
+    "Ali",
+    "Zeynep"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Ali > Ayşe > Selin > Mehmet. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10880",
+   "q": "Selin, Elif'den uzundur. Elif, Ayşe'den uzundur. Ayşe, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Ali",
+    "Elif",
+    "Ayşe",
+    "Mehmet"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Selin > Elif > Ayşe > Ali. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10881",
+   "q": "Selin, Ali'den uzundur. Elif, Can'den uzundur. Can, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Selin",
+    "Ayşe",
+    "Can",
+    "Ali"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Elif > Can > Selin > Ali. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10882",
+   "q": "Burak, Can'den uzundur. Can, Elif'den uzundur. Elif, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Selin",
+    "Burak",
+    "Elif",
+    "Ali"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Burak > Can > Elif > Selin. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10883",
+   "q": "Can, Burak'den uzundur. Burak, Ali'den uzundur. Ayşe, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Burak",
+    "Ali",
+    "Mehmet",
+    "Ayşe"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ayşe > Can > Burak > Ali. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10884",
+   "q": "Ali, Burak'den uzundur. Zeynep, Elif'den uzundur. Burak, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Ali",
+    "Burak",
+    "Ayşe",
+    "Elif"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Ali > Burak > Zeynep > Elif. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10885",
+   "q": "Ali, Ayşe'den uzundur. Selin, Zeynep'den uzundur. Ayşe, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Ali",
+    "Ayşe",
+    "Mehmet",
+    "Selin"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Ali > Ayşe > Selin > Zeynep. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10886",
+   "q": "Ayşe, Selin'den uzundur. Mehmet, Ayşe'den uzundur. Zeynep, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Ayşe",
+    "Zeynep",
+    "Ali",
+    "Selin"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Zeynep > Mehmet > Ayşe > Selin. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10887",
+   "q": "Elif, Can'den uzundur. Can, Selin'den uzundur. Ayşe, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Ayşe",
+    "Ali",
+    "Elif",
+    "Can"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Ayşe > Elif > Can > Selin. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10888",
+   "q": "Zeynep, Ayşe'den uzundur. Ayşe, Can'den uzundur. Burak, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Ayşe",
+    "Can",
+    "Burak",
+    "Ali"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Burak > Zeynep > Ayşe > Can. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10889",
+   "q": "Elif, Zeynep'den uzundur. Mehmet, Elif'den uzundur. Zeynep, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Ayşe",
+    "Ali",
+    "Zeynep",
+    "Elif"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Mehmet > Elif > Zeynep > Ali. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10890",
+   "q": "Ayşe, Mehmet'den uzundur. Mehmet, Can'den uzundur. Ali, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Ali",
+    "Zeynep",
+    "Mehmet",
+    "Ayşe"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Ali > Ayşe > Mehmet > Can. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10891",
+   "q": "Can, Burak'den uzundur. Zeynep, Mehmet'den uzundur. Burak, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Can",
+    "Zeynep",
+    "Ali",
+    "Mehmet"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Can > Burak > Zeynep > Mehmet. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10892",
+   "q": "Can, Ayşe'den uzundur. Zeynep, Can'den uzundur. Ayşe, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Mehmet",
+    "Can",
+    "Ali",
+    "Ayşe"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Zeynep > Can > Ayşe > Mehmet. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10893",
+   "q": "Selin, Ali'den uzundur. Ayşe, Elif'den uzundur. Ali, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Selin",
+    "Ayşe",
+    "Ali",
+    "Mehmet"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Selin > Ali > Ayşe > Elif. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10894",
+   "q": "Selin, Zeynep'den uzundur. Zeynep, Mehmet'den uzundur. Can, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Zeynep",
+    "Can",
+    "Ali",
+    "Mehmet"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Can > Selin > Zeynep > Mehmet. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10895",
+   "q": "Elif, Can'den uzundur. Can, Burak'den uzundur. Burak, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Can",
+    "Ali",
+    "Burak",
+    "Elif"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Elif > Can > Burak > Selin. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10896",
+   "q": "Can, Burak'den uzundur. Ali, Can'den uzundur. Selin, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Ali",
+    "Can",
+    "Selin",
+    "Ayşe"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Selin > Ali > Can > Burak. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10897",
+   "q": "Zeynep, Ayşe'den uzundur. Burak, Zeynep'den uzundur. Ayşe, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Ayşe",
+    "Burak",
+    "Selin",
+    "Ali"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Burak > Zeynep > Ayşe > Selin. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10898",
+   "q": "Ali, Zeynep'den uzundur. Burak, Ayşe'den uzundur. Zeynep, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Ali",
+    "Mehmet",
+    "Zeynep",
+    "Ayşe"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Ali > Zeynep > Burak > Ayşe. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10899",
+   "q": "Ali, Elif'den uzundur. Elif, Ayşe'den uzundur. Ayşe, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Ayşe",
+    "Selin",
+    "Elif",
+    "Mehmet"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Ali > Elif > Ayşe > Selin. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10900",
+   "q": "Elif, Zeynep'den uzundur. Selin, Elif'den uzundur. Ali, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Selin",
+    "Ayşe",
+    "Ali",
+    "Elif"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Ali > Selin > Elif > Zeynep. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10901",
+   "q": "Can, Mehmet'den uzundur. Mehmet, Selin'den uzundur. Selin, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Burak",
+    "Mehmet",
+    "Selin",
+    "Ali"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Can > Mehmet > Selin > Burak. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10902",
+   "q": "Zeynep, Elif'den uzundur. Burak, Selin'den uzundur. Elif, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Elif",
+    "Ali",
+    "Selin",
+    "Zeynep"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Zeynep > Elif > Burak > Selin. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10903",
+   "q": "Selin, Can'den uzundur. Elif, Selin'den uzundur. Can, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Can",
+    "Elif",
+    "Burak",
+    "Selin"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Elif > Selin > Can > Burak. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10904",
+   "q": "Elif, Burak'den uzundur. Burak, Can'den uzundur. Can, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Burak",
+    "Elif",
+    "Ali",
+    "Can"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Elif > Burak > Can > Ali. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10905",
+   "q": "Zeynep, Selin'den uzundur. Can, Ali'den uzundur. Ali, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Ayşe",
+    "Zeynep",
+    "Selin",
+    "Ali"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Can > Ali > Zeynep > Selin. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10906",
+   "q": "Mehmet, Can'den uzundur. Selin, Elif'den uzundur. Elif, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Can",
+    "Selin",
+    "Ali",
+    "Elif"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Selin > Elif > Mehmet > Can. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10907",
+   "q": "Selin, Zeynep'den uzundur. Zeynep, Can'den uzundur. Burak, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Ali",
+    "Zeynep",
+    "Can",
+    "Selin"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Burak > Selin > Zeynep > Can. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10908",
+   "q": "Mehmet, Burak'den uzundur. Burak, Selin'den uzundur. Selin, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Mehmet",
+    "Burak",
+    "Ali",
+    "Selin"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Mehmet > Burak > Selin > Can. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10909",
+   "q": "Mehmet, Elif'den uzundur. Can, Mehmet'den uzundur. Ayşe, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Ayşe",
+    "Can",
+    "Ali",
+    "Elif"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Ayşe > Can > Mehmet > Elif. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10910",
+   "q": "Ayşe, Elif'den uzundur. Can, Ayşe'den uzundur. Burak, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Can",
+    "Burak",
+    "Ayşe",
+    "Ali"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Burak > Can > Ayşe > Elif. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10911",
+   "q": "Mehmet, Burak'den uzundur. Burak, Selin'den uzundur. Ayşe, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Ayşe",
+    "Selin",
+    "Mehmet",
+    "Burak"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Ayşe > Mehmet > Burak > Selin. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10912",
+   "q": "Zeynep, Ali'den uzundur. Ali, Can'den uzundur. Burak, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Can",
+    "Ayşe",
+    "Burak",
+    "Ali"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Burak > Zeynep > Ali > Can. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10913",
+   "q": "Elif, Can'den uzundur. Ayşe, Elif'den uzundur. Ali, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Mehmet",
+    "Ayşe",
+    "Can",
+    "Elif"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Ali > Ayşe > Elif > Can. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10914",
+   "q": "Zeynep, Selin'den uzundur. Selin, Can'den uzundur. Can, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Ali",
+    "Ayşe",
+    "Zeynep",
+    "Can"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Zeynep > Selin > Can > Ayşe. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10915",
+   "q": "Burak, Zeynep'den uzundur. Ali, Burak'den uzundur. Selin, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Selin",
+    "Ali",
+    "Zeynep",
+    "Burak"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Selin > Ali > Burak > Zeynep. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10916",
+   "q": "Burak, Zeynep'den uzundur. Can, Burak'den uzundur. Zeynep, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Zeynep",
+    "Mehmet",
+    "Burak",
+    "Ali"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Can > Burak > Zeynep > Mehmet. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10917",
+   "q": "Elif, Selin'den uzundur. Selin, Can'den uzundur. Ali, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Can",
+    "Elif",
+    "Selin",
+    "Ali"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ali > Elif > Selin > Can. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10918",
+   "q": "Can, Burak'den uzundur. Zeynep, Can'den uzundur. Elif, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Ali",
+    "Burak",
+    "Can",
+    "Elif"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Elif > Zeynep > Can > Burak. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10919",
+   "q": "Zeynep, Mehmet'den uzundur. Mehmet, Ayşe'den uzundur. Ayşe, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Mehmet",
+    "Burak",
+    "Ayşe",
+    "Zeynep"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Zeynep > Mehmet > Ayşe > Burak. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10920",
+   "q": "Mehmet, Zeynep'den uzundur. Selin, Elif'den uzundur. Zeynep, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Zeynep",
+    "Mehmet",
+    "Selin",
+    "Ali"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Mehmet > Zeynep > Selin > Elif. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10921",
+   "q": "Can, Ali'den uzundur. Selin, Burak'den uzundur. Ali, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Ali",
+    "Selin",
+    "Burak",
+    "Can"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Can > Ali > Selin > Burak. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10922",
+   "q": "Burak, Ali'den uzundur. Ali, Mehmet'den uzundur. Can, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Ayşe",
+    "Can",
+    "Ali",
+    "Mehmet"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Can > Burak > Ali > Mehmet. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10923",
+   "q": "Ayşe, Burak'den uzundur. Burak, Elif'den uzundur. Can, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Burak",
+    "Ali",
+    "Ayşe",
+    "Can"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Can > Ayşe > Burak > Elif. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10924",
+   "q": "Ayşe, Mehmet'den uzundur. Burak, Elif'den uzundur. Elif, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Mehmet",
+    "Elif",
+    "Ali",
+    "Burak"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Burak > Elif > Ayşe > Mehmet. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10925",
+   "q": "Burak, Ayşe'den uzundur. Can, Zeynep'den uzundur. Zeynep, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Can",
+    "Ayşe",
+    "Zeynep",
+    "Ali"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Can > Zeynep > Burak > Ayşe. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10926",
+   "q": "Ali, Selin'den uzundur. Mehmet, Ali'den uzundur. Selin, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Selin",
+    "Mehmet",
+    "Ali",
+    "Ayşe"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Mehmet > Ali > Selin > Can. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10927",
+   "q": "Ali, Can'den uzundur. Mehmet, Ali'den uzundur. Can, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Ayşe",
+    "Ali",
+    "Mehmet",
+    "Burak"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Mehmet > Ali > Can > Burak. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10928",
+   "q": "Zeynep, Burak'den uzundur. Elif, Ayşe'den uzundur. Burak, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Ayşe",
+    "Burak",
+    "Zeynep",
+    "Ali"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Zeynep > Burak > Elif > Ayşe. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10929",
+   "q": "Burak, Selin'den uzundur. Ayşe, Burak'den uzundur. Zeynep, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Burak",
+    "Ayşe",
+    "Selin",
+    "Zeynep"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Zeynep > Ayşe > Burak > Selin. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10930",
+   "q": "Selin, Ali'den uzundur. Elif, Selin'den uzundur. Burak, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Elif",
+    "Burak",
+    "Ali",
+    "Ayşe"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Burak > Elif > Selin > Ali. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10931",
+   "q": "Mehmet, Selin'den uzundur. Elif, Can'den uzundur. Selin, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Ali",
+    "Mehmet",
+    "Can",
+    "Selin"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Mehmet > Selin > Elif > Can. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10932",
+   "q": "Ali, Mehmet'den uzundur. Zeynep, Ali'den uzundur. Mehmet, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Burak",
+    "Mehmet",
+    "Ali",
+    "Ayşe"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Zeynep > Ali > Mehmet > Burak. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10933",
+   "q": "Selin, Burak'den uzundur. Burak, Ali'den uzundur. Can, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Burak",
+    "Can",
+    "Ali",
+    "Selin"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Can > Selin > Burak > Ali. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10934",
+   "q": "Elif, Selin'den uzundur. Zeynep, Elif'den uzundur. Burak, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Burak",
+    "Ali",
+    "Elif",
+    "Selin"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Burak > Zeynep > Elif > Selin. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10935",
+   "q": "Zeynep, Can'den uzundur. Elif, Mehmet'den uzundur. Can, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Elif",
+    "Mehmet",
+    "Ali",
+    "Zeynep"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Zeynep > Can > Elif > Mehmet. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10936",
+   "q": "Burak, Selin'den uzundur. Can, Ayşe'den uzundur. Ayşe, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Ayşe",
+    "Ali",
+    "Burak",
+    "Selin"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Can > Ayşe > Burak > Selin. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10937",
+   "q": "Burak, Selin'den uzundur. Elif, Mehmet'den uzundur. Mehmet, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Elif",
+    "Ali",
+    "Mehmet",
+    "Burak"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Elif > Mehmet > Burak > Selin. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10938",
+   "q": "Selin, Elif'den uzundur. Burak, Selin'den uzundur. Elif, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Selin",
+    "Zeynep",
+    "Ali",
+    "Burak"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Burak > Selin > Elif > Zeynep. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10939",
+   "q": "Ayşe, Zeynep'den uzundur. Selin, Ayşe'den uzundur. Zeynep, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Burak",
+    "Ali",
+    "Zeynep",
+    "Ayşe"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Selin > Ayşe > Zeynep > Burak. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10940",
+   "q": "Ali, Elif'den uzundur. Zeynep, Ali'den uzundur. Elif, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Zeynep",
+    "Ali",
+    "Mehmet",
+    "Ayşe"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Zeynep > Ali > Elif > Mehmet. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10941",
+   "q": "Zeynep, Can'den uzundur. Ali, Zeynep'den uzundur. Can, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Ayşe",
+    "Can",
+    "Selin",
+    "Ali"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ali > Zeynep > Can > Selin. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10942",
+   "q": "Burak, Ayşe'den uzundur. Can, Ali'den uzundur. Ayşe, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Ali",
+    "Can",
+    "Mehmet",
+    "Ayşe"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Burak > Ayşe > Can > Ali. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10943",
+   "q": "Can, Zeynep'den uzundur. Ali, Can'den uzundur. Mehmet, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Zeynep",
+    "Mehmet",
+    "Ali",
+    "Ayşe"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Mehmet > Ali > Can > Zeynep. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10944",
+   "q": "Burak, Mehmet'den uzundur. Ali, Burak'den uzundur. Selin, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Ayşe",
+    "Selin",
+    "Mehmet",
+    "Burak"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Selin > Ali > Burak > Mehmet. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10945",
+   "q": "Mehmet, Zeynep'den uzundur. Zeynep, Can'den uzundur. Burak, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Mehmet",
+    "Burak",
+    "Ali",
+    "Zeynep"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Burak > Mehmet > Zeynep > Can. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10946",
+   "q": "Ali, Mehmet'den uzundur. Zeynep, Ali'den uzundur. Elif, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Elif",
+    "Zeynep",
+    "Mehmet",
+    "Ayşe"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Elif > Zeynep > Ali > Mehmet. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10947",
+   "q": "Can, Ayşe'den uzundur. Mehmet, Can'den uzundur. Ali, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Can",
+    "Zeynep",
+    "Ayşe",
+    "Ali"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ali > Mehmet > Can > Ayşe. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10948",
+   "q": "Selin, Ayşe'den uzundur. Mehmet, Selin'den uzundur. Zeynep, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Ali",
+    "Mehmet",
+    "Zeynep",
+    "Selin"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Zeynep > Mehmet > Selin > Ayşe. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10949",
+   "q": "Ali, Zeynep'den uzundur. Mehmet, Ali'den uzundur. Ayşe, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Mehmet",
+    "Ali",
+    "Zeynep",
+    "Ayşe"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ayşe > Mehmet > Ali > Zeynep. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10950",
+   "q": "Ali, Selin'den uzundur. Burak, Ali'den uzundur. Elif, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Ayşe",
+    "Selin",
+    "Ali",
+    "Burak"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Elif > Burak > Ali > Selin. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10951",
+   "q": "Mehmet, Ali'den uzundur. Selin, Zeynep'den uzundur. Zeynep, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Ali",
+    "Mehmet",
+    "Selin",
+    "Ayşe"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Selin > Zeynep > Mehmet > Ali. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10952",
+   "q": "Mehmet, Ali'den uzundur. Burak, Selin'den uzundur. Selin, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Mehmet",
+    "Selin",
+    "Ayşe",
+    "Ali"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Burak > Selin > Mehmet > Ali. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10953",
+   "q": "Selin, Burak'den uzundur. Zeynep, Selin'den uzundur. Burak, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Ali",
+    "Selin",
+    "Burak",
+    "Zeynep"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Zeynep > Selin > Burak > Ayşe. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10954",
+   "q": "Mehmet, Burak'den uzundur. Zeynep, Mehmet'den uzundur. Burak, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Mehmet",
+    "Ayşe",
+    "Ali",
+    "Zeynep"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Zeynep > Mehmet > Burak > Ali. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10955",
+   "q": "Zeynep, Can'den uzundur. Ali, Ayşe'den uzundur. Can, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Zeynep",
+    "Mehmet",
+    "Ali",
+    "Can"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Zeynep > Can > Ali > Ayşe. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10956",
+   "q": "Ali, Ayşe'den uzundur. Ayşe, Zeynep'den uzundur. Zeynep, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Zeynep",
+    "Mehmet",
+    "Ayşe",
+    "Ali"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ali > Ayşe > Zeynep > Burak. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10957",
+   "q": "Elif, Selin'den uzundur. Can, Elif'den uzundur. Ayşe, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Elif",
+    "Selin",
+    "Ali",
+    "Ayşe"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ayşe > Can > Elif > Selin. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10958",
+   "q": "Can, Mehmet'den uzundur. Ayşe, Elif'den uzundur. Elif, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Ali",
+    "Can",
+    "Elif",
+    "Ayşe"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ayşe > Elif > Can > Mehmet. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10959",
+   "q": "Burak, Elif'den uzundur. Can, Burak'den uzundur. Elif, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Selin",
+    "Elif",
+    "Can",
+    "Burak"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Can > Burak > Elif > Selin. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10960",
+   "q": "Selin, Zeynep'den uzundur. Elif, Selin'den uzundur. Can, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Selin",
+    "Zeynep",
+    "Can",
+    "Ali"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Can > Elif > Selin > Zeynep. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10961",
+   "q": "Zeynep, Mehmet'den uzundur. Can, Zeynep'den uzundur. Ayşe, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Mehmet",
+    "Can",
+    "Ayşe",
+    "Ali"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Ayşe > Can > Zeynep > Mehmet. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10962",
+   "q": "Ayşe, Selin'den uzundur. Selin, Can'den uzundur. Zeynep, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Ayşe",
+    "Zeynep",
+    "Can",
+    "Selin"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Zeynep > Ayşe > Selin > Can. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10963",
+   "q": "Burak, Ayşe'den uzundur. Zeynep, Burak'den uzundur. Ayşe, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Ayşe",
+    "Ali",
+    "Burak",
+    "Zeynep"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Zeynep > Burak > Ayşe > Can. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10964",
+   "q": "Zeynep, Ayşe'den uzundur. Ayşe, Burak'den uzundur. Burak, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Selin",
+    "Ali",
+    "Zeynep",
+    "Burak"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Zeynep > Ayşe > Burak > Selin. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10965",
+   "q": "Zeynep, Can'den uzundur. Ayşe, Ali'den uzundur. Ali, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Can",
+    "Ali",
+    "Mehmet",
+    "Ayşe"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ayşe > Ali > Zeynep > Can. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10966",
+   "q": "Can, Ayşe'den uzundur. Ayşe, Ali'den uzundur. Ali, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Can",
+    "Burak",
+    "Mehmet",
+    "Ayşe"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Can > Ayşe > Ali > Burak. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10967",
+   "q": "Elif, Ali'den uzundur. Ayşe, Elif'den uzundur. Ali, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Ali",
+    "Selin",
+    "Mehmet",
+    "Ayşe"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ayşe > Elif > Ali > Selin. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10968",
+   "q": "Zeynep, Selin'den uzundur. Selin, Ali'den uzundur. Ali, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Burak",
+    "Selin",
+    "Ali",
+    "Ayşe"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Zeynep > Selin > Ali > Burak. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10969",
+   "q": "Zeynep, Selin'den uzundur. Selin, Can'den uzundur. Can, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Zeynep",
+    "Selin",
+    "Ali",
+    "Can"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Zeynep > Selin > Can > Elif. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10970",
+   "q": "Ayşe, Zeynep'den uzundur. Zeynep, Mehmet'den uzundur. Mehmet, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Selin",
+    "Ali",
+    "Zeynep",
+    "Ayşe"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ayşe > Zeynep > Mehmet > Selin. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10971",
+   "q": "Ayşe, Can'den uzundur. Can, Mehmet'den uzundur. Mehmet, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Mehmet",
+    "Elif",
+    "Can",
+    "Ali"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Ayşe > Can > Mehmet > Elif. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10972",
+   "q": "Mehmet, Elif'den uzundur. Elif, Can'den uzundur. Ali, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Mehmet",
+    "Elif",
+    "Ali",
+    "Can"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Ali > Mehmet > Elif > Can. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10973",
+   "q": "Ayşe, Zeynep'den uzundur. Zeynep, Mehmet'den uzundur. Mehmet, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Elif",
+    "Ayşe",
+    "Mehmet",
+    "Ali"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Ayşe > Zeynep > Mehmet > Elif. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10974",
+   "q": "Elif, Ayşe'den uzundur. Can, Elif'den uzundur. Burak, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Burak",
+    "Ayşe",
+    "Can",
+    "Elif"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Burak > Can > Elif > Ayşe. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10975",
+   "q": "Selin, Zeynep'den uzundur. Elif, Can'den uzundur. Can, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Elif",
+    "Can",
+    "Ali",
+    "Zeynep"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Elif > Can > Selin > Zeynep. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10976",
+   "q": "Burak, Zeynep'den uzundur. Zeynep, Can'den uzundur. Elif, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Can",
+    "Zeynep",
+    "Burak",
+    "Elif"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Elif > Burak > Zeynep > Can. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10977",
+   "q": "Selin, Elif'den uzundur. Ayşe, Can'den uzundur. Can, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Can",
+    "Ayşe",
+    "Ali",
+    "Selin"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Ayşe > Can > Selin > Elif. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10978",
+   "q": "Burak, Zeynep'den uzundur. Zeynep, Mehmet'den uzundur. Selin, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Mehmet",
+    "Selin",
+    "Ali",
+    "Zeynep"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Selin > Burak > Zeynep > Mehmet. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10979",
+   "q": "Ali, Burak'den uzundur. Burak, Mehmet'den uzundur. Mehmet, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Burak",
+    "Ali",
+    "Zeynep",
+    "Mehmet"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Ali > Burak > Mehmet > Zeynep. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10980",
+   "q": "Ali, Burak'den uzundur. Ayşe, Ali'den uzundur. Burak, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Burak",
+    "Ali",
+    "Mehmet",
+    "Ayşe"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ayşe > Ali > Burak > Can. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10981",
+   "q": "Elif, Burak'den uzundur. Can, Selin'den uzundur. Selin, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Selin",
+    "Can",
+    "Elif",
+    "Burak"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Can > Selin > Elif > Burak. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10982",
+   "q": "Burak, Ali'den uzundur. Elif, Burak'den uzundur. Ali, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Burak",
+    "Ayşe",
+    "Ali",
+    "Elif"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Elif > Burak > Ali > Ayşe. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10983",
+   "q": "Mehmet, Selin'den uzundur. Selin, Elif'den uzundur. Can, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Can",
+    "Mehmet",
+    "Elif",
+    "Ali"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Can > Mehmet > Selin > Elif. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10984",
+   "q": "Elif, Zeynep'den uzundur. Ali, Elif'den uzundur. Zeynep, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Ayşe",
+    "Zeynep",
+    "Ali",
+    "Elif"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Ali > Elif > Zeynep > Burak. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10985",
+   "q": "Zeynep, Elif'den uzundur. Mehmet, Burak'den uzundur. Elif, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Mehmet",
+    "Ali",
+    "Elif",
+    "Burak"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Zeynep > Elif > Mehmet > Burak. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10986",
+   "q": "Can, Burak'den uzundur. Ali, Ayşe'den uzundur. Ayşe, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Can",
+    "Mehmet",
+    "Burak",
+    "Ali"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Ali > Ayşe > Can > Burak. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10987",
+   "q": "Elif, Burak'den uzundur. Mehmet, Zeynep'den uzundur. Zeynep, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Ali",
+    "Elif",
+    "Burak",
+    "Zeynep"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Mehmet > Zeynep > Elif > Burak. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10988",
+   "q": "Ayşe, Ali'den uzundur. Zeynep, Ayşe'den uzundur. Mehmet, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Zeynep",
+    "Can",
+    "Ayşe",
+    "Mehmet"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Mehmet > Zeynep > Ayşe > Ali. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10989",
+   "q": "Can, Selin'den uzundur. Zeynep, Can'den uzundur. Selin, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Zeynep",
+    "Can",
+    "Ayşe",
+    "Selin"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Zeynep > Can > Selin > Ayşe. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10990",
+   "q": "Selin, Elif'den uzundur. Burak, Selin'den uzundur. Mehmet, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Burak",
+    "Mehmet",
+    "Ali",
+    "Selin",
+    "Elif"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Mehmet > Burak > Selin > Elif. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10991",
+   "q": "Zeynep, Selin'den uzundur. Elif, Ayşe'den uzundur. Selin, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Zeynep",
+    "Elif",
+    "Selin",
+    "Ali"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Zeynep > Selin > Elif > Ayşe. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10992",
+   "q": "Elif, Ayşe'den uzundur. Mehmet, Elif'den uzundur. Burak, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Elif",
+    "Burak",
+    "Mehmet",
+    "Ayşe"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Burak > Mehmet > Elif > Ayşe. En uzun Burak.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10993",
+   "q": "Ayşe, Can'den uzundur. Can, Selin'den uzundur. Mehmet, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Can",
+    "Mehmet",
+    "Ali",
+    "Selin"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Mehmet > Ayşe > Can > Selin. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10994",
+   "q": "Ayşe, Mehmet'den uzundur. Elif, Ali'den uzundur. Ali, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Ayşe",
+    "Elif",
+    "Zeynep",
+    "Ali"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Elif > Ali > Ayşe > Mehmet. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10995",
+   "q": "Zeynep, Elif'den uzundur. Mehmet, Zeynep'den uzundur. Elif, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Mehmet",
+    "Ali",
+    "Elif",
+    "Zeynep"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Mehmet > Zeynep > Elif > Selin. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10996",
+   "q": "Selin, Ayşe'den uzundur. Elif, Can'den uzundur. Can, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Ali",
+    "Can",
+    "Elif",
+    "Selin"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Elif > Can > Selin > Ayşe. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10997",
+   "q": "Zeynep, Elif'den uzundur. Elif, Burak'den uzundur. Burak, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Ali",
+    "Elif",
+    "Zeynep",
+    "Burak"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Zeynep > Elif > Burak > Can. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10998",
+   "q": "Selin, Burak'den uzundur. Burak, Ayşe'den uzundur. Ayşe, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Ali",
+    "Selin",
+    "Burak",
+    "Ayşe"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Selin > Burak > Ayşe > Ali. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-10999",
+   "q": "Zeynep, Ayşe'den uzundur. Ayşe, Can'den uzundur. Can, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Zeynep",
+    "Can",
+    "Elif",
+    "Ayşe"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Zeynep > Ayşe > Can > Elif. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11000",
+   "q": "Can, Selin'den uzundur. Burak, Zeynep'den uzundur. Selin, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Selin",
+    "Burak",
+    "Can",
+    "Zeynep",
+    "Ali"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Can > Selin > Burak > Zeynep. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11001",
+   "q": "Elif, Ali'den uzundur. Ali, Selin'den uzundur. Selin, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Zeynep",
+    "Selin",
+    "Ali",
+    "Ayşe",
+    "Elif"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Elif > Ali > Selin > Zeynep. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11002",
+   "q": "Elif, Can'den uzundur. Ayşe, Ali'den uzundur. Can, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Ali",
+    "Can",
+    "Mehmet",
+    "Elif"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Elif > Can > Ayşe > Ali. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11003",
+   "q": "Can, Elif'den uzundur. Elif, Burak'den uzundur. Ali, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Can",
+    "Elif",
+    "Burak",
+    "Ayşe"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Ali > Can > Elif > Burak. En uzun Ali.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11004",
+   "q": "Can, Zeynep'den uzundur. Burak, Mehmet'den uzundur. Zeynep, Burak'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Can",
+    "Burak",
+    "Ali",
+    "Zeynep",
+    "Mehmet"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Can > Zeynep > Burak > Mehmet. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11005",
+   "q": "Burak, Mehmet'den uzundur. Can, Burak'den uzundur. Mehmet, Ayşe'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Burak",
+    "Mehmet",
+    "Ali",
+    "Can"
+   ],
+   "answer": 4,
+   "explanation": "Uzunluk sıralaması: Can > Burak > Mehmet > Ayşe. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11006",
+   "q": "Can, Ayşe'den uzundur. Ayşe, Selin'den uzundur. Mehmet, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Ali",
+    "Can",
+    "Mehmet",
+    "Selin"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Mehmet > Can > Ayşe > Selin. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11007",
+   "q": "Elif, Ayşe'den uzundur. Zeynep, Elif'den uzundur. Selin, Zeynep'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Selin",
+    "Ayşe",
+    "Elif",
+    "Zeynep"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Selin > Zeynep > Elif > Ayşe. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11008",
+   "q": "Can, Burak'den uzundur. Ayşe, Can'den uzundur. Burak, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Elif",
+    "Burak",
+    "Ayşe",
+    "Can"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Ayşe > Can > Burak > Elif. En uzun Ayşe.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11009",
+   "q": "Selin, Burak'den uzundur. Can, Mehmet'den uzundur. Burak, Can'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ali",
+    "Selin",
+    "Mehmet",
+    "Burak",
+    "Can"
+   ],
+   "answer": 1,
+   "explanation": "Uzunluk sıralaması: Selin > Burak > Can > Mehmet. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11010",
+   "q": "Elif, Burak'den uzundur. Selin, Zeynep'den uzundur. Zeynep, Elif'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Zeynep",
+    "Selin",
+    "Ali",
+    "Burak"
+   ],
+   "answer": 2,
+   "explanation": "Uzunluk sıralaması: Selin > Zeynep > Elif > Burak. En uzun Selin.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11011",
+   "q": "Zeynep, Burak'den uzundur. Burak, Can'den uzundur. Can, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Can",
+    "Ali",
+    "Zeynep",
+    "Burak"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Zeynep > Burak > Can > Mehmet. En uzun Zeynep.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11012",
+   "q": "Selin, Ayşe'den uzundur. Ayşe, Ali'den uzundur. Mehmet, Selin'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Mehmet",
+    "Selin",
+    "Zeynep",
+    "Ayşe",
+    "Ali"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Mehmet > Selin > Ayşe > Ali. En uzun Mehmet.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11013",
+   "q": "Elif, Burak'den uzundur. Mehmet, Can'den uzundur. Burak, Mehmet'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Elif",
+    "Can",
+    "Mehmet",
+    "Ali",
+    "Burak"
+   ],
+   "answer": 0,
+   "explanation": "Uzunluk sıralaması: Elif > Burak > Mehmet > Can. En uzun Elif.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
+  },
+  {
+   "id": "as-11014",
+   "q": "Mehmet, Burak'den uzundur. Ali, Mehmet'den uzundur. Can, Ali'den uzundur. Bu dört kişi arasında en uzun olan kimdir?",
+   "choices": [
+    "Ayşe",
+    "Mehmet",
+    "Ali",
+    "Can",
+    "Burak"
+   ],
+   "answer": 3,
+   "explanation": "Uzunluk sıralaması: Can > Ali > Mehmet > Burak. En uzun Can.",
+   "source": "Temel matematik kuralları",
+   "fixed": true,
+   "generated": true
   }
  ]
 }
