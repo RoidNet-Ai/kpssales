@@ -1,0 +1,162 @@
+import '../models/question.dart';
+
+/// Topic tracker. Questions carry no topic field, so the topic is derived
+/// from the question text with simple keyword rules. First match wins and
+/// anything unmatched falls into "Genel".
+class TopicRule {
+  const TopicRule(this.name, this.keywords);
+  final String name;
+  final List<String> keywords;
+}
+
+const _general = 'Genel';
+
+const Map<String, List<TopicRule>> topicRules = {
+  'matematik': _math,
+  'ales_sayisal': _math,
+  'tarih': [
+    TopicRule('İslam öncesi ve Türk-İslam devletleri', [
+      'hun', 'göktürk', 'uygur', 'karahan', 'gazne', 'selçuk', 'malazgirt',
+      'kutadgu', 'orhun', 'talas', 'dandanakan', 'türkiye selçuklu'
+    ]),
+    TopicRule('Kurtuluş Savaşı ve inkılaplar', [
+      'atatürk', 'kurtuluş', 'sakarya', 'lozan', 'mudanya', 'erzurum',
+      'sivas kongre', 'inkılap', 'cumhuriyet', 'tbmm', 'amasya', 'harf',
+      'soyadı', 'halifeliğ', 'saltanat', 'misak', 'ilke', 'devrim'
+    ]),
+    TopicRule('Osmanlı Devleti', [
+      'osmanlı', 'fatih', 'yavuz', 'kanuni', 'lale devri', 'tanzimat',
+      'islahat', 'padişah', 'çaldıran', 'mohaç', 'istanbul\'un fethi',
+      'sened-i', 'kanun-i esasi', 'meşrutiyet', 'karlofça', 'küçük kaynarca'
+    ]),
+  ],
+  'cografya': [
+    TopicRule('İklim', [
+      'iklim', 'yağış', 'sıcaklık', 'rüzgâr', 'rüzgar', 'mevsim', 'nem',
+      'basınç', 'bitki örtüsü'
+    ]),
+    TopicRule('Konum ve harita', [
+      'enlem', 'boylam', 'yerel saat', 'konum', 'koordinat', 'paralel',
+      'meridyen', 'harita', 'ölçek', 'başlangıç meridyeni'
+    ]),
+    TopicRule('Yer şekilleri ve akarsu-göl', [
+      'dağ', 'ova', 'plato', 'göl', 'akarsu', 'nehir', 'deprem', 'fay',
+      'volkan', 'çöküntü', 'delta', 'kıyı', 'yarımada', 'boğaz'
+    ]),
+    TopicRule('Nüfus ve ekonomi', [
+      'nüfus', 'göç', 'tarım', 'maden', 'sanayi', 'ulaşım', 'turizm',
+      'enerji', 'hayvancılık', 'yerleşme', 'ürün'
+    ]),
+  ],
+  'vatandaslik': [
+    TopicRule('Anayasa ve temel haklar', [
+      'anayasa', 'temel hak', 'hürriyet', 'özgürlük', 'madde', 'm.'
+    ]),
+    TopicRule('Yasama, yürütme, yargı', [
+      'tbmm', 'cumhurbaşkan', 'yargıtay', 'danıştay', 'mahkeme', 'yasama',
+      'yürütme', 'yargı', 'bakan', 'seçim', 'milletvekili', 'hsk', 'hâkim'
+    ]),
+    TopicRule('İdare hukuku ve uluslararası kuruluşlar', [
+      'idare', 'belediye', 'vali', 'kaymakam', 'bm', 'birleşmiş', 'nato',
+      'avrupa', 'kamu', 'memur', 'il özel'
+    ]),
+  ],
+  'turkce': [
+    TopicRule('Yazım ve noktalama', [
+      'yazım', 'noktalama', 'imla', 'büyük harf', 'virgül', 'ayrı yazılır',
+      'bitişik'
+    ]),
+    TopicRule('Sözcük ve anlam', [
+      'anlam', 'eş anlam', 'zıt', 'deyim', 'atasözü', 'sözcük', 'kelime',
+      'mecaz', 'ses olayı'
+    ]),
+    TopicRule('Dil bilgisi', [
+      'fiil', 'isim', 'sıfat', 'zarf', 'ek', 'cümle', 'ögesi', 'zamir',
+      'edat', 'bağlaç', 'kip', 'çatı'
+    ]),
+    TopicRule('Paragraf', ['paragraf', 'parçaya', 'parçanın', 'metin']),
+  ],
+  'ales_sozel': [
+    TopicRule('Sayısal mantık', [
+      'sayı dizisi', 'gün sonra', '%', 'tl', 'kaçı', 'yaş', 'kaç'
+    ]),
+    TopicRule('Sıralama ve yerleşim', [
+      'sırada', 'yan yana', 'daha sağda', 'daha solda', 'büyük', 'küçük',
+      'hızlı', 'yavaş', 'uzun', 'kısa', 'sıralama', 'kardeş'
+    ]),
+    TopicRule('Paragraf ve anlam', [
+      'paragraf', 'parçaya', 'parçanın', 'metin', 'atasözü', 'deyim', 'anlamı',
+      'cümlelerin', 'ilişkisi', 'oysa', 'sürecini', 'insanlar'
+    ]),
+    TopicRule('Önermeler ve çıkarım', [
+      'kesinlikle', 'önerme', 'buna göre', 'her ', 'hiçbir', 'bazı', 'yalnızca'
+    ]),
+  ],
+};
+
+const List<TopicRule> _math = [
+  TopicRule('Geometri', [
+    'üçgen', 'cm', 'dikdörtgen', 'çember', 'daire', 'kare', 'alan', 'çevre',
+    'açı', 'hacim', 'prizma'
+  ]),
+  TopicRule('Hız ve zaman problemleri', [
+    'km', 'hız', 'saatte', 'durgun su', 'tren', 'yol', 'havuz', 'musluk'
+  ]),
+  TopicRule('Yüzde, faiz ve kâr-zarar', [
+    'yüzde', '%', 'anapara', 'faiz', 'etiket', 'indirim', 'ürün', 'zam',
+    'kâr', 'zarar', 'tl'
+  ]),
+  TopicRule('Oran ve orantı', ['oran', 'orantı', 'a/b', 'x/']),
+  TopicRule('Diziler ve sayı örüntüleri', [
+    'ilk terim', 'ardışık', 'dizi', 'ortak fark', 'ortak çarpan', 'toplamı'
+  ]),
+  TopicRule('Olasılık ve sayma', [
+    'torba', 'olasılık', 'zar', 'madeni', 'kaç farklı', 'sıralama sayısı'
+  ]),
+  TopicRule('Sıralama ve mantık', ['uzundur', 'kısadır', 'büyüktür', 'önce']),
+  TopicRule('Sayılar ve denklemler', [
+    'sayı', 'x +', 'x -', 'x =', 'denklem', 'kesir', 'bölü', 'ebob', 'ekok',
+    'asal'
+  ]),
+];
+
+String topicOf(Question q) {
+  final text = q.question.toLowerCase();
+  for (final r in topicRules[q.categoryId] ?? const <TopicRule>[]) {
+    for (final k in r.keywords) {
+      if (text.contains(k)) return r.name;
+    }
+  }
+  return _general;
+}
+
+class TopicStat {
+  TopicStat(this.categoryId, this.topic);
+  final String categoryId;
+  final String topic;
+  int total = 0;
+  int attempts = 0;
+  int correct = 0;
+  int answered = 0;
+
+  double get accuracy => attempts == 0 ? 0 : correct / attempts;
+}
+
+/// Groups questions by (category, topic) and folds in the progress maps.
+List<TopicStat> computeTopicStats(
+  List<Question> all,
+  Map<String, int> attempts,
+  Map<String, int> correct,
+) {
+  final map = <String, TopicStat>{};
+  for (final q in all) {
+    final t = topicOf(q);
+    final s = map.putIfAbsent('${q.categoryId}|$t', () => TopicStat(q.categoryId, t));
+    s.total++;
+    final a = attempts[q.id] ?? 0;
+    if (a > 0) s.answered++;
+    s.attempts += a;
+    s.correct += correct[q.id] ?? 0;
+  }
+  return map.values.toList();
+}

@@ -22,9 +22,41 @@ import 'features/review/review_page.dart';
 import 'features/search/search_page.dart';
 import 'features/settings/settings_page.dart';
 import 'features/stats/stats_page.dart';
+import 'features/topics/topics_page.dart';
 
-final _router = GoRouter(
+/// First-run gate as a router redirect: no post-frame navigation, no flash
+/// of the home screen before onboarding. Re-evaluated when progress changes.
+final routerProvider = Provider<GoRouter>((ref) {
+  final refresh = ValueNotifier<int>(0);
+  ref.listen(progressProvider, (_, _) => refresh.value++);
+  ref.onDispose(refresh.dispose);
+  return _buildRouter(
+    refresh,
+    () {
+      final p = ref.read(progressProvider);
+      return (p.onboarded, p.disclaimerAccepted);
+    },
+  );
+});
+
+GoRouter _buildRouter(
+  Listenable refresh,
+  (bool, bool) Function() gate,
+) =>
+    GoRouter(
   initialLocation: '/home',
+  refreshListenable: refresh,
+  redirect: (context, state) {
+    final (onboarded, accepted) = gate();
+    final loc = state.uri.path;
+    if (!onboarded) return loc == '/onboarding' ? null : '/onboarding';
+    if (!accepted) {
+      return (loc == '/disclaimer' || loc == '/onboarding')
+          ? null
+          : '/disclaimer';
+    }
+    return null;
+  },
   routes: [
     StatefulShellRoute.indexedStack(
       builder: (context, state, shell) => _Shell(shell: shell),
@@ -76,6 +108,10 @@ final _router = GoRouter(
       builder: (_, _) => const FlashcardsPage(),
     ),
     GoRoute(
+      path: '/topics',
+      builder: (_, _) => const TopicsPage(),
+    ),
+    GoRoute(
       path: '/stats',
       builder: (_, _) => const StatsPage(),
     ),
@@ -95,7 +131,7 @@ class KpssAlesApp extends ConsumerWidget {
       _ => ThemeMode.system,
     };
     return MaterialApp.router(
-      routerConfig: _router,
+      routerConfig: ref.watch(routerProvider),
       onGenerateTitle: (ctx) => ctx.tr('appName'),
       debugShowCheckedModeBanner: false,
       theme: AppTheme.build(Brightness.light),
@@ -104,33 +140,7 @@ class KpssAlesApp extends ConsumerWidget {
       locale: const Locale('tr'),
       supportedLocales: const [Locale('tr')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
-      builder: (context, child) => _FirstRunGate(child: child!),
     );
-  }
-}
-
-/// Routes a first-time user through onboarding and the disclaimer once.
-class _FirstRunGate extends ConsumerWidget {
-  const _FirstRunGate({required this.child});
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final progress = ref.watch(progressProvider);
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      final router = GoRouter.of(context);
-      final loc =
-          router.routeInformationProvider.value.uri.path;
-      if (!progress.onboarded && loc != '/onboarding') {
-        router.go('/onboarding');
-      } else if (progress.onboarded &&
-          !progress.disclaimerAccepted &&
-          loc != '/disclaimer' &&
-          loc != '/onboarding') {
-        router.go('/disclaimer');
-      }
-    });
-    return child;
   }
 }
 

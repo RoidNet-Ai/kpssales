@@ -15,6 +15,9 @@ class Strings {
     return value;
   }
 
+  /// Keys of the Turkish table, for the full-table test.
+  static Set<String> get trKeys => _table['tr']!.keys.toSet();
+
   static const Map<String, Map<String, String>> _table = {
     'tr': {
       'appName': 'KPSS ALES Deneme',
@@ -151,6 +154,10 @@ class Strings {
       'statsTitle': 'İstatistikler',
       'statsAnswered': 'Çözülen',
       'statsAccuracy': 'Doğruluk',
+      'topicsTitle': 'Konu takibi',
+      'topicsHint': 'Zayıf konular üstte. Bir konuya dokunarak 20 soruluk çalışma başlat.',
+      'topicsCovered': '{a}/{t} soru çözüldü',
+      'topicsLink': 'Konu takibi',
       'statsByCategory': 'Konulara göre doğruluk',
       'statsExams': 'Deneme geçmişi',
       'statsNoExams': 'Henüz deneme çözülmedi.',

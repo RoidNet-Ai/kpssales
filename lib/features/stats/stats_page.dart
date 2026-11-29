@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/question_repository.dart';
@@ -24,7 +25,13 @@ class StatsPage extends ConsumerWidget {
     }
 
     return Scaffold(
-      appBar: AppBar(title: Text(context.tr('statsTitle'))),
+      appBar: AppBar(title: Text(context.tr('statsTitle')), actions: [
+        TextButton.icon(
+          onPressed: () => context.push('/topics'),
+          icon: const Icon(Icons.track_changes),
+          label: Text(context.tr('topicsLink')),
+        ),
+      ]),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
