@@ -186,3 +186,6 @@ New screen lib/features/flashcards: Leitner boxes (0/1/3/7/14/30 days) over non-
 
 ## Pass 6f (vatandaşlık, 1961-1982 karşılaştırma ve değişiklikler)
 +33 questions from the same MEB EKPSS Vatandaşlık (Lisans) PDF: 1971-73 değişiklikleri, 1982 Anayasası özellikleri, 1961-1982 farkları, 1995-2007 değişiklikleri, m.1-3. Facts stated on the pages read.
+
+## Pass 6g (vatandaşlık, MEB Ortaöğretim ve Ön Lisans kitabı)
+Questions from orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (numbered fact list: anayasa tarihi, TBMM, Cumhurbaşkanlığı, yargı organları, yerel yönetim). Facts the book states; items that contradict other items in the book (e.g. belediye kuruluşu) were skipped.
