@@ -179344,6 +179344,561 @@
    "source": "Temel matematik kuralları",
    "fixed": true,
    "generated": true
+  },
+  {
+   "id": "mt-11211",
+   "q": "Rakamlar kümesi aşağıdakilerden hangisidir?",
+   "choices": [
+    "{1,2,3,...}",
+    "{0,1,2,3,4,5,6,7,8,9}",
+    "{1,2,3,4,5,6,7,8,9}",
+    "{0,1,2,...,10}",
+    "{0,1,2,3,...}"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: {0,1,2,3,4,5,6,7,8,9}.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11212",
+   "q": "Doğal sayılar kümesi hangi sayıdan başlar?",
+   "choices": [
+    "0",
+    "10",
+    "1",
+    "-1",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 0.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11213",
+   "q": "Aşağıdakilerden hangisi tek tam sayıların genel terimidir (n=1,2,3,...)?",
+   "choices": [
+    "2n",
+    "n-2",
+    "n+1",
+    "2n+2",
+    "2n-1"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 2n-1.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11214",
+   "q": "Çift tam sayıların genel terimi aşağıdakilerden hangisidir (n=1,2,3,...)?",
+   "choices": [
+    "2n",
+    "2n+1",
+    "n-1",
+    "n+2",
+    "2n-1"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 2n.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11215",
+   "q": "0 sayısı için hangisi doğrudur?",
+   "choices": [
+    "Tek tam sayıdır",
+    "Çift tam sayıdır ve işareti yoktur",
+    "Rakam değildir",
+    "Pozitif tam sayıdır",
+    "Negatif tam sayıdır"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: Çift tam sayıdır ve işareti yoktur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11216",
+   "q": "Her rakam bir sayıdır, ancak her sayı bir rakam değildir ifadesi için hangi sayı örnek verilebilir?",
+   "choices": [
+    "0",
+    "7",
+    "9",
+    "12",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 12.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11217",
+   "q": "İki tek tam sayının toplamı daima nedir?",
+   "choices": [
+    "Negatif sayı",
+    "Asal sayı",
+    "Çift tam sayı",
+    "Tek tam sayı",
+    "Sıfır"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: Çift tam sayı.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11218",
+   "q": "Bir çift ve bir tek tam sayının toplamı daima nedir?",
+   "choices": [
+    "Pozitif sayı",
+    "Asal sayı",
+    "Çift tam sayı",
+    "Tek tam sayı",
+    "Sıfır"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: Tek tam sayı.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11219",
+   "q": "İki tek tam sayının çarpımı daima nedir?",
+   "choices": [
+    "Tek tam sayı",
+    "Negatif sayı",
+    "Çift tam sayı",
+    "Sıfır",
+    "Asal sayı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: Tek tam sayı.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11220",
+   "q": "Çarpanlardan en az biri çift ise çarpım nedir?",
+   "choices": [
+    "Daima tek tam sayı",
+    "Daima sıfır",
+    "Daima asal sayı",
+    "Daima çift tam sayı",
+    "Daima negatif"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: Daima çift tam sayı.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11221",
+   "q": "İşaretleri farklı iki tam sayının çarpımının işareti nedir?",
+   "choices": [
+    "Belirsiz",
+    "Sıfır",
+    "Her zaman tek",
+    "Pozitif",
+    "Negatif"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: Negatif.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11222",
+   "q": "İşaretleri aynı iki tam sayının bölümünün işareti nedir?",
+   "choices": [
+    "Sıfır",
+    "Her zaman çift",
+    "Negatif",
+    "Belirsiz",
+    "Pozitif"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: Pozitif.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11223",
+   "q": "İşlem sırası hangi seçenekte doğru verilmiştir?",
+   "choices": [
+    "Bölme, parantez, çarpma, toplama",
+    "Parantez, toplama-çıkarma, çarpma-bölme",
+    "Parantez, çarpma-bölme, toplama-çıkarma",
+    "Toplama-çıkarma, çarpma-bölme, parantez",
+    "Çarpma-bölme, parantez, toplama-çıkarma"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: Parantez, çarpma-bölme, toplama-çıkarma.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11224",
+   "q": "İki çift tam sayının toplamı 40, farkı 20 ise büyük sayı kaçtır?",
+   "choices": [
+    "30",
+    "35",
+    "20",
+    "10",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 30.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11225",
+   "q": "2 . (4 + 2 : 2) işleminin sonucu kaçtır?",
+   "choices": [
+    "8",
+    "12",
+    "10",
+    "6",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 10.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11226",
+   "q": "ab iki basamaklı sayısı hangi biçimde çözümlenir?",
+   "choices": [
+    "a . b",
+    "a + b",
+    "10a + b",
+    "100a + b",
+    "10b + a + 1"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 10a + b.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11227",
+   "q": "abc üç basamaklı sayısı hangi biçimde çözümlenir?",
+   "choices": [
+    "a + b + c",
+    "100a + 10b + c",
+    "abc",
+    "10a + 10b + c",
+    "1000a + 100b + c"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 100a + 10b + c.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11228",
+   "q": "a bir rakam olmak üzere 8.a çarpımı en çok kaçtır?",
+   "choices": [
+    "64",
+    "80",
+    "81",
+    "89",
+    "72"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 72.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11229",
+   "q": "a bir rakam olmak üzere iki basamaklı 8a sayısı en çok kaçtır?",
+   "choices": [
+    "80",
+    "98",
+    "89",
+    "90",
+    "72"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 89.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11230",
+   "q": "Rakamları farklı en küçük üç basamaklı doğal sayı kaçtır?",
+   "choices": [
+    "111",
+    "100",
+    "120",
+    "101",
+    "102"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 102.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11231",
+   "q": "Rakamları farklı en büyük üç basamaklı doğal sayı kaçtır?",
+   "choices": [
+    "987",
+    "989",
+    "998",
+    "978",
+    "999"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 987.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11232",
+   "q": "Rakamları farklı en küçük ve en büyük üç basamaklı sayıların (102 ve 987) toplamının rakamları toplamı kaçtır?",
+   "choices": [
+    "19",
+    "20",
+    "18",
+    "16",
+    "17"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 18.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11233",
+   "q": "Üç basamaklı ve dört basamaklı iki doğal sayının çarpımı en az kaç basamaklıdır?",
+   "choices": [
+    "3",
+    "5",
+    "6",
+    "7",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 6.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11234",
+   "q": "Üç basamaklı ve dört basamaklı iki doğal sayının çarpımı en çok kaç basamaklıdır?",
+   "choices": [
+    "6",
+    "9",
+    "8",
+    "7",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 7.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11235",
+   "q": "a, b, c farklı rakamlar olmak üzere 2a + 3b + 4c ifadesinin en küçük değeri kaçtır?",
+   "choices": [
+    "10",
+    "0",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 7.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11236",
+   "q": "a, b, c farklı rakamlar olmak üzere 2a + 3b + 4c ifadesinin en büyük değeri kaçtır?",
+   "choices": [
+    "70",
+    "72",
+    "74",
+    "81",
+    "99"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 74.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11237",
+   "q": "Ardışık üç tam sayı aşağıdakilerden hangisi gibi gösterilebilir?",
+   "choices": [
+    "2n, 2n+1, 2n+2",
+    "n-1, n+1, n+3",
+    "n, n+2, n+4",
+    "n, 2n, 3n",
+    "n, n+1, n+2"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: n, n+1, n+2.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11238",
+   "q": "Ardışık üç çift tam sayı aşağıdakilerden hangisi gibi gösterilebilir?",
+   "choices": [
+    "n, n+1, n+2",
+    "2n, 2n+1, 2n+2",
+    "2n, 2n+2, 2n+4",
+    "n, n+2, n+3",
+    "2n-1, 2n+1, 2n+3"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 2n, 2n+2, 2n+4.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11239",
+   "q": "Ardışık üç tek tam sayı aşağıdakilerden hangisi gibi gösterilebilir?",
+   "choices": [
+    "2n, 2n+2, 2n+4",
+    "2n-1, 2n, 2n+1",
+    "n, n+3, n+6",
+    "n, n+1, n+2",
+    "2n-1, 2n+1, 2n+3"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 2n-1, 2n+1, 2n+3.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11240",
+   "q": "Ardışık üç çift sayının toplamı 48 ise en büyüğü kaçtır?",
+   "choices": [
+    "16",
+    "22",
+    "20",
+    "14",
+    "18"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 18.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11241",
+   "q": "Ardışık üç tek sayının toplamı 45 ise en küçüğü kaçtır?",
+   "choices": [
+    "17",
+    "11",
+    "15",
+    "13",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 13.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11242",
+   "q": "Ardışık üç tam sayının toplamı 63 ise en büyüğü kaçtır?",
+   "choices": [
+    "20",
+    "23",
+    "24",
+    "21",
+    "22"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 22.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11243",
+   "q": "Rakamları toplamının 5 katına eşit olan iki basamaklı sayı kaçtır? (10a+b = 5(a+b))",
+   "choices": [
+    "18",
+    "27",
+    "36",
+    "45",
+    "54"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 45.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11244",
+   "q": "En büyük üç basamaklı çift doğal sayı ile rakamları farklı en küçük iki basamaklı tek doğal sayının farkı kaçtır? (998 ve 13)",
+   "choices": [
+    "986",
+    "988",
+    "987",
+    "985",
+    "975"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 985.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11245",
+   "q": "Z = {..., -2, -1, 0, 1, 2, ...} kümesi hangi sayı kümesidir?",
+   "choices": [
+    "Pozitif tam sayılar",
+    "Doğal sayılar",
+    "Tam sayılar",
+    "Rakamlar",
+    "Rasyonel sayılar"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: Tam sayılar.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11246",
+   "q": "Pozitif tam sayılar kümesi hangisidir?",
+   "choices": [
+    "{1, 2, 3, ...}",
+    "{..., -1, 0, 1}",
+    "{-1, -2, -3, ...}",
+    "{0, 1, 2, ...}",
+    "{0, 2, 4, ...}"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: {1, 2, 3, ...}.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11247",
+   "q": "Sayı sisteminde 10 sembol bulunduğu için kullanılan sisteme ne ad verilir?",
+   "choices": [
+    "8'lik sayı sistemi",
+    "2'lik sayı sistemi",
+    "16'lık sayı sistemi",
+    "12'lik sayı sistemi",
+    "10'luk sayı sistemi"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik, Temel Kavramlar konusuna göre doğru cevap: 10'luk sayı sistemi.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Temel Kavramlar · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
   }
  ]
 }

@@ -255,3 +255,6 @@ Türkçe: cümlede anlam ilişkileri (neden/amaç/koşul, anlatım türleri), ka
 
 ## Pass 7b
 Vatandaşlık: yasama (TBMM, milletvekilliği, YSK), kaynak MEB EKPSS Lisans Vatandaşlık (vatandaslik2.pdf).
+
+## Pass 7c
+Matematik: temel kavramlar (rakam, tam sayı, tek-çift, ardışık, çözümleme), konu MEB matematik1.pdf; sorular özgün, sayılar hesaplandı, generated etiketli.
