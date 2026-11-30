@@ -258,3 +258,6 @@ Vatandaşlık: yasama (TBMM, milletvekilliği, YSK), kaynak MEB EKPSS Lisans Vat
 
 ## Pass 7c
 Matematik: temel kavramlar (rakam, tam sayı, tek-çift, ardışık, çözümleme), konu MEB matematik1.pdf; sorular özgün, sayılar hesaplandı, generated etiketli.
+
+## Pass 7d
+Matematik: asal sayılar, EBOB-EKOK, bölünebilme; konu MEB matematik1.pdf, sorular özgün, sayılar hesaplandı, generated etiketli.
