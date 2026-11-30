@@ -8456,6 +8456,818 @@
    "answer": 4,
    "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Askerî Yüksek İdare Mahkemesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-619",
+   "q": "Türkiye'nin en doğusundaki il hangisidir?",
+   "choices": [
+    "Ağrı",
+    "Iğdır",
+    "Hakkâri",
+    "Kars",
+    "Van"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Iğdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-620",
+   "q": "Türkiye'nin en batısındaki il hangisidir?",
+   "choices": [
+    "İzmir",
+    "Çanakkale",
+    "Muğla",
+    "Edirne",
+    "Tekirdağ"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Çanakkale.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-621",
+   "q": "Türkiye'nin en güneyindeki il hangisidir?",
+   "choices": [
+    "Mardin",
+    "Şırnak",
+    "Adana",
+    "Mersin",
+    "Hatay"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Hatay.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-622",
+   "q": "Türkiye'nin en kuzeyindeki il hangisidir?",
+   "choices": [
+    "Rize",
+    "Sinop",
+    "Artvin",
+    "Kastamonu",
+    "Samsun"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Sinop.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-623",
+   "q": "Türkiye'nin en büyük gölü hangisidir?",
+   "choices": [
+    "Atatürk Barajı Gölü",
+    "Van Gölü",
+    "Eğirdir Gölü",
+    "Beyşehir Gölü",
+    "Tuz Gölü"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Van Gölü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-624",
+   "q": "Türkiye'nin en yüksek dağı hangisidir?",
+   "choices": [
+    "Erciyes Dağı",
+    "Süphan Dağı",
+    "Ağrı Dağı",
+    "Kaçkar Dağı",
+    "Uludağ"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Ağrı Dağı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-625",
+   "q": "Karadeniz Bölgesi'nin en yüksek dağı hangisidir?",
+   "choices": [
+    "Kaçkar Dağı",
+    "Erciyes Dağı",
+    "Ağrı Dağı",
+    "Karadağ",
+    "Uludağ"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Kaçkar Dağı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-626",
+   "q": "İç Anadolu Bölgesi'nin en yüksek dağı hangisidir?",
+   "choices": [
+    "Hasan Dağı",
+    "Ağrı Dağı",
+    "Uludağ",
+    "Kaçkar Dağı",
+    "Erciyes Dağı"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Erciyes Dağı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-627",
+   "q": "Türkiye'nin en uzun akarsuyu hangisidir?",
+   "choices": [
+    "Fırat",
+    "Kızılırmak",
+    "Sakarya",
+    "Gediz",
+    "Yeşilırmak"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Kızılırmak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-628",
+   "q": "Yüzölçümü bakımından Türkiye'nin en büyük ili hangisidir?",
+   "choices": [
+    "Konya",
+    "Erzurum",
+    "Van",
+    "Ankara",
+    "Sivas"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Konya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-629",
+   "q": "Yüzölçümü bakımından Türkiye'nin en küçük ili hangisidir?",
+   "choices": [
+    "Karabük",
+    "Bartın",
+    "Düzce",
+    "Yalova",
+    "Kilis"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Yalova.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-630",
+   "q": "Türkiye'nin en büyük adası hangisidir?",
+   "choices": [
+    "Avşa Adası",
+    "Büyükada",
+    "Gökçeada",
+    "Bozcaada",
+    "Marmara Adası"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Gökçeada.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-631",
+   "q": "Türkiye'de en fazla yağış alan il hangisidir?",
+   "choices": [
+    "Giresun",
+    "Trabzon",
+    "Ordu",
+    "Artvin",
+    "Rize"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Rize.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-632",
+   "q": "Türkiye'de çay üretimi hangi ilde birinci sıradadır (MEB kitabına göre)?",
+   "choices": [
+    "Giresun",
+    "Trabzon",
+    "Rize",
+    "Ordu",
+    "Artvin"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Rize.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-633",
+   "q": "Fındık üretiminde birinci sırada olan il hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "Düzce",
+    "Giresun",
+    "Samsun",
+    "Sakarya",
+    "Ordu"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Ordu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-634",
+   "q": "Kayısı üretimiyle öne çıkan il hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "Elazığ",
+    "Isparta",
+    "Malatya",
+    "Adıyaman",
+    "Mersin"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Malatya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-635",
+   "q": "Üzüm üretiminde birinci sırada olan il hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "Tekirdağ",
+    "İzmir",
+    "Manisa",
+    "Aydın",
+    "Denizli"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Manisa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-636",
+   "q": "Aydın hangi ürünlerin üretiminde birinci sıradadır (MEB kitabına göre)?",
+   "choices": [
+    "Pamuk ve mısır",
+    "Çay ve fındık",
+    "Kayısı ve üzüm",
+    "İncir ve zeytin",
+    "Elma ve gül"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: İncir ve zeytin.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-637",
+   "q": "Isparta hangi ürünlerin üretiminde birinci sıradadır (MEB kitabına göre)?",
+   "choices": [
+    "Çay ve fındık",
+    "İncir ve zeytin",
+    "Elma ve gül",
+    "Haşhaş ve keten",
+    "Pamuk ve mısır"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Elma ve gül.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-638",
+   "q": "Rize hangi ürünün üretiminde birinci sıradadır (MEB kitabına göre)?",
+   "choices": [
+    "Çay",
+    "Fındık",
+    "Kivi",
+    "Mısır",
+    "Patates"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Çay.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-639",
+   "q": "Yalova hangi ürünün üretiminde birinci sıradadır (MEB kitabına göre)?",
+   "choices": [
+    "Muz",
+    "Kayısı",
+    "Fındık",
+    "Çay",
+    "Kivi"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Kivi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-640",
+   "q": "Niğde hangi ürünün üretiminde birinci sıradadır (MEB kitabına göre)?",
+   "choices": [
+    "Kivi",
+    "Mercimek",
+    "Patates",
+    "Nohut",
+    "Kayısı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Patates.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-641",
+   "q": "Kırşehir hangi ürünün üretiminde birinci sıradadır (MEB kitabına göre)?",
+   "choices": [
+    "Patates",
+    "Çeltik",
+    "Tütün",
+    "Nohut",
+    "Yeşil mercimek"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Nohut.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-642",
+   "q": "Edirne hangi ürünün üretiminde birinci sıradadır (MEB kitabına göre)?",
+   "choices": [
+    "Nohut",
+    "Tütün",
+    "Kenevir",
+    "Haşhaş",
+    "Çeltik"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Çeltik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-643",
+   "q": "Denizli hangi ürünün üretiminde birinci sıradadır (MEB kitabına göre)?",
+   "choices": [
+    "Tütün",
+    "Kayısı",
+    "Anason",
+    "Çeltik",
+    "Pamuk"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Tütün.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-644",
+   "q": "Kelaynak kuşları Türkiye'de nerede bulunur?",
+   "choices": [
+    "Van'da",
+    "Bodrum'da",
+    "Rize'de",
+    "Edirne'de",
+    "Şanlıurfa'nın Birecik ilçesinde"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Şanlıurfa'nın Birecik ilçesinde.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-645",
+   "q": "Dünya bor rezervlerinin büyük bölümü hangi ülkededir (MEB kitabına göre)?",
+   "choices": [
+    "Türkiye",
+    "Kanada",
+    "Çin",
+    "ABD",
+    "Rusya"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Türkiye.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-646",
+   "q": "Türkiye'de taşkömürü hangi ilde çıkarılır (MEB kitabına göre ilk çıkarıldığı yer)?",
+   "choices": [
+    "Zonguldak",
+    "Karabük",
+    "Kütahya",
+    "Soma",
+    "Bursa"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Zonguldak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-647",
+   "q": "Türkiye'de sünger avcılığı en çok hangi ilçede yapılır?",
+   "choices": [
+    "Kaş",
+    "Çeşme",
+    "Fethiye",
+    "Bodrum",
+    "Marmaris"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Bodrum.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-648",
+   "q": "Türkiye'nin ilk demir-çelik fabrikası hangi ilde açılmıştır?",
+   "choices": [
+    "Zonguldak",
+    "Karabük",
+    "Ereğli",
+    "İskenderun",
+    "Kırıkkale"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Karabük.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-649",
+   "q": "Edirne'deki hangi cami Türkiye'nin en yüksek minarelerine sahiptir?",
+   "choices": [
+    "Selimiye Camisi",
+    "Bayezid Camisi",
+    "Eski Cami",
+    "Muradiye Camisi",
+    "Üç Şerefeli Cami"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Selimiye Camisi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-650",
+   "q": "Göbekli Tepe hangi ilimizdedir?",
+   "choices": [
+    "Adıyaman",
+    "Mardin",
+    "Gaziantep",
+    "Şanlıurfa",
+    "Diyarbakır"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Şanlıurfa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-651",
+   "q": "Göbekli Tepe UNESCO Dünya Miras Listesi'ne hangi yılda girmiştir?",
+   "choices": [
+    "2020",
+    "2015",
+    "2019",
+    "2018",
+    "2016"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: 2018.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-652",
+   "q": "İlk ve tek kadın başbakanımız kimdir?",
+   "choices": [
+    "Lale Aytaman",
+    "Türkan Akyol",
+    "Nermin Abadan Unat",
+    "Tansu Çiller",
+    "Meral Akşener"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Tansu Çiller.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-653",
+   "q": "Türkiye'nin ilk kadın pilotu kimdir?",
+   "choices": [
+    "Afet İnan",
+    "Bedriye Tahir",
+    "Halide Edib",
+    "Nezihe Muhiddin",
+    "Sabiha Gökçen"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Sabiha Gökçen.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-654",
+   "q": "Türkiye'de ilk çok partili genel seçim hangi yılda yapılmıştır (MEB kitabına göre)?",
+   "choices": [
+    "1923",
+    "1930",
+    "1950",
+    "1946",
+    "1960"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: 1950.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-655",
+   "q": "Türkiye'nin ilk başbakanı kimdir?",
+   "choices": [
+    "Adnan Menderes",
+    "İsmet İnönü",
+    "Fevzi Çakmak",
+    "Celal Bayar",
+    "Rauf Orbay"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: İsmet İnönü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-656",
+   "q": "Türkiye'de ilk nüfus sayımı hangi yılda yapılmıştır?",
+   "choices": [
+    "1924",
+    "1935",
+    "1950",
+    "1927",
+    "1923"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: 1927.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-657",
+   "q": "Türkiye Cumhuriyeti'nin ilk özel bankası hangisidir?",
+   "choices": [
+    "Ziraat Bankası",
+    "Yapı Kredi",
+    "İş Bankası",
+    "Akbank",
+    "Osmanlı Bankası"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: İş Bankası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-658",
+   "q": "Türkiye'nin ilk haber ajansı hangisidir?",
+   "choices": [
+    "Doğan Haber Ajansı",
+    "Hürriyet",
+    "Anadolu Ajansı",
+    "Cihan Haber Ajansı",
+    "İhlas Haber Ajansı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Anadolu Ajansı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-659",
+   "q": "Türkiye'de matbaayı kuran kişi kimdir?",
+   "choices": [
+    "Namık Kemal",
+    "İbrahim Müteferrika",
+    "Ahmed Mithat",
+    "Agah Efendi",
+    "Şinasi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: İbrahim Müteferrika.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-661",
+   "q": "Bir geminin baş kısmına ne denir?",
+   "choices": [
+    "Kıç",
+    "Pupa",
+    "Pruva",
+    "İskele",
+    "Sancak"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Pruva.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-662",
+   "q": "Bir geminin sağ yanına ne denir?",
+   "choices": [
+    "Sancak",
+    "Pupa",
+    "Kıç",
+    "Pruva",
+    "İskele"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Sancak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-663",
+   "q": "Bir geminin sol yanına ne denir?",
+   "choices": [
+    "Sancak",
+    "Baş",
+    "Pupa",
+    "İskele",
+    "Pruva"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: İskele.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-664",
+   "q": "Resmî belgelerdeki mühür, arma ve özel işaretleri inceleyen bilim dalı hangisidir?",
+   "choices": [
+    "Nümismatik",
+    "Paleografya",
+    "Epigrafi",
+    "Heraldik",
+    "Arkeoloji"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Heraldik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-665",
+   "q": "Charles Darwin'in ünlü eseri hangisidir?",
+   "choices": [
+    "Ütopya",
+    "Origin of Reason",
+    "Leviathan",
+    "Türlerin Kökeni",
+    "Kapital"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Türlerin Kökeni.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-666",
+   "q": "Uzay çağı hangi uydunun fırlatılmasıyla başlamıştır?",
+   "choices": [
+    "Vostok 1",
+    "Explorer 1",
+    "Hubble",
+    "Sputnik-1",
+    "Apollo 11"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Sputnik-1.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-667",
+   "q": "İlk FIFA Dünya Kupası hangi ülkede düzenlenmiştir?",
+   "choices": [
+    "Brezilya",
+    "Uruguay",
+    "Arjantin",
+    "İtalya",
+    "Fransa"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Uruguay.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-669",
+   "q": "Euro'yu yöneten Avrupa Merkez Bankası hangi şehirdedir?",
+   "choices": [
+    "Roma",
+    "Frankfurt",
+    "Brüksel",
+    "Paris",
+    "Berlin"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Frankfurt.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-670",
+   "q": "H5N1 virüsünün sebep olduğu hastalık hangisidir?",
+   "choices": [
+    "Su çiçeği",
+    "Domuz gribi",
+    "Kızamık",
+    "Ebola",
+    "Kuş gribi"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Kuş gribi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-671",
+   "q": "H1N1 virüsünün sebep olduğu hastalık hangisidir?",
+   "choices": [
+    "Ebola",
+    "Kuş gribi",
+    "Kızamık",
+    "Domuz gribi",
+    "Su çiçeği"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Domuz gribi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-672",
+   "q": "Kırım-Kongo hemorajik ateşi hangi canlının ısırmasıyla bulaşır?",
+   "choices": [
+    "Karasinek",
+    "Pire",
+    "Akrep",
+    "Kene",
+    "Sivrisinek"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Kene.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-673",
+   "q": "1886'da New York'a dikilen Özgürlük Anıtı hangi ülkenin hediyesidir?",
+   "choices": [
+    "Almanya",
+    "İspanya",
+    "İngiltere",
+    "Fransa",
+    "İtalya"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Fransa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-674",
+   "q": "Atatürk'ün naaşı hangi tarihte Anıtkabir'e nakledilmiştir?",
+   "choices": [
+    "10 Kasım 1953",
+    "19 Mayıs 1953",
+    "10 Kasım 1945",
+    "10 Kasım 1938",
+    "29 Ekim 1950"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: 10 Kasım 1953.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-675",
+   "q": "Türkiye'nin ilk olimpiyat altın madalyasını kazanan kadın sporcumuz kimdir (MEB kitabına göre)?",
+   "choices": [
+    "Nurcan Taylan",
+    "Gamze Bulut",
+    "Hamza Yerlikaya",
+    "Halil Mutlu",
+    "Naim Süleymanoğlu"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Nurcan Taylan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-676",
+   "q": "UEFA Kupası ve UEFA Süper Kupası'nı kazanan ilk ve tek Türk takımı hangisidir?",
+   "choices": [
+    "Fenerbahçe",
+    "Beşiktaş",
+    "Bursaspor",
+    "Trabzonspor",
+    "Galatasaray"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Galatasaray.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-677",
+   "q": "2021 Nobel Edebiyat Ödülü kime verilmiştir?",
+   "choices": [
+    "Annie Ernaux",
+    "Bob Dylan",
+    "Abdulrazak Gurnah",
+    "Olga Tokarczuk",
+    "Kazuo Ishiguro"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Abdulrazak Gurnah.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
+  },
+  {
+   "id": "vt-678",
+   "q": "2021 Nobel Barış Ödülü kimlere verilmiştir?",
+   "choices": [
+    "Barack Obama",
+    "Abiy Ahmed",
+    "Greta Thunberg",
+    "Maria Ressa ve Dmitry Muratov",
+    "Malala Yusufzai"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS güncel bilgiler bölümüne göre doğru cevap: Maria Ressa ve Dmitry Muratov.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans, Güncel bilgiler bölümü)"
   }
  ]
 }

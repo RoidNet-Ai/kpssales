@@ -279,3 +279,6 @@ Vatandaşlık: 1961-1982 farkları, anayasanın ilk maddeleri, devletin nitelikl
 
 ## Pass 7j
 Vatandaşlık: hukukun temel kavramları, anayasa çeşitleri, Türk anayasa tarihi; kaynak MEB vatandaslik2.pdf. Kitaptaki Islahat Fermanı yılı (1859) gerçek tarihle (1856) uyuşmadığı için alınmadı.
+
+## Pass 7k
+Vatandaşlık: güncel/genel kültür maddeleri (vatandaslik1.pdf Güncel bilgiler), kitaptaki hatalı/tarihli satırlar atlandı.
