@@ -2870,6 +2870,566 @@
    "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Enleme bağlı olarak azalır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
+  },
+  {
+   "id": "cg-220",
+   "q": "Türkiye'nin mutlak (matematik) konumu hangi enlem ve boylamlar arasındadır?",
+   "choices": [
+    "15°-25° batı boylamları ile 45°-55° güney enlemleri",
+    "26°-45° kuzey enlemleri ile 36°-42° doğu boylamları",
+    "36°-45° kuzey enlemleri ile 26°-45° doğu boylamları",
+    "36°-42° kuzey enlemleri ile 26°-45° doğu boylamları",
+    "36°-42° güney enlemleri ile 26°-45° doğu boylamları"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 36°-42° kuzey enlemleri ile 26°-45° doğu boylamları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-221",
+   "q": "Türkiye'nin güneyi ile kuzeyi arasındaki kuş uçumu uzaklık yaklaşık kaç km'dir (MEB kaynağı)?",
+   "choices": [
+    "666 km",
+    "1500 km",
+    "76 km",
+    "1132 km",
+    "111 km"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 666 km.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-222",
+   "q": "Türkiye'nin doğusu ile batısı arasındaki yerel saat farkı kaç dakikadır?",
+   "choices": [
+    "45 dakika",
+    "60 dakika",
+    "111 dakika",
+    "76 dakika",
+    "90 dakika"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 76 dakika.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-223",
+   "q": "Türkiye kaçıncı saat dilimlerinde yer alır?",
+   "choices": [
+    "0. ve 1.",
+    "2. ve 3. saat dilimleri",
+    "4. ve 5.",
+    "1. ve 2.",
+    "3. ve 4."
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 2. ve 3. saat dilimleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-224",
+   "q": "Türkiye'de ortak saat olarak hangi meridyenin yerel saati kullanılır?",
+   "choices": [
+    "30° doğu boylamı",
+    "36° doğu boylamı",
+    "45° doğu boylamı",
+    "42° doğu boylamı",
+    "26° doğu boylamı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 45° doğu boylamı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-225",
+   "q": "MEB kaynağına göre 45° doğu boylamına en yakın ilimiz hangisidir?",
+   "choices": [
+    "Gökçeada",
+    "Iğdır",
+    "Edirne",
+    "Hatay",
+    "Sinop"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Iğdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-226",
+   "q": "Türkiye'nin ortalama yükseltisi MEB kaynağında kaç metre olarak verilmiştir?",
+   "choices": [
+    "1500 m",
+    "800 m",
+    "500 m",
+    "1132 m",
+    "2000 m"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 1132 m.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-227",
+   "q": "Mutlak konumun sonuçlarından biri hangisidir?",
+   "choices": [
+    "Genç bir jeolojik oluşuma sahip olması",
+    "Güneyinden kuzeyine doğru sıcaklığın azalması",
+    "Petrol zengini ülkelere komşu olması",
+    "İki boğaza sahip olması",
+    "Üç tarafının denizlerle çevrili olması"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Güneyinden kuzeyine doğru sıcaklığın azalması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-228",
+   "q": "Türkiye'nin mutlak konumuna bağlı olarak kuzeye gidildikçe gölge boyu nasıl değişir?",
+   "choices": [
+    "Değişmez",
+    "Kısalır",
+    "Önce kısalır sonra uzar",
+    "Sıfır olur",
+    "Uzar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uzar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-229",
+   "q": "Türkiye'de kuzeye gidildikçe deniz suyu tuzluluk oranı nasıl değişir?",
+   "choices": [
+    "Artar",
+    "Azalır",
+    "Değişmez",
+    "Önce artar sonra azalır",
+    "Sıfır olur"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Azalır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-230",
+   "q": "Türkiye'de kuzeye gidildikçe kalıcı kar sınırı nasıl değişir?",
+   "choices": [
+    "Değişmez",
+    "Yükselir",
+    "Sıfırlanır",
+    "Deniz seviyesine yaklaşır",
+    "Kutuplara uzanır"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Deniz seviyesine yaklaşır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-231",
+   "q": "Türkiye'de kuzeye gidildikçe güneş ışınlarının düşme açısı nasıl değişir?",
+   "choices": [
+    "Artar",
+    "Önce artar sonra azalır",
+    "Azalır",
+    "Dik olur",
+    "Değişmez"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Azalır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-232",
+   "q": "Türkiye orta enlemlerde yer aldığı için ne yaşar?",
+   "choices": [
+    "Yalnızca yaz ve kış",
+    "Tek mevsim",
+    "Yalnızca iki mevsim",
+    "Mevsim farkı yok",
+    "Dört mevsimi belirgin olarak"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Dört mevsimi belirgin olarak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-233",
+   "q": "Türkiye'nin doğusunda yerel saat nasıldır?",
+   "choices": [
+    "Batıyla aynıdır",
+    "Değişkendir",
+    "İleridir",
+    "Aynıdır",
+    "Geridir"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: İleridir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-234",
+   "q": "Türkiye'nin doğusunda güneş batıya göre nasıl doğar?",
+   "choices": [
+    "Sonra doğar ve sonra batar",
+    "Önce doğar sonra batar",
+    "Önce doğar ve önce batar",
+    "Hiç batmaz",
+    "Aynı anda doğar"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Önce doğar ve önce batar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-235",
+   "q": "Türkiye'nin hangi özelliği göreceli (özel) konumunun sonucudur?",
+   "choices": [
+    "Yerel saat farkının 76 dakika olması",
+    "Kuzeye gidildikçe gölge boyunun uzaması",
+    "2. ve 3. saat dilimlerinde yer alması",
+    "Petrol ve doğal gaz zengini Orta Doğu ülkelerine yakın olması",
+    "36°-42° kuzey enlemlerinde yer alması"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Petrol ve doğal gaz zengini Orta Doğu ülkelerine yakın olması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-236",
+   "q": "Aşağıdakilerden hangisi Türkiye'nin göreceli konumunun sonuçlarındandır?",
+   "choices": [
+    "Kuzey Yarım Küre'de yer alması",
+    "2. ve 3. saat dilimlerinde yer alması",
+    "Deprem riskinin fazla olması",
+    "Kuzeye gidildikçe gölge boyunun uzaması",
+    "Kuzeye gidildikçe kalıcı kar sınırının azalması"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Deprem riskinin fazla olması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-237",
+   "q": "Karadeniz'i Akdeniz'e bağlayan boğazlar hangileridir?",
+   "choices": [
+    "Süveyş ve Panama",
+    "Cebelitarık ve Malakka",
+    "Bab-ül Mendeb ve Hürmüz",
+    "İstanbul ve Çanakkale boğazları",
+    "Hürmüz ve Bering"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: İstanbul ve Çanakkale boğazları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-238",
+   "q": "Türkiye'nin dağları genel olarak hangi doğrultuda uzanır?",
+   "choices": [
+    "Kuzey-güney",
+    "Doğu-batı",
+    "Dairesel",
+    "Kuzeydoğu-güneybatı",
+    "Kuzeybatı-güneydoğu"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Doğu-batı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-240",
+   "q": "Türkiye'nin en kuzey ucu hangisidir?",
+   "choices": [
+    "Iğdır",
+    "Gökçeada, Avlaka Burnu",
+    "Sinop, İnceburun",
+    "Hatay, Beysun Köyü",
+    "Edirne"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sinop, İnceburun.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-241",
+   "q": "Türkiye'nin en batı ucu hangisidir?",
+   "choices": [
+    "Sinop, İnceburun",
+    "Iğdır",
+    "Edirne",
+    "Hatay, Beysun Köyü",
+    "Gökçeada, Avlaka Burnu"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Gökçeada, Avlaka Burnu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-242",
+   "q": "Türkiye'nin en güney ucu hangisidir?",
+   "choices": [
+    "Gökçeada, Avlaka Burnu",
+    "Iğdır",
+    "Mersin",
+    "Hatay, Beysun Köyü",
+    "Sinop, İnceburun"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Hatay, Beysun Köyü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-243",
+   "q": "Türkiye'nin en doğu ucu hangisidir?",
+   "choices": [
+    "Sinop, İnceburun",
+    "Gökçeada, Avlaka Burnu",
+    "Ağrı",
+    "Iğdır",
+    "Hatay, Beysun Köyü"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Iğdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-244",
+   "q": "Türkiye'de 21 Haziran'da hangi mevsim başlar?",
+   "choices": [
+    "Sonbahar",
+    "Yaz",
+    "İlkbahar",
+    "Mevsim değişmez",
+    "Kış"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Yaz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-245",
+   "q": "21 Haziran'da Türkiye'de gölge boyu saat 12.00'de nasıl olur?",
+   "choices": [
+    "En kısa",
+    "En uzun",
+    "Gün boyu aynı",
+    "Sıfır",
+    "Değişmez"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: En kısa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-246",
+   "q": "21 Haziran'da Türkiye'de gündüz süresi güneyden kuzeye nasıl değişir?",
+   "choices": [
+    "Kısalır",
+    "Sıfır olur",
+    "Önce uzar sonra kısalır",
+    "Değişmez",
+    "Uzar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uzar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-247",
+   "q": "21 Haziran'dan sonra gündüzler nasıl değişir?",
+   "choices": [
+    "Eşit olur",
+    "Uzamaya başlar",
+    "Değişmez",
+    "Sıfırlanır",
+    "Kısalmaya başlar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kısalmaya başlar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-248",
+   "q": "23 Eylül'de hangi mevsim başlar?",
+   "choices": [
+    "Sonbahar",
+    "Kış",
+    "Yaz",
+    "İlkbahar",
+    "Mevsim yok"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sonbahar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-249",
+   "q": "23 Eylül'de gece ve gündüz süreleri nasıldır?",
+   "choices": [
+    "Eşittir",
+    "Gece uzundur",
+    "Gündüz 24 saat",
+    "Gündüz uzundur",
+    "Gece 24 saat"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Eşittir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-250",
+   "q": "21 Aralık'ta hangi mevsim başlar?",
+   "choices": [
+    "Yaz",
+    "Kış",
+    "Sonbahar",
+    "Mevsim yok",
+    "İlkbahar"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kış.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-251",
+   "q": "21 Aralık'ta Türkiye'de gölge boyu saat 12.00'de nasıl olur?",
+   "choices": [
+    "Değişmez",
+    "Eşit",
+    "En uzun",
+    "Sıfır",
+    "En kısa"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: En uzun.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-252",
+   "q": "21 Aralık'ta Türkiye'de en uzun gece mi yaşanır?",
+   "choices": [
+    "Evet, en uzun gece ve en kısa gündüz yaşanır",
+    "Gece ve gündüz eşittir",
+    "24 saat gündüz olur",
+    "Hayır, en kısa gece yaşanır",
+    "Gölge boyu sıfırdır"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Evet, en uzun gece ve en kısa gündüz yaşanır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-253",
+   "q": "21 Aralık'ta gece süresi güneyden kuzeye nasıl değişir?",
+   "choices": [
+    "Önce kısalır sonra uzar",
+    "Değişmez",
+    "Uzar",
+    "Sıfır olur",
+    "Kısalır"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uzar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-254",
+   "q": "21 Aralık'tan 21 Mart'a kadar hangisi geçerlidir?",
+   "choices": [
+    "24 saat gündüz",
+    "Gündüzler gecelerden uzundur",
+    "Gece gündüz eşittir",
+    "Geceler gündüzlerden uzundur",
+    "Mevsim değişmez"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Geceler gündüzlerden uzundur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-255",
+   "q": "21 Mart'ta hangi mevsim başlar?",
+   "choices": [
+    "Yaz",
+    "İlkbahar",
+    "Mevsim yok",
+    "Sonbahar",
+    "Kış"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: İlkbahar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-256",
+   "q": "21 Mart ve 23 Eylül tarihlerinin ortak özelliği nedir?",
+   "choices": [
+    "Gündüz en uzundur",
+    "Güneş ışınları en eğiktir",
+    "Gece en uzundur",
+    "Gece ve gündüz süreleri eşittir",
+    "Gölge boyu en kısadır"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Gece ve gündüz süreleri eşittir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-257",
+   "q": "Ekinoks tarihlerinde aynı boylam üzerindeki yerlerde güneş nasıl doğar ve batar?",
+   "choices": [
+    "Aynı anda",
+    "Yalnızca batar",
+    "Farklı saatlerde",
+    "Hiç doğmaz",
+    "Önce batar"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Aynı anda.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-258",
+   "q": "Sinop'taki gündüz süresi 21 Haziran'da Hatay'dakine göre nasıldır?",
+   "choices": [
+    "Sıfırdır",
+    "Daha kısadır",
+    "Karşılaştırılamaz",
+    "Eşittir",
+    "Daha uzundur"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Daha uzundur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-259",
+   "q": "Hangi ayda Türkiye'de gündüz süresi gece süresinden daha uzundur?",
+   "choices": [
+    "Ocak",
+    "Nisan",
+    "Aralık",
+    "Şubat",
+    "Ekim"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Nisan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-260",
+   "q": "Mutlak konum ile ilgili seçenek hangisidir (M/G ayrımı)?",
+   "choices": [
+    "Dünyanın önemli ulaşım yolları üzerinde olması",
+    "Türkiye'nin doğusu ve batısı arası yerel saat farkının 76 dakika olması",
+    "Yer şekillerinin kısa mesafede değişmesi",
+    "Üç kıtanın yaklaştığı yerde bulunması",
+    "Çevresindeki ülkeler için enerji nakil merkezi olması"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Türkiye'nin doğusu ve batısı arası yerel saat farkının 76 dakika olması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   }
  ]
 }

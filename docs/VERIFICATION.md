@@ -225,3 +225,6 @@ Removed 241 duplicate stems (238 ales_sayisal copies of matematik stems, 2 turkc
 
 ## Pass 6r
 20 tarih questions from MEB EKPSS tarih2.pdf (kurultay, tore, Uygur, test items). Facts only from opened page text.
+
+## Pass 6s
+40 cografya questions from MEB EKPSS cografya2.pdf (Lisans: Turkiye cografi konumu, ozel tarihlerde durum). Facts only from opened page text. Ambiguous neighbour item dropped.
