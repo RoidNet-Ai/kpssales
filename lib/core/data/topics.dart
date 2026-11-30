@@ -17,7 +17,14 @@ const Map<String, List<TopicRule>> topicRules = {
   'tarih': [
     TopicRule('İslam öncesi ve Türk-İslam devletleri', [
       'hun', 'göktürk', 'uygur', 'karahan', 'gazne', 'selçuk', 'malazgirt',
-      'kutadgu', 'orhun', 'talas', 'dandanakan', 'türkiye selçuklu'
+      'kutadgu', 'orhun', 'talas', 'dandanakan', 'türkiye selçuklu',
+      'kök türk', 'kağan', 'kurultay', 'töre', 'kurgan', 'balbal', 'avar',
+      'bulgar', 'hazar', 'macar', 'peçenek', 'kıpçak', 'oğuz', 'kırgız',
+      'karluk', 'attila', 'mete', 'danişment', 'saltuk', 'mengücek', 'artuk',
+      'çaka', 'miryokefalon', 'yassıçemen', 'kösedağ', 'ikta', 'ahi ',
+      'atabey', 'subaşı', 'kavimler', 'bozkır', 'darüşşifa', 'mevlânâ',
+      'sabir', 'türgiş', 'iskit', 'kültür merkezi', 'göç', 'yabgu', 'hatun',
+      'tonyukuk', 'kültigin', 'balamir', 'uldız', 'kut '
     ]),
     TopicRule('Kurtuluş Savaşı ve inkılaplar', [
       'atatürk', 'kurtuluş', 'sakarya', 'lozan', 'mudanya', 'erzurum',
