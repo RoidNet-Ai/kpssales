@@ -4046,6 +4046,664 @@
    "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Avrasya, Afrika ve Arabistan.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-305",
+   "q": "Türkiye'de en etkili dış kuvvet hangisidir?",
+   "choices": [
+    "Akarsular",
+    "Buzullar",
+    "Dalgalar",
+    "Yer altı suları",
+    "Rüzgârlar"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Akarsular.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-306",
+   "q": "Kurak ve yarı kurak bölgelerde en etkili dış kuvvet hangisidir?",
+   "choices": [
+    "Dalga ve akıntılar",
+    "Yer altı suları",
+    "Buzullar",
+    "Akarsular",
+    "Rüzgârlar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Rüzgârlar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-307",
+   "q": "Karstik bölgelerde en etkili dış kuvvet hangisidir?",
+   "choices": [
+    "Buzullar",
+    "Rüzgârlar",
+    "Yer altı suları",
+    "Dalgalar",
+    "Akarsular"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Yer altı suları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-308",
+   "q": "Yüksek enlem ve dağlık bölgelerde en etkili dış kuvvet hangisidir?",
+   "choices": [
+    "Akarsular",
+    "Buzullar",
+    "Yer altı suları",
+    "Dalgalar",
+    "Rüzgârlar"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Buzullar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-309",
+   "q": "Akarsuyun ilk başladığı yere ne ad verilir?",
+   "choices": [
+    "Ağız",
+    "Delta",
+    "Kaynak",
+    "Talveg",
+    "Yatak"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kaynak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-310",
+   "q": "Akarsuyun döküldüğü yere ne denir?",
+   "choices": [
+    "Ağız",
+    "Kaynak",
+    "Yatak",
+    "Vadi",
+    "Talveg"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ağız.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-311",
+   "q": "Bir akarsuyun en derin noktalarını izleyen çizgiye ne ad verilir?",
+   "choices": [
+    "Talveg çizgisi",
+    "Taban seviyesi",
+    "Menderes",
+    "Denge profili",
+    "Kıyı çizgisi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Talveg çizgisi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-312",
+   "q": "Aşındırmanın büyük ölçüde durduğu alt sınıra ne denir?",
+   "choices": [
+    "Kaynak",
+    "Talveg",
+    "Ağız",
+    "Taban seviyesi",
+    "Denge profili"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Taban seviyesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-313",
+   "q": "Türkiye'deki akarsular denge profiline ulaşmış mıdır?",
+   "choices": [
+    "Ulaşmamıştır",
+    "Ulaşmıştır",
+    "Yalnızca Kızılırmak ulaşmıştır",
+    "Yalnızca Fırat ulaşmıştır",
+    "Hepsi ulaşmıştır"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ulaşmamıştır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-314",
+   "q": "Enine profili V harfine benzeyen vadiye ne denir?",
+   "choices": [
+    "Kanyon vadi",
+    "Yatık yamaçlı vadi",
+    "Boğaz vadi",
+    "Kertik (çentik) vadi",
+    "Geniş tabanlı vadi"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kertik (çentik) vadi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-315",
+   "q": "Dağların denize paralel uzandığı yerlerde akarsuların dağları dikine kesmesiyle oluşan vadiye ne denir?",
+   "choices": [
+    "Boğaz (yarma) vadi",
+    "Yatık yamaçlı vadi",
+    "Geniş tabanlı vadi",
+    "Kertik vadi",
+    "Kanyon vadi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Boğaz (yarma) vadi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-316",
+   "q": "Kalkerli arazilerde yatay tortul kütlelerin farklı hızlarda aşınmasıyla oluşan basamaklı vadi hangisidir?",
+   "choices": [
+    "Boğaz vadi",
+    "Kertik vadi",
+    "Geniş tabanlı vadi",
+    "Yatık yamaçlı vadi",
+    "Kanyon vadi"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kanyon vadi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-317",
+   "q": "Geniş tabanlı vadiler Türkiye'de hangi bölgelerde görülür?",
+   "choices": [
+    "Yalnızca Karadeniz",
+    "Akdeniz",
+    "Doğu Anadolu ve Karadeniz",
+    "Ege, Marmara, İç Anadolu",
+    "Güneydoğu Anadolu"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ege, Marmara, İç Anadolu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-318",
+   "q": "Çentik (kertik) vadiler Türkiye'de hangi bölgelerin dağlık alanlarında görülür?",
+   "choices": [
+    "Akdeniz",
+    "Güneydoğu Anadolu",
+    "Doğu Anadolu ve Karadeniz",
+    "Ege ve Marmara",
+    "İç Anadolu"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Doğu Anadolu ve Karadeniz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-319",
+   "q": "Dev kazanları nerede oluşur?",
+   "choices": [
+    "Şelalelerin döküldüğü yerlerde",
+    "Karstik ovalarda",
+    "Buzul vadilerinde",
+    "Menderes ovalarında",
+    "Delta ovalarında"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Şelalelerin döküldüğü yerlerde.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-320",
+   "q": "Muradiye, Kurşunlu, Düden ve Manavgat hangi yer şekline örnektir?",
+   "choices": [
+    "Peribacası",
+    "Delta",
+    "Traverten",
+    "Sirk gölü",
+    "Şelale (çağlayan)"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Şelale (çağlayan).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-321",
+   "q": "Bitki örtüsünün cılız olduğu yamaçlarda sel sularının aşındırmasıyla oluşan şekle ne denir?",
+   "choices": [
+    "Menderes",
+    "Peribacası",
+    "Dolin",
+    "Polye",
+    "Kırgıbayır (badlands)"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kırgıbayır (badlands).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-322",
+   "q": "Kırgıbayırlar en çok hangi bölgede görülür?",
+   "choices": [
+    "Marmara",
+    "Akdeniz",
+    "İç Anadolu",
+    "Karadeniz",
+    "Ege"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: İç Anadolu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-323",
+   "q": "Üstte dayanıklı altta dayanıksız malzemeden oluşan kulemsi yer şekli nedir?",
+   "choices": [
+    "Sirk",
+    "Peribacası",
+    "Kırgıbayır",
+    "Traverten",
+    "Dolin"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Peribacası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-324",
+   "q": "Peribacaları hangi illerde yaygındır?",
+   "choices": [
+    "Van, Muş",
+    "Muğla, Aydın",
+    "Denizli, Isparta",
+    "Ürgüp, Göreme, Nevşehir",
+    "Rize, Trabzon"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ürgüp, Göreme, Nevşehir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-325",
+   "q": "Akarsuların eğimin azaldığı yerlerde yaptığı kıvrımlara ne denir?",
+   "choices": [
+    "Plato",
+    "Menderes",
+    "Taraça",
+    "Delta",
+    "Vadi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Menderes.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-326",
+   "q": "Mendereslerin en fazla bulunduğu akarsularımız hangileridir?",
+   "choices": [
+    "Fırat ve Dicle",
+    "Kızılırmak ve Yeşilırmak",
+    "Seyhan ve Çoruh",
+    "Sakarya ve Ceyhan",
+    "Büyük ve Küçük Menderes"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Büyük ve Küçük Menderes.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-327",
+   "q": "Akarsuların oluşturduğu platolara en fazla hangi bölgede rastlanır?",
+   "choices": [
+    "Karadeniz",
+    "Güneydoğu Anadolu",
+    "Marmara",
+    "Ege",
+    "İç Anadolu"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: İç Anadolu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-328",
+   "q": "Akarsuların taşıdığı malzemeye ne ad verilir?",
+   "choices": [
+    "Lapya",
+    "Tüf",
+    "Kil taşı",
+    "Alüvyon",
+    "Traverten"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Alüvyon.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-329",
+   "q": "Birikinti konilerinin büyüyüp birleşmesiyle ne oluşur?",
+   "choices": [
+    "Polye",
+    "Birikinti yelpazesi",
+    "Irmak adası",
+    "Dağ içi ovası",
+    "Delta"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Birikinti yelpazesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-330",
+   "q": "Birikinti yelpazelerinin birleşmesiyle oluşan ova hangisidir?",
+   "choices": [
+    "Polye",
+    "Dağ eteği ovası",
+    "Delta ovası",
+    "Çöküntü ovası",
+    "Dağ içi ovası"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Dağ eteği ovası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-331",
+   "q": "Dağ eteği ovasının en güzel örneği hangisidir?",
+   "choices": [
+    "Bafra",
+    "Konya Ovası",
+    "Bursa Ovası",
+    "Çukurova",
+    "Çarşamba"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Bursa Ovası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-332",
+   "q": "Akarsuların taşıdığı toprakların denizi doldurmasıyla oluşan ova hangisidir?",
+   "choices": [
+    "Polye",
+    "Dağ içi ovası",
+    "Delta ovası",
+    "Plato",
+    "Dağ eteği ovası"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Delta ovası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-333",
+   "q": "Delta ovası oluşumuna en uygun bölgemiz hangisidir?",
+   "choices": [
+    "Akdeniz",
+    "İç Anadolu",
+    "Karadeniz",
+    "Ege Bölgesi",
+    "Marmara"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ege Bölgesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-334",
+   "q": "Türkiye'nin en büyük delta ovalarından biri hangisidir?",
+   "choices": [
+    "Muş Ovası",
+    "Bursa Ovası",
+    "Çukurova",
+    "Erzurum Ovası",
+    "Konya Ovası"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Çukurova.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-335",
+   "q": "Eğimin azaldığı yerlerde akarsu yatağında kum birikmesiyle oluşan şekil nedir?",
+   "choices": [
+    "Menderes",
+    "Irmak adası",
+    "Delta",
+    "Taraça",
+    "Plato"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Irmak adası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-336",
+   "q": "Aşağıdakilerden hangisi hem aşındırma hem biriktirme şekli kabul edilir?",
+   "choices": [
+    "Delta",
+    "Dev kazanı",
+    "Kırgıbayır",
+    "Birikinti konisi",
+    "Menderes ve taraça"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Menderes ve taraça.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-337",
+   "q": "Kalker, jips, kaya tuzu gibi kayaçların erimesiyle oluşan şekillere ne ad verilir?",
+   "choices": [
+    "Karstik şekiller",
+    "Buzul şekilleri",
+    "Volkanik şekiller",
+    "Delta şekilleri",
+    "Rüzgâr şekilleri"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Karstik şekiller.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-338",
+   "q": "En küçük karstik şekil hangisidir?",
+   "choices": [
+    "Uvala",
+    "Lapya",
+    "Dolin",
+    "Mağara",
+    "Polye"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Lapya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-339",
+   "q": "Dolinlerin birleşmesiyle ne oluşur?",
+   "choices": [
+    "Lapya",
+    "Uvala",
+    "Traverten",
+    "Mağara",
+    "Polye"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uvala.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-340",
+   "q": "Uvalaların birleşmesiyle oluşan, çapı kilometreleri bulan en büyük karstik aşınım şekli nedir?",
+   "choices": [
+    "Uvala",
+    "Sütun",
+    "Dolin",
+    "Polye",
+    "Lapya"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Polye.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-341",
+   "q": "Mağaraları birbirine bağlayan boşluklara ne ad verilir?",
+   "choices": [
+    "Traverten",
+    "Galeri",
+    "Sütun",
+    "Lapya",
+    "Dolin"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Galeri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-342",
+   "q": "Mağara tavanından damlayan suların oluşturduğu çıkıntıya ne ad verilir?",
+   "choices": [
+    "Traverten",
+    "Sarkıt",
+    "Lapya",
+    "Dikit",
+    "Sütun"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sarkıt.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-343",
+   "q": "Sarkıt ile dikitin birleşmesiyle ne oluşur?",
+   "choices": [
+    "Uvala",
+    "Galeri",
+    "Polye",
+    "Traverten",
+    "Sütun"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sütun.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-344",
+   "q": "Basamaklı yapıda karstik birikme şekli hangisidir?",
+   "choices": [
+    "Sütun",
+    "Uvala",
+    "Traverten",
+    "Lapya",
+    "Dolin"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Traverten.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-345",
+   "q": "Travertenler Türkiye'de hangi ilde bulunur?",
+   "choices": [
+    "Nevşehir",
+    "Antalya",
+    "Kayseri",
+    "Isparta",
+    "Denizli (Pamukkale)"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Denizli (Pamukkale).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-346",
+   "q": "Türkiye'de kalker üzerindeki karstik şekiller genellikle hangi bölgede görülür?",
+   "choices": [
+    "Ege",
+    "Karadeniz",
+    "Akdeniz Bölgesi",
+    "Doğu Anadolu",
+    "Marmara"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Akdeniz Bölgesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-347",
+   "q": "Aşağıdakilerden hangisi önemli karstik mağaralarımızdandır?",
+   "choices": [
+    "Gökgöl Mağarası",
+    "Gilindire Mağarası",
+    "Ayazini Mağarası",
+    "Damlataş Mağarası",
+    "Zeus Mağarası"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Damlataş Mağarası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-348",
+   "q": "Türkiye'de buzullara hangi yükseltinin üzerindeki dağlık alanlarda rastlanır?",
+   "choices": [
+    "3500 metre",
+    "2500 metre",
+    "2000 metre",
+    "1000 metre",
+    "5000 metre"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 3500 metre.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-349",
+   "q": "Türkiye'de en fazla görülen buzul şekilleri hangileridir?",
+   "choices": [
+    "Delta",
+    "Buzul vadileri ve sirkler",
+    "Fiyortlar",
+    "Dolinler",
+    "Moren dağları"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Buzul vadileri ve sirkler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-350",
+   "q": "Buzul sirklerinin sularla dolmasıyla ne oluşur?",
+   "choices": [
+    "Dolin gölü",
+    "Sirk gölü",
+    "Delta gölü",
+    "Krater gölü",
+    "Set gölü"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sirk gölü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-351",
+   "q": "Aşağıdakilerden hangisi sirk gölüdür?",
+   "choices": [
+    "Tuz Gölü",
+    "Uludağ'daki Karagöl",
+    "Van Gölü",
+    "Eğirdir Gölü",
+    "Beyşehir Gölü"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uludağ'daki Karagöl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   }
  ]
 }

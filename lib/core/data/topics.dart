@@ -50,7 +50,10 @@ const Map<String, List<TopicRule>> topicRules = {
       'dağ', 'ova', 'plato', 'göl', 'akarsu', 'nehir', 'deprem', 'fay',
       'volkan', 'çöküntü', 'delta', 'kıyı', 'yarımada', 'boğaz', 'jeolojik',
       'masif', 'orojenez', 'epirojenez', 'horst', 'graben', 'paleozoik',
-      'mezozoik', 'senozoik', 'kuaterner', 'levha', 'kıvrım'
+      'mezozoik', 'senozoik', 'kuaterner', 'levha', 'kıvrım',
+      'vadi', 'karst', 'dolin', 'uvala', 'polye', 'traverten', 'peribacası',
+      'menderes', 'kırgıbayır', 'buzul', 'sirk', 'dev kazanı', 'dış kuvvet',
+      'birikinti', 'alüvyon', 'mağara', 'taban seviyesi', 'talveg'
     ]),
     TopicRule('Nüfus ve ekonomi', [
       'nüfus', 'göç', 'tarım', 'maden', 'sanayi', 'ulaşım', 'turizm',

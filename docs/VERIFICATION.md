@@ -231,3 +231,6 @@ Removed 241 duplicate stems (238 ales_sayisal copies of matematik stems, 2 turkc
 
 ## Pass 6t
 44 cografya questions from MEB EKPSS cografya2.pdf (jeolojik zamanlar, ic kuvvetler). Facts only from opened page text; book-internal contradictions (Toros/Anadolu bugunku gorunum) avoided.
+
+## Pass 6u
+47 cografya questions from MEB EKPSS cografya2.pdf (dis kuvvetler: akarsu, karst, buzul sekilleri). Facts only from opened page text.
