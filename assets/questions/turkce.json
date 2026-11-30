@@ -3822,6 +3822,580 @@
    "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Terim anlamı dışında da kullanılabilir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-283",
+   "q": "Bir sözcüğün sözlükte yer alan ilk, akla ilk gelen anlamına ne denir?",
+   "choices": [
+    "Soyut anlam",
+    "Yan anlam",
+    "Mecaz anlam",
+    "Terim anlam",
+    "Gerçek (temel) anlam"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Gerçek (temel) anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-284",
+   "q": "Gerçek anlamın diğer adı aşağıdakilerden hangisidir?",
+   "choices": [
+    "Yan anlam",
+    "Deyim anlamı",
+    "Sözlük anlamı",
+    "Mecaz anlam",
+    "Terim anlam"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Sözlük anlamı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-285",
+   "q": "\"Masanın gözünde kitaplarım kaldı.\" cümlesinde \"göz\" hangi anlamdadır?",
+   "choices": [
+    "Yan anlam",
+    "Soyut anlam",
+    "Terim anlam",
+    "Mecaz anlam",
+    "Gerçek anlam"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yan anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-286",
+   "q": "\"Her zaman boş işler peşindeydi.\" cümlesinde \"boş\" sözcüğü hangi anlamdadır?",
+   "choices": [
+    "Mecaz anlam (gereksiz)",
+    "Gerçek anlam (dolu olmayan)",
+    "Yan anlam",
+    "Somut anlam",
+    "Terim anlam"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Mecaz anlam (gereksiz).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-287",
+   "q": "\"Yaşananlara karşı kör ve sağır davranıyordu.\" cümlesinde \"kör\" hangi anlamdadır?",
+   "choices": [
+    "Terim anlam",
+    "Genel anlam",
+    "Mecaz anlam (duyarlılığını yitirmiş)",
+    "Yan anlam",
+    "Gerçek anlam"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Mecaz anlam (duyarlılığını yitirmiş).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-288",
+   "q": "\"Trafikte kör bir adama yardım ettim.\" cümlesinde \"kör\" hangi anlamdadır?",
+   "choices": [
+    "Gerçek anlam",
+    "Soyut anlam",
+    "Mecaz anlam",
+    "Yan anlam",
+    "Terim anlam"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Gerçek anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-289",
+   "q": "Aşağıdakilerden hangisi tiyatro terimidir?",
+   "choices": [
+    "Sufle",
+    "Solfej",
+    "Fonksiyon",
+    "Faul",
+    "Akor"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Sufle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-290",
+   "q": "Aşağıdakilerden hangisi müzik terimidir?",
+   "choices": [
+    "Perde (tiyatro)",
+    "Sufle",
+    "Solfej",
+    "Faul",
+    "Fonksiyon"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Solfej.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-291",
+   "q": "Aşağıdakilerden hangisi futbol terimidir?",
+   "choices": [
+    "Sufle",
+    "Üçgen",
+    "Solfej",
+    "Taç",
+    "Akor"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Taç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-292",
+   "q": "\"Bu tiyatro iki perdelikti.\" cümlesinde \"perde\" hangi anlamdadır?",
+   "choices": [
+    "Terim anlam",
+    "Gerçek anlam",
+    "Yan anlam",
+    "Mecaz anlam",
+    "Soyut anlam"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Terim anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-293",
+   "q": "\"Aşkından gözlerine perde indi.\" cümlesinde \"perde\" hangi anlamdadır?",
+   "choices": [
+    "Mecaz anlam",
+    "Somut anlam",
+    "Yan anlam",
+    "Gerçek anlam",
+    "Terim anlam"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Mecaz anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-294",
+   "q": "\"Annem dün bütün perdeleri yıkadı.\" cümlesinde \"perde\" hangi anlamdadır?",
+   "choices": [
+    "Soyut anlam",
+    "Yan anlam",
+    "Gerçek anlam",
+    "Mecaz anlam",
+    "Terim anlam"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Gerçek anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-295",
+   "q": "\"Yayla\" sözcüğü MEB kitabında hangi alanın terimi olarak verilmiştir?",
+   "choices": [
+    "Coğrafya",
+    "Müzik",
+    "Edebiyat",
+    "Matematik",
+    "Tiyatro"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Coğrafya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-296",
+   "q": "\"Hastayken içtiğim sıcak çorba beni kendime getirdi.\" cümlesinde \"sıcak\" hangi anlamdadır?",
+   "choices": [
+    "Soyut anlam",
+    "Yan anlam",
+    "Terim anlam",
+    "Gerçek anlam",
+    "Mecaz anlam"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Gerçek anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-297",
+   "q": "\"Yeni komşularımız bizi sıcak karşıladı.\" cümlesinde \"sıcak\" hangi anlamdadır?",
+   "choices": [
+    "Gerçek anlam",
+    "Mecaz anlam",
+    "Terim anlam",
+    "Yan anlam",
+    "Somut anlam"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Mecaz anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-298",
+   "q": "\"Mahalledeki Ahmet Dayı'yı herkes sayardı.\" cümlesinde \"saymak\" hangi anlamdadır?",
+   "choices": [
+    "Somut anlam",
+    "Terim anlam",
+    "Gerçek anlam (adet belirlemek)",
+    "Mecaz anlam (değer vermek)",
+    "Yan anlam"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Mecaz anlam (değer vermek).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-299",
+   "q": "\"Kök, bitkinin toprakla bağlantısını sağlar.\" cümlesinde \"kök\" hangi anlamdadır?",
+   "choices": [
+    "Mecaz anlam",
+    "Soyut anlam",
+    "Terim anlam",
+    "Yan anlam",
+    "Gerçek anlam dışında bir anlam"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Terim anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-300",
+   "q": "Eş anlamlı sözcüklerin özelliği hangisidir?",
+   "choices": [
+    "Yazılışları ve okunuşları farklı, anlamları aynıdır",
+    "Anlamca birbirinin zıddıdır",
+    "Yazılışları aynı, anlamları farklıdır",
+    "Her zaman terimdir",
+    "Yalnızca fiillerdir"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yazılışları ve okunuşları farklı, anlamları aynıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-301",
+   "q": "Eş anlamlılık genellikle hangi sözcüklerde görülür?",
+   "choices": [
+    "Yalnızca deyimlerde",
+    "Yalnızca fiillerde",
+    "Yalnızca özel adlarda",
+    "Yalnızca yansımalarda",
+    "Yabancı dillerden giren sözcüklerde"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yabancı dillerden giren sözcüklerde.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-302",
+   "q": "\"Darılmak - küsmek\" sözcükleri arasında hangi anlam ilişkisi vardır?",
+   "choices": [
+    "Mecaz anlam",
+    "Eş seslilik",
+    "Eş anlamlılık",
+    "Zıt anlamlılık",
+    "Yakın anlamlılık"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yakın anlamlılık.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-303",
+   "q": "Yakın anlamlı sözcükler çoğunlukla hangi kökenlidir?",
+   "choices": [
+    "Arapça",
+    "İngilizce",
+    "Türkçe",
+    "Fransızca",
+    "Farsça"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Türkçe.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-304",
+   "q": "\"Kara bahtlı insanlardı hepsi.\" cümlesinde \"kara\" sözcüğünün eş anlamlısı hangisidir?",
+   "choices": [
+    "Yer",
+    "Kötü",
+    "Koyu",
+    "Siyah",
+    "Toprak"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Kötü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-305",
+   "q": "Dilimizde her sözcüğün zıt anlamlısı var mıdır?",
+   "choices": [
+    "Yalnızca isimlerin vardır",
+    "Yalnızca fiillerin vardır",
+    "Evet, her sözcüğün vardır",
+    "Hayır, her sözcüğün zıt anlamlısı yoktur",
+    "Yalnızca sıfatların vardır"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Hayır, her sözcüğün zıt anlamlısı yoktur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-306",
+   "q": "Bir cümlenin üzerine görüş bildirdiği olay veya duruma ne denir?",
+   "choices": [
+    "Üslup",
+    "Ana fikir",
+    "Neden",
+    "Cümlenin konusu",
+    "Yüklem"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Cümlenin konusu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-307",
+   "q": "Cümlede verilmek istenen mesaja ne denir?",
+   "choices": [
+    "Amaç",
+    "Yüklem",
+    "Konu",
+    "Üslup",
+    "Ana fikir"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Ana fikir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-308",
+   "q": "Ana fikri bulmak için hangi soru sorulur?",
+   "choices": [
+    "Kim, kime, nasıl?",
+    "Cümle neden söz etmektedir?",
+    "Asıl anlatılmak istenen nedir?",
+    "Hangi eylem yapılmıştır?",
+    "Cümle kaç sözcüktür?"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Asıl anlatılmak istenen nedir?.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-309",
+   "q": "Kurallı cümlede yüklem nerede bulunur?",
+   "choices": [
+    "Daima sonda",
+    "Daima başta",
+    "Nesnenin önünde",
+    "Ortada",
+    "Yeri değişmez değildir, rastgele"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Daima sonda.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-310",
+   "q": "Eylemin hangi gerekçeyle yapıldığını bildiren cümleler hangisidir?",
+   "choices": [
+    "Karşılaştırma cümleleri",
+    "Neden-sonuç cümleleri",
+    "Amaç-sonuç cümleleri",
+    "Benzetme cümleleri",
+    "Koşul cümleleri"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Neden-sonuç cümleleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-311",
+   "q": "Eylemin hangi amaca bağlı yapıldığını gösteren cümleler hangisidir?",
+   "choices": [
+    "Neden-sonuç cümleleri",
+    "Abartma cümleleri",
+    "Koşul cümleleri",
+    "Amaç-sonuç cümleleri",
+    "Örneklendirme cümleleri"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Amaç-sonuç cümleleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-312",
+   "q": "\"Sabah kalkamadığı için otobüsü kaçırdı.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Karşılaştırma",
+    "Benzetme",
+    "Amaç-sonuç",
+    "Koşul-sonuç",
+    "Neden-sonuç"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Neden-sonuç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-313",
+   "q": "\"Koşu yapmak için dere kenarına gitti.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Benzetme",
+    "Karşılaştırma",
+    "Amaç-sonuç",
+    "Neden-sonuç",
+    "Koşul-sonuç"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Amaç-sonuç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-314",
+   "q": "Amaç-sonuç cümlelerinde hangi kısım kesin gerçekleşmiştir?",
+   "choices": [
+    "Yalnızca neden",
+    "Yalnızca amaç",
+    "Yalnızca sonuç",
+    "Hiçbiri",
+    "Hem amaç hem sonuç"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yalnızca sonuç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-315",
+   "q": "Neden-sonuç cümlelerinde hangi kısımlar gerçekleşmiştir?",
+   "choices": [
+    "Yalnızca sonuç",
+    "Yalnızca amaç",
+    "Hem neden hem sonuç",
+    "Yalnızca neden",
+    "Hiçbiri"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Hem neden hem sonuç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-316",
+   "q": "Koşul cümleleri genellikle hangi ekle kurulur?",
+   "choices": [
+    "-ıp, -ip",
+    "-dı, -di",
+    "Şart kipi eki -sa, -se",
+    "-ken",
+    "-mek, -mak"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Şart kipi eki -sa, -se.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-317",
+   "q": "\"Ahmet soruları çözerse hızlanır.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Amaç-sonuç",
+    "Neden-sonuç",
+    "Benzetme",
+    "Abartma",
+    "Koşul-sonuç"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Koşul-sonuç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-318",
+   "q": "\"İşler dağ gibi birikmişti.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Üslup cümlesi",
+    "Benzetme cümlesi",
+    "Abartma cümlesi",
+    "Neden-sonuç cümlesi",
+    "Koşul cümlesi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Benzetme cümlesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-319",
+   "q": "Bir şeyi olduğundan çok veya az göstererek ifade eden cümleler hangisidir?",
+   "choices": [
+    "Karşılaştırma cümleleri",
+    "Abartma cümleleri",
+    "Benzetme cümleleri",
+    "Örneklendirme cümleleri",
+    "İçerik cümleleri"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Abartma cümleleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-320",
+   "q": "\"Yazar bu eserinde sade ve akıcı bir dil kullanmış.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Koşul cümlesi",
+    "Abartma cümlesi",
+    "Benzetme cümlesi",
+    "Üslup cümlesi",
+    "İçerik cümlesi"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Üslup cümlesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-321",
+   "q": "\"Bu romanda Hacı Bayram'ın hayatı anlatılmıştır.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Üslup cümlesi",
+    "İçerik cümlesi",
+    "Koşul cümlesi",
+    "Abartma cümlesi",
+    "Benzetme cümlesi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: İçerik cümlesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-322",
+   "q": "Üslup cümleleri hangi soruya cevap verir?",
+   "choices": [
+    "Ne zaman yazılmış?",
+    "Kim yazmış?",
+    "Yazar duygu ve düşüncesini nasıl anlatmış?",
+    "Neden söz edilmiş?",
+    "Ne anlatılmış?"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yazar duygu ve düşüncesini nasıl anlatmış?.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-323",
+   "q": "En az iki varlığı, olayı veya durumu birbiriyle kıyaslayan cümleler hangisidir?",
+   "choices": [
+    "Karşılaştırma cümleleri",
+    "Abartma cümleleri",
+    "Üslup cümleleri",
+    "Örneklendirme cümleleri",
+    "Benzetme cümleleri"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Karşılaştırma cümleleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   }
  ]
 }
