@@ -46,10 +46,11 @@ class AppTheme {
       useMaterial3: true,
       colorScheme: scheme,
       fontFamily: 'Inter',
+      fontFamilyFallback: const ['NotoNaskhArabic'],
       // Large, clear type for long study sessions: question text 22,
       // choices and body 17, minimum label size 13.
       textTheme: base
-          .apply(fontFamily: 'Inter')
+          .apply(fontFamily: 'Inter', fontFamilyFallback: const ['NotoNaskhArabic'])
           .copyWith(
             titleLarge: const TextStyle(
                 fontSize: 22, height: 1.4, fontWeight: FontWeight.w600),

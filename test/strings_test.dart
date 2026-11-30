@@ -28,9 +28,25 @@ void main() {
 }
 
 void localeFallbackTest() {
+  test('Arabic table covers every Turkish key with the same placeholders', () {
+    final ar = Strings('ar');
+    final tr = Strings('tr');
+    const sameInBoth = {'resultsPct', 'exam_ales', 'langTr', 'langAr'};
+    final ph = RegExp(r'\{[a-z]+\}');
+    for (final k in Strings.trKeys) {
+      expect(ar.t(k).trim(), isNotEmpty, reason: k);
+      if (!sameInBoth.contains(k)) {
+        expect(ar.t(k), isNot(tr.t(k)), reason: 'ar still Turkish: $k');
+      }
+      expect(ph.allMatches(ar.t(k)).map((m) => m.group(0)).toSet(),
+          ph.allMatches(tr.t(k)).map((m) => m.group(0)).toSet(),
+          reason: 'placeholders differ: $k');
+    }
+  });
+
   test('unknown locale codes fall back to Turkish, never to raw keys', () {
     final tr = Strings('tr');
-    for (final code in ['en', 'ar', 'de', '']) {
+    for (final code in ['en', 'de', '']) {
       final s = Strings(code);
       for (final k in Strings.trKeys) {
         expect(s.t(k), tr.t(k), reason: '$code/$k');

@@ -137,8 +137,10 @@ class KpssAlesApp extends ConsumerWidget {
       theme: AppTheme.build(Brightness.light),
       darkTheme: AppTheme.build(Brightness.dark),
       themeMode: mode,
-      locale: const Locale('tr'),
-      supportedLocales: const [Locale('tr')],
+      locale: progress.localeCode == 'system' ? null : Locale(progress.localeCode),
+      supportedLocales: const [Locale('tr'), Locale('ar')],
+      localeResolutionCallback: (device, supported) =>
+          device?.languageCode == 'ar' ? const Locale('ar') : const Locale('tr'),
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
     );
   }

@@ -33,6 +33,38 @@ class SettingsPage extends ConsumerWidget {
         padding: const EdgeInsets.all(16),
         children: [
           Card(
+            child: Padding(
+              padding: const EdgeInsets.all(12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(context.tr('settingsLanguage'),
+                      style: Theme.of(context).textTheme.titleSmall),
+                  const SizedBox(height: 8),
+                  SegmentedButton<String>(
+                    showSelectedIcon: false,
+                    segments: [
+                      ButtonSegment(
+                          value: 'system', label: Text(context.tr('langSystem'))),
+                      ButtonSegment(
+                          value: 'tr', label: Text(context.tr('langTr'))),
+                      ButtonSegment(
+                          value: 'ar', label: Text(context.tr('langAr'))),
+                    ],
+                    selected: {ref.watch(progressProvider).localeCode},
+                    onSelectionChanged: (v) => ref
+                        .read(progressProvider.notifier)
+                        .setLocale(v.first),
+                  ),
+                  const SizedBox(height: 8),
+                  Text(context.tr('langNote'),
+                      style: Theme.of(context).textTheme.bodySmall),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+          Card(
             child: Column(
               children: [
                 ListTile(
