@@ -282,3 +282,6 @@ Vatandaşlık: hukukun temel kavramları, anayasa çeşitleri, Türk anayasa tar
 
 ## Pass 7k
 Vatandaşlık: güncel/genel kültür maddeleri (vatandaslik1.pdf Güncel bilgiler), kitaptaki hatalı/tarihli satırlar atlandı.
+
+## Pass 7l
+Matematik: 40 computed items (yüzde, EKOK, dizi, denklem, hız), tagged generated.

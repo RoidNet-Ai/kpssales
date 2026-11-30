@@ -182314,6 +182314,606 @@
    "explanation": "Geometri bilgisine göre doğru cevap: 150.",
    "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
    "generated": true
+  },
+  {
+   "id": "mt-11411",
+   "q": "Sabit hızla 50 km/sa giden bir araç 15 saatte kaç km yol alır?",
+   "choices": [
+    "616",
+    "625",
+    "823",
+    "750",
+    "879"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11412",
+   "q": "İlk terimi 12, ortak farkı 3 olan aritmetik dizinin 13. terimi kaçtır?",
+   "choices": [
+    "48",
+    "44",
+    "46",
+    "43",
+    "57"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11413",
+   "q": "33 ve 17 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "644",
+    "642",
+    "561",
+    "460",
+    "512"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11414",
+   "q": "6x + 11 = 83 denkleminde x kaçtır?",
+   "choices": [
+    "10",
+    "13",
+    "14",
+    "9",
+    "12"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11415",
+   "q": "35 ve 26 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "910",
+    "1063",
+    "926",
+    "788",
+    "1057"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11416",
+   "q": "7x + 28 = 70 denkleminde x kaçtır?",
+   "choices": [
+    "9",
+    "6",
+    "8",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11417",
+   "q": "Sabit hızla 40 km/sa giden bir araç 21 saatte kaç km yol alır?",
+   "choices": [
+    "692",
+    "861",
+    "840",
+    "738",
+    "1006"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11418",
+   "q": "İlk terimi 5, ortak farkı 7 olan aritmetik dizinin 14. terimi kaçtır?",
+   "choices": [
+    "87",
+    "96",
+    "114",
+    "81",
+    "92"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11419",
+   "q": "8x + 19 = 139 denkleminde x kaçtır?",
+   "choices": [
+    "15",
+    "14",
+    "18",
+    "17",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11420",
+   "q": "Sabit hızla 72 km/sa giden bir araç 9 saatte kaç km yol alır?",
+   "choices": [
+    "648",
+    "772",
+    "619",
+    "650",
+    "537"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11421",
+   "q": "9x + 29 = 290 denkleminde x kaçtır?",
+   "choices": [
+    "24",
+    "26",
+    "28",
+    "29",
+    "30"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11422",
+   "q": "Sabit hızla 30 km/sa giden bir araç 10 saatte kaç km yol alır?",
+   "choices": [
+    "315",
+    "341",
+    "322",
+    "344",
+    "300"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11423",
+   "q": "Sabit hızla 30 km/sa giden bir araç 8 saatte kaç km yol alır?",
+   "choices": [
+    "203",
+    "238",
+    "213",
+    "240",
+    "224"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11424",
+   "q": "İlk terimi 9, ortak farkı 4 olan aritmetik dizinin 12. terimi kaçtır?",
+   "choices": [
+    "57",
+    "48",
+    "49",
+    "53",
+    "63"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11425",
+   "q": "İlk terimi 8, ortak farkı 3 olan aritmetik dizinin 18. terimi kaçtır?",
+   "choices": [
+    "51",
+    "69",
+    "52",
+    "59",
+    "48"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11426",
+   "q": "İlk terimi 11, ortak farkı 7 olan aritmetik dizinin 13. terimi kaçtır?",
+   "choices": [
+    "99",
+    "81",
+    "79",
+    "83",
+    "95"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11427",
+   "q": "Sabit hızla 60 km/sa giden bir araç 8 saatte kaç km yol alır?",
+   "choices": [
+    "438",
+    "480",
+    "458",
+    "564",
+    "565"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11428",
+   "q": "İlk terimi 10, ortak farkı 2 olan aritmetik dizinin 8. terimi kaçtır?",
+   "choices": [
+    "27",
+    "24",
+    "26",
+    "23",
+    "22"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11429",
+   "q": "8x + 9 = 65 denkleminde x kaçtır?",
+   "choices": [
+    "10",
+    "9",
+    "6",
+    "8",
+    "7"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11430",
+   "q": "Bir sayının %25'si 115 ise bu sayı kaçtır?",
+   "choices": [
+    "390",
+    "388",
+    "368",
+    "460",
+    "385"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11431",
+   "q": "Bir sayının %25'si 40 ise bu sayı kaçtır?",
+   "choices": [
+    "156",
+    "129",
+    "150",
+    "160",
+    "177"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11432",
+   "q": "İlk terimi 5, ortak farkı 3 olan aritmetik dizinin 18. terimi kaçtır?",
+   "choices": [
+    "46",
+    "62",
+    "56",
+    "57",
+    "49"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11433",
+   "q": "Sabit hızla 80 km/sa giden bir araç 28 saatte kaç km yol alır?",
+   "choices": [
+    "2123",
+    "2167",
+    "2558",
+    "1963",
+    "2240"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11434",
+   "q": "Sabit hızla 45 km/sa giden bir araç 24 saatte kaç km yol alır?",
+   "choices": [
+    "943",
+    "1080",
+    "981",
+    "1094",
+    "982"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11435",
+   "q": "Sabit hızla 40 km/sa giden bir araç 40 saatte kaç km yol alır?",
+   "choices": [
+    "1578",
+    "1286",
+    "1678",
+    "1328",
+    "1600"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11436",
+   "q": "Sabit hızla 80 km/sa giden bir araç 25 saatte kaç km yol alır?",
+   "choices": [
+    "1899",
+    "1689",
+    "1808",
+    "2098",
+    "2000"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11437",
+   "q": "İlk terimi 4, ortak farkı 7 olan aritmetik dizinin 17. terimi kaçtır?",
+   "choices": [
+    "121",
+    "104",
+    "125",
+    "116",
+    "131"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11438",
+   "q": "Bir sayının %20'si 188 ise bu sayı kaçtır?",
+   "choices": [
+    "931",
+    "940",
+    "1059",
+    "766",
+    "887"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11439",
+   "q": "5 ve 33 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "148",
+    "167",
+    "187",
+    "165",
+    "134"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11440",
+   "q": "4x + 7 = 127 denkleminde x kaçtır?",
+   "choices": [
+    "31",
+    "26",
+    "35",
+    "28",
+    "30"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11441",
+   "q": "28 ve 34 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "480",
+    "427",
+    "433",
+    "476",
+    "491"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11442",
+   "q": "35 ve 13 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "506",
+    "429",
+    "438",
+    "455",
+    "375"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11443",
+   "q": "9x + 13 = 112 denkleminde x kaçtır?",
+   "choices": [
+    "10",
+    "8",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11444",
+   "q": "Sabit hızla 30 km/sa giden bir araç 36 saatte kaç km yol alır?",
+   "choices": [
+    "980",
+    "1150",
+    "1224",
+    "1080",
+    "1283"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11445",
+   "q": "38 ve 25 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "1069",
+    "950",
+    "810",
+    "1101",
+    "995"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11446",
+   "q": "6 ve 37 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+   "choices": [
+    "200",
+    "254",
+    "208",
+    "253",
+    "222"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11447",
+   "q": "8x + 8 = 224 denkleminde x kaçtır?",
+   "choices": [
+    "23",
+    "32",
+    "27",
+    "28",
+    "29"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11448",
+   "q": "İlk terimi 4, ortak farkı 9 olan aritmetik dizinin 9. terimi kaçtır?",
+   "choices": [
+    "83",
+    "74",
+    "76",
+    "88",
+    "80"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11449",
+   "q": "Sabit hızla 50 km/sa giden bir araç 48 saatte kaç km yol alır?",
+   "choices": [
+    "2154",
+    "2192",
+    "2113",
+    "2400",
+    "2034"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11450",
+   "q": "9x + 38 = 110 denkleminde x kaçtır?",
+   "choices": [
+    "7",
+    "9",
+    "6",
+    "10",
+    "8"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
   }
  ]
 }
