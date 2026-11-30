@@ -276,3 +276,6 @@ Vatandaşlık: siyasi partiler, temel hak sınırlama, yasama ilkeleri ve millet
 
 ## Pass 7i
 Vatandaşlık: 1961-1982 farkları, anayasanın ilk maddeleri, devletin nitelikleri, hak kategorileri; kaynak MEB vatandaslik2.pdf. Kitabın çelişkili anlatımları (2007 seçim süresi, 1995 seçmen yaşı) alınmadı.
+
+## Pass 7j
+Vatandaşlık: hukukun temel kavramları, anayasa çeşitleri, Türk anayasa tarihi; kaynak MEB vatandaslik2.pdf. Kitaptaki Islahat Fermanı yılı (1859) gerçek tarihle (1856) uyuşmadığı için alınmadı.

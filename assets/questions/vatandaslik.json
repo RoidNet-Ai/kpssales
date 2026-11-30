@@ -7840,6 +7840,622 @@
    "answer": 0,
    "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: İki kez.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-574",
+   "q": "Günlük yaşamı düzenleyen, uyulmadığında maddi yaptırımla karşılaşılan, kamu gücüyle desteklenmiş kurallar bütününe ne denir?",
+   "choices": [
+    "Din",
+    "Görgü",
+    "Hukuk",
+    "Ahlak",
+    "Örf ve âdet"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hukuk.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-575",
+   "q": "İlahi iradenin ortaya koyduğu istek ve yasaklara ne ad verilir?",
+   "choices": [
+    "Ahlak kuralları",
+    "Görgü kuralları",
+    "Din kuralları",
+    "Örf ve âdet kuralları",
+    "Hukuk kuralları"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Din kuralları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-576",
+   "q": "Hangi kuralların yaptırımı maddîdir?",
+   "choices": [
+    "Hukuk kuralları",
+    "Din kuralları",
+    "Örf ve âdet kuralları",
+    "Ahlak kuralları",
+    "Görgü kuralları"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hukuk kuralları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-577",
+   "q": "Hukuk kurallarının özelliği hangisidir?",
+   "choices": [
+    "Zorunlu olarak uyulması gerekir",
+    "Nadiren değişir",
+    "Yaptırımı yalnızca manevîdir",
+    "Uyulması isteğe bağlıdır",
+    "İlahî iradeye dayanır"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Zorunlu olarak uyulması gerekir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-578",
+   "q": "Kişinin kendi vicdanıyla olan ilişkisini düzenleyen ahlak kuralları nelerdir?",
+   "choices": [
+    "Sübjektif ahlak kuralları",
+    "Objektif ahlak kuralları",
+    "Hukuk kuralları",
+    "Örf ve âdet kuralları",
+    "Görgü kuralları"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Sübjektif ahlak kuralları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-579",
+   "q": "Kişinin başkalarına karşı nasıl davranacağını belirten ahlak kuralları nelerdir?",
+   "choices": [
+    "Teamül kuralları",
+    "Hukuk kuralları",
+    "Sübjektif ahlak kuralları",
+    "Din kuralları",
+    "Objektif ahlak kuralları"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Objektif ahlak kuralları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-580",
+   "q": "Kişinin toplum içinde nerede ve nasıl davranacağını düzenleyen kurallara ne denir?",
+   "choices": [
+    "Din kuralları",
+    "Örf ve âdet kuralları",
+    "Ahlak kuralları",
+    "Görgü kuralları",
+    "Hukuk kuralları"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Görgü kuralları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-581",
+   "q": "Toplumda geçmişten bugüne yerleşmiş davranış kalıplarına ne denir?",
+   "choices": [
+    "Örf ve âdet kuralları",
+    "Anayasa kuralları",
+    "Hukuk kuralları",
+    "Görgü kuralları",
+    "Din kuralları"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Örf ve âdet kuralları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-582",
+   "q": "Anayasal kuralları bir araya getiren belgelere ne denir?",
+   "choices": [
+    "Yazısız anayasa",
+    "Yazılı anayasa",
+    "Yumuşak anayasa",
+    "Çerçeve anayasa",
+    "Şekli anlamda anayasa"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yazılı anayasa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-583",
+   "q": "Değiştirilmesi kolay olmayan, özel esaslar isteyen anayasaya ne denir?",
+   "choices": [
+    "Yumuşak anayasa",
+    "Yazısız anayasa",
+    "Maddi anayasa",
+    "Sert anayasa",
+    "Çerçeve anayasa"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Sert anayasa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-584",
+   "q": "Hangi anayasalar sert anayasadır (MEB kitabına göre)?",
+   "choices": [
+    "Yalnızca 1982",
+    "1876 ve 1961",
+    "1924, 1961 ve 1982",
+    "1876 ve 1921",
+    "1921 ve 1924"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1924, 1961 ve 1982.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-585",
+   "q": "Değiştirilmesi basit olan anayasaya ne denir?",
+   "choices": [
+    "Yumuşak anayasa",
+    "Maddi anayasa",
+    "Sert anayasa",
+    "Kazuistik anayasa",
+    "Yazısız anayasa"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yumuşak anayasa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-586",
+   "q": "Ayrıntıya girmeyen anayasaya ne denir?",
+   "choices": [
+    "Sert anayasa",
+    "Yazısız anayasa",
+    "Çerçeve anayasa",
+    "Şekli anayasa",
+    "Kazuistik anayasa"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Çerçeve anayasa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-587",
+   "q": "Uzun ve ayrıntılı anayasalara ne denir?",
+   "choices": [
+    "Çerçeve anayasa",
+    "Yazısız anayasa",
+    "Kazuistik anayasa",
+    "Yumuşak anayasa",
+    "Maddi anayasa"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Kazuistik anayasa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-588",
+   "q": "Toplum içinde kesintisiz uygulanan, bağlayıcı olduğuna inanılan uygulamalara dayanan anayasaya ne denir?",
+   "choices": [
+    "Yazısız (geleneksel) anayasa",
+    "Çerçeve anayasa",
+    "Sert anayasa",
+    "Kazuistik anayasa",
+    "Yazılı anayasa"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yazısız (geleneksel) anayasa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-589",
+   "q": "Aşağıdakilerden hangisinde yazısız anayasa görülür (MEB kitabına göre)?",
+   "choices": [
+    "İtalya",
+    "İngiltere",
+    "Almanya",
+    "Fransa",
+    "Türkiye"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: İngiltere.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-590",
+   "q": "Devletin kuruluşunu, organların işleyişini ve temel hakları düzenleyen kurallar bütününe ne denir?",
+   "choices": [
+    "Çerçeve anayasa",
+    "Şekli anlamda anayasa",
+    "Yazılı anayasa",
+    "Maddi anlamda anayasa",
+    "Sert anayasa"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Maddi anlamda anayasa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-591",
+   "q": "Bir devletin anayasasını yapan ya da değiştiren iktidar gücüne ne denir?",
+   "choices": [
+    "Kurucu iktidar",
+    "Kurulmuş iktidar",
+    "Yargı iktidarı",
+    "Yürütme iktidarı",
+    "Yasama iktidarı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Kurucu iktidar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-592",
+   "q": "Savaş, darbe veya yeni devlet kurma durumlarında anayasayı yapan iktidara ne denir?",
+   "choices": [
+    "Yargı iktidarı",
+    "Yasama iktidarı",
+    "Tali kurucu iktidar",
+    "Kurulmuş iktidar",
+    "Asli kurucu iktidar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Asli kurucu iktidar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-593",
+   "q": "Anayasayı kendi içindeki usullere göre değiştiren iktidara ne denir?",
+   "choices": [
+    "Yürütme iktidarı",
+    "Asli kurucu iktidar",
+    "Tali kurucu iktidar",
+    "Yargı iktidarı",
+    "Kurulmuş iktidar"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Tali kurucu iktidar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-594",
+   "q": "Yasama, yürütme ve yargı yetkilerini anayasadaki esaslara göre kullanan iktidara ne denir?",
+   "choices": [
+    "Asli kurucu iktidar",
+    "Tali kurucu iktidar",
+    "Sivil iktidar",
+    "Kurulmuş iktidar",
+    "Askerî iktidar"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Kurulmuş iktidar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-595",
+   "q": "Sened-i İttifak hangi padişah ile ayanlar arasında imzalanmıştır?",
+   "choices": [
+    "Abdülaziz",
+    "III. Selim",
+    "Abdülmecit",
+    "II. Abdülhamit",
+    "II. Mahmut"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: II. Mahmut.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-596",
+   "q": "İlk Türk anayasacılık hareketi olarak kabul edilen belge hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "1921 Anayasası",
+    "Kanun-i Esasi",
+    "Islahat Fermanı",
+    "Sened-i İttifak",
+    "Tanzimat Fermanı"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Sened-i İttifak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-597",
+   "q": "Tanzimat Fermanı hangi yıl ilan edilmiştir?",
+   "choices": [
+    "1808",
+    "1856",
+    "1876",
+    "1839",
+    "1921"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1839.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-598",
+   "q": "Hükümdar tarafından yasa üstünlüğünün ilk kez kabul edildiği belge hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "Kanun-i Esasi",
+    "Tanzimat Fermanı",
+    "Sened-i İttifak",
+    "Islahat Fermanı",
+    "1921 Anayasası"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Tanzimat Fermanı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-599",
+   "q": "Müslim ve gayrimüslim eşitliğini ilk kez düzenleyen belge hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "Kanun-i Esasi",
+    "Islahat Fermanı",
+    "Sened-i İttifak",
+    "1924 Anayasası",
+    "Tanzimat Fermanı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Islahat Fermanı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-601",
+   "q": "Kanun-i Esasi hangi padişah zamanında yürürlüğe girmiştir?",
+   "choices": [
+    "Abdülaziz",
+    "V. Murat",
+    "Abdülmecit",
+    "II. Abdülhamit",
+    "II. Mahmut"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: II. Abdülhamit.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-602",
+   "q": "Yumuşak ve çerçeve anayasa olarak nitelenen anayasa hangisidir?",
+   "choices": [
+    "1921 Teşkilat-ı Esasiye Kanunu",
+    "1961 Anayasası",
+    "1924 Anayasası",
+    "1982 Anayasası",
+    "1876 Kanun-i Esasi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1921 Teşkilat-ı Esasiye Kanunu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-603",
+   "q": "1921 Anayasası hangi sistemi benimsemiştir (MEB kitabına göre)?",
+   "choices": [
+    "Parlamenter sistem",
+    "Başkanlık sistemi",
+    "Monarşi",
+    "Yarı başkanlık sistemi",
+    "Meclis hükümeti sistemi"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Meclis hükümeti sistemi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-604",
+   "q": "En kısa yürürlükte kalan anayasamız hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "1876 Kanun-i Esasi",
+    "1982 Anayasası",
+    "1924 Anayasası",
+    "1921 Anayasası",
+    "1961 Anayasası"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1921 Anayasası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-605",
+   "q": "Milli egemenlikten ilk kez bahseden anayasa hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "1924 Anayasası",
+    "1921 Anayasası",
+    "1876 Kanun-i Esasi",
+    "1982 Anayasası",
+    "1961 Anayasası"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1921 Anayasası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-606",
+   "q": "Tek sivil anayasamız hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "1921 Anayasası",
+    "1924 Anayasası",
+    "1961 Anayasası",
+    "1982 Anayasası",
+    "1876 Kanun-i Esasi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1924 Anayasası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-607",
+   "q": "1961 Anayasası hangi darbeden sonra hazırlanmıştır?",
+   "choices": [
+    "15 Temmuz 2016",
+    "28 Şubat 1997",
+    "27 Mayıs 1960",
+    "12 Eylül 1980",
+    "12 Mart 1971"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 27 Mayıs 1960.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-608",
+   "q": "1961 Anayasası'nı hazırlayan kurucu organ hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "Bakanlar Kurulu",
+    "Kurucu Meclis (MBK)",
+    "TBMM",
+    "Senato",
+    "Danışma Meclisi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Kurucu Meclis (MBK).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-609",
+   "q": "Referandumla yürürlüğe giren ilk anayasa hangisidir?",
+   "choices": [
+    "1921 Anayasası",
+    "1876 Kanun-i Esasi",
+    "1982 Anayasası",
+    "1961 Anayasası",
+    "1924 Anayasası"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1961 Anayasası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-610",
+   "q": "Başlangıç metnine yer veren ilk anayasa hangisidir?",
+   "choices": [
+    "1982 Anayasası",
+    "1921 Anayasası",
+    "1876 Kanun-i Esasi",
+    "1961 Anayasası",
+    "1924 Anayasası"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1961 Anayasası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-611",
+   "q": "Aşağıdakilerden hangisi 1961 Anayasası ile kurulan kurumlardan biridir?",
+   "choices": [
+    "TBMM",
+    "Sayıştay",
+    "Danıştay",
+    "Yargıtay",
+    "Anayasa Mahkemesi"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Anayasa Mahkemesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-612",
+   "q": "1961 Anayasası ile kurulan kurumlardan biri hangisidir?",
+   "choices": [
+    "Ekonomik ve Sosyal Konsey",
+    "Radyo Televizyon Üst Kurulu",
+    "Devlet Planlama Teşkilatı",
+    "Yüksek Öğretim Kurulu",
+    "Kamu Denetçiliği"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Devlet Planlama Teşkilatı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-613",
+   "q": "Grev hakkı anayasaya ilk kez hangi anayasa ile girmiştir?",
+   "choices": [
+    "1961 Anayasası",
+    "1921 Anayasası",
+    "1876 Kanun-i Esasi",
+    "1924 Anayasası",
+    "1982 Anayasası"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1961 Anayasası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-614",
+   "q": "Yüksek Seçim Kurulu anayasaya ilk kez hangi anayasa ile girmiştir?",
+   "choices": [
+    "1921 Anayasası",
+    "1961 Anayasası",
+    "1924 Anayasası",
+    "1876 Kanun-i Esasi",
+    "1982 Anayasası"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1961 Anayasası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-615",
+   "q": "1961 Anayasası'nda Cumhurbaşkanı kaç yıl için seçilir (MEB kitabına göre)?",
+   "choices": [
+    "5 yıl",
+    "6 yıl",
+    "7 yıl",
+    "4 yıl",
+    "8 yıl"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 7 yıl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-616",
+   "q": "Memurların sendika hakkı hangi anayasa döneminde kaldırılmıştır (MEB kitabına göre)?",
+   "choices": [
+    "1971 değişikliği (1961 Anayasası dönemi)",
+    "1876 Kanun-i Esasi",
+    "1921 Anayasası",
+    "2001 değişikliği",
+    "2017 değişikliği"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1971 değişikliği (1961 Anayasası dönemi).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-617",
+   "q": "Devlet Güvenlik Mahkemeleri hangi yılda kaldırılmıştır (MEB kitabına göre)?",
+   "choices": [
+    "2010",
+    "1995",
+    "2001",
+    "1987",
+    "2004"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 2004.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
+  },
+  {
+   "id": "vt-618",
+   "q": "2017 değişikliğiyle kaldırılan kurumlardan biri hangisidir?",
+   "choices": [
+    "Sayıştay",
+    "Danıştay",
+    "Yargıtay",
+    "Anayasa Mahkemesi",
+    "Askerî Yüksek İdare Mahkemesi"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Askerî Yüksek İdare Mahkemesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Hukukun temel kavramları, Türk anayasa tarihi)"
   }
  ]
 }
