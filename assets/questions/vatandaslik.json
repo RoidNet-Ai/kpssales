@@ -7210,6 +7210,636 @@
    "answer": 4,
    "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 60..",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-527",
+   "q": "1982 Anayasası hangi darbenin ardından hazırlanmıştır?",
+   "choices": [
+    "15 Temmuz 2016",
+    "12 Mart 1971",
+    "12 Eylül 1980",
+    "28 Şubat 1997",
+    "27 Mayıs 1960"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 12 Eylül 1980.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-528",
+   "q": "1982 Anayasası'nın yasama yetkisi hangi organa aittir?",
+   "choices": [
+    "TBMM",
+    "MGK",
+    "Cumhuriyet Senatosu",
+    "Anayasa Mahkemesi",
+    "Bakanlar Kurulu"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: TBMM.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-529",
+   "q": "1961 Anayasası'nda yer alan Cumhuriyet Senatosu 1982 Anayasası'nda ne olmuştur?",
+   "choices": [
+    "Korunmuştur",
+    "Yürütmeye bağlanmıştır",
+    "Adı değiştirilmiştir",
+    "Kaldırılmıştır",
+    "Yargıya bağlanmıştır"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Kaldırılmıştır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-530",
+   "q": "1982 Anayasası yasama organını nasıl düzenlemiştir?",
+   "choices": [
+    "Tek meclisli (TBMM)",
+    "Yürütme ağırlıklı iki meclisli",
+    "Üç meclisli",
+    "İki meclisli",
+    "Senato ağırlıklı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Tek meclisli (TBMM).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-531",
+   "q": "1961 Anayasası'nda siyasi güç ve hürriyet dengesinde hangisine ağırlık verilmiştir?",
+   "choices": [
+    "Yargıya yalnızca",
+    "Siyasi güce",
+    "Yürütmeye",
+    "Orduya",
+    "Hürriyete"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hürriyete.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-532",
+   "q": "1982 Anayasası'nda siyasi güç ve hürriyet dengesinde hangisine ağırlık verilmiştir?",
+   "choices": [
+    "Çoğulcu yapıya",
+    "Yerel yönetimlere",
+    "Hürriyete",
+    "Senatoya",
+    "Siyasi güce"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Siyasi güce.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-533",
+   "q": "1961 Anayasası hangi demokrasi anlayışını benimsemiştir?",
+   "choices": [
+    "Çoğulcu demokrasi",
+    "Konsey sistemi",
+    "Doğrudan demokrasi",
+    "Tek parti rejimi",
+    "Çoğunlukçu demokrasi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Çoğulcu demokrasi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-534",
+   "q": "1961 Anayasası'nda devlet nasıl tanımlanmıştır?",
+   "choices": [
+    "İnsan haklarına saygılı devlet",
+    "İnsan haklarına dayalı devlet",
+    "Askerî devlet",
+    "Dini devlet",
+    "Milliyetçi devlet"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: İnsan haklarına dayalı devlet.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-535",
+   "q": "1982 Anayasası'nda devlet nasıl tanımlanmıştır?",
+   "choices": [
+    "İnsan haklarına dayalı devlet",
+    "Milliyetçi devlet",
+    "İnsan haklarına saygılı devlet",
+    "Askerî devlet",
+    "Dini devlet"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: İnsan haklarına saygılı devlet.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-536",
+   "q": "Hukuk devleti ilkesine ilk kez hangi Anayasa'da yer verilmiştir?",
+   "choices": [
+    "1876",
+    "1921",
+    "1924",
+    "1961",
+    "1982"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1961.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-537",
+   "q": "Hukuk devleti ilkesi doğrultusunda hangi kurum oluşturulmuştur?",
+   "choices": [
+    "Millî Güvenlik Kurulu",
+    "Anayasa Mahkemesi",
+    "Devlet Planlama Teşkilatı",
+    "Sayıştay",
+    "Senato"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Anayasa Mahkemesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-538",
+   "q": "Anayasa'nın ilk üç maddesi için hangisi doğrudur?",
+   "choices": [
+    "Üçte iki çoğunlukla değiştirilebilir",
+    "Cumhurbaşkanı kararıyla değiştirilebilir",
+    "Yalnızca 1. madde değiştirilemez",
+    "Halk oylamasıyla değiştirilebilir",
+    "Değiştirilemez, değiştirilmesi teklif edilemez"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Değiştirilemez, değiştirilmesi teklif edilemez.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-539",
+   "q": "Anayasa'nın 1. maddesi neyi düzenler?",
+   "choices": [
+    "Cumhuriyetin niteliklerini",
+    "Devletin şeklini (Türkiye Devleti bir Cumhuriyettir)",
+    "Egemenliği",
+    "Devletin bütünlüğünü",
+    "Yasama yetkisini"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Devletin şeklini (Türkiye Devleti bir Cumhuriyettir).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-540",
+   "q": "Anayasa'nın 2. maddesi neyi düzenler?",
+   "choices": [
+    "Yürütme yetkisini",
+    "Devletin bütünlüğünü",
+    "Yargı yetkisini",
+    "Cumhuriyetin niteliklerini",
+    "Devletin şeklini"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Cumhuriyetin niteliklerini.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-541",
+   "q": "Anayasa'nın 3. maddesi neyi düzenler?",
+   "choices": [
+    "Temel hakları",
+    "Kuvvetler ayrılığını",
+    "Devletin şeklini",
+    "Devletin bütünlüğünü, dilini, bayrağını, millî marşını ve başkentini",
+    "Egemenliği"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Devletin bütünlüğünü, dilini, bayrağını, millî marşını ve başkentini.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-542",
+   "q": "Anayasa'ya göre Türkiye Cumhuriyeti'nin dili nedir?",
+   "choices": [
+    "Osmanlıca",
+    "Türkçe",
+    "Farsça",
+    "İngilizce",
+    "Arapça"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Türkçe.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-543",
+   "q": "Anayasa'ya göre Türkiye Cumhuriyeti'nin başkenti neresidir?",
+   "choices": [
+    "Ankara",
+    "İzmir",
+    "Bursa",
+    "Eskişehir",
+    "İstanbul"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Ankara.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-544",
+   "q": "Millî marşımız nedir?",
+   "choices": [
+    "Gençlik Marşı",
+    "Çanakkale Türküsü",
+    "Cumhuriyet Marşı",
+    "Onuncu Yıl Marşı",
+    "İstiklal Marşı"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: İstiklal Marşı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-545",
+   "q": "1924, 1961 ve 1982 Anayasalarının değiştirilmez tek maddesi hangisidir (MEB kitabına göre)?",
+   "choices": [
+    "Madde 3",
+    "Madde 2",
+    "Madde 1",
+    "Madde 4",
+    "Madde 5"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Madde 1.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-546",
+   "q": "\"Devletin dini İslam'dır\" ifadesi anayasadan hangi yılda çıkarılmıştır?",
+   "choices": [
+    "1937",
+    "1961",
+    "1924",
+    "1928",
+    "1982"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1928.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-547",
+   "q": "Laiklik ilkesinde devlet dinlere karşı nasıl durur?",
+   "choices": [
+    "Eşit mesafede",
+    "Tüm dinleri yasaklar",
+    "Yalnızca çoğunluk dinini korur",
+    "Bir dini destekler",
+    "Dinî kurumlara bağlıdır"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Eşit mesafede.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-548",
+   "q": "Demokratik devletin seçim ilkelerinden biri hangisidir?",
+   "choices": [
+    "Seçmenin zorunlu kayıtlanması",
+    "Gizli oy, açık sayım ve döküm",
+    "Açık oy",
+    "Çok dereceli seçim",
+    "Gizli sayım"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Gizli oy, açık sayım ve döküm.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-549",
+   "q": "Genel oy ilkesi neyi ifade eder?",
+   "choices": [
+    "Oyların açık olmasını",
+    "Oyların eşit sayılmasını",
+    "Bütün vatandaşların oy kullanma hakkına sahip olmasını",
+    "Seçimin tek dereceli olmasını",
+    "Oyların gizli olmasını"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Bütün vatandaşların oy kullanma hakkına sahip olmasını.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-550",
+   "q": "Kadınlara seçme ve seçilme hakkı hangi yıl tanınmıştır (MEB kitabına göre kadınlar için genel oy)?",
+   "choices": [
+    "1946",
+    "1934",
+    "1924",
+    "1930",
+    "1950"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1934.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-551",
+   "q": "Tek dereceli seçim ilk kez hangi seçimde uygulanmıştır (MEB kitabına göre)?",
+   "choices": [
+    "1946",
+    "1950",
+    "1923",
+    "1934",
+    "1961"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1946.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-552",
+   "q": "Gizli oy ve açık sayım-döküm ilk kez hangi yıl kabul edilmiştir (MEB kitabına göre)?",
+   "choices": [
+    "1982",
+    "1934",
+    "1961",
+    "1950",
+    "1946"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1950.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-553",
+   "q": "Seçimlerin yargısal denetimi hangi kurulundur?",
+   "choices": [
+    "Sayıştay",
+    "Danıştay",
+    "Anayasa Mahkemesi",
+    "Yüksek Seçim Kurulu",
+    "Yargıtay Büyük Genel Kurulu"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yüksek Seçim Kurulu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-554",
+   "q": "Vatandaşlara asgari bir yaşam düzeyi sağlamayı görev bilen devlete ne denir?",
+   "choices": [
+    "Sosyal devlet",
+    "Üniter devlet",
+    "Demokratik devlet",
+    "Hukuk devleti",
+    "Laik devlet"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Sosyal devlet.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-555",
+   "q": "Aşağıdakilerden hangisi sosyal devletin hukuki araçlarından biridir?",
+   "choices": [
+    "Laiklik",
+    "Güçler ayrılığı",
+    "Gizli oy",
+    "Yargı bağımsızlığı",
+    "Vergi adaleti"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Vergi adaleti.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-556",
+   "q": "Aşağıdakilerden hangisi hukuk devletinin gereklerinden biridir?",
+   "choices": [
+    "Yasama dokunulmazlığının mutlak olması",
+    "Yürütmenin yargı denetimi dışında olması",
+    "Kanunların kişiye özel olması",
+    "Yargının yürütmeye bağlı olması",
+    "Yasama ve yürütmenin yargı denetimine tabi olması"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yasama ve yürütmenin yargı denetimine tabi olması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-557",
+   "q": "Kişinin haklarını devletten müdahale beklemeden kullandığı hak ve ödevlere ne ad verilir (MEB kitabına göre)?",
+   "choices": [
+    "Çevre hakları",
+    "Sosyal ve ekonomik haklar",
+    "Siyasi haklar",
+    "Kişinin hakları ve ödevleri",
+    "Kolektif haklar"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Kişinin hakları ve ödevleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-558",
+   "q": "Halkın devletten isteyeceği hak ve ödevler hangisidir?",
+   "choices": [
+    "Siyasi haklar",
+    "Kişinin hakları",
+    "Mülkiyet hakkı",
+    "Kişi dokunulmazlığı",
+    "Sosyal ve ekonomik haklar ve ödevler"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Sosyal ve ekonomik haklar ve ödevler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-559",
+   "q": "Devlet yönetimine katılma ile ilgili hak ve ödevler hangisidir?",
+   "choices": [
+    "Sosyal haklar",
+    "Çevre hakları",
+    "Ekonomik haklar",
+    "Siyasi haklar ve ödevler",
+    "Kişinin hakları"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Siyasi haklar ve ödevler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-560",
+   "q": "Aşağıdakilerden hangisi kişinin haklarındandır?",
+   "choices": [
+    "Dilekçe hakkı",
+    "Konut dokunulmazlığı",
+    "Vergi ödevi",
+    "Sendika hakkı",
+    "Seçme hakkı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Konut dokunulmazlığı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-561",
+   "q": "Aşağıdakilerden hangisi sosyal ve ekonomik haklardandır?",
+   "choices": [
+    "Konut dokunulmazlığı",
+    "Sosyal güvenlik hakkı",
+    "Haberleşme hürriyeti",
+    "Din ve vicdan hürriyeti",
+    "Seçme ve seçilme hakkı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Sosyal güvenlik hakkı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-562",
+   "q": "Aşağıdakilerden hangisi siyasi haklardandır?",
+   "choices": [
+    "Eğitim hakkı",
+    "Dilekçe hakkı",
+    "Konut hakkı",
+    "Mülkiyet hakkı",
+    "Sendika kurma hakkı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Dilekçe hakkı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-563",
+   "q": "Özel hayatın gizliliği ve korunması anayasaya hangi yılda girmiştir?",
+   "choices": [
+    "2017",
+    "2001",
+    "1982",
+    "1995",
+    "2010"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 2010.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-564",
+   "q": "Adil yargılanma hakkı anayasaya hangi yılda girmiştir?",
+   "choices": [
+    "1987",
+    "2017",
+    "2001",
+    "2010",
+    "1995"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 2001.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-565",
+   "q": "Toplu sözleşme hakkı anayasaya hangi yılda verilmiştir?",
+   "choices": [
+    "2010",
+    "2017",
+    "1995",
+    "2001",
+    "1982"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 2010.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-567",
+   "q": "Memur statüsündeki vatandaşlar kaç yılda bir mal bildiriminde bulunur?",
+   "choices": [
+    "5 yılda bir",
+    "Yılda bir",
+    "3 yılda bir",
+    "10 yılda bir",
+    "2 yılda bir"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 5 yılda bir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-568",
+   "q": "Türk vatandaşlığını ispat eden belgelerden biri hangisidir?",
+   "choices": [
+    "Okul diploması",
+    "Ehliyet",
+    "Vergi levhası",
+    "Nüfus cüzdanı",
+    "Sürücü belgesi"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Nüfus cüzdanı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-569",
+   "q": "Sınır komşularına girişte kullanılan belge hangisidir?",
+   "choices": [
+    "Nüfus cüzdanı",
+    "Vize",
+    "Pasavan",
+    "Pasaport",
+    "Kimlik kartı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Pasavan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-570",
+   "q": "Seçme ve seçilme hakkı kimlere tanınmıştır?",
+   "choices": [
+    "Yalnızca Türkiye Cumhuriyeti vatandaşlarına",
+    "Türkiye'de ikamet eden herkese",
+    "Yalnızca askerlere",
+    "Yalnızca memurlara",
+    "Yabancılara karşılıklılık esasıyla"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yalnızca Türkiye Cumhuriyeti vatandaşlarına.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-572",
+   "q": "Cumhurbaşkanlığına seçilebilmek için kaç yaşını doldurmuş olmak gerekir?",
+   "choices": [
+    "40",
+    "25",
+    "35",
+    "18",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 40.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
+  },
+  {
+   "id": "vt-573",
+   "q": "Cumhurbaşkanı kaç kez aday olabilir (MEB kitabına göre ikinci kez aday olabilir)?",
+   "choices": [
+    "İki kez",
+    "Sınırsız",
+    "Üç kez",
+    "Bir kez",
+    "Dört kez"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: İki kez.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Anayasa hukuku, devletin nitelikleri, temel haklar)"
   }
  ]
 }

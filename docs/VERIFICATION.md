@@ -273,3 +273,6 @@ Vatandaşlık: 20 madde MEB vatandaslik1.pdf değerlendirme testinden (yargı, i
 
 ## Pass 7h
 Vatandaşlık: siyasi partiler, temel hak sınırlama, yasama ilkeleri ve milletvekili sayısı; kaynak MEB vatandaslik2.pdf.
+
+## Pass 7i
+Vatandaşlık: 1961-1982 farkları, anayasanın ilk maddeleri, devletin nitelikleri, hak kategorileri; kaynak MEB vatandaslik2.pdf. Kitabın çelişkili anlatımları (2007 seçim süresi, 1995 seçmen yaşı) alınmadı.
