@@ -240,3 +240,6 @@ Removed 241 duplicate stems (238 ales_sayisal copies of matematik stems, 2 turkc
 
 ## Pass 6w
 Türkçe: sözcükte anlam ve anlam ilişkileri soruları, kaynak MEB EKPSS Lisans Türkçe (turkce2.pdf).
+
+## Pass 6x
+Türkçe: nicel-nitel, deyim, atasözü soruları, kaynak MEB EKPSS Lisans Türkçe (turkce2.pdf).

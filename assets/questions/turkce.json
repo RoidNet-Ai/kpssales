@@ -2940,6 +2940,482 @@
    "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz ya da yan anlamla karıştırılmamalıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-216",
+   "q": "Sayılabilen, ölçülebilen, artıp azalabilen varlıkları anlatan sözcüklere ne denir?",
+   "choices": [
+    "Eş sesli sözcükler",
+    "Nitel anlamlı sözcükler",
+    "Terim sözcükler",
+    "Soyut anlamlı sözcükler",
+    "Nicel anlamlı sözcükler"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nicel anlamlı sözcükler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-217",
+   "q": "Varlığın sayılması, ölçülmesi dışındaki niteliğini belirten sözcüklere ne denir?",
+   "choices": [
+    "Terim sözcükler",
+    "Özel anlamlı sözcükler",
+    "Genel anlamlı sözcükler",
+    "Nitel anlamlı sözcükler",
+    "Nicel anlamlı sözcükler"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nitel anlamlı sözcükler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-218",
+   "q": "\"Tatlı portakalların suyunu içmeyi çok seviyor.\" cümlesinde \"tatlı\" sözcüğü nasıl bir anlamdadır?",
+   "choices": [
+    "Terim",
+    "Nitel",
+    "Nicel",
+    "Eş sesli",
+    "Genel"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nitel.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-219",
+   "q": "\"Okulda öğrenciler bahçeye çok ağaç dikmişler.\" cümlesinde \"çok\" sözcüğü nasıl bir anlamdadır?",
+   "choices": [
+    "Terim",
+    "Mecaz",
+    "Soyut",
+    "Nitel",
+    "Nicel"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nicel.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-220",
+   "q": "\"Şehirdeki park evimize yakındı.\" cümlesinde \"yakın\" sözcüğü nasıl kullanılmıştır?",
+   "choices": [
+    "Terim anlamlı",
+    "Nicel (ölçülebilen mesafe)",
+    "Nitel (içten, sıkı)",
+    "Mecaz anlamlı",
+    "Soyut anlamlı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nicel (ölçülebilen mesafe).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-221",
+   "q": "\"Okulda onunla yakın bir dosttuk.\" cümlesinde \"yakın\" sözcüğü nasıl kullanılmıştır?",
+   "choices": [
+    "Terim anlamlı",
+    "Nicel (mesafe)",
+    "Nitel (içten, sıkı)",
+    "Somut anlamlı",
+    "Gerçek anlamlı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nitel (içten, sıkı).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-222",
+   "q": "Aşağıdakilerden hangisinde nicel anlamda bir sözcük kullanılmamıştır?",
+   "choices": [
+    "Arkadaşlarıyla tatlı konuşmalarından büyük keyif alıyor.",
+    "Uzun boylu olmasına rağmen raftan bardağı alamadı.",
+    "Küçük tabakla aldığı yemeği bitirmek için odasına gitti.",
+    "Sıcak bir yaz gününde yaylaya çıkıp piknik yaparlardı.",
+    "Yazın ılık suda duş almayı çok seviyorum."
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Arkadaşlarıyla tatlı konuşmalarından büyük keyif alıyor..",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-223",
+   "q": "Bir sözcük hem nicel hem nitel anlamda kullanılabilir mi?",
+   "choices": [
+    "Yalnızca isimlerde olur",
+    "Yalnızca fiillerde olur",
+    "Evet, cümledeki kullanımına göre değişir",
+    "Hayır, yalnızca nicel olur",
+    "Hayır, yalnızca nitel olur"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Evet, cümledeki kullanımına göre değişir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-224",
+   "q": "\"Biraz geniş düşünmek, insanın ufkunu açar.\" cümlesinde \"geniş\" nasıl kullanılmıştır?",
+   "choices": [
+    "Terim",
+    "Nitel",
+    "Eş sesli",
+    "Genel",
+    "Nicel"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nitel.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-225",
+   "q": "\"Çok uzun bir tünelden geçtik.\" cümlesinde \"çok\" nasıl kullanılmıştır?",
+   "choices": [
+    "Terim",
+    "Soyut",
+    "Mecaz",
+    "Nitel",
+    "Nicel"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nicel.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-227",
+   "q": "Genellikle gerçek anlamından ayrı bir anlamı olan, kalıplaşmış söz topluluklarına ne denir?",
+   "choices": [
+    "Atasözü",
+    "İkileme",
+    "Deyim",
+    "Özdeyiş",
+    "Yansıma"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Deyim.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-228",
+   "q": "Deyimler için aşağıdakilerden hangisi doğrudur?",
+   "choices": [
+    "Sözcükleri değiştirilemez, yerine eş anlamlısı konulamaz",
+    "Yerine eş anlamlısı konulabilir",
+    "Her zaman cümle biçimindedir",
+    "Sözcüklerin yeri değiştirilebilir",
+    "Her zaman gerçek anlamlıdır"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Sözcükleri değiştirilemez, yerine eş anlamlısı konulamaz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-229",
+   "q": "Deyimler genellikle hangi anlamdadır?",
+   "choices": [
+    "Yalnızca soyuttur",
+    "Mecaz anlamlıdır",
+    "Terim anlamlıdır",
+    "Gerçek anlamlıdır",
+    "Yalnızca somuttur"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz anlamlıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-230",
+   "q": "Aşağıdakilerden hangisi gerçek anlamlı bir deyimdir?",
+   "choices": [
+    "Bin pişman olmak",
+    "Eşeğini sağlam kazığa bağlamak",
+    "Çam devirmek",
+    "Ölü toprağı serpilmek",
+    "Bir taşla iki kuş vurmak"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Bin pişman olmak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-232",
+   "q": "\"Ölü toprağı serpilmek\" deyimi hangi anlama gelir?",
+   "choices": [
+    "Büyük başarı",
+    "Pişmanlık",
+    "Hızlı gelişme",
+    "İsteksizlik, tepkisizlik, hareketsizlik",
+    "Aşırı öfke"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: İsteksizlik, tepkisizlik, hareketsizlik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-233",
+   "q": "\"Pişmanlık duymak\" deyimi hangi anlamdadır?",
+   "choices": [
+    "Utanıp kaçmak",
+    "Çok sevinmek",
+    "Yapılan işin olumsuz sonucunu görüp üzülmek",
+    "Çok korkmak",
+    "Öfkelenmek"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yapılan işin olumsuz sonucunu görüp üzülmek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-234",
+   "q": "\"Çam devirmek\" deyimi hangi anlamdadır?",
+   "choices": [
+    "Ağaç kesmek",
+    "Çok yemek yemek",
+    "Hızlı koşmak",
+    "Yüksek sesle konuşmak",
+    "Farkında olmadan karşısındakini kıracak söz veya davranışta bulunmak"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Farkında olmadan karşısındakini kıracak söz veya davranışta bulunmak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-235",
+   "q": "\"Eyere de gelir semere de\" deyimi hangi anlamdadır?",
+   "choices": [
+    "Pahalıdır",
+    "Çok hızlıdır",
+    "Çok yorulmuştur",
+    "Her işe yarar, her türlü işi görebilir",
+    "Hiçbir işe yaramaz"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Her işe yarar, her türlü işi görebilir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-236",
+   "q": "\"Saçına ak (kır) düşmek\" deyimi hangi anlamdadır?",
+   "choices": [
+    "Saçını boyamak",
+    "Saçı uzamak",
+    "Saçı dökülmek",
+    "Saçı ağarmaya başlamak, yaşlanmak",
+    "Saçını kesmek"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Saçı ağarmaya başlamak, yaşlanmak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-237",
+   "q": "\"Renkten renge girmek\" deyimi hangi anlamdadır?",
+   "choices": [
+    "Boyacılık yapmak",
+    "Resim yapmak",
+    "Hasta olmak",
+    "Korkudan veya utançtan yüzünün rengi değişmek",
+    "Giysi değiştirmek"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Korkudan veya utançtan yüzünün rengi değişmek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-238",
+   "q": "\"Bir durumu açığa vurmak\" deyimi hangi anlamdadır?",
+   "choices": [
+    "Reddetmek",
+    "Unutmak",
+    "Gizli şeyi herkese duyurmak, ortaya çıkarmak",
+    "Savunmak",
+    "Gizlemek"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Gizli şeyi herkese duyurmak, ortaya çıkarmak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-239",
+   "q": "\"Kafa patlamak\" deyimindeki \"kafa\" yerine \"baş\" konulabilir mi?",
+   "choices": [
+    "Evet, her zaman",
+    "Hayır, deyimlerde sözcükler değiştirilemez",
+    "Yalnızca şiirlerde",
+    "Yalnızca atasözlerinde",
+    "Evet, eş anlamlıdır"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hayır, deyimlerde sözcükler değiştirilemez.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-240",
+   "q": "Atasözü nedir?",
+   "choices": [
+    "Doğadaki sesleri taklit eden sözcüktür",
+    "Ataların hayat tecrübelerini yansıtan, kalıplaşmış, tamamlanmış yargı bildiren sözdür",
+    "İki sözcüğün tekrarıdır",
+    "Yazarı belli özlü sözdür",
+    "Gerçek anlamdan ayrı kalıplaşmış söz öbeğidir"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Ataların hayat tecrübelerini yansıtan, kalıplaşmış, tamamlanmış yargı bildiren sözdür.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-241",
+   "q": "Atasözlerinin özelliği hangisidir?",
+   "choices": [
+    "Eş anlamlı sözcüklerle değiştirilebilir",
+    "Söyleyeni bellidir",
+    "Kalıplaşmamıştır",
+    "Söyleyeni belli değildir, ulusun ortak malıdır",
+    "Yalnızca bir kişiye aittir"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Söyleyeni belli değildir, ulusun ortak malıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-242",
+   "q": "Atasözlerinin hepsi hangi yargıyı bildirir?",
+   "choices": [
+    "Eksik yargı",
+    "Söz öbeği",
+    "Yalnızca soru",
+    "Yalnızca ünlem",
+    "Tamamlanmış bir yargı (cümle biçimindedir)"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Tamamlanmış bir yargı (cümle biçimindedir).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-244",
+   "q": "\"Fazla mal göz çıkarmaz.\" ile \"Azıcık aşım kaygısız başım.\" atasözleri arasında nasıl bir ilişki vardır?",
+   "choices": [
+    "İlişki yoktur",
+    "İkisi de deyimdir",
+    "Anlamca aynıdırlar",
+    "Anlamca karşıttırlar",
+    "Biri deyim, biri vecizedir"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Anlamca karşıttırlar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-245",
+   "q": "\"Körle yatan, şaşı kalkar.\" atasözü hangi anlamdadır?",
+   "choices": [
+    "Anlamsızdır",
+    "Yalnızca mecaz anlamlıdır",
+    "Terim anlamlıdır",
+    "Yalnızca gerçek anlamlıdır",
+    "Hem gerçek hem mecaz"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yalnızca mecaz anlamlıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-246",
+   "q": "\"Dost ile ye, iç; alışveriş etme.\" atasözü hangi anlamdadır?",
+   "choices": [
+    "Hem gerçek hem mecaz",
+    "Yalnızca gerçek anlamlıdır",
+    "Terim anlamlıdır",
+    "Yalnızca mecaz anlamlıdır",
+    "Deyimdir"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yalnızca gerçek anlamlıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-247",
+   "q": "\"Damlaya damlaya göl olur.\" atasözü hangi anlamdadır?",
+   "choices": [
+    "Anlamı yoktur",
+    "Yalnızca gerçek anlamlıdır",
+    "Yalnızca mecaz anlamlıdır",
+    "Yalnızca terim anlamlıdır",
+    "Hem gerçek hem mecaz anlam taşır"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hem gerçek hem mecaz anlam taşır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-248",
+   "q": "\"Mum dibine ışık vermez.\" atasözü hangi anlamdadır?",
+   "choices": [
+    "Hem gerçek hem mecaz anlam taşır",
+    "Yalnızca terim anlamlıdır",
+    "Yalnızca mecaz anlamlıdır",
+    "Yalnızca gerçek anlamlıdır",
+    "Anlamı yoktur"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hem gerçek hem mecaz anlam taşır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-249",
+   "q": "\"Az veren candan, çok veren maldan.\" atasözünde hangi sözcükler karşıt anlamlıdır?",
+   "choices": [
+    "Az - çok",
+    "Az - can",
+    "Veren - ven",
+    "Çok - mal",
+    "Can - mal"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Az - çok.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-250",
+   "q": "\"Çok gezen çok bilir.\" atasözü neyi anlatır?",
+   "choices": [
+    "Çok çalışanın yorulacağını",
+    "Çok konuşanın haklı çıkacağını",
+    "Çok uyuyanın unutacağını",
+    "Çok gezen kişinin yeni yerler görüp yeni bilgiler öğrendiğini",
+    "Çok yemek yiyenin hasta olacağını"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Çok gezen kişinin yeni yerler görüp yeni bilgiler öğrendiğini.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-251",
+   "q": "Aşağıdakilerden hangisi bir söz öbeği türü değildir?",
+   "choices": [
+    "Atasözü",
+    "Deyim",
+    "İkileme",
+    "Vecize (özdeyiş)",
+    "Zarf"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Zarf.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-252",
+   "q": "Aşağıdakilerden hangisi doğadaki sesleri taklit eden sözcük türüdür?",
+   "choices": [
+    "Vecize",
+    "Yansıma sözcük",
+    "Atasözü",
+    "İkileme",
+    "Deyim"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yansıma sözcük.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   }
  ]
 }
