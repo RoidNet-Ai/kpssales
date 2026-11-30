@@ -4704,6 +4704,454 @@
    "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uludağ'daki Karagöl.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
+  },
+  {
+   "id": "cg-352",
+   "q": "Buzul sirklerinin sularla dolmasıyla oluşan göllere örnek hangisidir?",
+   "choices": [
+    "Uludağ'daki Karagöl",
+    "Eğirdir Gölü",
+    "Van Gölü",
+    "Tuz Gölü",
+    "Burdur Gölü"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uludağ'daki Karagöl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-353",
+   "q": "Sander Ovası hangi dağın çevresinde görülür?",
+   "choices": [
+    "Erciyes",
+    "Uludağ",
+    "Ağrı",
+    "Bolkar",
+    "Kaçkar"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Erciyes.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-354",
+   "q": "Aşağıdakilerden hangisi buzul aşındırma şeklidir?",
+   "choices": [
+    "Hörgüç kaya",
+    "Sander ovası",
+    "Tombolo",
+    "Moren deposu",
+    "Kumul"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Hörgüç kaya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-355",
+   "q": "Günümüzde üzerinde buzul bulunan dağlarımızdan biri hangisidir?",
+   "choices": [
+    "Kaçkar Dağları",
+    "Bey Dağları",
+    "Aladağ",
+    "Sultan Dağları",
+    "Uludağ"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kaçkar Dağları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-357",
+   "q": "Rüzgârın oluşturduğu birikim şekilleri Türkiye'de daha çok ne biçimindedir?",
+   "choices": [
+    "Delta",
+    "Dolin",
+    "Mantar kaya",
+    "Falez",
+    "Kumullar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kumullar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-358",
+   "q": "Kapadokya'da rüzgârın dolaylı olarak oluşturduğu aşınım şekli hangisidir?",
+   "choices": [
+    "Falez",
+    "Dolin",
+    "Tombolo",
+    "Mantar kaya",
+    "Kumul"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Mantar kaya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-359",
+   "q": "Rüzgâr şekilleri Türkiye'de hangi bölgelerde görülür?",
+   "choices": [
+    "Tuz Gölü ve Karapınar çevresi, Suriye sınırı yakını, delta ovaları kenarları",
+    "Toroslar",
+    "Kaçkar Dağları",
+    "Uludağ çevresi",
+    "Doğu Karadeniz"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Tuz Gölü ve Karapınar çevresi, Suriye sınırı yakını, delta ovaları kenarları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-360",
+   "q": "Türkiye'nin kıyı şeridi MEB kaynağına göre kaç km'dir?",
+   "choices": [
+    "12.000 km",
+    "10.000 km",
+    "5.000 km",
+    "3.000 km",
+    "8.333 km"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 8.333 km.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-361",
+   "q": "Dalgaların bir yamacın altını oymasıyla oluşan deniz kenarındaki dik uçuruma ne denir?",
+   "choices": [
+    "Kıyı oku",
+    "Falez (yalıyar)",
+    "Lagün",
+    "Kumsal",
+    "Tombolo"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Falez (yalıyar).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-362",
+   "q": "Falezler Türkiye'de hangi kıyılarda görülür?",
+   "choices": [
+    "Güneydoğu kıyıları",
+    "Hiçbiri",
+    "Marmara kıyıları",
+    "Ege kıyıları",
+    "Doğu ve Batı Karadeniz, Teke ve Taşeli yarımadaları"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Doğu ve Batı Karadeniz, Teke ve Taşeli yarımadaları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-363",
+   "q": "Kum ve çakılların kıyı boyunca depolanmasıyla oluşan şekil nedir?",
+   "choices": [
+    "Kıyı kordonu",
+    "Lagün",
+    "Tombolo",
+    "Kumsal (plaj)",
+    "Falez"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kumsal (plaj).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-364",
+   "q": "Sığ kıyılarda biriken malzemenin su yüzeyine çıkmasıyla oluşan şekle ne denir?",
+   "choices": [
+    "Kıyı seti",
+    "Lagün",
+    "Falez",
+    "Kıyı oku",
+    "Tombolo"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kıyı seti.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-365",
+   "q": "Adaları ana karaya bağlayan kıyı oklarına ne ad verilir?",
+   "choices": [
+    "Kumsal",
+    "Kıyı seti",
+    "Falez",
+    "Lagün",
+    "Tombolo (saplı ada)"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Tombolo (saplı ada).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-366",
+   "q": "Tombolo örneği hangisidir?",
+   "choices": [
+    "Kapıdağ Yarımadası",
+    "Karacadağ",
+    "Karagöl",
+    "Kapadokya",
+    "Kaçkar"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kapıdağ Yarımadası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-367",
+   "q": "Sinop'ta tombolo örneği hangisidir?",
+   "choices": [
+    "İnceburun",
+    "Karaburun",
+    "Bozburun",
+    "Boztepe",
+    "Sivriada"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Bozburun.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-368",
+   "q": "Koy ya da körfezin önünün kıyı setleriyle kapanıp göle dönüşmesiyle oluşan şekle ne ad verilir?",
+   "choices": [
+    "Kıyı oku",
+    "Lagün (deniz kulağı)",
+    "Falez",
+    "Polye",
+    "Tombolo"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Lagün (deniz kulağı).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-369",
+   "q": "Aşağıdakilerden hangisi lagündür?",
+   "choices": [
+    "Van Gölü",
+    "Beyşehir Gölü",
+    "Büyükçekmece Gölü",
+    "Tuz Gölü",
+    "Eğirdir Gölü"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Büyükçekmece Gölü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-370",
+   "q": "Fethiye'deki Ölüdeniz hangi yer şekline örnektir?",
+   "choices": [
+    "Falez",
+    "Sirk gölü",
+    "Lagün",
+    "Krater gölü",
+    "Tombolo"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Lagün.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-371",
+   "q": "Çukurova'daki Akyatan Gölü hangi yer şekline örnektir?",
+   "choices": [
+    "Krater gölü",
+    "Lagün",
+    "Tombolo",
+    "Falez",
+    "Set gölü"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Lagün.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-372",
+   "q": "Dağların denize paralel uzandığı kıyı tipi hangisidir?",
+   "choices": [
+    "Limanlı kıyı",
+    "Dalmaçya kıyı",
+    "Enine kıyı",
+    "Ria kıyı",
+    "Boyuna kıyı"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Boyuna kıyı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-373",
+   "q": "Boyuna kıyı tipinde aşağıdakilerden hangisi azdır?",
+   "choices": [
+    "Dağların kıyıya paralelliği",
+    "Kıyı çizgisi sadeliği",
+    "Düz kıyı çizgisi",
+    "Falez",
+    "Koy, körfez ve doğal liman"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Koy, körfez ve doğal liman.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-374",
+   "q": "Dağların denize dik uzandığı kıyı tipi hangisidir?",
+   "choices": [
+    "Limanlı kıyı",
+    "Dalmaçya kıyı",
+    "Enine kıyı",
+    "Boyuna kıyı",
+    "Ria kıyı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Enine kıyı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-375",
+   "q": "Ege Denizi çevresinde hangi kıyı tipi görülür?",
+   "choices": [
+    "Limanlı kıyı",
+    "Fiyort kıyı",
+    "Dalmaçya kıyı",
+    "Enine kıyı",
+    "Boyuna kıyı"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Enine kıyı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-376",
+   "q": "Kaş-Kalkan çevresinde hangi kıyı tipi görülür?",
+   "choices": [
+    "Boyuna",
+    "Dalmaçya tipi",
+    "Ria",
+    "Enine",
+    "Limanlı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Dalmaçya tipi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-377",
+   "q": "Dağlar arasındaki senklinal ve vadilerin sular altında kalmasıyla oluşan kıyı tipi nedir?",
+   "choices": [
+    "Dalmaçya tipi kıyı",
+    "Enine kıyı",
+    "Boyuna kıyı",
+    "Limanlı kıyı",
+    "Ria tipi kıyı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Dalmaçya tipi kıyı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-378",
+   "q": "Derin yarılmış akarsu vadilerinin sular altında kalmasıyla oluşan kıyı tipi hangisidir?",
+   "choices": [
+    "Ria tipi kıyı",
+    "Limanlı kıyı",
+    "Enine kıyı",
+    "Dalmaçya tipi",
+    "Boyuna kıyı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ria tipi kıyı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-379",
+   "q": "İstanbul ve Çanakkale çevresinde hangi kıyı tipi görülür?",
+   "choices": [
+    "Ria tipi",
+    "Enine",
+    "Limanlı",
+    "Boyuna",
+    "Dalmaçya"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ria tipi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-380",
+   "q": "Eski ova tabanlarının sular altında kalmasıyla oluşan kıyı tipi nedir?",
+   "choices": [
+    "Enine",
+    "Ria",
+    "Dalmaçya",
+    "Boyuna",
+    "Limanlı kıyı"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Limanlı kıyı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-381",
+   "q": "Limanlı kıyı tipi Türkiye'de nerede görülür?",
+   "choices": [
+    "Doğu Karadeniz'de",
+    "Akdeniz'in batısında",
+    "Sinop ve Marmara Denizi çevresinde",
+    "Ege'de",
+    "Muğla çevresinde"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sinop ve Marmara Denizi çevresinde.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-382",
+   "q": "Heyelan Türkiye'de en fazla hangi bölümde görülür?",
+   "choices": [
+    "Ege",
+    "İç Anadolu",
+    "Güneydoğu Anadolu",
+    "Marmara",
+    "Doğu Karadeniz Bölümü"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Doğu Karadeniz Bölümü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-383",
+   "q": "Heyelan en fazla hangi mevsimde görülür?",
+   "choices": [
+    "İlkbahar",
+    "Sonbahar",
+    "Kış",
+    "Mevsim farkı yok",
+    "Yaz"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: İlkbahar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
+  },
+  {
+   "id": "cg-384",
+   "q": "Çözülmeyle oluşan malzemenin yer çekimiyle eğim doğrultusunda hareketine ne denir?",
+   "choices": [
+    "Orojenez",
+    "Kütle hareketi",
+    "Depozisyon",
+    "Erozyon",
+    "Epirojenez"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kütle hareketi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   }
  ]
 }
