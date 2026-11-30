@@ -21,8 +21,8 @@ class Strings {
   static const Map<String, Map<String, String>> _table = {
     'tr': {
       'planTitle': 'Çalışma planı',
-      'planReadiness': 'Hazırlık tahmini',
-      'planReadinessNote': 'Çalışma ve deneme sınavlarına dayanan bir çalışma tahminidir. Gerçek sınav sonucunu öngörmez.',
+      'planReadiness': 'Çalışma doğruluğun',
+      'planReadinessNote': 'Çözdüğün sorulardaki ve denemelerdeki kendi doğruluk oranına dayanır. Gerçek sınav sonucu hakkında bir şey söylemez.',
       'planExamDate': 'Sınav tarihi',
       'planNoDate': 'Tarih seçilmedi',
       'planDaysLeft': '{n} gün kaldı',
@@ -290,8 +290,8 @@ class Strings {
     },
     'ar': {
       'planTitle': 'خطة المذاكرة',
-      'planReadiness': 'تقدير الجاهزية',
-      'planReadinessNote': 'تقدير للمذاكرة من تدريبك واختباراتك التجريبية. لا يتنبأ بنتيجة أي اختبار حقيقي.',
+      'planReadiness': 'دقة تدريبك',
+      'planReadinessNote': 'تعتمد على نسبة صحة إجاباتك في الأسئلة والاختبارات التجريبية. لا تقول شيئًا عن نتيجة أي اختبار حقيقي.',
       'planExamDate': 'موعد الاختبار',
       'planNoDate': 'لم يحدد موعد',
       'planDaysLeft': 'متبقي {n} يوما',
