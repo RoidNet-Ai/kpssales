@@ -181324,6 +181324,996 @@
    "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 9.",
    "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
    "generated": true
+  },
+  {
+   "id": "mt-11345",
+   "q": "Bir üçgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "90",
+    "270",
+    "180",
+    "360",
+    "120"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: 180.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11346",
+   "q": "Bir dörtgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "270",
+    "180",
+    "360",
+    "540",
+    "720"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: 360.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11347",
+   "q": "Bir üçgenin dış açıları toplamı kaç derecedir?",
+   "choices": [
+    "540",
+    "180",
+    "270",
+    "360",
+    "720"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 360.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11348",
+   "q": "Bir doğru üzerindeki bütünler iki açının toplamı kaç derecedir?",
+   "choices": [
+    "90",
+    "180",
+    "270",
+    "60",
+    "360"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 180.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11349",
+   "q": "Tümler iki açının toplamı kaç derecedir?",
+   "choices": [
+    "90",
+    "60",
+    "180",
+    "360",
+    "45"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 90.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11350",
+   "q": "Eşkenar üçgenin her bir iç açısı kaç derecedir?",
+   "choices": [
+    "45",
+    "60",
+    "30",
+    "90",
+    "120"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 60.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11351",
+   "q": "Dik üçgende hipotenüsün karesi neye eşittir?",
+   "choices": [
+    "Dik kenarların kareleri farkına",
+    "Dik kenarların toplamına",
+    "Dik kenarların çarpımına",
+    "Dik kenarların kareleri toplamına",
+    "Dik kenarların yarısına"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: Dik kenarların kareleri toplamına.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11352",
+   "q": "Çemberin çevresi hangi formülle bulunur (r yarıçap)?",
+   "choices": [
+    "πr",
+    "2πr²",
+    "2πr",
+    "4πr",
+    "πr²"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: 2πr.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11353",
+   "q": "Dairenin alanı hangi formülle bulunur (r yarıçap)?",
+   "choices": [
+    "4πr²",
+    "πr",
+    "2πr",
+    "πr²",
+    "2πr²"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: πr².",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11354",
+   "q": "Silindirin hacmi hangi formülle bulunur (r taban yarıçapı, h yükseklik)?",
+   "choices": [
+    "πr²/h",
+    "πr²h",
+    "2πr²h",
+    "πrh",
+    "2πrh"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: πr²h.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11355",
+   "q": "Prizmanın hacmi nasıl bulunur?",
+   "choices": [
+    "Yan alan x yükseklik",
+    "Taban çevresi x yükseklik",
+    "Taban alanı + yükseklik",
+    "Taban alanı x yükseklik",
+    "Taban alanı x yükseklik / 3"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: Taban alanı x yükseklik.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11356",
+   "q": "Piramidin hacmi nasıl bulunur?",
+   "choices": [
+    "Taban alanı x yükseklik / 2",
+    "Taban alanı x yükseklik",
+    "Yan alan x yükseklik / 3",
+    "Taban alanı x yükseklik / 3",
+    "Taban çevresi x yükseklik / 3"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: Taban alanı x yükseklik / 3.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11357",
+   "q": "n kenarlı bir dışbükey çokgenin iç açıları toplamı nedir?",
+   "choices": [
+    "(n-1) . 180",
+    "(n-2) . 90",
+    "(n-2) . 180",
+    "n . 180",
+    "(n+2) . 180"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: (n-2) . 180.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11358",
+   "q": "Paralelkenarın alanı nasıl bulunur?",
+   "choices": [
+    "Çevre x yükseklik",
+    "Taban x yükseklik / 2",
+    "Taban x yükseklik",
+    "İki kenarın çarpımı / 2",
+    "Taban + yükseklik"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: Taban x yükseklik.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11359",
+   "q": "Üçgenin alanı nasıl bulunur?",
+   "choices": [
+    "Taban + yükseklik",
+    "Çevre x yükseklik / 2",
+    "Taban / yükseklik",
+    "Taban x yükseklik / 2",
+    "Taban x yükseklik"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: Taban x yükseklik / 2.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11360",
+   "q": "Dik kenarları 3 cm ve 4 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "5",
+    "7",
+    "1",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 5.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11361",
+   "q": "Dik kenarları 5 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "14",
+    "15",
+    "17",
+    "13",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 13.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11362",
+   "q": "Dik kenarları 8 cm ve 15 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "19",
+    "16",
+    "17",
+    "18",
+    "23"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: 17.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11363",
+   "q": "Dik kenarları 6 cm ve 8 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "11",
+    "14",
+    "12",
+    "9",
+    "10"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 10.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11364",
+   "q": "Dik kenarları 7 cm ve 24 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "31",
+    "24",
+    "26",
+    "25",
+    "27"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 25.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11365",
+   "q": "Dik kenarları 9 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "16",
+    "17",
+    "14",
+    "15",
+    "21"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 15.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11366",
+   "q": "Dik kenarları 20 cm ve 21 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "30",
+    "41",
+    "31",
+    "28",
+    "29"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 29.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11367",
+   "q": "Dik kenarları 12 cm ve 16 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+   "choices": [
+    "22",
+    "19",
+    "28",
+    "20",
+    "21"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 20.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11368",
+   "q": "Kenarları 7 cm ve 5 cm olan dikdörtgenin alanı kaç cm²'dir?",
+   "choices": [
+    "24",
+    "35",
+    "12",
+    "42",
+    "30"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 35.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11369",
+   "q": "Kenarları 7 cm ve 5 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "12",
+    "35",
+    "48",
+    "26",
+    "24"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 24.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11370",
+   "q": "Kenarları 9 cm ve 4 cm olan dikdörtgenin alanı kaç cm²'dir?",
+   "choices": [
+    "13",
+    "36",
+    "45",
+    "26",
+    "32"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 36.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11371",
+   "q": "Kenarları 9 cm ve 4 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "52",
+    "26",
+    "36",
+    "13",
+    "28"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 26.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11372",
+   "q": "Kenarları 12 cm ve 7 cm olan dikdörtgenin alanı kaç cm²'dir?",
+   "choices": [
+    "19",
+    "77",
+    "84",
+    "96",
+    "38"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: 84.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11373",
+   "q": "Kenarları 12 cm ve 7 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "76",
+    "19",
+    "40",
+    "84",
+    "38"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 38.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11374",
+   "q": "Kenarları 10 cm ve 3 cm olan dikdörtgenin alanı kaç cm²'dir?",
+   "choices": [
+    "26",
+    "13",
+    "27",
+    "40",
+    "30"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 30.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11375",
+   "q": "Kenarları 10 cm ve 3 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "52",
+    "26",
+    "30",
+    "13",
+    "28"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 26.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11376",
+   "q": "Kenarları 15 cm ve 8 cm olan dikdörtgenin alanı kaç cm²'dir?",
+   "choices": [
+    "23",
+    "120",
+    "46",
+    "135",
+    "112"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 120.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11377",
+   "q": "Kenarları 15 cm ve 8 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "120",
+    "46",
+    "48",
+    "92",
+    "23"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 46.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11378",
+   "q": "Kenarları 6 cm ve 6 cm olan dikdörtgenin alanı kaç cm²'dir?",
+   "choices": [
+    "36",
+    "12",
+    "24",
+    "30",
+    "42"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 36.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11379",
+   "q": "Kenarları 6 cm ve 6 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "choices": [
+    "48",
+    "12",
+    "36",
+    "24",
+    "26"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 24.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11380",
+   "q": "Tabanı 10 cm, bu tabana ait yüksekliği 6 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "20",
+    "16",
+    "40",
+    "30",
+    "60"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 30.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11381",
+   "q": "Tabanı 8 cm, bu tabana ait yüksekliği 5 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "80",
+    "40",
+    "28",
+    "20",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 20.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11382",
+   "q": "Tabanı 14 cm, bu tabana ait yüksekliği 3 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "17",
+    "42",
+    "14",
+    "35",
+    "21"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 21.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11383",
+   "q": "Tabanı 12 cm, bu tabana ait yüksekliği 7 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "84",
+    "28",
+    "54",
+    "42",
+    "19"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 42.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11384",
+   "q": "Tabanı 9 cm, bu tabana ait yüksekliği 4 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "36",
+    "13",
+    "12",
+    "18",
+    "27"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 18.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11385",
+   "q": "Tabanı 16 cm, bu tabana ait yüksekliği 5 cm olan üçgenin alanı kaç cm²'dir?",
+   "choices": [
+    "21",
+    "26",
+    "56",
+    "80",
+    "40"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 40.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11386",
+   "q": "Bir açının ölçüsü 40° ise tümleri kaç derecedir?",
+   "choices": [
+    "130",
+    "40",
+    "140",
+    "50",
+    "320"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 50.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11387",
+   "q": "Bir açının ölçüsü 40° ise bütünleri kaç derecedir?",
+   "choices": [
+    "220",
+    "40",
+    "50",
+    "140",
+    "320"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 140.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11388",
+   "q": "Bir açının ölçüsü 55° ise tümleri kaç derecedir?",
+   "choices": [
+    "305",
+    "145",
+    "55",
+    "125",
+    "35"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 35.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11389",
+   "q": "Bir açının ölçüsü 55° ise bütünleri kaç derecedir?",
+   "choices": [
+    "55",
+    "35",
+    "125",
+    "305",
+    "235"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: 125.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11390",
+   "q": "Bir açının ölçüsü 70° ise tümleri kaç derecedir?",
+   "choices": [
+    "290",
+    "160",
+    "110",
+    "20",
+    "70"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 20.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11391",
+   "q": "Bir açının ölçüsü 70° ise bütünleri kaç derecedir?",
+   "choices": [
+    "110",
+    "250",
+    "70",
+    "290",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 110.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11392",
+   "q": "Bir açının ölçüsü 35° ise tümleri kaç derecedir?",
+   "choices": [
+    "55",
+    "35",
+    "125",
+    "325",
+    "145"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 55.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11393",
+   "q": "Bir açının ölçüsü 35° ise bütünleri kaç derecedir?",
+   "choices": [
+    "215",
+    "145",
+    "35",
+    "55",
+    "325"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 145.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11394",
+   "q": "Bir açının ölçüsü 25° ise tümleri kaç derecedir?",
+   "choices": [
+    "155",
+    "335",
+    "25",
+    "115",
+    "65"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 65.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11395",
+   "q": "Bir açının ölçüsü 25° ise bütünleri kaç derecedir?",
+   "choices": [
+    "155",
+    "65",
+    "335",
+    "25",
+    "205"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 155.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11396",
+   "q": "Bir açının ölçüsü 80° ise tümleri kaç derecedir?",
+   "choices": [
+    "80",
+    "10",
+    "100",
+    "280",
+    "170"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 10.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11397",
+   "q": "Bir açının ölçüsü 80° ise bütünleri kaç derecedir?",
+   "choices": [
+    "80",
+    "10",
+    "100",
+    "280",
+    "260"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: 100.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11398",
+   "q": "Bir açının ölçüsü 65° ise tümleri kaç derecedir?",
+   "choices": [
+    "295",
+    "115",
+    "155",
+    "25",
+    "65"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 25.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11399",
+   "q": "Bir açının ölçüsü 65° ise bütünleri kaç derecedir?",
+   "choices": [
+    "295",
+    "25",
+    "65",
+    "115",
+    "245"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 115.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11400",
+   "q": "Bir üçgenin iki açısı 40° ve 80° ise üçüncü açısı kaç derecedir?",
+   "choices": [
+    "240",
+    "140",
+    "120",
+    "50",
+    "60"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 60.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11401",
+   "q": "Bir üçgenin iki açısı 30° ve 100° ise üçüncü açısı kaç derecedir?",
+   "choices": [
+    "50",
+    "230",
+    "150",
+    "130",
+    "60"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 50.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11402",
+   "q": "Bir üçgenin iki açısı 25° ve 55° ise üçüncü açısı kaç derecedir?",
+   "choices": [
+    "100",
+    "65",
+    "155",
+    "80",
+    "280"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 100.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11403",
+   "q": "5 kenarlı bir dışbükey çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "360",
+    "270",
+    "540",
+    "900",
+    "720"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: 540.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11404",
+   "q": "6 kenarlı bir dışbükey çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "720",
+    "1440",
+    "1080",
+    "360",
+    "900"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 720.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11405",
+   "q": "8 kenarlı bir dışbükey çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "1080",
+    "1440",
+    "360",
+    "540",
+    "1260"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 1080.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11406",
+   "q": "10 kenarlı bir dışbükey çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "720",
+    "1620",
+    "1800",
+    "360",
+    "1440"
+   ],
+   "answer": 4,
+   "explanation": "Geometri bilgisine göre doğru cevap: 1440.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11407",
+   "q": "12 kenarlı bir dışbükey çokgenin iç açıları toplamı kaç derecedir?",
+   "choices": [
+    "1980",
+    "2160",
+    "360",
+    "1800",
+    "900"
+   ],
+   "answer": 3,
+   "explanation": "Geometri bilgisine göre doğru cevap: 1800.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11408",
+   "q": "Bir kenarı 3 cm olan küpün toplam yüzey alanı kaç cm²'dir?",
+   "choices": [
+    "18",
+    "54",
+    "9",
+    "36",
+    "27"
+   ],
+   "answer": 1,
+   "explanation": "Geometri bilgisine göre doğru cevap: 54.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11409",
+   "q": "Bir kenarı 4 cm olan küpün toplam yüzey alanı kaç cm²'dir?",
+   "choices": [
+    "96",
+    "16",
+    "24",
+    "48",
+    "64"
+   ],
+   "answer": 0,
+   "explanation": "Geometri bilgisine göre doğru cevap: 96.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11410",
+   "q": "Bir kenarı 5 cm olan küpün toplam yüzey alanı kaç cm²'dir?",
+   "choices": [
+    "100",
+    "25",
+    "150",
+    "125",
+    "60"
+   ],
+   "answer": 2,
+   "explanation": "Geometri bilgisine göre doğru cevap: 150.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
   }
  ]
 }

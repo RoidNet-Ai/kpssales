@@ -264,3 +264,6 @@ Matematik: asal sayılar, EBOB-EKOK, bölünebilme; konu MEB matematik1.pdf, sor
 
 ## Pass 7e
 Matematik: rasyonel, üslü, köklü, mutlak değer, denklem; konu MEB matematik1.pdf, sorular özgün, sayılar hesaplandı, generated etiketli.
+
+## Pass 7f
+Matematik: geometri (açı, üçgen, dörtgen, çember, prizma); konu başlıkları MEB matematik1.pdf içindekilerden, sorular özgün, sayılar hesaplandı, generated etiketli.
