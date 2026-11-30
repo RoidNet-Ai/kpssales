@@ -237,3 +237,6 @@ Removed 241 duplicate stems (238 ales_sayisal copies of matematik stems, 2 turkc
 
 ## Pass 6v
 32 cografya questions from MEB EKPSS cografya2.pdf (buzul, ruzgar, dalga ve akinti sekilleri, kiyi tipleri, kutle hareketleri). Facts only from opened page text.
+
+## Pass 6w
+Türkçe: sözcükte anlam ve anlam ilişkileri soruları, kaynak MEB EKPSS Lisans Türkçe (turkce2.pdf).

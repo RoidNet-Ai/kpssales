@@ -2338,6 +2338,608 @@
    "answer": 1,
    "explanation": "Birkaç, gelenekleşmiş olarak bitişik yazılır.",
    "source": "Resmi kurum sayfası · yazim.tdk.gov.tr/content/06-birlesik-kelimelerin-yazilisi.html (TDK Yazım Kılavuzu)"
+  },
+  {
+   "id": "tr-172",
+   "q": "Bir sözcüğün ilk ve asıl anlamına ne ad verilir?",
+   "choices": [
+    "Mecaz anlam",
+    "Gerçek (temel) anlam",
+    "Yan anlam",
+    "Terim anlam",
+    "Soyut anlam"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Gerçek (temel) anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-173",
+   "q": "Temel anlamla bağlantılı olarak zamanla ortaya çıkan anlama ne denir?",
+   "choices": [
+    "Gerçek anlam",
+    "Yan anlam",
+    "Mecaz anlam",
+    "Terim anlam",
+    "Somut anlam"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yan anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-174",
+   "q": "Yan anlam kazanmada genellikle hangi ilişki etkilidir?",
+   "choices": [
+    "Kısaltma",
+    "Yakıştırma ve benzerlik",
+    "Zıtlık",
+    "Ses benzerliği",
+    "Yabancı dil etkisi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yakıştırma ve benzerlik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-175",
+   "q": "Sözcüğün, karşıladığı kavram dışında yeni bir kavram için kullanılmasıyla kazandığı anlama ne denir?",
+   "choices": [
+    "Terim anlam",
+    "Yan anlam",
+    "Mecaz anlam",
+    "Genel anlam",
+    "Gerçek anlam"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-176",
+   "q": "Temel anlam ile mecaz anlam arasında nasıl bir ilgi vardır?",
+   "choices": [
+    "Eş seslilik vardır",
+    "Yakıştırma vardır",
+    "Anlamsal bir ilgi yoktur",
+    "Zıtlık vardır",
+    "Benzerlik ilgisi vardır"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Anlamsal bir ilgi yoktur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-177",
+   "q": "Temel anlam ile yan anlam arasında nasıl bir ilgi vardır?",
+   "choices": [
+    "Ses benzerliği vardır",
+    "Terimleşme vardır",
+    "Yalnızca zıtlık vardır",
+    "Yakıştırma veya benzerlik ilgisi vardır",
+    "Hiçbir ilgi yoktur"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yakıştırma veya benzerlik ilgisi vardır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-178",
+   "q": "Bir bilim, sanat dalı veya meslekle ilgili özel anlamı karşılayan sözcüklere ne denir?",
+   "choices": [
+    "Eş anlamlı",
+    "Mecaz",
+    "Deyim",
+    "Atasözü",
+    "Terim"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Terim.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-179",
+   "q": "Terimler nasıl sözcüklerdir?",
+   "choices": [
+    "Anlamı kişiye göre değişir",
+    "Kesin anlamlı sözcüklerdir",
+    "Birden çok anlamlıdır",
+    "Mecaz anlamlıdır",
+    "Yalnızca yan anlamlıdır"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Kesin anlamlı sözcüklerdir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-180",
+   "q": "Aşağıdakilerden hangisi bir edebiyat terimidir?",
+   "choices": [
+    "Uyak",
+    "Fotosentez",
+    "Enlem",
+    "Karekök",
+    "Narkoz"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Uyak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-181",
+   "q": "Aşağıdakilerden hangisi bir biyoloji terimidir?",
+   "choices": [
+    "Boylam",
+    "Üçgen",
+    "Mısra",
+    "Hücre",
+    "Stetoskop"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hücre.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-182",
+   "q": "Aşağıdakilerden hangisi bir matematik terimidir?",
+   "choices": [
+    "Boylam",
+    "Hücre",
+    "Narkoz",
+    "Uyak",
+    "Karekök"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Karekök.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-183",
+   "q": "Aşağıdakilerden hangisi bir tıp terimidir?",
+   "choices": [
+    "Mani",
+    "Açı",
+    "Fotosentez",
+    "Stetoskop",
+    "Ova"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Stetoskop.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-184",
+   "q": "Aşağıdakilerden hangisi bir coğrafya terimidir?",
+   "choices": [
+    "Neşter",
+    "Mani",
+    "Üçgen",
+    "Enlem",
+    "Fotosentez"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Enlem.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-185",
+   "q": "\"Köprünün ayağı çok yüksekti.\" cümlesinde \"ayak\" sözcüğü hangi anlamdadır?",
+   "choices": [
+    "Yan anlam",
+    "Gerçek anlam",
+    "Mecaz anlam",
+    "Terim anlam",
+    "Soyut anlam"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yan anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-186",
+   "q": "\"Ayağını kaydırmak istediğini hiç bilmiyordum.\" cümlesinde \"ayak\" hangi anlamdadır?",
+   "choices": [
+    "Gerçek anlam",
+    "Yan anlam",
+    "Mecaz anlam",
+    "Terim anlam",
+    "Somut anlam"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-187",
+   "q": "\"Ayağım ağrıyor.\" cümlesinde \"ayak\" sözcüğü hangi anlamdadır?",
+   "choices": [
+    "Gerçek anlam",
+    "Soyut anlam",
+    "Yan anlam",
+    "Mecaz anlam",
+    "Terim anlam"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Gerçek anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-188",
+   "q": "\"Uçağın kanatlarından birinde hasar oluştu.\" cümlesinde \"kanat\" hangi anlamdadır?",
+   "choices": [
+    "Deyim anlamı",
+    "Yan anlam",
+    "Mecaz anlam",
+    "Gerçek anlam",
+    "Terim anlam"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yan anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-189",
+   "q": "İnsan organı adlarının doğadaki varlıklara yakıştırılması sözcüğe hangi anlamı kazandırır?",
+   "choices": [
+    "Gerçek anlam",
+    "Genel anlam",
+    "Terim anlam",
+    "Soyut anlam",
+    "Yan anlam"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yan anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-190",
+   "q": "Yazılışları farklı, anlamları aynı olan sözcüklere ne denir?",
+   "choices": [
+    "Zıt anlamlı sözcükler",
+    "Genel anlamlı sözcükler",
+    "Eş sesli sözcükler",
+    "Eş anlamlı sözcükler",
+    "Yakın anlamlı sözcükler"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Eş anlamlı sözcükler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-191",
+   "q": "Aşağıdakilerden hangisi eş anlamlı bir çifttir?",
+   "choices": [
+    "Güzel - çirkin",
+    "Dost - düşman",
+    "Zengin - varsıl",
+    "Uzak - yakın",
+    "Borç - alacak"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Zengin - varsıl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-193",
+   "q": "Yazılışları farklı ve anlamca birbirinin tersi olan sözcüklere ne denir?",
+   "choices": [
+    "Zıt (karşıt) anlamlı sözcükler",
+    "Genel anlamlı sözcükler",
+    "Yakın anlamlı sözcükler",
+    "Eş sesli sözcükler",
+    "Eş anlamlı sözcükler"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Zıt (karşıt) anlamlı sözcükler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-194",
+   "q": "Aşağıdakilerden hangisi zıt anlamlı bir çifttir?",
+   "choices": [
+    "Konuk - misafir",
+    "Zengin - varsıl",
+    "Orijinal - özgün",
+    "Anı - hatıra",
+    "Uzak - yakın"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Uzak - yakın.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-195",
+   "q": "\"Gelmek\" sözcüğünün zıt anlamlısı hangisidir?",
+   "choices": [
+    "Gelmemek",
+    "Dönmek",
+    "Gitmek",
+    "Varmak",
+    "Çıkmak"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Gitmek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-196",
+   "q": "\"Gelmek\" sözcüğünün olumsuzu hangisidir?",
+   "choices": [
+    "Çıkmak",
+    "Gitmek",
+    "Dönmek",
+    "Varmak",
+    "Gelmemek"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Gelmemek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-197",
+   "q": "\"Ağlamak\" sözcüğünün zıt anlamlısı hangisidir?",
+   "choices": [
+    "Üzülmek",
+    "Bağırmak",
+    "Ağlamamak",
+    "Susmak",
+    "Gülmek"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Gülmek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-198",
+   "q": "Bir sözcüğün olumsuzu, o sözcüğün zıt anlamlısı mıdır?",
+   "choices": [
+    "Yalnızca fiillerde",
+    "Evet, her zaman",
+    "Yalnızca sıfatlarda",
+    "Hayır, değildir",
+    "Yalnızca isimlerde"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hayır, değildir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-199",
+   "q": "\"Kuru fasulyeyi severim.\" cümlesinde \"kuru\" sözcüğünün zıt anlamlısı hangisidir?",
+   "choices": [
+    "Islak",
+    "Sulu",
+    "Yaş",
+    "Taze",
+    "Nemli"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Taze.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-200",
+   "q": "Eş anlamlı gibi görünen ama aralarında anlam ayrıntısı bulunan sözcüklere ne denir?",
+   "choices": [
+    "Eş sesli sözcükler",
+    "Zıt anlamlı sözcükler",
+    "Yakın anlamlı sözcükler",
+    "Eş anlamlı sözcükler",
+    "Somut sözcükler"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yakın anlamlı sözcükler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-201",
+   "q": "Aşağıdakilerden hangisi yakın anlamlı bir çifttir?",
+   "choices": [
+    "Zengin - varsıl",
+    "Konuk - misafir",
+    "Mutluluk - sevinç",
+    "Anı - hatıra",
+    "Orijinal - özgün"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mutluluk - sevinç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-202",
+   "q": "Yazılışları ve okunuşları aynı, anlamları farklı sözcüklere ne denir?",
+   "choices": [
+    "Zıt anlamlı sözcükler",
+    "Eş anlamlı sözcükler",
+    "Genel anlamlı sözcükler",
+    "Eş sesli (sesteş) sözcükler",
+    "Yakın anlamlı sözcükler"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Eş sesli (sesteş) sözcükler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-203",
+   "q": "\"Kara\" sözcüğü hangi iki anlamıyla eş seslidir?",
+   "choices": [
+    "Siyah ve koyu",
+    "Siyah ve beyaz",
+    "Toprak ve deniz",
+    "Yer ve gök",
+    "Siyah ve toprak parçası"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Siyah ve toprak parçası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-204",
+   "q": "\"Kır\" sözcüğü hangi iki anlamıyla eş seslidir?",
+   "choices": [
+    "Siyah ve toprak parçası",
+    "Beyaz ve şehir dışındaki geniş boş yer",
+    "Dağ ve ova",
+    "Kırmak ve onarmak",
+    "Sarı ve yeşil"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Beyaz ve şehir dışındaki geniş boş yer.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-205",
+   "q": "Ortak nitelikleri olan varlıkların tümünü veya bir bölümünü anlatan sözcüklere ne denir?",
+   "choices": [
+    "Özel anlamlı sözcükler",
+    "Genel anlamlı sözcükler",
+    "Somut sözcükler",
+    "Terimler",
+    "Soyut sözcükler"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Genel anlamlı sözcükler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-206",
+   "q": "Ortak nitelikleri olan varlıkların yalnızca birini anlatan sözcüklere ne denir?",
+   "choices": [
+    "Soyut sözcükler",
+    "Genel anlamlı sözcükler",
+    "Somut sözcükler",
+    "Terimler",
+    "Özel anlamlı sözcükler"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Özel anlamlı sözcükler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-207",
+   "q": "Aşağıdakilerden hangisi genel anlamlı sözcüktür?",
+   "choices": [
+    "Papatya",
+    "Kanarya",
+    "Hamsi",
+    "Pendik",
+    "Bitki"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Bitki.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-208",
+   "q": "Aşağıdakilerden hangisi özel anlamlı sözcüktür?",
+   "choices": [
+    "Ülke",
+    "Canlı",
+    "Bitki",
+    "Papatya",
+    "Varlık"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Papatya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-209",
+   "q": "Beş duyu organından en az biriyle algılanan varlıkları karşılayan sözcüklere ne denir?",
+   "choices": [
+    "Genel anlamlı sözcükler",
+    "Soyut anlamlı sözcükler",
+    "Terimler",
+    "Mecaz sözcükler",
+    "Somut anlamlı sözcükler"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Somut anlamlı sözcükler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-210",
+   "q": "Beş duyu organı hangileridir?",
+   "choices": [
+    "Göz, kulak, el, ayak, dil",
+    "Göz, kulak, burun, dil, deri",
+    "Beyin, kalp, göz, kulak, dil",
+    "Kalp, akciğer, göz, kulak, dil",
+    "Göz, burun, ağız, el, ayak"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Göz, kulak, burun, dil, deri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-211",
+   "q": "Aşağıdakilerden hangisi soyut anlamlı sözcüktür?",
+   "choices": [
+    "Korku",
+    "Çiçek",
+    "Buhar",
+    "Rüzgâr",
+    "Balık"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Korku.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-212",
+   "q": "Aşağıdakilerden hangisi somut anlamlı sözcüktür?",
+   "choices": [
+    "Çiçek",
+    "Korku",
+    "Nefret",
+    "Kıskançlık",
+    "Hayal"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Çiçek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-213",
+   "q": "Bir sözcüğün somut veya soyut olması neye göre değişebilir?",
+   "choices": [
+    "Kökenine",
+    "Harf sayısına",
+    "Yazılışına",
+    "Kullanıldığı cümleye",
+    "Hecelerine"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Kullanıldığı cümleye.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-214",
+   "q": "\"Çok ince düşüncelisiniz.\" cümlesinde \"ince\" sözcüğü hangi anlamdadır?",
+   "choices": [
+    "Genel anlam",
+    "Eş sesli anlam",
+    "Somut anlam",
+    "Soyut anlam",
+    "Terim anlam"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Soyut anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
+  },
+  {
+   "id": "tr-215",
+   "q": "Eş sesli sözcüklerle ilgili hangisi doğrudur?",
+   "choices": [
+    "Yan anlamla aynıdır",
+    "Her zaman terimdir",
+    "Mecaz anlamla aynıdır",
+    "Mecaz ya da yan anlamla karıştırılmamalıdır",
+    "Her zaman soyuttur"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz ya da yan anlamla karıştırılmamalıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   }
  ]
 }
