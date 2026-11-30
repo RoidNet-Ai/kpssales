@@ -249,3 +249,6 @@ Türkçe: vecize, ikileme, yansıma, öznel-nesnel soruları, kaynak MEB EKPSS L
 
 ## Pass 6z
 Türkçe: sözcükte anlam ve cümlede anlam soruları, kaynak MEB EKPSS Türkçe (turkce1.pdf).
+
+## Pass 7a
+Türkçe: cümlede anlam ilişkileri (neden/amaç/koşul, anlatım türleri), kaynak MEB EKPSS Türkçe (turkce1.pdf).

@@ -4396,6 +4396,356 @@
    "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Karşılaştırma cümleleri.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
+  },
+  {
+   "id": "tr-324",
+   "q": "Bir durumun kademeli olarak olumlu veya olumsuz ilerlediğini bildiren cümlelere ne denir?",
+   "choices": [
+    "Örneklendirme cümleleri",
+    "Benzetme cümleleri",
+    "Koşul cümleleri",
+    "Abartma cümleleri",
+    "Aşamalı durum bildiren cümleler"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Aşamalı durum bildiren cümleler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-325",
+   "q": "Aşamalı durum bildiren cümlelerde durumlar arasındaki süre nasıldır?",
+   "choices": [
+    "Her zaman kısadır",
+    "Belirsizdir",
+    "Değişkendir",
+    "Her zaman uzundur",
+    "Sabittir"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Sabittir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-326",
+   "q": "\"Kardeşim her geçen gün daha da iyiye gidiyor.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Koşul cümlesi",
+    "Aşamalı durum bildiren cümle",
+    "Abartma cümlesi",
+    "İçerik cümlesi",
+    "Üslup cümlesi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Aşamalı durum bildiren cümle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-327",
+   "q": "Başkalarına ait sözlerin değiştirilmeden olduğu gibi aktarıldığı cümlelere ne denir?",
+   "choices": [
+    "Abartma",
+    "Benzetme",
+    "Dolaylı anlatım",
+    "Doğrudan anlatım",
+    "Örneklendirme"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Doğrudan anlatım.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-328",
+   "q": "Başkalarına ait sözlerin değiştirilerek aktarıldığı cümlelere ne denir?",
+   "choices": [
+    "Benzetme",
+    "Abartma",
+    "Doğrudan anlatım",
+    "Örneklendirme",
+    "Dolaylı anlatım"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Dolaylı anlatım.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-329",
+   "q": "\"Atatürk: \"Yurtta sulh, cihanda sulh.\" demiştir.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Koşul",
+    "Benzetme",
+    "Doğrudan anlatım",
+    "Abartma",
+    "Dolaylı anlatım"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Doğrudan anlatım.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-330",
+   "q": "\"Bugün dışarı çıkamayacağını söyledi.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Dolaylı anlatım",
+    "Koşul",
+    "Benzetme",
+    "Abartma",
+    "Doğrudan anlatım"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Dolaylı anlatım.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-331",
+   "q": "Neden-sonuç cümleleriyle amaç-sonuç cümlelerini ayırmak için neden/amaç anlamı veren sözcüğün yerine hangi sözcük getirilir?",
+   "choices": [
+    "\"Gibi\"; bozulma olmazsa benzetmedir",
+    "\"Amacıyla\"; bozulma olmazsa amaç-sonuçtur",
+    "\"Eğer\"; bozulma olmazsa koşuldur",
+    "\"Daha\"; bozulma olmazsa karşılaştırmadır",
+    "\"Çünkü\"; bozulma olmazsa amaç-sonuçtur"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: \"Amacıyla\"; bozulma olmazsa amaç-sonuçtur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-332",
+   "q": "\"Onunla sık sık konuşurdu, dürüst bir kişi olsun diye.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Benzetme",
+    "Karşılaştırma",
+    "Neden-sonuç",
+    "Amaç-sonuç",
+    "Koşul-sonuç"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Amaç-sonuç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-333",
+   "q": "\"Kardeşimden ayrıldım diye çok ağladı.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Neden-sonuç",
+    "Abartma",
+    "Koşul-sonuç",
+    "Benzetme",
+    "Amaç-sonuç"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Neden-sonuç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-334",
+   "q": "\"Gezmek üzere Karadeniz'e gitti.\" cümlesinde \"gezmek üzere\" neyi bildirir?",
+   "choices": [
+    "Benzetme",
+    "Karşılaştırma",
+    "Amaç",
+    "Neden",
+    "Koşul"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Amaç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-335",
+   "q": "\"Zayıflayayım diye spor yapıyor.\" cümlesinde \"zayıflayayım diye\" neyi bildirir?",
+   "choices": [
+    "Koşul",
+    "Neden",
+    "Amaç",
+    "Karşılaştırma",
+    "Benzetme"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Amaç.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-336",
+   "q": "\"Çok okuyorum, çünkü edebiyatı seviyorum.\" cümlesinde neden hangisidir?",
+   "choices": [
+    "Edebiyat",
+    "Okuyorum",
+    "Edebiyatı seviyorum",
+    "Çünkü",
+    "Çok okuyorum"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Edebiyatı seviyorum.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-337",
+   "q": "\"Konuları anladığım için sınavda başarılı oldum.\" cümlesinde sonuç hangisidir?",
+   "choices": [
+    "Konuları",
+    "Sınav",
+    "Sınavda başarılı oldum",
+    "Konuları anladığım için",
+    "Anladığım"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Sınavda başarılı oldum.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-338",
+   "q": "\"Konuşmayı bıraksa da beni dinlese.\" cümlesindeki -sa, -se eki hangi anlamı verir?",
+   "choices": [
+    "Amaç",
+    "İstek, dilek",
+    "Koşul",
+    "Neden",
+    "Karşılaştırma"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: İstek, dilek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-339",
+   "q": "Cümleye istek anlamı katan -sa, -se eki koşul anlamı taşır mı?",
+   "choices": [
+    "Yalnızca olumsuzda",
+    "Evet, her zaman",
+    "Yalnızca fiilimsilerde",
+    "Hayır, taşımaz",
+    "Yalnızca soru cümlesinde"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Hayır, taşımaz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-340",
+   "q": "\"Osman'ın boyu arkadaşlarına göre uzundu.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Karşılaştırma cümlesi",
+    "Abartma cümlesi",
+    "Benzetme cümlesi",
+    "Koşul cümlesi",
+    "Örneklendirme cümlesi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Karşılaştırma cümlesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-341",
+   "q": "\"Yazmak ruhu temizleyen bir denizdir.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Abartma cümlesi",
+    "Koşul cümlesi",
+    "Üslup cümlesi",
+    "Benzetme cümlesi",
+    "Karşılaştırma cümlesi"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Benzetme cümlesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-342",
+   "q": "\"Buradan yüz bin kere geçsem yine de yolumu bulamam.\" cümlesi hangi türdedir?",
+   "choices": [
+    "Koşul cümlesi",
+    "Abartma cümlesi",
+    "Karşılaştırma cümlesi",
+    "Örneklendirme cümlesi",
+    "Benzetme cümlesi"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Abartma cümlesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-343",
+   "q": "Düşüncenin somutlaştırılması için örneklerin verildiği cümlelere ne denir?",
+   "choices": [
+    "Örneklendirme cümleleri",
+    "Benzetme cümleleri",
+    "Karşılaştırma cümleleri",
+    "Üslup cümleleri",
+    "Abartma cümleleri"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Örneklendirme cümleleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-344",
+   "q": "Bir yazıda sözcük seçimi ve kullanımıyla ilgili inceliklerin bütününe ne denir?",
+   "choices": [
+    "İçerik",
+    "Ana fikir",
+    "Üslup (biçem)",
+    "Konu",
+    "Ses"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Üslup (biçem).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-345",
+   "q": "Cümle tamamlamada boşluğa getirilecek sözcükte nelere dikkat edilmelidir?",
+   "choices": [
+    "Cümlenin bağlamına uygunluk ve ekin dil bilgisi kurallarına uygunluğu",
+    "Yalnızca harf sayısı",
+    "Yalnızca ilk harfi",
+    "Yalnızca sözcüğün uzunluğu",
+    "Yalnızca yazılışı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Cümlenin bağlamına uygunluk ve ekin dil bilgisi kurallarına uygunluğu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-346",
+   "q": "Sözcük sıralama sorularında hangi sözcüklerin doğru belirlenmesi çok önemlidir?",
+   "choices": [
+    "Yalnızca fiillerin",
+    "Yalnızca sıfatların",
+    "Yalnızca ortadaki sözcüklerin",
+    "İlk ve son sözcüklerin",
+    "Hiçbirinin"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: İlk ve son sözcüklerin.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-347",
+   "q": "Cümleden çıkarılabilecek yargıları belirlerken okuyucu ne yapmalıdır?",
+   "choices": [
+    "Genel bilgiyle tamamlamalıdır",
+    "Cümleyi değiştirmelidir",
+    "Kendi görüşünü eklemelidir",
+    "Sezgisel sonuç çıkarmalıdır",
+    "Yorum yapmadan cümlenin içeriğine bağlı kalmalıdır"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yorum yapmadan cümlenin içeriğine bağlı kalmalıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
+  },
+  {
+   "id": "tr-348",
+   "q": "\"Pınar her yıl memleketi Rize'ye giderdi ama bu yıl gidemedi.\" cümlesinden hangisi çıkarılamaz?",
+   "choices": [
+    "Pınar Rize'ye ziyaret için gidermiş",
+    "Pınar Rize dışında başka bir yere gitmemektedir",
+    "Pınar'ın memleketi Rize'dir",
+    "Pınar daha önceki yıllarda Rize'ye gitmiş",
+    "Pınar bu sene Rize'ye gitmemiş"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Pınar Rize dışında başka bir yere gitmemektedir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   }
  ]
 }
