@@ -180634,6 +180634,696 @@
    "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 216.",
    "source": "Konu: MEB EKPSS Lisans Matematik, Asal sayılar, EBOB-EKOK, Bölünebilme · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
    "generated": true
+  },
+  {
+   "id": "mt-11297",
+   "q": "a^0 ifadesinin değeri (a≠0) kaçtır?",
+   "choices": [
+    "a",
+    "0",
+    "-1",
+    "1",
+    "Tanımsız"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 1.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11298",
+   "q": "a^(-n) ifadesi neye eşittir (a≠0)?",
+   "choices": [
+    "-a^n",
+    "n/a",
+    "a^n",
+    "-1/a^n",
+    "1/a^n"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 1/a^n.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11299",
+   "q": "a^m . a^n ifadesi neye eşittir?",
+   "choices": [
+    "a^(m+n)",
+    "a^(m.n)",
+    "a^(m-n)",
+    "a^m + a^n",
+    "(2a)^(m+n)"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: a^(m+n).",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11300",
+   "q": "a^m / a^n ifadesi neye eşittir (a≠0)?",
+   "choices": [
+    "a^(m+n)",
+    "a^(m/n)",
+    "a^(m.n)",
+    "a^(n-m)",
+    "a^(m-n)"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: a^(m-n).",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11301",
+   "q": "(a^m)^n ifadesi neye eşittir?",
+   "choices": [
+    "a^(m-n)",
+    "a^(m.n)",
+    "a^(m^n)",
+    "a^m . a^n",
+    "a^(m+n)"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: a^(m.n).",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11302",
+   "q": "Negatif bir sayının çift kuvveti nasıldır?",
+   "choices": [
+    "Hiçbiri",
+    "Sıfırdır",
+    "Pozitiftir",
+    "Tanımsızdır",
+    "Negatiftir"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: Pozitiftir.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11303",
+   "q": "Negatif bir sayının tek kuvveti nasıldır?",
+   "choices": [
+    "Hiçbiri",
+    "Pozitiftir",
+    "Sıfırdır",
+    "Tanımsızdır",
+    "Negatiftir"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: Negatiftir.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11304",
+   "q": "Mutlak değer bir sayının neyini ifade eder?",
+   "choices": [
+    "İşaretini",
+    "Çift olup olmadığını",
+    "Tersini",
+    "Sayı doğrusunda sıfıra uzaklığını",
+    "Karesini"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: Sayı doğrusunda sıfıra uzaklığını.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11305",
+   "q": "Mutlak değer her zaman nasıl bir sayıdır?",
+   "choices": [
+    "Yalnızca çift",
+    "Negatif",
+    "Yalnızca tam sayı",
+    "Yalnızca pozitif",
+    "Sıfır veya pozitif"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: Sıfır veya pozitif.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11306",
+   "q": "√(a^2) ifadesi neye eşittir?",
+   "choices": [
+    "|a|",
+    "2a",
+    "a",
+    "a^2",
+    "-a"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: |a|.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11307",
+   "q": "Rasyonel sayı nasıl tanımlanır?",
+   "choices": [
+    "Kökü tam sayı olmayan sayılar",
+    "Yalnızca ondalık sayılar",
+    "Yalnızca tam sayılar",
+    "a/b biçiminde yazılabilen (a, b tam sayı, b≠0) sayılar",
+    "Yalnızca pozitif kesirler"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: a/b biçiminde yazılabilen (a, b tam sayı, b≠0) sayılar.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11308",
+   "q": "Rasyonel sayılar kümesi hangi harfle gösterilir?",
+   "choices": [
+    "P",
+    "R",
+    "Z",
+    "N",
+    "Q"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: Q.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11309",
+   "q": "Paydası sıfır olan ifade için hangisi doğrudur?",
+   "choices": [
+    "Sıfıra eşittir",
+    "Bire eşittir",
+    "Sonsuzdur ve rasyoneldir",
+    "Negatiftir",
+    "Tanımsızdır"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: Tanımsızdır.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11310",
+   "q": "5/6 + 1/2 işleminin sonucu kaçtır?",
+   "choices": [
+    "5/12",
+    "1/3",
+    "6/8",
+    "4/3",
+    "7/3"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 4/3.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11311",
+   "q": "4/9 + 1/2 işleminin sonucu kaçtır?",
+   "choices": [
+    "-1/18",
+    "35/18",
+    "2/9",
+    "5/11",
+    "17/18"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 17/18.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11312",
+   "q": "3/10 + 1/2 işleminin sonucu kaçtır?",
+   "choices": [
+    "4/5",
+    "-1/5",
+    "4/12",
+    "3/20",
+    "9/5"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 4/5.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11313",
+   "q": "2/3 . 3/2 . 5 işleminin sonucu kaçtır?",
+   "choices": [
+    "10",
+    "10/3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 5.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11314",
+   "q": "3/5 . 5/3 . 8 işleminin sonucu kaçtır?",
+   "choices": [
+    "7",
+    "9",
+    "24/5",
+    "16",
+    "8"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 8.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11315",
+   "q": "4/7 . 7/4 . 11 işleminin sonucu kaçtır?",
+   "choices": [
+    "11",
+    "12",
+    "10",
+    "22",
+    "44/7"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 11.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11316",
+   "q": "5/6 . 6/5 . 11 işleminin sonucu kaçtır?",
+   "choices": [
+    "10",
+    "12",
+    "22",
+    "55/6",
+    "11"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 11.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11318",
+   "q": "2^(-1) işleminin sonucu kaçtır?",
+   "choices": [
+    "-2",
+    "-1/2",
+    "1/3",
+    "2",
+    "1/2"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 1/2.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11319",
+   "q": "3^(-1) işleminin sonucu kaçtır?",
+   "choices": [
+    "3",
+    "-3",
+    "1/3",
+    "-1/3",
+    "1/4"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 1/3.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11320",
+   "q": "5^(-1) işleminin sonucu kaçtır?",
+   "choices": [
+    "-1/5",
+    "1/5",
+    "1/6",
+    "-5",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 1/5.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11322",
+   "q": "|-7| + |-9| işleminin sonucu kaçtır?",
+   "choices": [
+    "-16",
+    "2",
+    "18",
+    "-2",
+    "16"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 16.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11323",
+   "q": "|-3| + |-9| işleminin sonucu kaçtır?",
+   "choices": [
+    "-6",
+    "12",
+    "-12",
+    "6",
+    "14"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 12.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11324",
+   "q": "√36 işleminin sonucu kaçtır?",
+   "choices": [
+    "12",
+    "5",
+    "18",
+    "7",
+    "6"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 6.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11325",
+   "q": "√49 işleminin sonucu kaçtır?",
+   "choices": [
+    "7",
+    "6",
+    "8",
+    "14",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 7.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11326",
+   "q": "√81 işleminin sonucu kaçtır?",
+   "choices": [
+    "9",
+    "18",
+    "40",
+    "8",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 9.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11327",
+   "q": "√121 işleminin sonucu kaçtır?",
+   "choices": [
+    "12",
+    "22",
+    "10",
+    "60",
+    "11"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 11.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11328",
+   "q": "√144 işleminin sonucu kaçtır?",
+   "choices": [
+    "72",
+    "13",
+    "24",
+    "12",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 12.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11329",
+   "q": "√169 işleminin sonucu kaçtır?",
+   "choices": [
+    "84",
+    "26",
+    "14",
+    "12",
+    "13"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 13.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11330",
+   "q": "√225 işleminin sonucu kaçtır?",
+   "choices": [
+    "112",
+    "30",
+    "15",
+    "14",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 15.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11331",
+   "q": "3x + 2 = 17 denkleminde x kaçtır?",
+   "choices": [
+    "15",
+    "5",
+    "4",
+    "7",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 5.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11332",
+   "q": "2x + 5 = 19 denkleminde x kaçtır?",
+   "choices": [
+    "6",
+    "7",
+    "14",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 7.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11333",
+   "q": "4x + 3 = 39 denkleminde x kaçtır?",
+   "choices": [
+    "10",
+    "8",
+    "11",
+    "36",
+    "9"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 9.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11334",
+   "q": "6x + 7 = 25 denkleminde x kaçtır?",
+   "choices": [
+    "4",
+    "18",
+    "5",
+    "3",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 3.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11335",
+   "q": "5x + 1 = 21 denkleminde x kaçtır?",
+   "choices": [
+    "5",
+    "4",
+    "6",
+    "20",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 4.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11336",
+   "q": "7x + 6 = 20 denkleminde x kaçtır?",
+   "choices": [
+    "3",
+    "4",
+    "2",
+    "1",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 2.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11337",
+   "q": "x^2 - 5x + 6 = 0 denkleminin kökler toplamı kaçtır?",
+   "choices": [
+    "5",
+    "-5",
+    "6",
+    "4",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 5.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11338",
+   "q": "x^2 - 6x + 5 = 0 denkleminin kökler çarpımı kaçtır?",
+   "choices": [
+    "6",
+    "4",
+    "5",
+    "-5",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 5.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11339",
+   "q": "x^2 - 10x + 24 = 0 denkleminin kökler toplamı kaçtır?",
+   "choices": [
+    "9",
+    "-10",
+    "24",
+    "11",
+    "10"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 10.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11340",
+   "q": "x^2 - 10x + 24 = 0 denkleminin kökler çarpımı kaçtır?",
+   "choices": [
+    "24",
+    "23",
+    "10",
+    "25",
+    "-24"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 24.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11341",
+   "q": "x^2 - 9x + 14 = 0 denkleminin kökler toplamı kaçtır?",
+   "choices": [
+    "8",
+    "-9",
+    "14",
+    "10",
+    "9"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 9.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11342",
+   "q": "x^2 - 9x + 14 = 0 denkleminin kökler çarpımı kaçtır?",
+   "choices": [
+    "9",
+    "15",
+    "14",
+    "-14",
+    "13"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 14.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11343",
+   "q": "x^2 - 6x + 9 = 0 denkleminin kökler toplamı kaçtır?",
+   "choices": [
+    "7",
+    "6",
+    "-6",
+    "9",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 6.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11344",
+   "q": "x^2 - 6x + 9 = 0 denkleminin kökler çarpımı kaçtır?",
+   "choices": [
+    "8",
+    "-9",
+    "9",
+    "10",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Matematik kitabındaki konuya göre doğru cevap: 9.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Rasyonel/Üslü/Köklü sayılar, Mutlak değer, Denklemler · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
   }
  ]
 }

@@ -261,3 +261,6 @@ Matematik: temel kavramlar (rakam, tam sayı, tek-çift, ardışık, çözümlem
 
 ## Pass 7d
 Matematik: asal sayılar, EBOB-EKOK, bölünebilme; konu MEB matematik1.pdf, sorular özgün, sayılar hesaplandı, generated etiketli.
+
+## Pass 7e
+Matematik: rasyonel, üslü, köklü, mutlak değer, denklem; konu MEB matematik1.pdf, sorular özgün, sayılar hesaplandı, generated etiketli.
