@@ -285,3 +285,6 @@ Vatandaşlık: güncel/genel kültür maddeleri (vatandaslik1.pdf Güncel bilgil
 
 ## Pass 7l
 Matematik: 40 computed items (yüzde, EKOK, dizi, denklem, hız), tagged generated.
+
+## Pass 7m
+Matematik: 40 computed items (EBOB, çevre, geometrik dizi, indirim, toplam yaş), tagged generated.

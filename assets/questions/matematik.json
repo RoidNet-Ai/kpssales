@@ -182914,6 +182914,606 @@
    "explanation": "Hesaplanarak bulunur.",
    "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
    "generated": true
+  },
+  {
+   "id": "mt-11451",
+   "q": "İlk terimi 11, ortak çarpanı 2 olan geometrik dizinin 7. terimi kaçtır?",
+   "choices": [
+    "786",
+    "807",
+    "810",
+    "736",
+    "704"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11452",
+   "q": "Etiket fiyatı 1300 TL olan bir ürüne %10 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "992",
+    "1170",
+    "1400",
+    "940",
+    "1211"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11453",
+   "q": "Bir dikdörtgenin kenar uzunlukları 12 cm ve 18 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "72",
+    "56",
+    "71",
+    "60",
+    "69"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11454",
+   "q": "Bir dikdörtgenin kenar uzunlukları 39 cm ve 10 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "103",
+    "105",
+    "98",
+    "104",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11455",
+   "q": "Bir sınıfta 6 kız ve 35 erkek öğrenci vardır. Kızların yaş ortalaması 12, erkeklerin 13 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "630",
+    "443",
+    "502",
+    "527",
+    "490"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11456",
+   "q": "İlk terimi 12, ortak çarpanı 2 olan geometrik dizinin 12. terimi kaçtır?",
+   "choices": [
+    "26073",
+    "27896",
+    "28262",
+    "24576",
+    "21098"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11457",
+   "q": "Bir dikdörtgenin kenar uzunlukları 14 cm ve 37 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "98",
+    "118",
+    "104",
+    "102",
+    "83"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11458",
+   "q": "Bir dikdörtgenin kenar uzunlukları 10 cm ve 19 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "60",
+    "62",
+    "58",
+    "66",
+    "55"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11459",
+   "q": "Bir sınıfta 60 kız ve 46 erkek öğrenci vardır. Kızların yaş ortalaması 10, erkeklerin 12 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "999",
+    "1031",
+    "1152",
+    "1124",
+    "1313"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11460",
+   "q": "İlk terimi 11, ortak çarpanı 2 olan geometrik dizinin 12. terimi kaçtır?",
+   "choices": [
+    "24473",
+    "21666",
+    "23476",
+    "22528",
+    "23474"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11461",
+   "q": "Bir sınıfta 5 kız ve 32 erkek öğrenci vardır. Kızların yaş ortalaması 11, erkeklerin 13 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "471",
+    "484",
+    "520",
+    "377",
+    "469"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11462",
+   "q": "Etiket fiyatı 1900 TL olan bir ürüne %20 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "1662",
+    "1632",
+    "1520",
+    "1698",
+    "1715"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11463",
+   "q": "İlk terimi 9, ortak çarpanı 2 olan geometrik dizinin 9. terimi kaçtır?",
+   "choices": [
+    "2304",
+    "2170",
+    "2383",
+    "2437",
+    "2602"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11464",
+   "q": "İlk terimi 8, ortak çarpanı 2 olan geometrik dizinin 9. terimi kaçtır?",
+   "choices": [
+    "1760",
+    "2048",
+    "1662",
+    "2350",
+    "2145"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11465",
+   "q": "Etiket fiyatı 1900 TL olan bir ürüne %25 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "1502",
+    "1616",
+    "1447",
+    "1425",
+    "1442"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11466",
+   "q": "İlk terimi 4, ortak çarpanı 2 olan geometrik dizinin 6. terimi kaçtır?",
+   "choices": [
+    "128",
+    "114",
+    "144",
+    "124",
+    "143"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11467",
+   "q": "Bir dikdörtgenin kenar uzunlukları 39 cm ve 16 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "110",
+    "88",
+    "100",
+    "130",
+    "121"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11468",
+   "q": "Etiket fiyatı 1700 TL olan bir ürüne %10 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "1554",
+    "1356",
+    "1509",
+    "1313",
+    "1530"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11469",
+   "q": "Bir dikdörtgenin kenar uzunlukları 34 cm ve 6 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "65",
+    "80",
+    "91",
+    "75",
+    "87"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11470",
+   "q": "Etiket fiyatı 1000 TL olan bir ürüne %25 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "782",
+    "738",
+    "649",
+    "775",
+    "750"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11471",
+   "q": "Bir sınıfta 21 kız ve 33 erkek öğrenci vardır. Kızların yaş ortalaması 11, erkeklerin 11 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "595",
+    "525",
+    "539",
+    "562",
+    "594"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11472",
+   "q": "Etiket fiyatı 1700 TL olan bir ürüne %20 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "1251",
+    "1360",
+    "1131",
+    "1550",
+    "1180"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11473",
+   "q": "Bir sınıfta 60 kız ve 17 erkek öğrenci vardır. Kızların yaş ortalaması 10, erkeklerin 13 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "821",
+    "731",
+    "696",
+    "690",
+    "827"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11474",
+   "q": "İlk terimi 9, ortak çarpanı 2 olan geometrik dizinin 4. terimi kaçtır?",
+   "choices": [
+    "61",
+    "76",
+    "66",
+    "80",
+    "72"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11475",
+   "q": "Bir sınıfta 58 kız ve 37 erkek öğrenci vardır. Kızların yaş ortalaması 12, erkeklerin 12 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "1254",
+    "1140",
+    "924",
+    "1121",
+    "1307"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11476",
+   "q": "Bir sınıfta 30 kız ve 51 erkek öğrenci vardır. Kızların yaş ortalaması 12, erkeklerin 11 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "1049",
+    "1100",
+    "921",
+    "818",
+    "917"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11477",
+   "q": "İlk terimi 10, ortak çarpanı 2 olan geometrik dizinin 6. terimi kaçtır?",
+   "choices": [
+    "320",
+    "356",
+    "338",
+    "293",
+    "321"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11478",
+   "q": "İlk terimi 10, ortak çarpanı 2 olan geometrik dizinin 4. terimi kaçtır?",
+   "choices": [
+    "69",
+    "86",
+    "90",
+    "79",
+    "80"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11479",
+   "q": "Etiket fiyatı 800 TL olan bir ürüne %20 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "521",
+    "640",
+    "690",
+    "676",
+    "697"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11480",
+   "q": "Bir sınıfta 27 kız ve 14 erkek öğrenci vardır. Kızların yaş ortalaması 13, erkeklerin 13 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "509",
+    "533",
+    "611",
+    "472",
+    "639"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11481",
+   "q": "İlk terimi 11, ortak çarpanı 2 olan geometrik dizinin 8. terimi kaçtır?",
+   "choices": [
+    "1359",
+    "1408",
+    "1377",
+    "1566",
+    "1590"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11482",
+   "q": "İlk terimi 6, ortak çarpanı 2 olan geometrik dizinin 11. terimi kaçtır?",
+   "choices": [
+    "7058",
+    "6413",
+    "6144",
+    "6755",
+    "5796"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11483",
+   "q": "Bir dikdörtgenin kenar uzunlukları 8 cm ve 38 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "83",
+    "86",
+    "92",
+    "91",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11484",
+   "q": "İlk terimi 6, ortak çarpanı 2 olan geometrik dizinin 4. terimi kaçtır?",
+   "choices": [
+    "54",
+    "43",
+    "45",
+    "48",
+    "46"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11485",
+   "q": "Bir dikdörtgenin kenar uzunlukları 23 cm ve 10 cm ise çevresi kaç cm'dir?",
+   "choices": [
+    "58",
+    "77",
+    "76",
+    "75",
+    "66"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11486",
+   "q": "Bir sınıfta 39 kız ve 21 erkek öğrenci vardır. Kızların yaş ortalaması 13, erkeklerin 11 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "829",
+    "780",
+    "796",
+    "738",
+    "794"
+   ],
+   "answer": 3,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11487",
+   "q": "İlk terimi 9, ortak çarpanı 2 olan geometrik dizinin 5. terimi kaçtır?",
+   "choices": [
+    "144",
+    "116",
+    "163",
+    "160",
+    "151"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11488",
+   "q": "Bir sınıfta 35 kız ve 34 erkek öğrenci vardır. Kızların yaş ortalaması 13, erkeklerin 12 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "863",
+    "785",
+    "808",
+    "777",
+    "721"
+   ],
+   "answer": 0,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11489",
+   "q": "Bir sınıfta 49 kız ve 32 erkek öğrenci vardır. Kızların yaş ortalaması 11, erkeklerin 13 ise tüm öğrencilerin yaşları toplamı kaçtır?",
+   "choices": [
+    "1049",
+    "1126",
+    "966",
+    "1055",
+    "955"
+   ],
+   "answer": 4,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
+  },
+  {
+   "id": "mt-11490",
+   "q": "Etiket fiyatı 600 TL olan bir ürüne %20 indirim yapılırsa ürün kaç TL'ye satılır?",
+   "choices": [
+    "455",
+    "480",
+    "482",
+    "464",
+    "515"
+   ],
+   "answer": 1,
+   "explanation": "Hesaplanarak bulunur.",
+   "source": "Konu: MEB EKPSS Lisans Matematik, Geometri (açılar, üçgen, dörtgen, çember, prizma) · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/matematik1.pdf içindekiler (sorular özgün, sayılar hesaplanmıştır)",
+   "generated": true
   }
  ]
 }
