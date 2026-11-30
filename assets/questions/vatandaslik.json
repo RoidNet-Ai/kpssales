@@ -6314,6 +6314,286 @@
    "answer": 3,
    "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Evet.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-463",
+   "q": "Adli mahkemelerce verilen kararların son inceleme yeri neresidir?",
+   "choices": [
+    "Sayıştay",
+    "Anayasa Mahkemesi",
+    "Danıştay",
+    "Yargıtay",
+    "Uyuşmazlık Mahkemesi"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Yargıtay.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-464",
+   "q": "Aşağıdakilerden hangisi yüksek mahkemeler arasında yer almaz?",
+   "choices": [
+    "Anayasa Mahkemesi",
+    "Danıştay",
+    "Yargıtay",
+    "Uyuşmazlık Mahkemesi",
+    "HSK"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: HSK.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-465",
+   "q": "Anayasa Mahkemesi kaç üyeden oluşur (MEB testi cevap anahtarına göre)?",
+   "choices": [
+    "22",
+    "15",
+    "17",
+    "11",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: 15.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-466",
+   "q": "İl özel idaresinin hiyerarşik amiri kimdir?",
+   "choices": [
+    "Vali",
+    "Kaymakam",
+    "Bakan",
+    "Bucak müdürü",
+    "Belediye başkanı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Vali.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-467",
+   "q": "Yetki genişliği kime tanınmıştır?",
+   "choices": [
+    "Bakanlar",
+    "Kaymakam",
+    "Vali",
+    "Bucak müdürü",
+    "Belediye başkanı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Vali.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-468",
+   "q": "İl veya ilçenin kurulması ve kaldırılması hangi işlemle yapılır?",
+   "choices": [
+    "Yönetmelik",
+    "Genelge",
+    "Cumhurbaşkanlığı kararnamesi",
+    "Kanun",
+    "Tüzük"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Kanun.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-469",
+   "q": "Aşağıdakilerden hangisi yerel idareler arasında yer almaz?",
+   "choices": [
+    "Mahalle",
+    "Büyükşehir belediyesi",
+    "Belediye",
+    "Köy",
+    "İl özel idaresi"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Mahalle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-470",
+   "q": "Aşağıdakilerden hangisi idarenin mal edinme yöntemlerinden biri değildir?",
+   "choices": [
+    "Özelleştirme",
+    "Devletleştirme",
+    "Kamulaştırma",
+    "İstimval",
+    "Satın alma"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Özelleştirme.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-471",
+   "q": "Aşağıdakilerden hangisi idare hukukunun özelliği değildir?",
+   "choices": [
+    "Üstün ve ayrıcalıklı yetkiler kullanır",
+    "İlişkiler eşitlik esasına dayanır",
+    "Tedvin edilmemiştir",
+    "Süreklidir",
+    "Genç bir hukuk dalıdır"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: İlişkiler eşitlik esasına dayanır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-472",
+   "q": "Aşağıdakilerden hangisi idarenin görevleri arasında yer almaz?",
+   "choices": [
+    "Kolluk faaliyetleri",
+    "Millî güvenliği sağlama",
+    "İç düzen faaliyetleri",
+    "Kamu hizmetlerini yürütme",
+    "Yargı faaliyetleri"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Yargı faaliyetleri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-473",
+   "q": "Aşağıdakilerden hangisi memurlara uygulanan yasaklardan biri değildir?",
+   "choices": [
+    "Siyasi faaliyette bulunma yasağı",
+    "Gizli belgeleri açıklama yasağı",
+    "Grev yasağı",
+    "Hediye alma ve menfaat sağlama yasağı",
+    "Sendikalara üye olma yasağı"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Sendikalara üye olma yasağı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-474",
+   "q": "Koronavirüs sonrası öğretmen ve öğrencilerin iletişimini sağlayan dijital eğitim platformu hangisidir (MEB testi)?",
+   "choices": [
+    "E-Okul",
+    "Classroom",
+    "EBA",
+    "E-Devlet",
+    "MEBBİS"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: EBA.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-475",
+   "q": "2021 yılı Avrupa Kültür Başkenti Temeşvar hangi ülkededir?",
+   "choices": [
+    "Kosova",
+    "Kuzey Makedonya",
+    "Sırbistan",
+    "Arnavutluk",
+    "Romanya"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Romanya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-476",
+   "q": "NASA'nın Temmuz 2020'de Mars'a gönderdiği keşif aracının adı nedir?",
+   "choices": [
+    "Fortitude",
+    "Vision",
+    "Perseverance",
+    "Ingenuity",
+    "Curiosity"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Perseverance.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-477",
+   "q": "Baykal Gölü hangi ülkededir?",
+   "choices": [
+    "İran",
+    "ABD",
+    "Türkiye",
+    "Rusya",
+    "Çin"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Rusya.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-478",
+   "q": "Mars'taki Jezero Krateri ile jeolojik benzerliği dile getirilen Salda Gölü hangi ilimizdedir?",
+   "choices": [
+    "Manisa",
+    "Isparta",
+    "Burdur",
+    "Denizli",
+    "Konya"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Burdur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-479",
+   "q": "Türkiye'nin en son millî parkı ilan edilen Botan Vadisi hangi ilimizdedir (MEB testine göre)?",
+   "choices": [
+    "Erzincan",
+    "Siirt",
+    "Van",
+    "Bitlis",
+    "Kars"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Siirt.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-480",
+   "q": "Temmuz 2020'de yaşamını yitiren, \"Fikrimin İnce Gülü\" ve \"Bir Düğün Gecesi\" eserlerinin yazarı kimdir?",
+   "choices": [
+    "Suat Yalaz",
+    "Rahşan Ecevit",
+    "Adalet Ağaoğlu",
+    "Nuri Pakdil",
+    "Tunca Yönder"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Adalet Ağaoğlu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-481",
+   "q": "Yeni tip koronavirüs nedeniyle ülkemizde yaşamını yitiren ilk doktorumuz kimdir (MEB testine göre)?",
+   "choices": [
+    "Feriha Öz",
+    "Yavuz Kalaycı",
+    "Cemil Taşçıoğlu",
+    "Sinan Kakı",
+    "Murat Dilmener"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Cemil Taşçıoğlu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-482",
+   "q": "2021 yılında Ulaştırma ve Altyapı Bakanı olarak görev yapan isim kimdir (MEB testine göre)?",
+   "choices": [
+    "Adil Karaismailoğlu",
+    "Mustafa Varank",
+    "Bekir Pakdemirli",
+    "Mehmet Cahit Turhan",
+    "Fahrettin Koca"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Adil Karaismailoğlu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
   }
  ]
 }
