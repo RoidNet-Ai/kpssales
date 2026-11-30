@@ -81,7 +81,11 @@ class QuizCategory {
     required this.subtitle,
     required this.icon,
     this.notes = const [],
+    this.weight = 0,
   });
+
+  /// Optional share of the exam (0 = unknown, topics weighted equally).
+  final double weight;
 
   final String id;
   final String title;
@@ -104,6 +108,7 @@ class QuizCategory {
               title: (e as Map<String, dynamic>)['title'] as String,
               body: e['body'] as String))
           .toList(),
+      weight: (json['weight'] as num?)?.toDouble() ?? 0,
     );
   }
 }

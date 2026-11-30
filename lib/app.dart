@@ -10,7 +10,9 @@ import 'core/theme/app_theme.dart';
 import 'features/about/disclaimer_page.dart';
 import 'features/exam/exam_page.dart';
 import 'features/flashcards/flashcards_page.dart';
+import 'features/glossary/glossary_page.dart';
 import 'features/home/home_page.dart';
+import 'features/plan/plan_page.dart';
 import 'features/onboarding/onboarding_page.dart';
 import 'features/paywall/paywall_page.dart';
 import 'core/billing/billing.dart';
@@ -78,6 +80,8 @@ GoRouter _buildRouter(
         ]),
       ],
     ),
+    GoRoute(path: '/plan', builder: (_, _) => const PlanPage()),
+    GoRoute(path: '/glossary', builder: (_, _) => const GlossaryPage()),
     GoRoute(
       path: '/quiz',
       builder: (_, state) => QuizPage(config: state.extra as QuizConfig),

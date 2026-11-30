@@ -1,0 +1,146 @@
+[
+ {
+  "term": "Ana fikir",
+  "def": "Parçanın bütününde anlatılmak istenen temel düşünce.",
+  "termAr": "الفكرة الرئيسة",
+  "defAr": "الفكرة الأساسية التي يريد النص كله إيصالها."
+ },
+ {
+  "term": "Yardımcı fikir",
+  "def": "Ana fikri destekleyen, ayrıntı veren düşünce.",
+  "termAr": "الفكرة المساندة",
+  "defAr": "فكرة تدعم الفكرة الرئيسة وتضيف تفصيلاً."
+ },
+ {
+  "term": "Anlatım bozukluğu",
+  "def": "Cümlede anlam veya yapı bakımından ortaya çıkan kusur.",
+  "termAr": "الخلل في التعبير",
+  "defAr": "عيب في المعنى أو البناء داخل الجملة."
+ },
+ {
+  "term": "Sözcükte anlam",
+  "def": "Bir sözcüğün gerçek, mecaz veya terim anlamlarında kullanılması.",
+  "termAr": "المعنى في الكلمة",
+  "defAr": "استعمال الكلمة بمعناها الحقيقي أو المجازي أو الاصطلاحي."
+ },
+ {
+  "term": "Paragraf",
+  "def": "Tek bir düşünceyi geliştiren cümleler bütünü.",
+  "termAr": "الفقرة",
+  "defAr": "مجموعة جمل تطور فكرة واحدة."
+ },
+ {
+  "term": "Oran",
+  "def": "İki niceliğin birbirine bölünerek karşılaştırılması.",
+  "termAr": "النسبة",
+  "defAr": "مقارنة كميتين بقسمة إحداهما على الأخرى."
+ },
+ {
+  "term": "Orantı",
+  "def": "İki oranın eşitliği.",
+  "termAr": "التناسب",
+  "defAr": "تساوي نسبتين."
+ },
+ {
+  "term": "Yüzde",
+  "def": "Bir niceliğin yüzde birini temel alan gösterim.",
+  "termAr": "النسبة المئوية",
+  "defAr": "تعبير يعتمد على جزء من مئة من الكمية."
+ },
+ {
+  "term": "Ortalama",
+  "def": "Sayıların toplamının sayı adedine bölünmesiyle bulunan değer.",
+  "termAr": "المتوسط",
+  "defAr": "القيمة الناتجة من قسمة مجموع الأعداد على عددها."
+ },
+ {
+  "term": "Asal sayı",
+  "def": "Yalnızca 1'e ve kendisine bölünebilen, 1'den büyük doğal sayı.",
+  "termAr": "العدد الأولي",
+  "defAr": "عدد طبيعي أكبر من 1 لا يقبل القسمة إلا على 1 وعلى نفسه."
+ },
+ {
+  "term": "EBOB ve EKOK",
+  "def": "Ortak bölenlerin en büyüğü ve ortak katların en küçüğü.",
+  "termAr": "القاسم المشترك الأكبر والمضاعف المشترك الأصغر",
+  "defAr": "أكبر قاسم مشترك وأصغر مضاعف مشترك لعددين."
+ },
+ {
+  "term": "Denklem",
+  "def": "İçinde bilinmeyen bulunan eşitlik.",
+  "termAr": "المعادلة",
+  "defAr": "مساواة تحتوي على مجهول."
+ },
+ {
+  "term": "Anayasa",
+  "def": "Devletin temel organlarını ve vatandaşların temel haklarını belirleyen üstün hukuk metni.",
+  "termAr": "الدستور",
+  "defAr": "النص القانوني الأعلى الذي يحدد أجهزة الدولة وحقوق المواطنين الأساسية."
+ },
+ {
+  "term": "Kuvvetler ayrılığı",
+  "def": "Yasama, yürütme ve yargının ayrı organlarca kullanılması ilkesi.",
+  "termAr": "فصل السلطات",
+  "defAr": "مبدأ ممارسة التشريع والتنفيذ والقضاء عبر أجهزة منفصلة."
+ },
+ {
+  "term": "Egemenlik",
+  "def": "Devlet yetkisinin en üstün kaynağı.",
+  "termAr": "السيادة",
+  "defAr": "المصدر الأعلى لسلطة الدولة."
+ },
+ {
+  "term": "Yargı bağımsızlığı",
+  "def": "Hakimlerin karar verirken dış etkiden korunması.",
+  "termAr": "استقلال القضاء",
+  "defAr": "حماية القضاة من التأثير الخارجي عند إصدار الأحكام."
+ },
+ {
+  "term": "Yerinden yönetim",
+  "def": "Yerel hizmetlerin yerel yönetimlere bırakılması.",
+  "termAr": "الإدارة المحلية",
+  "defAr": "ترك الخدمات المحلية لإدارات محلية."
+ },
+ {
+  "term": "Cumhuriyet",
+  "def": "Devlet başkanının seçimle belirlendiği yönetim biçimi.",
+  "termAr": "الجمهورية",
+  "defAr": "شكل حكم يُختار فيه رئيس الدولة بالانتخاب."
+ },
+ {
+  "term": "Enflasyon",
+  "def": "Genel fiyat düzeyinin sürekli artması.",
+  "termAr": "التضخم",
+  "defAr": "ارتفاع مستمر في المستوى العام للأسعار."
+ },
+ {
+  "term": "Arz ve talep",
+  "def": "Piyasada satılmak istenen ve satın alınmak istenen miktarlar.",
+  "termAr": "العرض والطلب",
+  "defAr": "الكميات المعروضة للبيع والمطلوبة للشراء في السوق."
+ },
+ {
+  "term": "Coğrafi koordinat",
+  "def": "Bir noktanın enlem ve boylamla belirtilmesi.",
+  "termAr": "الإحداثيات الجغرافية",
+  "defAr": "تحديد موقع نقطة بخط العرض وخط الطول."
+ },
+ {
+  "term": "İklim",
+  "def": "Bir yerde uzun yıllar boyunca görülen hava olaylarının ortalaması.",
+  "termAr": "المناخ",
+  "defAr": "متوسط حالات الطقس في مكان على مدى سنوات طويلة."
+ },
+ {
+  "term": "Kronoloji",
+  "def": "Olayların zamana göre sıralanması.",
+  "termAr": "التسلسل الزمني",
+  "defAr": "ترتيب الأحداث بحسب الزمن."
+ },
+ {
+  "term": "Mantık önermesi",
+  "def": "Doğru veya yanlış olarak değerlendirilebilen ifade.",
+  "termAr": "القضية المنطقية",
+  "defAr": "عبارة يمكن الحكم عليها بأنها صحيحة أو خاطئة."
+ }
+]

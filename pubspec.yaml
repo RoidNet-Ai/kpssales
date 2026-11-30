@@ -46,6 +46,7 @@ flutter:
         - asset: assets/fonts/Inter.ttf
   assets:
     - assets/questions/
+    - assets/glossary.json
 
 flutter_launcher_icons:
   android: true
