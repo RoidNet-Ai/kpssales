@@ -87,6 +87,10 @@ class HomePage extends ConsumerWidget {
                   const SizedBox(height: 8),
                   Text(context.tr('homeOfBank',
                       {'done': '${progress.answeredCount}', 'total': '$total'})),
+                  if (readiness != null)
+                    Text('${context.tr('planReadiness')}: ${readiness.percent}%',
+                        key: const Key('home_readiness'),
+                        style: Theme.of(context).textTheme.bodySmall),
                   if (total > 0)
                     Builder(builder: (_) {
                       final all = allAsync.value ?? const <Question>[];
