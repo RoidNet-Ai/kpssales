@@ -126,7 +126,7 @@ void main() {
 
     await _snap(tester, const HomePage(), prefs, '01_home');
 
-    final repo = QuestionRepository();
+    final repo = QuestionRepository(debugShuffleSeed: 42);
     final general = await repo.questionsFor('matematik');
     final qs = general.take(5).toList();
     final quiz = QuizConfig(
