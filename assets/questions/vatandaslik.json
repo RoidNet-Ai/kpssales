@@ -6594,6 +6594,622 @@
    "answer": 0,
    "explanation": "MEB EKPSS deneme testinin cevap anahtarına göre doğru cevap: Adil Karaismailoğlu.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Ortaöğretim ve Ön Lisans Vatandaşlık, değerlendirme testi cevap anahtarı)"
+  },
+  {
+   "id": "vt-483",
+   "q": "Siyasi partiler kurulurken önceden izin alınması gerekir mi?",
+   "choices": [
+    "Evet, TBMM'den",
+    "Hayır, önceden izin almadan kurulabilir",
+    "Evet, İçişleri Bakanlığından",
+    "Evet, Yargıtaydan",
+    "Evet, Cumhurbaşkanlığından"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hayır, önceden izin almadan kurulabilir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-484",
+   "q": "Bir siyasi partiyi kurabilmek için en az kaç Türk vatandaşı gerekir?",
+   "choices": [
+    "10",
+    "50",
+    "30",
+    "20",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 30.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-485",
+   "q": "Siyasi partiye üye olabilmek için kaç yaşını doldurmuş olmak gerekir?",
+   "choices": [
+    "21",
+    "30",
+    "18",
+    "16",
+    "25"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 18.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-486",
+   "q": "Aynı anda birden fazla siyasi partiye üye olunabilir mi?",
+   "choices": [
+    "Yalnızca yöneticiler olabilir",
+    "Evet, en fazla iki partiye",
+    "Evet, en fazla üç partiye",
+    "Hayır, olunamaz",
+    "Yalnızca milletvekilleri olabilir"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hayır, olunamaz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-487",
+   "q": "Aşağıdakilerden hangisi siyasi partilere üye olamaz?",
+   "choices": [
+    "İşçiler",
+    "Hâkimler ve savcılar",
+    "Serbest meslek sahipleri",
+    "Yükseköğretim öğrencileri",
+    "Üniversite mezunları"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hâkimler ve savcılar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-488",
+   "q": "Siyasi partiler ticari faaliyete girişebilir mi?",
+   "choices": [
+    "Hayır, giremezler",
+    "Yalnızca seçim döneminde",
+    "Yalnızca Hazine izniyle",
+    "Evet, serbestçe",
+    "Yalnızca belediyelerle"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hayır, giremezler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-489",
+   "q": "Siyasi partiler yabancı devletlerden maddi yardım alabilir mi?",
+   "choices": [
+    "Yalnızca AB'den",
+    "Yalnızca Bakanlar Kurulu izniyle",
+    "Yalnızca seçim dönemlerinde",
+    "Evet, serbestçe",
+    "Hayır, alamazlar"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hayır, alamazlar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-490",
+   "q": "Temelli kapatılan bir parti başka bir isimle yeniden kurulabilir mi?",
+   "choices": [
+    "Evet, 1 yıl sonra",
+    "Evet, 5 yıl sonra",
+    "Evet, TBMM izniyle",
+    "Evet, hemen",
+    "Hayır, kurulamaz"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hayır, kurulamaz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-491",
+   "q": "Siyasi partilerin mali denetiminde Anayasa Mahkemesine hangi kurum yardım eder?",
+   "choices": [
+    "Danıştay",
+    "TBMM Başkanlığı",
+    "Yargıtay",
+    "Sayıştay",
+    "Maliye Bakanlığı"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Sayıştay.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-492",
+   "q": "Siyasi partilerin Hazine yardımı alabilmesi için seçimlerde en az yüzde kaç oy alması gerekir?",
+   "choices": [
+    "%7",
+    "%1",
+    "%5",
+    "%3",
+    "%10"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: %3.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-493",
+   "q": "Siyasi parti kapatma davasını kim açar?",
+   "choices": [
+    "Adalet Bakanı",
+    "Danıştay Başsavcısı",
+    "Yargıtay Cumhuriyet Başsavcısı",
+    "Cumhurbaşkanı",
+    "TBMM Başkanı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yargıtay Cumhuriyet Başsavcısı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-494",
+   "q": "Siyasi parti kapatma davasına hangi mahkeme bakar?",
+   "choices": [
+    "Anayasa Mahkemesi",
+    "Uyuşmazlık Mahkemesi",
+    "Danıştay",
+    "Sayıştay",
+    "Yargıtay"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Anayasa Mahkemesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-495",
+   "q": "Anayasa Mahkemesi parti kapatma kararını hangi çoğunlukla verir?",
+   "choices": [
+    "Beşte üç çoğunlukla",
+    "Oy birliğiyle",
+    "Toplantıya katılanların üçte iki çoğunluğuyla",
+    "Üçte bir çoğunlukla",
+    "Salt çoğunlukla"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Toplantıya katılanların üçte iki çoğunluğuyla.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-496",
+   "q": "Kapatılan siyasi partinin malvarlığı kime devredilir?",
+   "choices": [
+    "TBMM'ye",
+    "Belediyelere",
+    "Yargıtaya",
+    "Hazineye",
+    "Partinin üyelerine"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hazineye.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-497",
+   "q": "Partisinin kapatılmasına neden olan kurucu ve üyeler kaç yıl süreyle başka bir partinin kurucusu olamaz?",
+   "choices": [
+    "10 yıl",
+    "1 yıl",
+    "3 yıl",
+    "2 yıl",
+    "5 yıl"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 5 yıl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-498",
+   "q": "Kamu Denetçiliği Kurumu hangi kuruma bağlı olarak kurulmuştur?",
+   "choices": [
+    "Adalet Bakanlığı",
+    "Cumhurbaşkanlığı",
+    "TBMM Başkanlığı",
+    "Sayıştay",
+    "Danıştay"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: TBMM Başkanlığı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-499",
+   "q": "Kamu Baş Denetçisi kaç yıl için seçilir?",
+   "choices": [
+    "5 yıl",
+    "4 yıl",
+    "2 yıl",
+    "6 yıl",
+    "3 yıl"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 4 yıl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-500",
+   "q": "Kamu Denetçiliği Kurumu ve Ekonomik ve Sosyal Konsey hangi anayasa değişikliğiyle oluşturulmuştur?",
+   "choices": [
+    "2010",
+    "2017",
+    "1995",
+    "1987",
+    "2001"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 2010.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-501",
+   "q": "Yakalanan kişi toplu olmayan suçlarda en geç kaç saat içinde hâkim önüne çıkarılır?",
+   "choices": [
+    "12 saat",
+    "96 saat",
+    "48 saat",
+    "72 saat",
+    "24 saat"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 48 saat.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-502",
+   "q": "Toplu işlenen suçlarda yakalanan kişi en çok kaç gün içinde hâkim önüne çıkarılır?",
+   "choices": [
+    "15 gün",
+    "4 gün",
+    "3 gün",
+    "7 gün",
+    "2 gün"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 4 gün.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-503",
+   "q": "Temel hak ve hürriyetler nasıl sınırlanabilir?",
+   "choices": [
+    "Cumhurbaşkanı emriyle",
+    "Yönetmelikle",
+    "Genelgeyle",
+    "Özlerine dokunulmadan, yalnızca kanunla",
+    "Yerel yönetim kararıyla"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Özlerine dokunulmadan, yalnızca kanunla.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-504",
+   "q": "Temel hak ve hürriyetlerin kullanılması hangi hallerde durdurulabilir?",
+   "choices": [
+    "Bütçe görüşmelerinde",
+    "Her zaman",
+    "Savaş ve olağanüstü hallerde",
+    "Seçim dönemlerinde",
+    "Ekonomik krizde"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Savaş ve olağanüstü hallerde.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-505",
+   "q": "Temel hakların sınırlandırılmasında aykırı olunamayacak ilkelerden biri hangisidir?",
+   "choices": [
+    "Hiyerarşi ilkesi",
+    "Vesayet ilkesi",
+    "Ölçülülük ilkesi",
+    "Kademelilik",
+    "Yetki genişliği"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Ölçülülük ilkesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-506",
+   "q": "Aşağıdakilerden hangisi hiçbir durumda durdurulamayacak haklardan biridir?",
+   "choices": [
+    "Din ve vicdan özgürlüğü",
+    "Çalışma hakkı",
+    "Mülkiyet hakkı",
+    "Toplantı hakkı",
+    "Seyahat özgürlüğü"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Din ve vicdan özgürlüğü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-507",
+   "q": "Aşağıdakilerden hangisi çekirdek haklardan biridir?",
+   "choices": [
+    "Masumiyet karinesi",
+    "Toplantı ve gösteri yürüyüşü hakkı",
+    "Dernek kurma hakkı",
+    "Basın özgürlüğü",
+    "Seyahat özgürlüğü"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Masumiyet karinesi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-508",
+   "q": "Genel sınırlama sebepleri hangi anayasa değişikliğiyle kaldırılmıştır?",
+   "choices": [
+    "2017",
+    "1995",
+    "2001",
+    "1987",
+    "2007"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 2001.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-509",
+   "q": "Yasamanın genelliği ilkesi neyi ifade eder?",
+   "choices": [
+    "Yasama yetkisinin devredilmesini",
+    "TBMM'nin Anayasa'ya aykırı olmamak kaydıyla her konuda düzenleme yapabilmesini",
+    "Yasamanın sadece bütçe ile sınırlı olmasını",
+    "Yasamanın kesintiye uğramamasını",
+    "Düzenleme için başka makamdan izin alınmasını"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: TBMM'nin Anayasa'ya aykırı olmamak kaydıyla her konuda düzenleme yapabilmesini.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-510",
+   "q": "TBMM'nin düzenleme yapmak için başka bir makamdan izin ve talimat almasına gerek olmaması hangi ilkedir?",
+   "choices": [
+    "Yasamanın asliliği",
+    "Yasamanın hiyerarşisi",
+    "Yasamanın devredilmezliği",
+    "Yasamanın sürekliliği",
+    "Yasamanın genelliği"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yasamanın asliliği.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-511",
+   "q": "Yasama yetkisinin devredilememesi hangi anayasa maddesinde düzenlenmiştir?",
+   "choices": [
+    "90. madde",
+    "10. madde",
+    "2. madde",
+    "7. madde",
+    "1. madde"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 7. madde.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-512",
+   "q": "TBMM'nin yasama yetkisinin kesintiye uğramamasına ne denir?",
+   "choices": [
+    "Yasamanın asliliği",
+    "Yasamanın genelliği",
+    "Yasamanın sürekliliği",
+    "Yasama dokunulmazlığı",
+    "Yasamanın devredilmezliği"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yasamanın sürekliliği.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-513",
+   "q": "İki genel seçim arasındaki çalışma süresine ne denir?",
+   "choices": [
+    "Yasama dönemi",
+    "Oturum",
+    "Birleşim",
+    "Tatil",
+    "Yasama yılı"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yasama dönemi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-514",
+   "q": "Bir günlük çalışma süresine ne denir?",
+   "choices": [
+    "Birleşim",
+    "Oturum",
+    "Yasama yılı",
+    "Yasama dönemi",
+    "Toplanma"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Birleşim.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-515",
+   "q": "Birleşimin aralara bölünmesiyle oluşan zaman dilimine ne denir?",
+   "choices": [
+    "Ara verme",
+    "Oturum",
+    "Yasama dönemi",
+    "Birleşim",
+    "Yasama yılı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Oturum.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-516",
+   "q": "Yasama yılı hangi tarihler arasındadır (MEB kitabına göre)?",
+   "choices": [
+    "1 Ocak - 31 Aralık",
+    "1 Kasım - 1 Ağustos",
+    "1 Ekim - 1 Temmuz",
+    "1 Eylül - 1 Haziran",
+    "1 Mart - 1 Kasım"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1 Ekim - 1 Temmuz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-517",
+   "q": "1982 Anayasası'nın ilk şeklinde milletvekili sayısı kaçtır?",
+   "choices": [
+    "400",
+    "450",
+    "550",
+    "600",
+    "350"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 400.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-518",
+   "q": "Milletvekili sayısı 1987 değişikliğiyle kaça çıkarılmıştır?",
+   "choices": [
+    "450",
+    "600",
+    "550",
+    "400",
+    "500"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 450.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-519",
+   "q": "Milletvekili sayısı 1995 değişikliğiyle kaça çıkarılmıştır?",
+   "choices": [
+    "450",
+    "400",
+    "550",
+    "500",
+    "600"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 550.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-520",
+   "q": "Milletvekili sayısı 2017 değişikliğiyle kaça çıkarılmıştır?",
+   "choices": [
+    "500",
+    "450",
+    "550",
+    "600",
+    "650"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 600.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-521",
+   "q": "Milletvekili seçimleri 2007 değişikliğiyle kaç yılda bir yapılacak şekilde düzenlenmiştir?",
+   "choices": [
+    "3 yılda bir",
+    "6 yılda bir",
+    "5 yılda bir",
+    "2 yılda bir",
+    "4 yılda bir"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 4 yılda bir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-522",
+   "q": "2017 değişikliğine göre milletvekili ve Cumhurbaşkanlığı seçimleri kaç yılda bir yapılır?",
+   "choices": [
+    "3 yılda bir",
+    "4 yılda bir",
+    "5 yılda bir",
+    "7 yılda bir",
+    "6 yılda bir"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 5 yılda bir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-523",
+   "q": "Memurlara toplu sözleşme hakkı hangi yılda verilmiştir (MEB testi)?",
+   "choices": [
+    "1995",
+    "1990",
+    "2003",
+    "2000",
+    "2010"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 2010.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-524",
+   "q": "Kamu Baş Denetçiliği hangi kuruma bağlıdır (MEB testi)?",
+   "choices": [
+    "Cumhurbaşkanlığı",
+    "HSK",
+    "MGK",
+    "Sayıştay",
+    "TBMM"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: TBMM.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-525",
+   "q": "Seçimler hangi ilkelerle yapılır (MEB kitabına göre)?",
+   "choices": [
+    "Çok dereceli seçim",
+    "Gizli oy, açık sayım, eşit oy, tek dereceli",
+    "Açık oy, gizli sayım",
+    "Gizli oy, gizli sayım",
+    "Dereceli ve açık oy"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Gizli oy, açık sayım, eşit oy, tek dereceli.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
+  },
+  {
+   "id": "vt-526",
+   "q": "TBMM veya Cumhurbaşkanının seçimleri yenilemesi halinde seçim kaçıncı günü takip eden ilk pazar günü yapılır?",
+   "choices": [
+    "30.",
+    "45.",
+    "90.",
+    "120.",
+    "60."
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 60..",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Siyasi partiler, Temel haklar, Yasama ilkeleri)"
   }
  ]
 }

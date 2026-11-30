@@ -270,3 +270,6 @@ Matematik: geometri (açı, üçgen, dörtgen, çember, prizma); konu başlıkla
 
 ## Pass 7g
 Vatandaşlık: 20 madde MEB vatandaslik1.pdf değerlendirme testinden (yargı, idare, güncel). Testin cevap anahtarında bazı maddeler güncel mevzuatla çelişiyor (örn. Cumhurbaşkanı görev süresi, Meclis Başkanı tur sayısı, AYM üye sayısı 15 ile 17 farkı); yalnızca doğrulanabilir olanlar alındı, AYM üye sayısı soru metninde kitaba atıfla belirtildi.
+
+## Pass 7h
+Vatandaşlık: siyasi partiler, temel hak sınırlama, yasama ilkeleri ve milletvekili sayısı; kaynak MEB vatandaslik2.pdf.
