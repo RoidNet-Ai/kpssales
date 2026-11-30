@@ -48,7 +48,9 @@ const Map<String, List<TopicRule>> topicRules = {
     ]),
     TopicRule('Yer şekilleri ve akarsu-göl', [
       'dağ', 'ova', 'plato', 'göl', 'akarsu', 'nehir', 'deprem', 'fay',
-      'volkan', 'çöküntü', 'delta', 'kıyı', 'yarımada', 'boğaz'
+      'volkan', 'çöküntü', 'delta', 'kıyı', 'yarımada', 'boğaz', 'jeolojik',
+      'masif', 'orojenez', 'epirojenez', 'horst', 'graben', 'paleozoik',
+      'mezozoik', 'senozoik', 'kuaterner', 'levha', 'kıvrım'
     ]),
     TopicRule('Nüfus ve ekonomi', [
       'nüfus', 'göç', 'tarım', 'maden', 'sanayi', 'ulaşım', 'turizm',

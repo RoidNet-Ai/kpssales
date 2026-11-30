@@ -3430,6 +3430,622 @@
    "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Türkiye'nin doğusu ve batısı arası yerel saat farkının 76 dakika olması.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
+  },
+  {
+   "id": "cg-261",
+   "q": "Türkiye'nin temellerinin atıldığı jeolojik zaman hangisidir?",
+   "choices": [
+    "Kuaterner (IV. zaman)",
+    "Senozoik (III. zaman)",
+    "Prekambriyen",
+    "Paleozoik (I. zaman)",
+    "Mezozoik (II. zaman)"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Paleozoik (I. zaman).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-262",
+   "q": "Masif arazilerin en eski alanlar olduğu jeolojik zaman hangisidir?",
+   "choices": [
+    "Kuaterner",
+    "Üçüncü zaman",
+    "Senozoik",
+    "Paleozoik",
+    "Mezozoik"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Paleozoik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-263",
+   "q": "Aşağıdakilerden hangisi masif (eski kütle) alanlara örnektir?",
+   "choices": [
+    "Erciyes Dağı",
+    "Kuzey Anadolu Dağları",
+    "Toros Dağları",
+    "Kırşehir çevresi",
+    "Gediz Ovası"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kırşehir çevresi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-264",
+   "q": "Masif alanlarda aşağıdakilerden hangisi azdır?",
+   "choices": [
+    "Eski kayaçlar",
+    "Aşınma",
+    "Hareketsizlik",
+    "Fay hatları ve deprem riski",
+    "Taş kömürü"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Fay hatları ve deprem riski.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-265",
+   "q": "Zonguldak ve Bartın'daki taş kömürü yatakları hangi jeolojik zamanda oluşmuştur?",
+   "choices": [
+    "Paleozoik",
+    "Mezozoik",
+    "Kuaterner",
+    "Senozoik",
+    "Tersiyer"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Paleozoik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-266",
+   "q": "Hersinyen ve Kaledonyen kıvrımları hangi jeolojik zamanda Türkiye'yi etkilemiştir?",
+   "choices": [
+    "I. jeolojik zaman",
+    "II. jeolojik zaman",
+    "Hiçbirinde",
+    "III. jeolojik zaman",
+    "IV. jeolojik zaman"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: I. jeolojik zaman.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-267",
+   "q": "Mezozoik'te Tethys Denizi tabanında ne birikmiştir?",
+   "choices": [
+    "Volkanik küller",
+    "Buzullar",
+    "Kum çölleri",
+    "Kalın tortul kütleler",
+    "Taş kömürü"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kalın tortul kütleler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-268",
+   "q": "Mezozoik'te Türkiye'de hangi olay yaygındır?",
+   "choices": [
+    "Kara volkanizması",
+    "Buzullaşma",
+    "Çölleşme",
+    "Deniz altı volkanizması",
+    "Epirojenik yükselme yok"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Deniz altı volkanizması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-269",
+   "q": "Alp orojenezi hangi jeolojik zamanda yaşanmıştır?",
+   "choices": [
+    "Prekambriyen",
+    "Mezozoik",
+    "Hiçbirinde",
+    "Senozoik",
+    "Paleozoik"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Senozoik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-270",
+   "q": "Toroslar ve Kuzey Anadolu Dağları hangi jeolojik zamanda oluşmuştur (MEB kaynağı)?",
+   "choices": [
+    "Prekambriyen",
+    "Mezozoik",
+    "Paleozoik",
+    "Senozoik",
+    "Kuaterner"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Senozoik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-271",
+   "q": "Türkiye'de petrol, linyit, bor ve tuz yatakları hangi zamanda oluşmuştur?",
+   "choices": [
+    "Hiçbirinde",
+    "Paleozoik",
+    "Mezozoik",
+    "Senozoik",
+    "Prekambriyen"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Senozoik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-272",
+   "q": "Ege Denizi hangi alt dönemde oluşmuştur?",
+   "choices": [
+    "Kuaterner",
+    "Prekambriyen",
+    "Mezozoik",
+    "Tersiyer başı",
+    "Paleozoik"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kuaterner.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-273",
+   "q": "İstanbul ve Çanakkale boğazları hangi alt dönemde oluşmuştur?",
+   "choices": [
+    "Paleozoik",
+    "Senozoik başı",
+    "Prekambriyen",
+    "Kuaterner",
+    "Mezozoik"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kuaterner.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-274",
+   "q": "Karadeniz'in deniz özelliği kazanması hangi alt dönemde olmuştur?",
+   "choices": [
+    "Kuaterner",
+    "Senozoik başı",
+    "Mezozoik",
+    "Paleozoik",
+    "Prekambriyen"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kuaterner.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-275",
+   "q": "Türkiye'nin tektonik olarak genç olması ne sonuç doğurur?",
+   "choices": [
+    "Volkanizmanın olmaması",
+    "Masif alanların çok olması",
+    "Yükseltinin az olması",
+    "Deprem riskinin az olması",
+    "Deprem ve sıcak su kaynaklarının fazla olması"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Deprem ve sıcak su kaynaklarının fazla olması.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-276",
+   "q": "Türkiye'nin iç kesimleri Senozoik'te neyle kaplanmıştır?",
+   "choices": [
+    "Ormanlarla",
+    "Okyanusla",
+    "Göllerle",
+    "Buzullarla",
+    "Çöllerle"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Göllerle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-277",
+   "q": "Zonguldak, Mardin ve Kırşehir çevreleri kaçıncı jeolojik zamanda oluşmuştur?",
+   "choices": [
+    "İlkel zaman",
+    "Kuaterner",
+    "Mezozoik",
+    "Senozoik",
+    "Paleozoik"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Paleozoik.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-278",
+   "q": "Kıvrım dağları hangi iç kuvvet sonucu oluşur?",
+   "choices": [
+    "Orojenez",
+    "Epirojenez",
+    "Aşınma",
+    "Depozisyon",
+    "Rüzgâr"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Orojenez.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-279",
+   "q": "Türkiye'de kıvrım dağlarına örnek hangisidir?",
+   "choices": [
+    "Toros ve Kuzey Anadolu Dağları",
+    "Erciyes Dağı",
+    "Yunt Dağı",
+    "Bozdağlar",
+    "Aydın Dağları"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Toros ve Kuzey Anadolu Dağları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-280",
+   "q": "Türkiye'deki kıvrım dağları hangi dağ sistemine bağlıdır?",
+   "choices": [
+    "Hersinyen",
+    "Kaledonya",
+    "And",
+    "Ural",
+    "Alp-Himalaya dağ sistemi"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Alp-Himalaya dağ sistemi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-281",
+   "q": "Kırık dağlarının daha çok görüldüğü bölgeler hangileridir?",
+   "choices": [
+    "Güneydoğu ve Doğu Anadolu",
+    "İç Anadolu ve Marmara",
+    "Ege ve Akdeniz",
+    "Karadeniz ve Marmara",
+    "Karadeniz ve Doğu Anadolu"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ege ve Akdeniz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-282",
+   "q": "Kırılarak yükselen kısımlara ne ad verilir?",
+   "choices": [
+    "Horst",
+    "Plato",
+    "Delta",
+    "Fay",
+    "Graben"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Horst.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-283",
+   "q": "Kırılarak çöken kısımlara (çöküntü ovalarına) ne ad verilir?",
+   "choices": [
+    "Delta",
+    "Horst",
+    "Graben",
+    "Plato",
+    "Kıvrım"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Graben.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-284",
+   "q": "Aşağıdakilerden hangisi graben (çöküntü) ovasıdır?",
+   "choices": [
+    "Gediz Ovası",
+    "Yunt Dağı",
+    "Erciyes",
+    "Aydın Dağları",
+    "Bozdağlar"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Gediz Ovası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-285",
+   "q": "Aşağıdakilerden hangisi horst (yüksekte kalan kütle) örneğidir?",
+   "choices": [
+    "Büyük Menderes Ovası",
+    "Küçük Menderes Ovası",
+    "Bozdağlar",
+    "Çukurova",
+    "Gediz Ovası"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Bozdağlar.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-286",
+   "q": "Horst ve grabenler arasındaki kırıklara ne denir?",
+   "choices": [
+    "Fay",
+    "Kıvrım",
+    "Delta",
+    "Çöküntü",
+    "Plato"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Fay.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-287",
+   "q": "Geniş yer kabuğu parçalarının yavaş ve dikey yükselip alçalmasına ne denir?",
+   "choices": [
+    "Epirojenez",
+    "Deprem",
+    "Orojenez",
+    "Erozyon",
+    "Volkanizma"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Epirojenez.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-288",
+   "q": "Anadolu Yarımadası genel olarak nasıl hareket eder?",
+   "choices": [
+    "Yalnızca yatay kayar",
+    "Hareketsizdir",
+    "Tümüyle çöker",
+    "Yükselir, Karadeniz ve Akdeniz çöker",
+    "Alçalır, Ege yükselir"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Yükselir, Karadeniz ve Akdeniz çöker.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-289",
+   "q": "Çukurova ve Ergene Ovası'ndaki kalın tortul tabakalar neyi gösterir?",
+   "choices": [
+    "Fay olduklarını",
+    "Kıvrıldıklarını",
+    "Epirojenik hareketlerle çöküntüye uğradıklarını",
+    "Volkanik olduklarını",
+    "Buzullaştıklarını"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Epirojenik hareketlerle çöküntüye uğradıklarını.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-290",
+   "q": "Epirojenik hareketler hangi oluşuma neden olur?",
+   "choices": [
+    "Kıyı ve akarsu taraçalarının oluşumuna",
+    "Volkan konilerine",
+    "Buzul göllerine",
+    "Kıvrım dağlarına",
+    "Fay hatlarına"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kıyı ve akarsu taraçalarının oluşumuna.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-291",
+   "q": "Türkiye'nin üç ana fay kuşağından biri hangisidir?",
+   "choices": [
+    "İç Anadolu Fay Kuşağı",
+    "Marmara Fay Kuşağı",
+    "Kuzey Anadolu Fay Kuşağı",
+    "Toros Fay Kuşağı",
+    "Karadeniz Fay Kuşağı"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kuzey Anadolu Fay Kuşağı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-292",
+   "q": "Kuzey Anadolu Fay Kuşağı hangi noktadan başlar?",
+   "choices": [
+    "Antalya",
+    "Hatay",
+    "Muğla",
+    "Saros Körfezi",
+    "Van"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Saros Körfezi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-293",
+   "q": "Kuzey Anadolu Fay Kuşağı hangi ilçeye ulaşır?",
+   "choices": [
+    "Ağrı'nın Doğubayazıt ilçesine",
+    "Kars'ın Sarıkamış ilçesine",
+    "Van'ın Erciş ilçesine",
+    "Muş'un Varto ilçesine",
+    "Hatay'ın Samandağ ilçesine"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Muş'un Varto ilçesine.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-294",
+   "q": "Doğu Anadolu Fay Kuşağı hangi illerden geçer?",
+   "choices": [
+    "Hatay, Adıyaman, Malatya, Elazığ",
+    "Konya, Karaman, Mersin",
+    "Uşak, Kütahya, Burdur",
+    "Sinop, Kastamonu, Tokat",
+    "Bolu, Yalova, Bursa"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Hatay, Adıyaman, Malatya, Elazığ.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-295",
+   "q": "Batı Anadolu Fay Kuşağı hangi çöküntü ovalarını içine alır?",
+   "choices": [
+    "Erzurum, Muş",
+    "Bakırçay, Büyük Menderes, Küçük Menderes, Gediz",
+    "Ergene, Konya",
+    "Bafra, Çarşamba",
+    "Çukurova, Amik"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Bakırçay, Büyük Menderes, Küçük Menderes, Gediz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-296",
+   "q": "Türkiye'de deprem riski en düşük alanlardan biri hangisidir?",
+   "choices": [
+    "Saros Körfezi",
+    "Bolu",
+    "Konya, Karaman, Anamur arası",
+    "Erzincan",
+    "Gediz Ovası"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Konya, Karaman, Anamur arası.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-297",
+   "q": "Türkiye'de deprem riskinin en düşük olduğu yerlerden biri hangisidir?",
+   "choices": [
+    "Yıldız Dağları",
+    "Bolu",
+    "Gediz",
+    "Kuzey Anadolu Fay Kuşağı",
+    "Erzincan"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Yıldız Dağları.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-298",
+   "q": "Günümüzde Türkiye sınırları içinde aktif volkan var mıdır?",
+   "choices": [
+    "Vardır, Ağrı",
+    "Yoktur",
+    "Vardır, Hasandağı",
+    "Vardır, Erciyes",
+    "Vardır, Nemrut"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Yoktur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-299",
+   "q": "Doğu Anadolu'daki volkanik dağlara örnek hangisidir?",
+   "choices": [
+    "Bozdağlar, Yunt",
+    "Karacadağ, Melendiz",
+    "Erciyes, Hasandağı",
+    "Nemrut, Tendürek, Süphan, Ağrı",
+    "Toros, Kaçkar"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Nemrut, Tendürek, Süphan, Ağrı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-300",
+   "q": "İç Anadolu'daki volkanik dağlara örnek hangisidir?",
+   "choices": [
+    "Tendürek, Ağrı",
+    "Kaçkar, Karçal",
+    "Erciyes, Hasandağı, Melendiz, Karadağ",
+    "Bozdağlar, Yunt",
+    "Nemrut, Süphan"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Erciyes, Hasandağı, Melendiz, Karadağ.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-301",
+   "q": "Batı Anadolu'da volkanizmanın etkisiyle oluşmuş küçük volkan konileri nerede bulunur?",
+   "choices": [
+    "Bodrum",
+    "Fethiye",
+    "Kula (Manisa)",
+    "Marmaris",
+    "Çeşme"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kula (Manisa).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-302",
+   "q": "Türkiye'de depremler yaklaşık kaç yıllık periyotlarla şiddetli yaşanır (MEB kaynağı)?",
+   "choices": [
+    "1-2 yıl",
+    "10-15 yıl",
+    "3-5 yıl",
+    "50 yıl",
+    "20-30 yıl"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 3-5 yıl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-303",
+   "q": "Anadolu'nun III. zaman sonlarında yükselmesi akarsulara ne yaptırmıştır?",
+   "choices": [
+    "Deltaları büyütmüştür",
+    "Akışı durdurmuştur",
+    "Denge profilini bozup yataklarını derine kazdırmıştır",
+    "Buzullaştırmıştır",
+    "Yataklarını genişletmiştir"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Denge profilini bozup yataklarını derine kazdırmıştır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
+  },
+  {
+   "id": "cg-304",
+   "q": "Türkiye hangi levhaların karşılaşma noktasında yer alır?",
+   "choices": [
+    "Afrika ve Güney Amerika",
+    "Avrasya, Afrika ve Arabistan",
+    "Pasifik, Hint ve Antarktika",
+    "Kuzey Amerika ve Avrasya",
+    "Pasifik ve Nazca"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Avrasya, Afrika ve Arabistan.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   }
  ]
 }
