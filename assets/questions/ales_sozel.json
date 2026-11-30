@@ -19,13 +19,13 @@
    "id": "sz-002",
    "q": "Sağlıklı beslenmek yalnızca kilo vermekle ilgili değildir. Vücudun ihtiyaç duyduğu besinleri dengeli almak, enerji düzeyini, bağışıklığı ve ruh halini doğrudan etkiler.\n\nBu paragrafta aşağıdakilerden hangisi savunulmaktadır?",
    "choices": [
-    "Sağlıklı beslenme sadece kilo vermek için gereklidir.",
+    "Dengeli beslenme birçok yönden sağlığı etkiler.",
     "Enerji sadece uykuyla gelir.",
     "Yemek yemek bağışıklığı zayıflatır.",
     "Ruh hali beslenmeden bağımsızdır.",
-    "Dengeli beslenme birçok yönden sağlığı etkiler."
+    "Sağlıklı beslenme sadece kilo vermek için gereklidir."
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "Yazar, dengeli beslenmenin enerji, bağışıklık ve ruh hali üzerindeki etkisine dikkat çekiyor.",
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
@@ -63,11 +63,11 @@
    "choices": [
     "Gürültünün az olması",
     "Zihnin dinç olması",
-    "Hava durumunun hep güzel olması",
+    "Günün uzun olması",
     "Önemli işlerin kolay tamamlanması",
-    "Günün uzun olması"
+    "Hava durumunun hep güzel olması"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "Hava durumundan paragrafta söz edilmemiştir.",
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
@@ -76,12 +76,12 @@
    "q": "Bilimsel gelişmeler, yeni sorular sorabilen merak dolu zihinlerin ürünüdür. Meraktan yoksun bir eğitim sistemi ezber üretir; merakı destekleyen bir sistem ise araştıran bireyler yetiştirir.\n\nYazar, eğitim sisteminden ne beklemektedir?",
    "choices": [
     "Daha fazla ezber yaptırması",
-    "Merakı desteklemesi",
-    "Bilimsel gelişmeleri engellemesi",
     "Sorulara cevap vermemesi",
+    "Bilimsel gelişmeleri engellemesi",
+    "Merakı desteklemesi",
     "Yalnızca sınav yapması"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Yazar, merakı destekleyen eğitimin araştıran bireyler yetiştireceğini söyler.",
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
@@ -90,12 +90,12 @@
    "q": "Her şeyi bilmek zorunda olmamak, öğrenme sürecini rahatlatır. Bilmediğini kabul eden kişi soru sorar, soru soran kişi öğrenir.\n\nBu paragrafta kurulan düşünce zinciri aşağıdakilerden hangisidir?",
    "choices": [
     "Öğrenme → soru sorma → kabul etme",
-    "Soru sorma → utanma → öğrenme",
+    "Bilmediğini kabul etme → soru sorma → öğrenme",
     "Öğrenme → bilme → kabul etme",
     "Bilmeme → utanma → pes etme",
-    "Bilmediğini kabul etme → soru sorma → öğrenme"
+    "Soru sorma → utanma → öğrenme"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Metindeki sıralama: bilmediğini kabul eden soru sorar, soru soran öğrenir.",
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
@@ -117,13 +117,13 @@
    "id": "sz-009",
    "q": "Tüm kediler hayvandır. Tüm hayvanlar canlıdır.\n\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
    "choices": [
-    "Bazı hayvanlar kedi değildir.",
+    "Tüm kediler canlıdır.",
     "Tüm canlılar kedidir.",
     "Bazı canlılar kedi değildir ve hayvan değildir.",
     "Hiçbir kedi hayvan değildir.",
-    "Tüm kediler canlıdır."
+    "Bazı hayvanlar kedi değildir."
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "Kediler ⊂ hayvanlar ⊂ canlılar olduğundan tüm kediler canlıdır.",
    "source": "Sözel mantık (özgün)"
   },
@@ -132,12 +132,12 @@
    "q": "Hiçbir yazar sessiz değildir. Bazı sessizler gözlemcidir.\n\nBu bilgilere göre aşağıdakilerden hangisi kesinlikle doğrudur?",
    "choices": [
     "Tüm yazarlar gözlemcidir.",
-    "Hiçbir gözlemci yazar değildir.",
+    "Bazı gözlemciler yazar değildir.",
     "Tüm gözlemciler sessizdir.",
     "Bazı yazarlar gözlemcidir.",
-    "Bazı gözlemciler yazar değildir."
+    "Hiçbir gözlemci yazar değildir."
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Gözlemci olan sessizler yazar olamaz (hiçbir yazar sessiz değildir), yani bazı gözlemciler yazar değildir.",
    "source": "Sözel mantık (özgün)"
   },
@@ -173,13 +173,13 @@
    "id": "sz-015",
    "q": "A, B ve C üç kardeştir. A, B'den büyük; C, A'dan küçük; B, C'den büyüktür. Yaş sıralaması büyükten küçüğe nasıldır?",
    "choices": [
-    "A - B - C",
-    "A - C - B",
     "B - A - C",
+    "A - C - B",
+    "A - B - C",
     "C - B - A",
     "B - C - A"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A > B ve B > C olduğundan A > B > C. (C < A bilgisi bunu destekler.)",
    "source": "Sözel mantık (özgün)"
   },
@@ -189,11 +189,11 @@
    "choices": [
     "30",
     "36",
-    "42",
     "48",
+    "42",
     "54"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Her terim bir öncekinin 2 katıdır: 24 × 2 = 48.",
    "source": "Sözel mantık (özgün)"
   },
@@ -202,12 +202,12 @@
    "q": "Aşağıdaki sayı dizisinde soru işareti yerine hangisi gelmelidir? 1, 4, 9, 16, ?",
    "choices": [
     "20",
-    "24",
     "25",
+    "24",
     "32",
     "36"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Sayılar ardışık doğal sayıların karesidir: 5² = 25.",
    "source": "Sözel mantık (özgün)"
   },
@@ -217,11 +217,11 @@
    "choices": [
     "15",
     "16",
-    "17",
     "18",
+    "17",
     "20"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Farklar 1, 2, 3, 4 diye artar; sıradaki fark 5: 12 + 5 = 17.",
    "source": "Sözel mantık (özgün)"
   },
@@ -229,13 +229,13 @@
    "id": "sz-019",
    "q": "\"Bütün gülmeyen insanlar mutsuzdur.\" Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
    "choices": [
-    "Gülen insan mutludur.",
-    "Mutsuz her insan gülmez.",
     "Mutlu bir insan gülüyordur.",
+    "Mutsuz her insan gülmez.",
+    "Gülen insan mutludur.",
     "Mutlu insanlar hiç gülmez.",
     "Bazı gülen insanlar mutsuzdur."
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "\"Gülmeyen → mutsuz\" önermesinin karşıt-tersi \"mutlu (mutsuz değil) → gülüyor\" doğrudur.",
    "source": "Sözel mantık (özgün)"
   },
@@ -243,13 +243,13 @@
    "id": "sz-020",
    "q": "4 kişi bir sırada yan yana oturuyor. Emre, Metin'den daha solda oturuyor. Elif, Emre'den daha sağda oturuyor. Metin ile Cem yan yanadır. Emre ile Cem yan yanadır.\n\nBuna göre en solda kimdir?",
    "choices": [
-    "Emre",
-    "Deniz",
     "Elif",
+    "Deniz",
+    "Emre",
     "Cem",
     "Metin"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Emre - Cem - Metin - Elif (soldan sağa). Cevap: Emre.",
    "source": "Sözel mantık (özgün)"
   },
@@ -259,11 +259,11 @@
    "choices": [
     "Elif",
     "Emre",
-    "Deniz",
     "Cem",
+    "Deniz",
     "Selim"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Deniz - Emre - Cem - Selim (soldan sağa). Cevap: Deniz.",
    "source": "Sözel mantık (özgün)"
   },
@@ -273,11 +273,11 @@
    "choices": [
     "Cem",
     "Ece",
-    "Metin",
     "Selim",
+    "Metin",
     "Deniz"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Metin - Deniz - Ece - Selim (soldan sağa). Cevap: Selim.",
    "source": "Sözel mantık (özgün)"
   },
@@ -285,13 +285,13 @@
    "id": "sz-023",
    "q": "4 kişi bir sırada yan yana oturuyor. Eren ile Metin yan yanadır. Deniz, Metin'den daha sağda oturuyor. Eren, Metin'den daha sağda oturuyor. Deniz ile Emre yan yanadır. Deniz ile Eren yan yanadır.\n\nBuna göre en solda kimdir?",
    "choices": [
-    "Metin",
+    "Deniz",
     "Eren",
     "Emre",
     "Cem",
-    "Deniz"
+    "Metin"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Metin - Eren - Deniz - Emre (soldan sağa). Cevap: Metin.",
    "source": "Sözel mantık (özgün)"
   },
@@ -299,13 +299,13 @@
    "id": "sz-024",
    "q": "4 kişi bir sırada yan yana oturuyor. Selim, Ece'den daha sağda oturuyor. Metin ile Elif yan yanadır. Metin ile Ece yan yanadır. Selim ile Ece yan yanadır.\n\nBuna göre en solda kimdir?",
    "choices": [
-    "Ece",
+    "Elif",
     "Cem",
     "Selim",
     "Metin",
-    "Elif"
+    "Ece"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Elif - Metin - Ece - Selim (soldan sağa). Cevap: Elif.",
    "source": "Sözel mantık (özgün)"
   },
@@ -343,11 +343,11 @@
    "choices": [
     "Metin",
     "Cem",
-    "Emre",
+    "Elif",
     "Eren",
-    "Elif"
+    "Emre"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Emre - Elif - Metin - Eren (soldan sağa). Cevap: Emre.",
    "source": "Sözel mantık (özgün)"
   },
@@ -372,10 +372,10 @@
     "Selim",
     "Emre",
     "Deniz",
-    "Cem",
-    "Metin"
+    "Metin",
+    "Cem"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Cem - Elif - Metin - Emre - Deniz (soldan sağa). Cevap: Metin.",
    "source": "Sözel mantık (özgün)"
   },
@@ -425,13 +425,13 @@
    "id": "sz-033",
    "q": "4 kişi bir sırada yan yana oturuyor. Ece ile Eren yan yanadır. Ece, Metin'den daha sağda oturuyor. Ece, Eren'den daha sağda oturuyor. Ece ile Elif yan yanadır.\n\nBuna göre en solda kimdir?",
    "choices": [
-    "Eren",
+    "Metin",
     "Elif",
     "Cem",
-    "Metin",
+    "Eren",
     "Ece"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Metin - Eren - Ece - Elif (soldan sağa). Cevap: Metin.",
    "source": "Sözel mantık (özgün)"
   },
@@ -442,10 +442,10 @@
     "Ece",
     "Selim",
     "Elif",
-    "Emre",
-    "Deniz"
+    "Deniz",
+    "Emre"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Deniz - Selim - Ece - Elif - Cem (soldan sağa). Cevap: Deniz.",
    "source": "Sözel mantık (özgün)"
   },
@@ -455,11 +455,11 @@
    "choices": [
     "Emre",
     "Elif",
-    "Selim",
     "Deniz",
+    "Selim",
     "Cem"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Deniz - Selim - Emre - Elif - Ece (soldan sağa). Cevap: Deniz.",
    "source": "Sözel mantık (özgün)"
   },
@@ -467,13 +467,13 @@
    "id": "sz-036",
    "q": "4 kişi bir sırada yan yana oturuyor. Elif, Deniz'den daha solda oturuyor. Emre, Cem'den daha sağda oturuyor. Emre, Elif'den daha solda oturuyor.\n\nBuna göre en sağda kimdir?",
    "choices": [
-    "Deniz",
+    "Cem",
     "Selim",
     "Emre",
-    "Cem",
+    "Deniz",
     "Elif"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Cem - Emre - Elif - Deniz (soldan sağa). Cevap: Deniz.",
    "source": "Sözel mantık (özgün)"
   },
@@ -481,13 +481,13 @@
    "id": "sz-037",
    "q": "4 kişi bir sırada yan yana oturuyor. Eren, Cem'den daha sağda oturuyor. Ece, Selim'den daha solda oturuyor. Ece, Cem'den daha solda oturuyor. Cem, Selim'den daha sağda oturuyor.\n\nBuna göre en sağda kimdir?",
    "choices": [
-    "Eren",
+    "Selim",
     "Cem",
     "Deniz",
     "Ece",
-    "Selim"
+    "Eren"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Ece - Selim - Cem - Eren (soldan sağa). Cevap: Eren.",
    "source": "Sözel mantık (özgün)"
   },
@@ -496,12 +496,12 @@
    "q": "4 kişi bir sırada yan yana oturuyor. Selim, Ece'den daha sağda oturuyor. Selim ile Metin yan yanadır. Ece, Elif'den daha solda oturuyor. Selim, Elif'den daha sağda oturuyor. Selim ile Elif yan yanadır.\n\nBuna göre en sağda kimdir?",
    "choices": [
     "Cem",
-    "Selim",
-    "Ece",
     "Metin",
+    "Ece",
+    "Selim",
     "Elif"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Ece - Elif - Selim - Metin (soldan sağa). Cevap: Metin.",
    "source": "Sözel mantık (özgün)"
   },
@@ -509,13 +509,13 @@
    "id": "sz-039",
    "q": "4 kişi bir sırada yan yana oturuyor. Cem, Selim'den daha solda oturuyor. Eren ile Emre yan yanadır. Eren, Emre'den daha sağda oturuyor. Eren ile Cem yan yanadır.\n\nBuna göre en solda kimdir?",
    "choices": [
-    "Emre",
     "Selim",
+    "Emre",
     "Deniz",
     "Eren",
     "Cem"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Emre - Eren - Cem - Selim (soldan sağa). Cevap: Emre.",
    "source": "Sözel mantık (özgün)"
   },
@@ -523,13 +523,13 @@
    "id": "sz-040",
    "q": "4 kişi bir sırada yan yana oturuyor. Emre, Deniz'den daha solda oturuyor. Eren ile Elif yan yanadır. Eren, Deniz'den daha solda oturuyor. Eren, Elif'den daha solda oturuyor. Eren, Emre'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
    "choices": [
-    "Elif",
-    "Deniz",
     "Eren",
+    "Deniz",
+    "Elif",
     "Emre",
     "Cem"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Eren - Elif - Emre - Deniz (soldan sağa). Cevap: Eren.",
    "source": "Sözel mantık (özgün)"
   },
@@ -538,12 +538,12 @@
    "q": "4 kişi bir sırada yan yana oturuyor. Cem ile Elif yan yanadır. Elif, Metin'den daha solda oturuyor. Eren, Metin'den daha sağda oturuyor. Cem ile Metin yan yanadır.\n\nBuna göre en solda kimdir?",
    "choices": [
     "Metin",
-    "Deniz",
-    "Eren",
     "Elif",
+    "Eren",
+    "Deniz",
     "Cem"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Verilen ipuçları ancak tek bir diziliş bırakır: Elif - Cem - Metin - Eren (soldan sağa). Cevap: Elif.",
    "source": "Sözel mantık (özgün)"
   },
@@ -551,13 +551,13 @@
    "id": "sz-043",
    "q": "Bir sınıfta Ayşe, Zeynep'ten daha hızlı koşar. Zeynep, Elif'ten daha hızlı koşar. Buna göre en yavaş koşan kimdir?",
    "choices": [
-    "Ayşe",
-    "Zeynep",
     "Elif",
+    "Zeynep",
+    "Ayşe",
     "Ayşe ve Zeynep",
     "Belirlenemez"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Ayşe > Zeynep > Elif sıralaması vardır; en yavaş Elif'tir.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -566,12 +566,12 @@
    "q": "Bütün kuşlar hayvandır. Bazı hayvanlar uçar. Bu bilgilere göre aşağıdakilerden hangisi kesinlikle doğrudur?",
    "choices": [
     "Bütün kuşlar uçar.",
-    "Kuşlar hayvandır.",
+    "Hiçbir hayvan uçmaz.",
     "Bütün hayvanlar kuştur.",
     "Bazı kuşlar uçmaz.",
-    "Hiçbir hayvan uçmaz."
+    "Kuşlar hayvandır."
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "İlk önermeden 'kuşlar hayvandır' sonucu kesin çıkar; diğerleri verilen bilgilerle kesinleşmez.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -579,13 +579,13 @@
    "id": "sz-045",
    "q": "Bir kutuda yalnızca kırmızı ve mavi bilyeler vardır. Kutudan çekilen bilye kırmızı değilse hangisi kesinlikle doğrudur?",
    "choices": [
-    "Bilye mavidir.",
-    "Bilye yeşildir.",
     "Bilye sarıdır.",
+    "Bilye yeşildir.",
+    "Bilye mavidir.",
     "Bilye kutuda değildir.",
     "Belirlenemez"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Kutuda yalnızca kırmızı ve mavi bilye olduğundan kırmızı olmayan bilye mavidir.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -594,12 +594,12 @@
    "q": "Her öğrenci okula gelir. Selin öğrencidir. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
    "choices": [
     "Herkes öğrencidir.",
-    "Selin okula gelmez.",
-    "Selin öğretmendir.",
     "Selin okula gelir.",
+    "Selin öğretmendir.",
+    "Selin okula gelmez.",
     "Selin eve gider."
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Her öğrenci okula geldiğine ve Selin öğrenci olduğuna göre Selin okula gelir.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -621,13 +621,13 @@
    "id": "sz-049",
    "q": "Pazartesi günü başlayan bir hafta için 3 gün sonrası hangi gündür?",
    "choices": [
-    "Perşembe",
+    "Cumartesi",
     "Salı",
     "Çarşamba",
     "Cuma",
-    "Cumartesi"
+    "Perşembe"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Pazartesi + 3 gün = Perşembe.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -636,12 +636,12 @@
    "q": "Bugün Cuma ise 10 gün sonra hangi gün olur?",
    "choices": [
     "Çarşamba",
-    "Salı",
     "Pazartesi",
+    "Salı",
     "Pazar",
     "Cumartesi"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "10 gün = 1 hafta + 3 gün. Cuma + 3 = Pazartesi.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -649,13 +649,13 @@
    "id": "sz-051",
    "q": "'Okumak insanın zihnini besler; ancak yalnızca okumak yeterli değildir, düşünmek de gerekir.' cümlesinde ana düşünce hangisidir?",
    "choices": [
-    "İnsan hiç okumamalıdır.",
+    "Okumanın yanında düşünmek de gereklidir.",
     "Okumak zararlıdır.",
     "Düşünmek gereksizdir.",
     "Sadece düşünmek yeterlidir.",
-    "Okumanın yanında düşünmek de gereklidir."
+    "İnsan hiç okumamalıdır."
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "Cümle, okumanın yanında düşünmenin de gerekli olduğunu vurgular.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -665,11 +665,11 @@
    "choices": [
     "Meyve yemek sabır gerektirir.",
     "Ağaçlar acıdır.",
-    "Sabır zor olsa da sonunda güzel sonuç verir.",
     "Sabır gereksizdir.",
+    "Sabır zor olsa da sonunda güzel sonuç verir.",
     "Tatlı yemek zararlıdır."
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Söz, sabrın başta zor, sonuçta ise ödüllendirici olduğunu anlatır.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -677,13 +677,13 @@
    "id": "sz-053",
    "q": "'Gülü seven dikenine katlanır.' atasözünün anlamı hangisidir?",
    "choices": [
-    "Çiçekler güzeldir.",
+    "Bir şeyi isteyen, onun zorluklarına da katlanır.",
     "Güller dikenlidir.",
     "Bahçe işi zordur.",
-    "Bir şeyi isteyen, onun zorluklarına da katlanır.",
+    "Çiçekler güzeldir.",
     "Dikenler zararlıdır."
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Atasözü, istenen şey için zorluğa katlanılacağını anlatır.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -692,12 +692,12 @@
    "q": "'Damlaya damlaya göl olur.' atasözünün anlamı aşağıdakilerden hangisidir?",
    "choices": [
     "Su israfı kötüdür.",
-    "Küçük birikimler zamanla büyük sonuç verir.",
-    "Göller damlalarla dolar, bu yüzden yağmur gerekir.",
     "Su çok değerlidir.",
+    "Göller damlalarla dolar, bu yüzden yağmur gerekir.",
+    "Küçük birikimler zamanla büyük sonuç verir.",
     "Yağmur sevinç getirir."
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Atasözü, küçük şeylerin birikerek büyük sonuç oluşturduğunu anlatır.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -705,13 +705,13 @@
    "id": "sz-055",
    "q": "'Bugünün işini yarına bırakma.' sözüyle en çok vurgulanan değer hangisidir?",
    "choices": [
-    "Zamanı iyi kullanmak",
-    "Sabır",
     "Cömertlik",
+    "Sabır",
+    "Zamanı iyi kullanmak",
     "Misafirperverlik",
     "Dürüstlük"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Söz, işi ertelememeyi, zamanı iyi kullanmayı öğütler.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -719,13 +719,13 @@
    "id": "sz-056",
    "q": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi vardır?",
    "choices": [
-    "Yağmur yağdığı için yollar kaydı.",
+    "Kitabı masaya koydu.",
     "Ali okula gitti.",
     "Hava güzeldi.",
-    "Kitabı masaya koydu.",
+    "Yağmur yağdığı için yollar kaydı.",
     "Dün sinemaya gittik."
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "'Yağdığı için' ifadesi neden bildirir; 'yollar kaydı' sonuçtur.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -734,12 +734,12 @@
    "q": "Bir sayının 5 fazlası 12 ise sayı kaçtır?",
    "choices": [
     "17",
-    "7",
+    "8",
     "5",
     "12",
-    "8"
+    "7"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "x + 5 = 12 ⇒ x = 7.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -776,12 +776,12 @@
    "q": "Bir sınıftaki öğrencilerin tamamı gözlüklüdür. Aslı bu sınıfın öğrencisidir. Buna göre Aslı hakkında kesin olarak ne söylenebilir?",
    "choices": [
     "Gözlüksüzdür.",
-    "Gözlüklüdür.",
-    "Başarılıdır.",
     "Uzundur.",
+    "Başarılıdır.",
+    "Gözlüklüdür.",
     "Öğretmendir."
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Sınıftaki herkes gözlüklü olduğundan Aslı gözlüklüdür.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -791,11 +791,11 @@
    "choices": [
     "Çalışkan olmayan öğrenci yoktur.",
     "Bütün öğrenciler çalışkandır.",
-    "Hiçbir öğrenci çalışkan değildir.",
+    "En az bir çalışkan öğrenci vardır.",
     "Bütün çalışkanlar öğrencidir.",
-    "En az bir çalışkan öğrenci vardır."
+    "Hiçbir öğrenci çalışkan değildir."
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "'Bazı' en az bir anlamına gelir.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -818,12 +818,12 @@
    "q": "Bir sayı dizisi 2, 4, 8, 16, ... şeklinde devam ediyorsa sonraki terim kaçtır?",
    "choices": [
     "18",
-    "24",
+    "32",
     "20",
     "30",
-    "32"
+    "24"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Her terim 2 ile çarpılıyor: 16 × 2 = 32.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -832,12 +832,12 @@
    "q": "Ali, Veli'den iki yaş büyüktür. Veli 10 yaşındaysa Ali kaç yaşındadır?",
    "choices": [
     "11",
-    "8",
+    "12",
     "10",
     "14",
-    "12"
+    "8"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "10 + 2 = 12.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -845,13 +845,13 @@
    "id": "sz-067",
    "q": "'Yalnızca çalışanlar başarılı olur.' önermesine göre hangisi kesinlikle doğrudur?",
    "choices": [
-    "Çalışan başarılı olur.",
     "Başarılı olan çalışmıştır.",
+    "Çalışan başarılı olur.",
     "Başarılı olan çalışmamıştır.",
     "Çalışmayan başarılı olabilir.",
     "Herkes çalışır."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Başarı için çalışmak gerekli olduğundan, başarılı olan çalışmıştır.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -873,13 +873,13 @@
    "id": "sz-069",
    "q": "Bir bidonun yarısı doludur. 5 litre daha eklenince dörtte üçü dolu oluyor. Bidonun hacmi kaç litredir?",
    "choices": [
-    "20",
+    "25",
     "10",
     "15",
-    "25",
+    "20",
     "30"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "3/4 − 1/2 = 1/4 hacim = 5 L ⇒ hacim = 20 L.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -889,11 +889,11 @@
    "choices": [
     "50 TL",
     "55 TL",
-    "65 TL",
+    "60 TL",
     "70 TL",
-    "60 TL"
+    "65 TL"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "80 × 0,75 = 60 TL.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -903,11 +903,11 @@
    "choices": [
     "12",
     "8",
-    "10",
     "15",
+    "10",
     "20"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "3 × 5 = 15 saat.",
    "source": "Paragraf anlama ve sözel mantık"
   },

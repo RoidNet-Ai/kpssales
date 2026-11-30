@@ -63,7 +63,7 @@ class Strings {
       'welcomeTitle': 'KPSS ve ALES için düzenli çalışma',
       'welcomeSub':
           'Konu konu soru bankası, süreli denemeler, hata defteri ve aralıklı tekrar. Her sorunun açıklaması var.',
-      'welcomeB1': 'Özgün sorular, her biri açıklamalı ve kaynaklı',
+      'welcomeB1': 'Sorular, her biri açıklamalı ve kaynaklı',
       'welcomeB2': 'Süreli denemeler ve net hesabı',
       'welcomeB3': 'Hata defteri ve aralıklı tekrar ile eksik konuları kapat',
       'onboardingTitle': 'Hangi sınava hazırlanıyorsun?',
@@ -147,7 +147,7 @@ class Strings {
       // Exam
       'examTitle': 'Deneme sınavı',
       'examSubtitle':
-          'Süreli, sonuçlar en sonda. Sorular özgündür; gerçek sınavın soru sayısı ve süresiyle birebir aynı değildir. Net = doğru − yanlış / 4.',
+          'Süreli, sonuçlar en sonda. Sorular ÖSYM\'den alınmamıştır; gerçek sınavın soru sayısı ve süresiyle birebir aynı değildir. Net = doğru − yanlış / 4.',
       'examQuestions': '{n} soru',
       'examMinutes': '~{n} dk',
       'examAllMixed': 'Tüm konular karışık',
@@ -237,7 +237,7 @@ class Strings {
       // Disclaimer
       'disclaimerTitle': 'Hakkında ve uyarı',
       'disclaimerBody':
-          'Bu uygulamadaki sorular RoidNet tarafından özgün olarak hazırlanmıştır. ÖSYM sorularından alınmamıştır ve resmî sınav soruları değildir. '
+          'Bu uygulamadaki sorular RoidNet tarafından resmî MEB EKPSS materyallerindeki konulara dayanarak yazılmış veya hesaplanarak üretilmiştir. ÖSYM sorularından alınmamıştır ve resmî sınav soruları değildir. '
           'Gerçek sınavda hangi soruların çıkacağını kimse bilemez.\n\n'
           'Uygulama bir başarı veya puan garantisi vermez. Hukuki ve resmî bilgiler zamanla değişebilir; '
           'kesin bilgi için her zaman ÖSYM, mevzuat ve resmî kaynakları kontrol et.\n\n'
@@ -329,7 +329,7 @@ class Strings {
       'pressBackAgain': 'اضغط رجوع مرة أخرى للخروج',
       'welcomeTitle': 'دراسة منتظمة لاختباري \u2066KPSS\u2069 و\u2066ALES\u2069',
       'welcomeSub': 'بنك أسئلة حسب الموضوع، واختبارات تجريبية مؤقتة، ودفتر أخطاء، ومراجعة متباعدة. لكل سؤال شرح.',
-      'welcomeB1': 'أسئلة أصلية، لكل منها شرح ومصدر',
+      'welcomeB1': 'أسئلة لكل منها شرح ومصدر',
       'welcomeB2': 'اختبارات تجريبية مؤقتة وحساب الصافي',
       'welcomeB3': 'سدّ الثغرات بدفتر الأخطاء والمراجعة المتباعدة',
       'onboardingTitle': 'لأي اختبار تستعد؟',
@@ -403,7 +403,7 @@ class Strings {
       'keepGoing': 'تابع',
       'endSession': 'أنهِ الجلسة',
       'examTitle': 'اختبار تجريبي',
-      'examSubtitle': 'مؤقت، والنتائج في النهاية. الأسئلة أصلية؛ وعددها ومدتها ليسا مطابقين تمامًا للاختبار الحقيقي. الصافي = الصحيح − الخطأ ÷ 4.',
+      'examSubtitle': 'مؤقت، والنتائج في النهاية. الأسئلة ليست من ÖSYM؛ وعددها ومدتها ليسا مطابقين تمامًا للاختبار الحقيقي. الصافي = الصحيح − الخطأ ÷ 4.',
       'examQuestions': '{n} سؤال',
       'examMinutes': '~{n} د',
       'examAllMixed': 'كل المواضيع مختلطة',

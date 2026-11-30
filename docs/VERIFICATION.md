@@ -288,3 +288,6 @@ Matematik: 40 computed items (yüzde, EKOK, dizi, denklem, hız), tagged generat
 
 ## Pass 7m
 Matematik: 40 computed items (EBOB, çevre, geometrik dizi, indirim, toplam yaş), tagged generated.
+
+## Release readiness pass
+See docs/RELEASE_READINESS.md: answer slots rebalanced, store/in-app originality claims corrected, screenshots regenerated.

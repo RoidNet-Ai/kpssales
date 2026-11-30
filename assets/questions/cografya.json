@@ -8,10 +8,10 @@
     "Erciyes",
     "Uludağ",
     "Kaçkar Dağı",
-    "Ağrı Dağı",
-    "Süphan Dağı"
+    "Süphan Dağı",
+    "Ağrı Dağı"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "Ağrı Dağı yaklaşık 5137 m yüksekliğiyle Türkiye'nin en yüksek dağıdır. Sönmüş bir volkan dağıdır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · igdir.ktb.gov.tr/TR-55717/agri-dagi.html"
   },
@@ -19,13 +19,13 @@
    "id": "cg-002",
    "q": "Tamamı Türkiye sınırları içinde akan en uzun akarsu hangisidir?",
    "choices": [
-    "Kızılırmak",
+    "Yeşilırmak",
     "Fırat",
     "Sakarya",
-    "Yeşilırmak",
+    "Kızılırmak",
     "Dicle"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Kızılırmak (yaklaşık 1355 km) tamamı Türkiye sınırları içinde akan en uzun akarsudur. Fırat daha uzun olmasına rağmen toprakların bir bölümünü terk eder.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -33,13 +33,13 @@
    "id": "cg-003",
    "q": "Türkiye'nin yüzölçümü bakımından en büyük gölü hangisidir?",
    "choices": [
-    "Van Gölü",
     "Beyşehir Gölü",
+    "Van Gölü",
     "Tuz Gölü",
     "Eğirdir Gölü",
     "Atatürk Barajı Gölü"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Van Gölü, Türkiye'nin en büyük gölüdür. Tektonik kökenli ve sodalı sudur.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr (Coğrafya 10, s.76)"
   },
@@ -49,11 +49,11 @@
    "choices": [
     "Hazar Gölü",
     "Van Gölü",
-    "Tuz Gölü",
     "Beyşehir Gölü",
+    "Tuz Gölü",
     "Burdur Gölü"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Beyşehir Gölü, doğal tatlı su gölleri arasında en büyüğüdür.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · kulturportali.gov.tr (Beyşehir Gölü)"
   },
@@ -62,12 +62,12 @@
    "q": "Türkiye'nin yüzölçümü bakımından en büyük adası hangisidir?",
    "choices": [
     "Bozcaada",
-    "Gökçeada",
+    "Avşa",
     "Marmara Adası",
     "Büyükada",
-    "Avşa"
+    "Gökçeada"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Gökçeada, Türkiye'nin en büyük adasıdır. Çanakkale iline bağlıdır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · igdir.ktb.gov.tr/TR-55717/agri-dagi.html"
   },
@@ -75,13 +75,13 @@
    "id": "cg-007",
    "q": "Aşağıdakilerden hangisi Türkiye'nin matematik konumunun sonuçlarından biridir?",
    "choices": [
-    "Dört mevsimin belirgin yaşanması",
+    "Gece-gündüz süresinin hiç değişmemesi",
     "Ekvator iklim kuşağında olması",
     "Kutup iklimine sahip olması",
     "Yıl boyunca aynı sıcaklığı yaşaması",
-    "Gece-gündüz süresinin hiç değişmemesi"
+    "Dört mevsimin belirgin yaşanması"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Türkiye 36°-42° kuzey enlemleri arasında, ılıman kuşakta yer aldığı için dört mevsim belirgin yaşanır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · orgm.meb.gov.tr"
   },
@@ -90,12 +90,12 @@
    "q": "Dünya'nın eksen eğikliği aşağıdakilerden hangisinin nedenidir?",
    "choices": [
     "Gece ve gündüzün oluşması",
-    "Yer çekiminin değişmesi",
     "Mevsimlerin oluşması",
+    "Yer çekiminin değişmesi",
     "Ayın evrelerinin oluşması",
     "Gel-git olaylarının oluşması"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Dünya'nın ekseni 23°27' eğiktir; bu eğiklik ve Güneş etrafındaki dolanma hareketi mevsimlerin oluşmasına yol açar. Gece-gündüz ise dönme hareketinin sonucudur.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · bilimgenc.tubitak.gov.tr/makale/mevsimler-nasil-olusur"
   },
@@ -103,13 +103,13 @@
    "id": "cg-009",
    "q": "Dünya'nın kendi ekseni etrafında dönme hareketinin sonucu aşağıdakilerden hangisidir?",
    "choices": [
-    "Gece-gündüzün oluşması",
+    "Yılın 365 gün olması",
     "Mevsimlerin oluşması",
     "Gün uzunluklarının yıl içinde değişmesi",
     "Dönencelerin oluşması",
-    "Yılın 365 gün olması"
+    "Gece-gündüzün oluşması"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Dönme hareketi yaklaşık 24 saat sürer; gece-gündüz oluşumu ve yerel saat farkları bu hareketin sonucudur.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · bilimgenc.tubitak.gov.tr/makale/mevsimler-nasil-olusur"
   },
@@ -117,13 +117,13 @@
    "id": "cg-010",
    "q": "Başlangıç meridyeni olarak kabul edilen 0° boylamı hangi şehirden geçer?",
    "choices": [
-    "Paris",
     "Greenwich (Londra)",
+    "Paris",
     "New York",
     "Roma",
     "Berlin"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Uluslararası kabulle başlangıç meridyeni Greenwich'ten geçer. Doğuya doğru yerel saat ilerler.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -145,13 +145,13 @@
    "id": "cg-012",
    "q": "Bir harita üzerinde 4 cm olarak ölçülen uzaklık, haritanın ölçeği 1/500 000 ise gerçekte kaç km'dir?",
    "choices": [
-    "20 km",
-    "2 km",
     "200 km",
+    "2 km",
+    "20 km",
     "5 km",
     "50 km"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "4 cm × 500 000 = 2 000 000 cm = 20 km.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -161,11 +161,11 @@
    "choices": [
     "1,5 cm",
     "150 cm",
-    "15 cm",
+    "5 cm",
     "0,15 cm",
-    "5 cm"
+    "15 cm"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "15 km = 1 500 000 cm; 1 500 000 / 100 000 = 15 cm.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -174,12 +174,12 @@
    "q": "Aşağıdakilerden hangisi Türkiye'de görülen iklim tiplerinden biridir?",
    "choices": [
     "Muson iklimi",
-    "Ekvatoral iklim",
     "Akdeniz iklimi",
+    "Ekvatoral iklim",
     "Savan iklimi",
     "Tundra iklimi"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Türkiye'de Akdeniz, Karadeniz ve karasal iklim görülür. Yazlar sıcak ve kurak, kışlar ılık ve yağışlı olan Akdeniz iklimi kıyılarda etkilidir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · orgm.meb.gov.tr"
   },
@@ -187,13 +187,13 @@
    "id": "cg-015",
    "q": "Yazları sıcak ve kurak, kışları ılık ve yağışlı geçen iklim tipi hangisidir?",
    "choices": [
-    "Karadeniz iklimi",
+    "Akdeniz iklimi",
     "Kutup iklimi",
     "Karasal iklim",
-    "Akdeniz iklimi",
+    "Karadeniz iklimi",
     "Muson iklimi"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Akdeniz iklimi, maki bitki örtüsü, zeytin ve narenciye tarımı ile tanınır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · orgm.meb.gov.tr"
   },
@@ -217,11 +217,11 @@
    "choices": [
     "Ege",
     "Marmara",
-    "İç Anadolu",
+    "Karadeniz (Doğu Karadeniz)",
     "Akdeniz",
-    "Karadeniz (Doğu Karadeniz)"
+    "İç Anadolu"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "Çay, bol ve her mevsim yağış, nemli ve asidik toprak gerektirir; Rize çevresi başta olmak üzere Doğu Karadeniz'de yetişir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · rize.gov.tr/rize-cayi"
   },
@@ -230,12 +230,12 @@
    "q": "Türkiye'de pamuk üretimi en çok hangi bölgede yapılır?",
    "choices": [
     "Doğu Anadolu",
-    "Karadeniz",
     "Ege ve Güneydoğu Anadolu ile Çukurova",
+    "Karadeniz",
     "Marmara",
     "İç Anadolu"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Pamuk, sıcak ve sulama gerektiren bitkidir; Ege, Çukurova ve Güneydoğu Anadolu'da (GAP bölgesi) yoğun yetişir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ticaret.gov.tr"
   },
@@ -243,13 +243,13 @@
    "id": "cg-019",
    "q": "Türkiye'de taş kömürü yatakları en çok hangi ilimiz çevresinde bulunur?",
    "choices": [
-    "Zonguldak",
     "Kütahya",
+    "Zonguldak",
     "Muğla",
     "Sivas",
     "Elazığ"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Taş kömürü havzası Zonguldak çevresindedir. Linyit ise Soma, Tunçbilek, Afşin-Elbistan gibi bölgelerde çıkarılır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · taskomuru.gov.tr/ttk/taskomuru-uretimi"
   },
@@ -260,10 +260,10 @@
     "Uranyum",
     "Petrol",
     "Doğal gaz",
-    "Bor",
-    "Elmas"
+    "Elmas",
+    "Bor"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "Türkiye, dünyanın en büyük bor rezervlerine sahiptir; en önemli yatakları Eskişehir, Balıkesir, Kütahya'dadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · sbb.gov.tr"
   },
@@ -272,12 +272,12 @@
    "q": "Aşağıdakilerden hangisi Türkiye'nin fay hatlarından biridir?",
    "choices": [
     "Orta Atlantik Sırtı",
-    "Kuzey Anadolu Fay Hattı",
     "Andlar Fay Hattı",
+    "Kuzey Anadolu Fay Hattı",
     "San Andreas Fay Hattı",
     "Himalaya Fay Hattı"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Kuzey Anadolu Fay Hattı (KAF) ve Doğu Anadolu Fay Hattı (DAF) Türkiye'nin başlıca aktif fay hatlarındandır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · mta.gov.tr"
   },
@@ -285,13 +285,13 @@
    "id": "cg-022",
    "q": "Aşağıdakilerden hangisi iç kuvvetlerin (endojen) sonucu oluşan bir yer şeklidir?",
    "choices": [
-    "Volkan konisi",
+    "Dune (kum tepesi)",
     "Delta",
     "Plaj",
-    "Dune (kum tepesi)",
+    "Volkan konisi",
     "Falez"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Volkanizma, deprem ve kıvrılma iç kuvvet olaylarıdır. Delta ve kum tepesi gibi şekiller dış kuvvetlerin ürünüdür.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -314,12 +314,12 @@
    "q": "Aşağıdakilerden hangisi karstik arazilerde görülen bir yer şeklidir?",
    "choices": [
     "Barkan",
-    "Lapya",
-    "Delta",
     "Moren",
+    "Delta",
+    "Lapya",
     "Çığ"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Lapya, dolin, uvala, polye, mağara ve sarkıt-dikit karstik şekillerdir. Türkiye'de Toros Dağları'nda yaygındır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · services.tubitak.gov.tr"
   },
@@ -327,13 +327,13 @@
    "id": "cg-025",
    "q": "Türkiye'de nüfus yoğunluğunun en yüksek olduğu bölge aşağıdakilerden hangisidir?",
    "choices": [
-    "Akdeniz",
+    "Marmara",
     "Doğu Anadolu",
     "İç Anadolu",
-    "Marmara",
+    "Akdeniz",
     "Karadeniz"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Marmara Bölgesi, sanayi, ticaret ve göç nedeniyle en yoğun nüfuslu bölgedir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · icisleri.gov.tr/turkiyenin-nufus-haritasi-10072021"
   },
@@ -343,11 +343,11 @@
    "choices": [
     "Ege Bölgesi",
     "Güneydoğu Anadolu Bölgesi",
-    "Karadeniz Bölgesi",
+    "Trakya Bölgesi",
     "Marmara Bölgesi",
-    "Trakya Bölgesi"
+    "Karadeniz Bölgesi"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "Türkiye'nin 7 coğrafi bölgesi: Marmara, Ege, Akdeniz, Karadeniz, İç Anadolu, Doğu Anadolu ve Güneydoğu Anadolu'dur. Trakya, Marmara Bölgesi'nin bir parçasıdır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · megep.meb.gov.tr"
   },
@@ -355,13 +355,13 @@
    "id": "cg-027",
    "q": "GAP (Güneydoğu Anadolu Projesi) hangi iki nehir havzasını kapsar?",
    "choices": [
-    "Kızılırmak ve Yeşilırmak",
     "Dicle ve Fırat",
+    "Kızılırmak ve Yeşilırmak",
     "Sakarya ve Gediz",
     "Büyük Menderes ve Küçük Menderes",
     "Seyhan ve Ceyhan"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "GAP, Fırat ve Dicle havzalarındaki sulama ve enerji projelerini kapsar; Atatürk Barajı ve Şanlıurfa tüneli parçalarıdır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · gap.gov.tr/kategori/gap-hakkinda"
   },
@@ -384,12 +384,12 @@
    "q": "Her 100 metre yükseldikçe sıcaklık ortalama kaç °C azalır?",
    "choices": [
     "0,1",
-    "0,5 - 0,6",
     "3",
+    "0,5 - 0,6",
     "10",
     "1,5"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Troposferde ortalama olarak her 100 m yükseltide sıcaklık 0,5-0,6 °C düşer (yaklaşık 6 °C/km).",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -399,11 +399,11 @@
    "choices": [
     "Ölçek",
     "Enlem",
-    "Boylam",
+    "Rakım (yükselti)",
     "Eğim",
-    "Rakım (yükselti)"
+    "Boylam"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "Rakım, bir yerin deniz seviyesine göre yüksekliğidir. Haritalarda izohips (eş yükselti) eğrileriyle gösterilir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · kudaka.gov.tr"
   },
@@ -412,12 +412,12 @@
    "q": "Haritalarda aynı yükseltideki noktaları birleştiren eğrilere ne ad verilir?",
    "choices": [
     "İzoterm",
-    "İzohiyet",
-    "İzobar",
     "İzohips",
+    "İzobar",
+    "İzohiyet",
     "İzobat"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "İzohips: eş yükselti eğrisi, izobar: eş basınç, izoterm: eş sıcaklık, izohiyet: eş yağış, izobat: eş derinlik eğrisidir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr/panel/panel/EKitapUygulamaGoster.aspx"
   },
@@ -426,12 +426,12 @@
    "q": "Dönenceler (Yengeç ve Oğlak) hangi enlem derecesinde bulunur?",
    "choices": [
     "30°",
-    "23° 27'",
+    "0°",
     "45°",
     "66° 33'",
-    "0°"
+    "23° 27'"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Yengeç Dönencesi 23°27' kuzey, Oğlak Dönencesi 23°27' güney enlemindedir. Güneş ışınları yılın belli günlerinde buralara dik gelir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · sozluk.gov.tr/kelime/yengeç dönencesi"
   },
@@ -439,13 +439,13 @@
    "id": "cg-034",
    "q": "Güneş ışınlarının Yengeç Dönencesi'ne dik geldiği tarih aşağıdakilerden hangisidir?",
    "choices": [
-    "21 Mart",
+    "21 Haziran",
     "21 Ocak",
     "23 Eylül",
     "22 Aralık",
-    "21 Haziran"
+    "21 Mart"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "21 Haziran'da Kuzey Yarım Küre'de yaz gün dönümüdür; ışınlar Yengeç Dönencesi'ne dik gelir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · sozluk.gov.tr/kelime/yengeç dönencesi"
   },
@@ -453,13 +453,13 @@
    "id": "cg-036",
    "q": "Dünya'nın en yüksek dağı olan Everest hangi sıradağlar üzerindedir?",
    "choices": [
-    "Alpler",
     "Himalayalar",
+    "Alpler",
     "Andlar",
     "Kayalık Dağlar",
     "Toroslar"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Everest (yaklaşık 8849 m) Himalayalar'da yer alır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · islamansiklopedisi.org.tr/asya"
   },
@@ -469,11 +469,11 @@
    "choices": [
     "Bulgaristan",
     "Gürcistan",
-    "Romanya",
+    "İran",
     "Azerbaycan (Nahçıvan sınırı ile)",
-    "İran"
+    "Romanya"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "Türkiye'nin komşuları: Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran, Irak, Suriye. Romanya komşu değildir, Karadeniz üzerinden deniz komşusudur.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · meslek.meb.gov.tr"
   },
@@ -481,13 +481,13 @@
    "id": "cg-038",
    "q": "Aşağıdakilerden hangisi Türkiye'nin bir barajı değildir?",
    "choices": [
-    "Aswan",
+    "Hirfanlı",
     "Atatürk",
     "Karakaya",
     "Keban",
-    "Hirfanlı"
+    "Aswan"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Aswan Barajı Mısır'dadır. Keban, Atatürk, Karakaya (Fırat) ve Hirfanlı (Kızılırmak) Türkiye'dedir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · islamansiklopedisi.org.tr/asvan"
   },
@@ -497,11 +497,11 @@
    "choices": [
     "Fırat Havzası",
     "Karadeniz Havzası",
-    "Konya Kapalı Havzası",
+    "Dicle Havzası",
     "Ege Havzası",
-    "Dicle Havzası"
+    "Konya Kapalı Havzası"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "Konya, Van ve Burdur gibi kapalı havzalarda akarsular denize ulaşamaz, göllerde ya da topraklarda biter.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · tarimorman.gov.tr"
   },
@@ -512,10 +512,10 @@
     "Hazar Denizi ile Karadeniz",
     "Marmara Denizi ile Ege Denizi",
     "Ege Denizi ile Akdeniz",
-    "Akdeniz ile Karadeniz",
-    "Karadeniz ile Marmara Denizi"
+    "Karadeniz ile Marmara Denizi",
+    "Akdeniz ile Karadeniz"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "İstanbul Boğazı Karadeniz'i Marmara Denizi'ne, Çanakkale Boğazı ise Marmara Denizi'ni Ege Denizi'ne bağlar.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · bilimcocuk.tubitak.gov.tr"
   },
@@ -538,12 +538,12 @@
    "q": "Türkiye hangi iki kıtada toprağa sahiptir?",
    "choices": [
     "Yalnızca Asya",
-    "Asya ve Afrika",
-    "Avrupa ve Afrika",
     "Asya ve Avrupa",
+    "Avrupa ve Afrika",
+    "Asya ve Afrika",
     "Yalnızca Avrupa"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Türkiye'nin büyük bölümü Asya'da, Trakya kısmı Avrupa'dadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · stuttgartegitim.meb.gov.tr"
   },
@@ -553,11 +553,11 @@
    "choices": [
     "Pamuk",
     "Zeytin",
-    "Çay",
+    "Antep fıstığı",
     "Muz",
-    "Antep fıstığı"
+    "Çay"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "Çay, Doğu Karadeniz'in nemli ve ılık iklimi nedeniyle yetiştirilir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · rize.gov.tr/rize-cayi"
   },
@@ -566,12 +566,12 @@
    "q": "Türkiye'de pamuk yetiştiriciliği en çok hangi bölgede yapılır (Çukurova ve Güneydoğu Anadolu birlikte)?",
    "choices": [
     "Karadeniz",
-    "Akdeniz ve Güneydoğu Anadolu",
+    "Marmara",
     "İç Anadolu",
     "Doğu Anadolu",
-    "Marmara"
+    "Akdeniz ve Güneydoğu Anadolu"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Pamuk, sıcak ve sulanabilen Çukurova ile Güneydoğu Anadolu'da yoğun yetiştirilir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ticaret.gov.tr"
   },
@@ -593,13 +593,13 @@
    "id": "cg-049",
    "q": "Ekvator'un enlem değeri kaçtır?",
    "choices": [
-    "0°",
     "23° 27'",
+    "0°",
     "45°",
     "66° 33'",
     "90°"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Ekvator 0° enlem dairesidir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · sozluk.gov.tr/kelime/yengeç dönencesi"
   },
@@ -622,12 +622,12 @@
    "q": "Türkiye'nin yüzölçümü en büyük ili hangisidir?",
    "choices": [
     "Sivas",
-    "Ankara",
+    "Konya",
     "Erzurum",
     "Van",
-    "Konya"
+    "Ankara"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Yüzölçümü bakımından en büyük il Konya'dır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · konyadayatirim.gov.tr/konya/cografi-durum-ve-ulasim"
   },
@@ -636,12 +636,12 @@
    "q": "Türkiye'nin tuz ihtiyacının yaklaşık %40'ının karşılandığı göl hangisidir?",
    "choices": [
     "Van Gölü",
-    "Tuz Gölü",
-    "Beyşehir Gölü",
     "Eğirdir Gölü",
+    "Beyşehir Gölü",
+    "Tuz Gölü",
     "Burdur Gölü"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Türkiye'nin tuz ihtiyacının yaklaşık %40'ı Tuz Gölü'nden sağlanır (Aksaray Valiliği).",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · aksaray.gov.tr/tuz-golu-ve-flamingolar"
   },
@@ -651,11 +651,11 @@
    "choices": [
     "Karadeniz",
     "Pasifik",
-    "Atlas Okyanusu",
+    "Marmara Denizi",
     "Hint Okyanusu",
-    "Marmara Denizi"
+    "Atlas Okyanusu"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "Marmara Denizi, Türkiye sınırları içinde kalan bir iç denizdir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · marmara.gov.tr/tr/marmara-denizi"
   },
@@ -663,13 +663,13 @@
    "id": "cg-056",
    "q": "Türkiye'de Doğu Karadeniz'de yetiştirilen fındığın üretimde dünyada Türkiye'nin sırası nedir?",
    "choices": [
-    "Birinci",
+    "Onuncu",
     "Üçüncü",
     "Beşinci",
-    "Onuncu",
+    "Birinci",
     "Yirminci"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Türkiye, dünya fındık üretiminin büyük bölümünü karşılayarak birinci sıradadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · arastirma.tarimorman.gov.tr"
   },
@@ -679,11 +679,11 @@
    "choices": [
     "Doğu Yarımküre",
     "Güney Yarımküre",
-    "Kuzey Yarımküre",
     "Batı Yarımküre",
+    "Kuzey Yarımküre",
     "Orta Yarımküre"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Ekvator'un kuzeyi Kuzey Yarımküre'dir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · sozluk.gov.tr/kelime/yengeç dönencesi"
   },
@@ -705,13 +705,13 @@
    "id": "cg-060",
    "q": "Türkiye'nin kuzey komşusu denizi hangisidir?",
    "choices": [
-    "Karadeniz",
+    "Kızıldeniz",
     "Ege Denizi",
     "Akdeniz",
     "Marmara",
-    "Kızıldeniz"
+    "Karadeniz"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Karadeniz Türkiye'nin kuzeyinde yer alır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · meslek.meb.gov.tr"
   },
@@ -719,13 +719,13 @@
    "id": "cg-061",
    "q": "Türkiye'nin en batı ucu hangi ildedir?",
    "choices": [
-    "Çanakkale",
-    "Edirne",
     "Muğla",
+    "Edirne",
+    "Çanakkale",
     "İzmir",
     "Hatay"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Türkiye'nin en batı noktası Çanakkale'nin Gökçeada'sındadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · islamansiklopedisi.org.tr/turkiye"
   },
@@ -733,13 +733,13 @@
    "id": "cg-062",
    "q": "Aşağıdakilerden hangisi Türkiye'nin yenilenebilir enerji kaynaklarından biridir?",
    "choices": [
-    "Güneş",
-    "Kömür",
     "Petrol",
+    "Kömür",
+    "Güneş",
     "Doğalgaz",
     "Uranyum"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Güneş enerjisi yenilenebilir enerji kaynağıdır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · cevreselgostergeler.csb.gov.tr"
   },
@@ -747,13 +747,13 @@
    "id": "cg-063",
    "q": "Türkiye'nin en büyük barajı olarak bilinen Atatürk Barajı hangi nehir üzerindedir?",
    "choices": [
-    "Dicle",
     "Fırat",
+    "Dicle",
     "Kızılırmak",
     "Sakarya",
     "Seyhan"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Atatürk Barajı Fırat Nehri üzerindedir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · suski.gov.tr/sayfa/ataturk-baraji"
   },
@@ -775,13 +775,13 @@
    "id": "cg-065",
    "q": "Aşağıdakilerden hangisi Ege Bölgesi'nde yer alan bir ildir?",
    "choices": [
-    "Aydın",
     "Rize",
+    "Aydın",
     "Erzurum",
     "Kayseri",
     "Mardin"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Aydın Ege Bölgesi'ndedir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · megep.meb.gov.tr"
   },
@@ -790,12 +790,12 @@
    "q": "Zeytin yetiştiriciliği en yoğun hangi bölgede yapılır?",
    "choices": [
     "İç Anadolu",
-    "Karadeniz",
-    "Doğu Anadolu",
     "Ege",
+    "Doğu Anadolu",
+    "Karadeniz",
     "Güneydoğu Anadolu"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Zeytin, Akdeniz ikliminin görüldüğü Ege kıyılarında yoğun yetiştirilir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ansiklopedi.tubitak.gov.tr/ansiklopedi/turkiye_cografyasi"
   },
@@ -804,12 +804,12 @@
    "q": "İç Anadolu Bölgesi'nde en çok yetiştirilen tarım ürünü hangisidir?",
    "choices": [
     "Pamuk",
-    "Çay",
-    "Muz",
     "Buğday",
+    "Muz",
+    "Çay",
     "Fındık"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "İç Anadolu, karasal iklim nedeniyle tahıl (özellikle buğday) tarımı için uygundur.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ansiklopedi.tubitak.gov.tr/ansiklopedi/turkiye_cografyasi"
   },
@@ -819,11 +819,11 @@
    "choices": [
     "Karadeniz ve Ege",
     "Ege ve Akdeniz",
-    "Karadeniz ve Marmara",
     "Marmara ve Akdeniz",
+    "Karadeniz ve Marmara",
     "Hazar ve Karadeniz"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "İstanbul Boğazı Karadeniz ile Marmara Denizi arasındadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · bilimcocuk.tubitak.gov.tr"
   },
@@ -832,12 +832,12 @@
    "q": "Aşağıdakilerden hangisi Türkiye'nin akarsularından biridir?",
    "choices": [
     "Ren",
-    "Meriç",
     "Ganj",
+    "Meriç",
     "Volga",
     "Seine"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Meriç, Trakya'da Türkiye ile Yunanistan sınırında akar.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · suen.gov.tr"
   },
@@ -848,10 +848,10 @@
     "Baykal",
     "Titicaca",
     "Victoria",
-    "Beyşehir",
-    "Ontario"
+    "Ontario",
+    "Beyşehir"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "Beyşehir Gölü, Türkiye'nin tatlı su gölleri arasındadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -859,13 +859,13 @@
    "id": "cg-071",
    "q": "Aşağıdakilerden hangisi Türkiye'de Akdeniz Bölgesi'nde yer alır?",
    "choices": [
-    "Erzurum",
-    "Samsun",
     "Antalya",
+    "Samsun",
+    "Erzurum",
     "Denizli",
     "Bursa"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Antalya Akdeniz Bölgesi'ndedir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · megep.meb.gov.tr"
   },
@@ -874,12 +874,12 @@
    "q": "Aşağıdakilerden hangisi Marmara Bölgesi'nde yer alır?",
    "choices": [
     "Erzurum",
-    "Rize",
+    "Tekirdağ",
     "Mersin",
     "Aydın",
-    "Tekirdağ"
+    "Rize"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Tekirdağ Marmara Bölgesi'ndedir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · megep.meb.gov.tr"
   },
@@ -915,13 +915,13 @@
    "id": "cg-075",
    "q": "Aşağıdakilerden hangisi Doğu Anadolu Bölgesi'nde yer alır?",
    "choices": [
-    "Antalya",
-    "Konya",
     "Erzurum",
+    "Konya",
+    "Antalya",
     "İzmir",
     "Edirne"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Erzurum Doğu Anadolu Bölgesi'ndedir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · megep.meb.gov.tr"
   },
@@ -931,11 +931,11 @@
    "choices": [
     "Afrika",
     "Avrupa",
-    "Antarktika",
+    "Okyanusya (Avustralya)",
     "Güney Amerika",
-    "Okyanusya (Avustralya)"
+    "Antarktika"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "Avustralya/Okyanusya yüzölçümü bakımından en küçük kıtadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ticaret.gov.tr (Avustralya Ülke Profili 2026)"
   },
@@ -944,12 +944,12 @@
    "q": "Aşağıdaki ülkelerden hangisi Asya kıtasındadır?",
    "choices": [
     "Fransa",
-    "Japonya",
+    "Kanada",
     "Brezilya",
     "Mısır",
-    "Kanada"
+    "Japonya"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Japonya Asya'dadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · bilimcocuk.tubitak.gov.tr"
   },
@@ -958,12 +958,12 @@
    "q": "Aşağıdaki ülkelerden hangisi Avrupa'dadır?",
    "choices": [
     "Kenya",
-    "Hindistan",
+    "Almanya",
     "Çin",
     "Peru",
-    "Almanya"
+    "Hindistan"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Almanya Avrupa'dadır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · bilimcocuk.tubitak.gov.tr"
   },
@@ -971,13 +971,13 @@
    "id": "cg-081",
    "q": "Dünya'nın kendi ekseni etrafında dönmesinin sonucu hangisidir?",
    "choices": [
-    "Gece ve gündüzün oluşması",
-    "Mevsimlerin oluşması",
     "Yılın 365 gün olması",
+    "Mevsimlerin oluşması",
+    "Gece ve gündüzün oluşması",
     "Dönenceler",
     "Ekvator'un uzunluğu"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Dünya'nın günlük hareketi (kendi çevresinde dönme) gece-gündüzü oluşturur.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · bilimgenc.tubitak.gov.tr/makale/mevsimler-nasil-olusur"
   },
@@ -1015,11 +1015,11 @@
    "choices": [
     "365 gün",
     "12 saat",
-    "30 gün",
     "24 saat",
+    "30 gün",
     "1 saat"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Bir günlük dönüş süresi yaklaşık 24 saattir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · bilimgenc.tubitak.gov.tr/makale/mevsimler-nasil-olusur"
   },
@@ -1041,13 +1041,13 @@
    "id": "cg-086",
    "q": "Türkiye'nin yerel saat farkı doğu-batı arasında yaklaşık kaç dakikadır?",
    "choices": [
-    "10",
+    "76",
     "20",
     "40",
     "120",
-    "76"
+    "10"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "19° boylam farkı × 4 dakika = 76 dakika.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · orgm.meb.gov.tr"
   },
@@ -1057,11 +1057,11 @@
    "choices": [
     "Yükselti farkı",
     "Enlem farkı",
-    "Yerel saat farkı",
     "İklim farkı",
+    "Yerel saat farkı",
     "Uzaklık farkı"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Aynı boylamdaki yerlerin yerel saati aynıdır.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -1071,11 +1071,11 @@
    "choices": [
     "1000",
     "10",
-    "100",
+    "1",
     "0,1",
-    "1"
+    "100"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "1 cm × 100.000 = 100.000 cm = 1 km.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -1083,13 +1083,13 @@
    "id": "cg-089",
    "q": "Bir haritada iki şehir arası 5 cm, ölçek 1/1.000.000 ise gerçek mesafe kaç km'dir?",
    "choices": [
-    "50",
-    "5",
     "500",
+    "5",
+    "50",
     "0,5",
     "5000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "5 cm × 1.000.000 = 5.000.000 cm = 50 km.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -1098,12 +1098,12 @@
    "q": "Harita ölçeği küçüldükçe (payda büyüdükçe) ne olur?",
    "choices": [
     "Harita büyür",
-    "Ayrıntı artar",
-    "Alan daralır",
     "Gösterilen alan genişler, ayrıntı azalır",
+    "Alan daralır",
+    "Ayrıntı artar",
     "Değişmez"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Küçük ölçekli haritalarda geniş alan az ayrıntıyla gösterilir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · ogmmateryal.eba.gov.tr"
   },
@@ -1125,13 +1125,13 @@
    "id": "cg-092",
    "q": "İzoterm eğrileri neyi gösterir?",
    "choices": [
-    "Eşit yükselti",
     "Eşit sıcaklık noktalarını",
+    "Eşit yükselti",
     "Eşit basınç",
     "Eşit yağış",
     "Eşit nem"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "İzoterm eş sıcaklık eğrisidir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · megep.meb.gov.tr"
   },
@@ -1140,12 +1140,12 @@
    "q": "İzobar eğrileri neyi gösterir?",
    "choices": [
     "Eşit yağış",
-    "Eşit sıcaklık",
     "Eşit basınç noktalarını",
+    "Eşit sıcaklık",
     "Eşit derinlik",
     "Eşit nüfus"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "İzobar eş basınç eğrisidir.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · megep.meb.gov.tr"
   },
@@ -1169,11 +1169,11 @@
    "choices": [
     "Her mevsim kurak",
     "Her mevsim yağışlı",
-    "Yazlar serin, kışlar ılık",
     "Yazlar sıcak, kışlar soğuk ve kar yağışlı",
+    "Yazlar serin, kışlar ılık",
     "Yazları yağışlı"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Karasal iklimde yaz-kış sıcaklık farkı büyüktür.",
    "source": "Coğrafya müfredatı (Türkiye ve dünya coğrafyası) · orgm.meb.gov.tr"
   },
@@ -1212,10 +1212,10 @@
     "Çanakkale Boğazı ve Cebelitarık",
     "İstanbul Boğazı ve Süveyş Kanalı",
     "Kerç ve Basra",
-    "İstanbul ve Çanakkale boğazları",
-    "Bering ve Hürmüz"
+    "Bering ve Hürmüz",
+    "İstanbul ve Çanakkale boğazları"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "Marmara Denizi, İstanbul Boğazı ile Çanakkale Boğazı arasında yer alır.",
    "source": "Resmi kurum sayfası · ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page75.html"
   },
@@ -1224,12 +1224,12 @@
    "q": "Uludağ hangi ilimizin sınırları içindedir?",
    "choices": [
     "Sakarya",
-    "Bursa",
     "Kütahya",
+    "Bursa",
     "Balıkesir",
     "Bilecik"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Uludağ Bursa ilinde yer alır.",
    "source": "Resmi kurum sayfası · osmangazi.gov.tr/uludag"
   },
@@ -1240,10 +1240,10 @@
     "Ege Bölgesi",
     "İç Anadolu Bölgesi",
     "Akdeniz Bölgesi",
-    "Karadeniz Bölgesi",
-    "Marmara Bölgesi"
+    "Marmara Bölgesi",
+    "Karadeniz Bölgesi"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "Kaçkar Dağları Doğu Karadeniz Dağları'nın bir parçasıdır.",
    "source": "Resmi kurum sayfası · artvin.gov.tr/cografi-durum"
   },
@@ -1253,11 +1253,11 @@
    "choices": [
     "Sakarya",
     "Seyhan",
-    "Fırat",
+    "Kızılırmak",
     "Dicle",
-    "Kızılırmak"
+    "Fırat"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "Atatürk Barajı Fırat Nehri üzerindedir.",
    "source": "Resmi kurum sayfası · suski.gov.tr/sayfa/ataturk-baraji"
   },
@@ -1265,13 +1265,13 @@
    "id": "cg-104",
    "q": "Meriç Nehri Türkiye'nin hangi bölgesinde yer alır?",
    "choices": [
-    "Marmara Bölgesi (Trakya)",
     "İç Anadolu Bölgesi",
+    "Marmara Bölgesi (Trakya)",
     "Ege Bölgesi",
     "Akdeniz Bölgesi",
     "Karadeniz Bölgesi"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Meriç Nehri Trakya'da, Türkiye-Bulgaristan-Yunanistan sınırında akar ve Ege Denizi'ne dökülür.",
    "source": "Resmi kurum sayfası · meric.gov.tr/meric-nehri"
   },
@@ -1279,13 +1279,13 @@
    "id": "cg-105",
    "q": "Süphan Dağı hangi ilimizdedir?",
    "choices": [
-    "Bitlis",
+    "Erzurum",
     "Ağrı",
     "Van",
     "Muş",
-    "Erzurum"
+    "Bitlis"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Süphan Dağı Bitlis ilinde yer alan volkanik bir dağdır.",
    "source": "Resmi kurum sayfası · adilcevaz.gov.tr/adilcevazin-cografi-yapisi"
   },
@@ -1296,10 +1296,10 @@
     "Yeşilırmak",
     "Sakarya",
     "Kızılırmak",
-    "Gediz",
-    "Fırat"
+    "Fırat",
+    "Gediz"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "Fırat Türkiye'den doğar ve Suriye ile Irak üzerinden Basra Körfezi'ne ulaşır.",
    "source": "Resmi kurum sayfası · islamansiklopedisi.org.tr/firat"
   },
@@ -1307,13 +1307,13 @@
    "id": "cg-108",
    "q": "Van Gölü'nden sonra Türkiye'nin en büyük ikinci gölü hangisidir?",
    "choices": [
-    "Tuz Gölü",
     "Burdur Gölü",
+    "Tuz Gölü",
     "Eğirdir Gölü",
     "İznik Gölü",
     "Beyşehir Gölü"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Tuz Gölü, Van Gölü'nden sonra ikinci büyük göldür.",
    "source": "Resmi kurum sayfası · kvmgm.ktb.gov.tr/TR-51375/tuz-golu-ozel-cevre-koruma-alani.html"
   },
@@ -1322,12 +1322,12 @@
    "q": "Ağrı Dağı'nın doğu yüzeyinde yer alan, Türk, İran ve Ermenistan sınır bölgesindeki komşu volkan konisi olan Küçük Ağrı Dağı'nın yüksekliği kaç metredir?",
    "choices": [
     "4058 m",
-    "2918 m",
     "3896 m",
+    "2918 m",
     "4421 m",
     "3125 m"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Kültür ve Turizm Bakanlığı Iğdır sayfası: Büyük Ağrı 5137 m, Küçük Ağrı Dağı 3896 m yüksekliğindedir.",
    "source": "Resmi kurum sayfası · igdir.ktb.gov.tr/TR-55717/agri-dagi.html"
   },
@@ -1335,13 +1335,13 @@
    "id": "cg-110",
    "q": "Türkiye'nin Akdeniz kıyı uzunluğu MEB 10. sınıf coğrafya ders materyaline göre yaklaşık kaç kilometredir?",
    "choices": [
-    "1577 km",
     "2013 km",
+    "1577 km",
     "1824 km",
     "946 km",
     "1250 km"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EBA 10. sınıf coğrafya materyali: Türkiye'nin Akdeniz'de yaklaşık 1577 km'lik kıyı uzunluğu vardır.",
    "source": "MEB EBA 10. sınıf coğrafya · ogmmateryal.eba.gov.tr"
   },
@@ -1364,12 +1364,12 @@
    "q": "T.C. Ticaret Bakanlığı sayfasına göre Türkiye'nin kaç komşu ülkesi vardır?",
    "choices": [
     "10",
-    "8",
     "6",
+    "8",
     "9",
     "7"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Ticaret Bakanlığı gümrük sayfası: Türkiye'nin sekiz komşu ülkesi vardır.",
    "source": "Resmi kurum sayfası · trade.gov.tr (Customs Offices SSS)"
   },
@@ -1391,13 +1391,13 @@
    "id": "cg-114",
    "q": "Meteoroloji Genel Müdürlüğü verilerine göre 2025 su yılında il geneli yağışın en az olduğu il hangisidir?",
    "choices": [
-    "Konya",
     "Şanlıurfa",
+    "Konya",
     "Aksaray",
     "Iğdır",
     "Karaman"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı haberi: en az yağış 182,8 mm ile Şanlıurfa'da ölçüldü. Bu, o su yılına özgü bir veridir.",
    "source": "Resmi kurum sayfası · csb.gov.tr (2025 su yılı yağış)"
   },
@@ -1406,12 +1406,12 @@
    "q": "Kızılırmak, Sivas'ın hangi ilçesindeki Kızıldağ'dan doğar?",
    "choices": [
     "Şarkışla",
-    "İmranlı",
+    "Suşehri",
     "Zara",
     "Gürün",
-    "Suşehri"
+    "İmranlı"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Samsun Valiliği sayfası: Kızılırmak, Sivas'ın İmranlı ilçesinde 3.000 m yükseklikteki Kızıldağ'dan doğar.",
    "source": "Resmi kurum sayfası · samsun.gov.tr/kizilirmak-deltasi-kus-cenneti-ve-mandacilik1"
   },
@@ -1419,13 +1419,13 @@
    "id": "cg-116",
    "q": "Kızılırmak'ın Karadeniz'e döküldüğü yerde oluşturduğu delta hangi ilin sınırlarında yer alır?",
    "choices": [
-    "Samsun",
+    "Ordu",
     "Sinop",
     "Zonguldak",
-    "Ordu",
+    "Samsun",
     "Kastamonu"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Çevre Şehircilik İl Müdürlüğü: Nehir, Samsun il sınırlarında yer alan Kızılırmak Deltası'nı oluşturur (Bafra ilçesi).",
    "source": "Resmi kurum sayfası · samsun.csb.gov.tr (Kızılırmak Deltası)"
   },
@@ -1435,11 +1435,11 @@
    "choices": [
     "730 km",
     "950 km",
-    "1.355 km",
+    "2.200 km",
     "1.810 km",
-    "2.200 km"
+    "1.355 km"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "Samsun Valiliği ve Samsun Çevre Şehircilik İl Müdürlüğü sayfaları: Kızılırmak 1.355 km'dir.",
    "source": "Resmi kurum sayfası · samsun.gov.tr / samsun.csb.gov.tr"
   },
@@ -1462,12 +1462,12 @@
    "q": "Atatürk Barajı ve HES'in açılışı hangi tarihte yapılmıştır?",
    "choices": [
     "30 Ağustos 1995",
-    "25 Temmuz 1992",
+    "19 Mayıs 1990",
     "25 Temmuz 2000",
     "29 Ekim 1983",
-    "19 Mayıs 1990"
+    "25 Temmuz 1992"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "DSİ haberi: Atatürk Barajı 25 Temmuz 1992'de düzenlenen merasimle açılmıştır.",
    "source": "Resmi kurum sayfası · dsi.gov.tr/Haber/Detay/13076"
   },
@@ -1491,11 +1491,11 @@
    "choices": [
     "6",
     "3",
-    "4",
     "5",
+    "4",
     "7"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MGM Türkiye İklim Sınıflandırması: Türkiye 5 temel iklim bölgesine ayrılmıştır.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
   },
@@ -1503,13 +1503,13 @@
    "id": "cg-122",
    "q": "Karadeniz kıyıları boyunca iklimin en belirgin özelliği hangisidir?",
    "choices": [
-    "Yaz kuraklığının uzun sürmesi",
+    "Bütün mevsimlerin yağışlı olması",
     "Yıllık yağışın 350 mm'nin altında kalması",
     "Kışın yağışın hiç görülmemesi",
     "Gece-gündüz sıcaklık farkının çok yüksek olması",
-    "Bütün mevsimlerin yağışlı olması"
+    "Yaz kuraklığının uzun sürmesi"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MGM Türkiye İklim Sınıflandırması: Karadeniz kıyıları boyunca bütün mevsimler yağışlıdır; yağışların çoğu sonbahar ve kış mevsiminde düşer.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
   },
@@ -1517,13 +1517,13 @@
    "id": "cg-123",
    "q": "MGM sayfasına göre Rize ve Hopa'da yıllık yağış en fazla kaç mm'ye kadar çıkar?",
    "choices": [
-    "1000 mm",
+    "2200 mm",
     "1500 mm",
     "600 mm",
     "3000 mm",
-    "2200 mm"
+    "1000 mm"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MGM Türkiye İklim Sınıflandırması: Yıllık yağış doğu ve batı kıyılarında 1000 mm'nin üzerindedir; Rize ve Hopa'da 2200 mm'ye kadar çıkar.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
   },
@@ -1532,12 +1532,12 @@
    "q": "Step ikliminin en belirgin özelliği hangisidir?",
    "choices": [
     "Yaz yağışlarının yıllık yağışın yarısını oluşturması",
-    "Kışların ılık geçmesi",
     "Gece ile gündüz arasındaki sıcaklık farkının yüksek olması",
+    "Kışların ılık geçmesi",
     "Her mevsim bol yağış alması",
     "Yıllık ortalama sıcaklığın 20°C'yi aşması"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MGM Türkiye İklim Sınıflandırması: Step ikliminin en belirgin özelliği gece ile gündüz arasındaki sıcaklık farkının yüksek olmasıdır.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
   },
@@ -1545,13 +1545,13 @@
    "id": "cg-125",
    "q": "MGM sınıflandırmasında Marmara Bölgesi'nin Karadeniz sahil kesimi dışındaki bölümünü etkileyen iklim tipi hangisidir?",
    "choices": [
-    "Yarı-nemli Marmara iklimi",
+    "Karadeniz iklimi",
     "Nemli Akdeniz iklimi",
     "Yarı-kurak Güneydoğu Anadolu iklimi",
-    "Karadeniz iklimi",
+    "Yarı-nemli Marmara iklimi",
     "Karasal Doğu Anadolu iklimi"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MGM Türkiye İklim Sınıflandırması: Yarı-nemli Marmara iklimi, Karadeniz sahil kesimi hariç bütün Marmara Bölgesi'ni etkiler.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
   },
@@ -1574,12 +1574,12 @@
    "q": "MGM sayfasına göre Türkiye'nin en kurak iklim bölgesi hangisidir?",
    "choices": [
     "Yarı-nemli Marmara iklimi",
-    "Karasal Doğu Anadolu iklimi",
+    "Yarı-kurak Güneydoğu Anadolu iklimi",
     "Karadeniz iklimi",
     "Nemli Akdeniz iklimi",
-    "Yarı-kurak Güneydoğu Anadolu iklimi"
+    "Karasal Doğu Anadolu iklimi"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MGM Türkiye İklim Sınıflandırması: Yüksek sıcaklık ve yüksek buharlaşma nedeniyle bu iklim bölgesi Türkiye'nin en kurak bölgesidir.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
   },
@@ -1588,12 +1588,12 @@
    "q": "Nemli Akdeniz ikliminde yıllık toplam yağış yaklaşık kaç mm'dir?",
    "choices": [
     "500 mm",
-    "1000 mm",
-    "3000 mm",
     "2200 mm",
+    "3000 mm",
+    "1000 mm",
     "350 mm"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MGM Türkiye İklim Sınıflandırması: Nemli Akdeniz ikliminde yıllık toplam yağış 1000 mm civarındadır.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
   },
@@ -1603,11 +1603,11 @@
    "choices": [
     "Mevsimlere göre değişmez",
     "8-10°C'dir",
-    "15°C civarındadır",
     "0°C'nin altındadır",
+    "15°C civarındadır",
     "20°C'nin üzerindedir"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MGM Türkiye İklim Sınıflandırması: Karasal Doğu Anadolu ikliminde ortalama kış sıcaklığı 0°C'nin altındadır; soğuk periyotta bölge kar altındadır.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
   },
@@ -1616,12 +1616,12 @@
    "q": "Yarı-kurak Orta Anadolu ikliminde ortalama yıllık yağış hangi aralıktadır?",
    "choices": [
     "1800-2200 mm",
-    "1000-1500 mm",
-    "100-200 mm",
     "350-500 mm",
+    "100-200 mm",
+    "1000-1500 mm",
     "600-800 mm"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MGM Türkiye İklim Sınıflandırması: Yarı-kurak Orta Anadolu ikliminde ortalama yıllık yağış 350-500 mm arasındadır; yağışların çoğu ilkbaharda düşer.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/genel/sss/iklimsiniflandirmalariturkiye.pdf"
   },
@@ -1629,13 +1629,13 @@
    "id": "cg-131",
    "q": "DSİ sayfasına göre Türkiye'nin akarsu havza sayısı kaçtır?",
    "choices": [
-    "13",
+    "25",
     "19",
     "21",
-    "25",
+    "13",
     "30"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "DSİ: Ülkemiz 25 akarsu havzasından oluşmaktadır.",
    "source": "Resmi kurum sayfası · dsi.gov.tr/sayfa/detay/754"
   },
@@ -1657,13 +1657,13 @@
    "id": "cg-133",
    "q": "DSİ sayfasında, Türkiye'de kalan kısmı 1 263 km olarak verilen akarsu hangisidir?",
    "choices": [
-    "Kızılırmak",
+    "Fırat",
     "Sakarya",
     "Aras",
     "Dicle",
-    "Fırat"
+    "Kızılırmak"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "DSİ: Fırat'ın Türkiye'de kalan kısmı 1 263 km'dir.",
    "source": "Resmi kurum sayfası · dsi.gov.tr/sayfa/detay/754"
   },
@@ -1673,11 +1673,11 @@
    "choices": [
     "Sakarya",
     "Gediz",
-    "Seyhan",
+    "Çoruh",
     "Büyük Menderes",
-    "Çoruh"
+    "Seyhan"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "DSİ: Fırat, Dicle, Çoruh, Kura ve Aras sınırlarımız içinde doğup başka ülkelerin kıyılarından denize dökülen akarsulardır.",
    "source": "Resmi kurum sayfası · dsi.gov.tr/sayfa/detay/754"
   },
@@ -1701,11 +1701,11 @@
    "choices": [
     "Karadeniz",
     "Van Gölü",
-    "Basra Körfezi",
+    "Hazar Gölü",
     "Akdeniz",
-    "Hazar Gölü"
+    "Basra Körfezi"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB ders notu: Aras, Kura ve Arpaçay Hazar Gölüne dökülen akarsularımızdır.",
    "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
   },
@@ -1714,12 +1714,12 @@
    "q": "Meriç, Gediz ve Büyük Menderes akarsuları hangi denize dökülür?",
    "choices": [
     "Karadeniz",
-    "Akdeniz",
+    "Ege Denizi",
     "Marmara Denizi",
     "Hazar Gölü",
-    "Ege Denizi"
+    "Akdeniz"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB ders notu: Meriç, Bakırçay, Gediz, Büyük ve Küçük Menderes Ege Denizine dökülür.",
    "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
   },
@@ -1728,12 +1728,12 @@
    "q": "Susurluk ve Nilüfer çayları hangi denize dökülür?",
    "choices": [
     "Hazar Gölü",
-    "Akdeniz",
+    "Marmara Denizi",
     "Ege Denizi",
     "Karadeniz",
-    "Marmara Denizi"
+    "Akdeniz"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB ders notu: Marmara Denizine dökülen akarsularımız Susurluk ve Nilüfer çaylarıdır.",
    "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
   },
@@ -1742,12 +1742,12 @@
    "q": "Seyhan, Ceyhan ve Göksu akarsuları hangi denize dökülür?",
    "choices": [
     "Karadeniz",
-    "Akdeniz",
-    "Hazar Gölü",
     "Marmara Denizi",
+    "Hazar Gölü",
+    "Akdeniz",
     "Ege Denizi"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB ders notu: Seyhan, Ceyhan, Göksu, Manavgat, Dalaman ve Asi Akdeniz'e dökülür.",
    "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
   },
@@ -1755,13 +1755,13 @@
    "id": "cg-140",
    "q": "Türkiye'nin en kuzey ucu aşağıdakilerden hangisidir?",
    "choices": [
-    "Zonguldak, Kozlu",
-    "Samsun, Bafra Burnu",
     "Sinop, İnceburun",
+    "Samsun, Bafra Burnu",
+    "Zonguldak, Kozlu",
     "Rize, Hopa",
     "Kırklareli, Kıyıköy"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB ders notu: Türkiye'nin en kuzey uç noktası Sinop, İnceburun'dur.",
    "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
   },
@@ -1784,12 +1784,12 @@
    "q": "Türkiye'nin en güney ucu aşağıdakilerden hangisidir?",
    "choices": [
     "Antalya, Kaş",
-    "Hatay, Beysun Köyü",
+    "Muğla, Marmaris",
     "Şırnak, Cizre",
     "Mersin, Anamur",
-    "Muğla, Marmaris"
+    "Hatay, Beysun Köyü"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB ders notu: En güney uç nokta Hatay, Beysun Köyü'dür.",
    "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
   },
@@ -1798,12 +1798,12 @@
    "q": "Türkiye'de ortak saat olarak yerel saati kullanılan meridyen kaç derece doğu boylamıdır?",
    "choices": [
     "26°",
-    "30°",
+    "45°",
     "35°",
     "40°",
-    "45°"
+    "30°"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB ders notu: 3. saat diliminin merkez meridyeni olan 45° doğu boylamının yerel saati ortak saat olarak kullanılır; bu boylama en yakın il Iğdır'dır.",
    "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
   },
@@ -1811,13 +1811,13 @@
    "id": "cg-144",
    "q": "Türkiye'de güneyden kuzeye gidildikçe aşağıdakilerden hangisi artar?",
    "choices": [
-    "Gölge boyu",
+    "Güneş ışınlarının düşme açısı",
     "Çizgisel hız",
     "Deniz suyu tuzluluğu",
     "Sıcaklık ortalaması",
-    "Güneş ışınlarının düşme açısı"
+    "Gölge boyu"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB ders notu: Güneyden kuzeye gidildikçe güneş ışınlarının düşme açısı, sıcaklık, tuzluluk ve çizgisel hız azalır, gölge boyu uzar.",
    "source": "MEB (orgm.meb.gov.tr) Coğrafya ders notu"
   },
@@ -1826,12 +1826,12 @@
    "q": "MGM metnine göre Türkiye hangi iki kuşak arasında yer alır?",
    "choices": [
     "Kutup kuşağı ile ılıman kuşak",
-    "Soğuk kuşak ile subtropikal kuşak",
-    "Ekvatoral kuşak ile ılıman kuşak",
     "Ilıman kuşak ile subtropikal kuşak",
+    "Ekvatoral kuşak ile ılıman kuşak",
+    "Soğuk kuşak ile subtropikal kuşak",
     "Tropikal kuşak ile ekvatoral kuşak"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Ilıman kuşak ile subtropikal kuşak.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1841,11 +1841,11 @@
    "choices": [
     "Ekvatoral hava kütleleri",
     "Yalnızca mT hava kütlesi",
-    "Kutupsal hava kütleleri",
+    "Tropikal hava kütleleri",
     "Yalnızca cT hava kütlesi",
-    "Tropikal hava kütleleri"
+    "Kutupsal hava kütleleri"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Kutupsal hava kütleleri.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1854,12 +1854,12 @@
    "q": "Türkiye yaz aylarında hangi hava kütlelerinin etkisi altındadır?",
    "choices": [
     "Yalnızca cP hava kütlesi",
-    "Tropikal hava kütleleri",
+    "Yalnızca mP hava kütlesi",
     "Arktik hava kütleleri",
     "Kutupsal hava kütleleri",
-    "Yalnızca mP hava kütlesi"
+    "Tropikal hava kütleleri"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Tropikal hava kütleleri.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1867,13 +1867,13 @@
    "id": "cg-148",
    "q": "Sibirya üzerinden gelen cP hava kütlesinin özelliği hangisidir?",
    "choices": [
-    "Deniz karakterli, soğuk ve nemli",
-    "Karasal karakterli, sıcak ve nemli",
     "Karasal karakterli, soğuk ve kuru",
+    "Karasal karakterli, sıcak ve nemli",
+    "Deniz karakterli, soğuk ve nemli",
     "Karasal karakterli, sıcak ve kuru",
     "Deniz karakterli, sıcak ve nemli"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karasal karakterli, soğuk ve kuru.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1881,13 +1881,13 @@
    "id": "cg-149",
    "q": "cP hava kütlesi kış aylarında hangi olaylara neden olur?",
    "choices": [
-    "Muson yağışları",
+    "Sis ve ayaz",
     "Çamur yağışı",
     "Sıcak hava dalgası",
     "Tropikal fırtına",
-    "Sis ve ayaz"
+    "Muson yağışları"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Sis ve ayaz.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1897,11 +1897,11 @@
    "choices": [
     "mT",
     "cA",
-    "mP",
     "cT",
+    "mP",
     "cP"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: mP.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1911,11 +1911,11 @@
    "choices": [
     "cP",
     "mT",
-    "mA",
+    "cT",
     "mP",
-    "cT"
+    "mA"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: cT.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1925,11 +1925,11 @@
    "choices": [
     "mP",
     "cP",
-    "cT",
     "mT",
+    "cT",
     "mA"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: cT.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1939,11 +1939,11 @@
    "choices": [
     "cT",
     "cA",
-    "mT",
+    "mP",
     "cP",
-    "mP"
+    "mT"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: mT.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1952,12 +1952,12 @@
    "q": "MGM metnine göre Türkiye'de ayırt edilen iklim tiplerinden biri değildir?",
    "choices": [
     "Karadeniz iklimi",
-    "Muson iklimi",
+    "Akdeniz iklimi",
     "Marmara (geçiş) iklimi",
     "Karasal iklim",
-    "Akdeniz iklimi"
+    "Muson iklimi"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Muson iklimi.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1966,12 +1966,12 @@
    "q": "Karasal iklimin dört alt tipinden biri değildir?",
    "choices": [
     "Güneydoğu Anadolu Karasal İklimi",
-    "Karadeniz Karasal İklimi",
+    "İç Anadolu Karasal İklimi",
     "Doğu Anadolu Karasal İklimi",
     "Trakya Karasal İklimi",
-    "İç Anadolu Karasal İklimi"
+    "Karadeniz Karasal İklimi"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karadeniz Karasal İklimi.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1979,13 +1979,13 @@
    "id": "cg-156",
    "q": "Karasal iklim Türkiye'nin hangi bölgelerinde hüküm sürer?",
    "choices": [
-    "İç, Doğu ve Güneydoğu Anadolu bölgeleri ile Trakya'nın iç kısmı",
+    "Yalnızca Akdeniz kıyıları",
     "Yalnızca Ege kıyıları",
     "Yalnızca Karadeniz kıyıları",
     "Yalnızca Marmara kıyıları",
-    "Yalnızca Akdeniz kıyıları"
+    "İç, Doğu ve Güneydoğu Anadolu bölgeleri ile Trakya'nın iç kısmı"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: İç, Doğu ve Güneydoğu Anadolu bölgeleri ile Trakya'nın iç kısmı.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -1993,13 +1993,13 @@
    "id": "cg-157",
    "q": "Karasal iklimde yağışlar genellikle hangi mevsimlerde gerçekleşir?",
    "choices": [
-    "İlkbahar ve kış",
     "Yalnızca yaz ve sonbahar",
+    "İlkbahar ve kış",
     "Yalnızca sonbahar",
     "Tüm yıl eşit",
     "Yaz"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: İlkbahar ve kış.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2010,10 +2010,10 @@
     "6,4",
     "−4,2",
     "2,8",
-    "−0,7",
-    "3,7"
+    "3,7",
+    "−0,7"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 3,7.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2021,13 +2021,13 @@
    "id": "cg-159",
    "q": "Güneydoğu Anadolu Karasal İkliminin Temmuz ayı ortalama sıcaklığı MGM metnine göre kaç °C'dir?",
    "choices": [
-    "29,8",
     "23,9",
+    "29,8",
     "22",
     "26,8",
     "24,2"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 29,8.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2036,12 +2036,12 @@
    "q": "Doğu Anadolu Karasal İkliminin Ocak ayı ortalama sıcaklığı MGM metnine göre kaç °C'dir?",
    "choices": [
     "−0,7",
-    "6,4",
     "−4,2",
+    "6,4",
     "3,7",
     "2,8"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: −4,2.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2051,11 +2051,11 @@
    "choices": [
     "16,4",
     "13,2",
-    "10,8",
+    "10,2",
     "16,3",
-    "10,2"
+    "10,8"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 10,2.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2063,13 +2063,13 @@
    "id": "cg-162",
    "q": "İç Anadolu Karasal İkliminin Ocak ayı ortalama sıcaklığı MGM metnine göre kaç °C'dir?",
    "choices": [
-    "−0,7",
+    "2,8",
     "3,7",
     "−4,2",
-    "2,8",
+    "−0,7",
     "6,4"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: −0,7.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2080,10 +2080,10 @@
     "559,7",
     "579,4",
     "565,7",
-    "725,9",
-    "413,8"
+    "413,8",
+    "725,9"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 413,8.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2091,13 +2091,13 @@
    "id": "cg-164",
    "q": "Trakya Karasal İkliminin ortalama yıllık toplam yağışı MGM metnine göre kaç mm'dir?",
    "choices": [
-    "725,9",
+    "559,7",
     "565,7",
     "579,4",
-    "559,7",
+    "725,9",
     "413,8"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 559,7.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2121,11 +2121,11 @@
    "choices": [
     "14,7",
     "17,6",
-    "2,6",
+    "5,7",
     "9,5",
-    "5,7"
+    "2,6"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 2,6.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2134,12 +2134,12 @@
    "q": "Akdeniz iklimi MGM metnine göre hangi özellikleri taşır?",
    "choices": [
     "Yazları serin ve yağışlı",
-    "Kışları çok soğuk ve karlı",
     "Yazları sıcak ve kurak, kışları ılık ve yağışlı",
+    "Kışları çok soğuk ve karlı",
     "Yazları sıcak ve nemli, kışları kurak",
     "Her mevsim yağışlı"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Yazları sıcak ve kurak, kışları ılık ve yağışlı.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2147,13 +2147,13 @@
    "id": "cg-168",
    "q": "Akdeniz ikliminin Ocak ayı ortalama sıcaklığı MGM metnine göre yaklaşık kaç °C'dir?",
    "choices": [
-    "6,4",
-    "3,7",
     "2,8",
+    "3,7",
+    "6,4",
     "−0,7",
     "−4,2"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: 6,4.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2190,12 +2190,12 @@
    "q": "Akdeniz ikliminin yüksek kesimlerinde hangi ağaçlar hâkimdir?",
    "choices": [
     "Meşe",
-    "Makiler",
     "Karaçam, sedir ve köknar",
+    "Makiler",
     "Muz",
     "Kızıl çam"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karaçam, sedir ve köknar.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2204,12 +2204,12 @@
    "q": "Marmara (geçiş) iklimi hangi iklimler arasında bir geçiş özelliği gösterir?",
    "choices": [
     "Ekvatoral ve Akdeniz",
-    "Tundra ve karasal",
-    "Step ve çöl",
     "Karasal, Karadeniz ve Akdeniz iklimleri",
+    "Step ve çöl",
+    "Tundra ve karasal",
     "Muson ve karasal"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karasal, Karadeniz ve Akdeniz iklimleri.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2220,10 +2220,10 @@
     "Yalnızca kuzey kesiminde",
     "Yalnızca Doğu Marmara kıyısında",
     "Yalnızca Çanakkale'de",
-    "Yalnızca Trakya'da",
-    "Güney kesiminde (kuzey Ege'yi de içine alacak şekilde)"
+    "Güney kesiminde (kuzey Ege'yi de içine alacak şekilde)",
+    "Yalnızca Trakya'da"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Güney kesiminde (kuzey Ege'yi de içine alacak şekilde).",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2231,13 +2231,13 @@
    "id": "cg-174",
    "q": "MGM metnine göre Kuzey Anadolu Dağları ve Toros sıradağları iklim üzerinde ne etki yapar?",
    "choices": [
-    "Rüzgârı keser",
     "Deniz etkilerinin iç kesimlere girmesini engeller",
+    "Rüzgârı keser",
     "Yağışları artırır",
     "Karasallığı azaltır",
     "Sıcaklığı sabitler"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Deniz etkilerinin iç kesimlere girmesini engeller.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2245,13 +2245,13 @@
    "id": "cg-175",
    "q": "Türkiye'nin iç kesimlerinde karasal iklim özelliklerinin görülmesinin nedeni hangisidir?",
    "choices": [
-    "Ekvatora yakınlık",
+    "Dağların deniz etkisini engellemesi",
     "Enlem farkı",
     "Muson rüzgârları",
     "Okyanus akıntıları",
-    "Dağların deniz etkisini engellemesi"
+    "Ekvatora yakınlık"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Dağların deniz etkisini engellemesi.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2262,10 +2262,10 @@
     "Sıcaklık",
     "Basınç",
     "Nispi nem",
-    "Rakım gruplandırması",
-    "Yağış"
+    "Yağış",
+    "Rakım gruplandırması"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Rakım gruplandırması.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2273,13 +2273,13 @@
    "id": "cg-177",
    "q": "MGM metnine göre hava durumu ile iklim arasındaki fark nedir?",
    "choices": [
-    "Hava durumu kısa süreli, iklim uzun süreli ortalama hava şartlarıdır",
     "İkisi aynı",
+    "Hava durumu kısa süreli, iklim uzun süreli ortalama hava şartlarıdır",
     "Hava durumu uzun, iklim kısa süreli",
     "İklim yalnızca sıcaklığı gösterir",
     "Hava durumu yalnızca yağıştır"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Hava durumu kısa süreli, iklim uzun süreli ortalama hava şartlarıdır.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2289,11 +2289,11 @@
    "choices": [
     "Biyocoğrafya",
     "Hidroloji",
-    "Klimatoloji",
     "Jeomorfoloji",
+    "Klimatoloji",
     "Kartografya"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Klimatoloji.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
@@ -2302,12 +2302,12 @@
    "q": "Türkiye hangi enlemler arasında yer alır?",
    "choices": [
     "30° - 36° kuzey enlemleri",
-    "36° - 42° güney enlemleri",
+    "36° - 42° kuzey enlemleri",
     "42° - 48° kuzey enlemleri",
     "26° - 45° kuzey enlemleri",
-    "36° - 42° kuzey enlemleri"
+    "36° - 42° güney enlemleri"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 36° - 42° kuzey enlemleri.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2316,12 +2316,12 @@
    "q": "Türkiye hangi boylamlar arasında yer alır?",
    "choices": [
     "30° - 50° doğu boylamları",
-    "26° - 45° doğu boylamları",
-    "36° - 42° doğu boylamları",
     "26° - 45° batı boylamları",
+    "36° - 42° doğu boylamları",
+    "26° - 45° doğu boylamları",
     "20° - 40° doğu boylamları"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 26° - 45° doğu boylamları.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2358,12 +2358,12 @@
    "q": "MEB metnine göre Türkiye'nin kuzeyi ile güneyi arasındaki kuş uçumu uzaklık kaç km'dir?",
    "choices": [
     "111",
-    "666",
-    "76",
     "1050",
+    "76",
+    "666",
     "1565"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 666.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2372,12 +2372,12 @@
    "q": "MEB metnine göre Türkiye'nin doğusu ile batısı arasındaki yerel saat farkı kaç dakikadır?",
    "choices": [
     "111",
-    "60",
+    "76",
     "40",
     "66",
-    "76"
+    "60"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 76.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2386,12 +2386,12 @@
    "q": "Türkiye hangi saat dilimlerinde yer alır?",
    "choices": [
     "Yalnızca 2. saat dilimi",
-    "2. ve 3. saat dilimleri",
     "1. ve 2. saat dilimleri",
+    "2. ve 3. saat dilimleri",
     "Yalnızca 3. saat dilimi",
     "3. ve 4. saat dilimleri"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 2. ve 3. saat dilimleri.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2402,10 +2402,10 @@
     "60",
     "1",
     "2",
-    "15",
-    "4"
+    "4",
+    "15"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 4.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2415,11 +2415,11 @@
    "choices": [
     "Kuzeye gidildikçe ileridir",
     "Farklıdır",
-    "Aynıdır",
     "Güneye gidildikçe ileridir",
+    "Aynıdır",
     "Enleme göre değişir"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Aynıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2441,13 +2441,13 @@
    "id": "cg-189",
    "q": "Bir boylamın daha doğusundaki boylamda yerel saat nasıldır?",
    "choices": [
-    "Daha ileridir",
-    "Daha geridir",
     "Aynıdır",
+    "Daha geridir",
+    "Daha ileridir",
     "12.00'dir",
     "Gece yarısıdır"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Daha ileridir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2457,11 +2457,11 @@
    "choices": [
     "8.40",
     "6.40",
-    "7.40",
     "9.40",
+    "7.40",
     "8.00"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 7.40.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2483,13 +2483,13 @@
    "id": "cg-192",
    "q": "Başlangıç meridyeni hangi gözlemevinin bulunduğu yerden geçer?",
    "choices": [
-    "İngiltere'deki Greenwich Gözlemevi",
+    "Paris Gözlemevi",
     "Pulkovo Gözlemevi",
     "Roma Gözlemevi",
-    "Paris Gözlemevi",
+    "İngiltere'deki Greenwich Gözlemevi",
     "Kandilli Rasathanesi"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: İngiltere'deki Greenwich Gözlemevi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2525,13 +2525,13 @@
    "id": "cg-195",
    "q": "Dünya üzerinde toplam kaç tane meridyen yayı vardır?",
    "choices": [
-    "360",
-    "90",
     "180",
+    "90",
+    "360",
     "181",
     "720"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 360.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2541,11 +2541,11 @@
    "choices": [
     "Ekvator'da sıfırdır",
     "Değişmez",
-    "Artar",
     "Azalır",
+    "Artar",
     "Önce artar sonra azalır"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Azalır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2553,13 +2553,13 @@
    "id": "cg-197",
    "q": "Meridyen yaylarının boyları nasıldır?",
    "choices": [
-    "Birbirine eşittir",
-    "Ekvator'da en kısadır",
     "Kutuplarda en uzundur",
+    "Ekvator'da en kısadır",
+    "Birbirine eşittir",
     "Kuzeye gidildikçe kısalır",
     "Enleme göre değişir"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Birbirine eşittir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2569,11 +2569,11 @@
    "choices": [
     "Hiçbir yerde birleşmez",
     "Dönencelerde",
-    "Kutup noktalarında",
     "Başlangıç meridyeninde",
+    "Kutup noktalarında",
     "Ekvator'da"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Kutup noktalarında.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2583,11 +2583,11 @@
    "choices": [
     "Ekinoks",
     "Başlangıç meridyeni",
-    "Dönence",
     "Anti meridyen",
+    "Dönence",
     "Paralel"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Anti meridyen.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2596,12 +2596,12 @@
    "q": "30° doğu meridyeninin anti meridyeni hangisidir?",
    "choices": [
     "180° meridyeni",
-    "60° batı meridyeni",
     "150° batı meridyeni",
+    "60° batı meridyeni",
     "30° batı meridyeni",
     "150° doğu meridyeni"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 150° batı meridyeni.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2611,11 +2611,11 @@
    "choices": [
     "Bir yerin Ekvator'a uzaklığı",
     "Bir yerin deniz seviyesinden yüksekliği",
-    "İki meridyen arası km",
+    "Bir yerin başlangıç meridyenine uzaklığının açı cinsinden değeridir",
     "Paralel daire boyu",
-    "Bir yerin başlangıç meridyenine uzaklığının açı cinsinden değeridir"
+    "İki meridyen arası km"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Bir yerin başlangıç meridyenine uzaklığının açı cinsinden değeridir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2626,10 +2626,10 @@
     "Kıtalara göre konumunu",
     "Yer şekillerine göre konumunu",
     "Komşularına göre konumunu",
-    "Enlem ve boylam değerlerine göre konumunu",
-    "Denizlere göre konumunu"
+    "Denizlere göre konumunu",
+    "Enlem ve boylam değerlerine göre konumunu"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Enlem ve boylam değerlerine göre konumunu.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2638,12 +2638,12 @@
    "q": "Türkiye'nin özel (göreceli) konumunun sağladığı katkılardan biri hangisidir?",
    "choices": [
     "Ada ülkesi olması",
-    "Asya, Afrika ve Avrupa kıtalarının birbirine en yakın olduğu yerde bulunması",
-    "Kutup bölgesinde yer alması",
     "Ekvator'a yakın olması",
+    "Kutup bölgesinde yer alması",
+    "Asya, Afrika ve Avrupa kıtalarının birbirine en yakın olduğu yerde bulunması",
     "Her iki yarım küre üzerinde olması"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Asya, Afrika ve Avrupa kıtalarının birbirine en yakın olduğu yerde bulunması.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2665,13 +2665,13 @@
    "id": "cg-205",
    "q": "MEB metnine göre Türkiye hangi tür ülkedir (denizlerle çevrili olması bakımından)?",
    "choices": [
-    "Karalarla çevrili ülke",
+    "Üç tarafı denizlerle çevrili bir yarımada ülkesi",
     "Ada ülkesi",
     "Dört tarafı denizlerle çevrili",
-    "Üç tarafı denizlerle çevrili bir yarımada ülkesi",
+    "Karalarla çevrili ülke",
     "Okyanuslara kıyısı olan ülke"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Üç tarafı denizlerle çevrili bir yarımada ülkesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2679,13 +2679,13 @@
    "id": "cg-206",
    "q": "Türkiye'nin jeolojik olarak genç oluşumlu olmasının sonuçlarından biri hangisidir?",
    "choices": [
-    "Düz arazi fazlalığı",
     "Deprem riskinin fazla olması",
+    "Düz arazi fazlalığı",
     "Sıcak su kaynaklarının az olması",
     "Depremsiz olması",
     "Yer şekillerinin tek tip olması"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Deprem riskinin fazla olması.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2707,13 +2707,13 @@
    "id": "cg-208",
    "q": "Güneşin bir noktaya tam karşısında olduğu andan tekrar aynı noktanın karşısına gelmesine kadar geçen süre kaç saattir?",
    "choices": [
-    "12",
     "24",
+    "12",
     "18",
     "6",
     "48"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: 24.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2735,13 +2735,13 @@
    "id": "cg-210",
    "q": "21 Mart'ta gece ve gündüz süreleri nasıldır?",
    "choices": [
-    "Gece en uzundur",
-    "Kuzeyde gece uzundur",
     "Eşittir",
+    "Kuzeyde gece uzundur",
+    "Gece en uzundur",
     "Gündüz en uzundur",
     "Gündüz kısadır"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Eşittir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2780,10 +2780,10 @@
     "Geliş açısı en küçük, gölge en uzundur",
     "Değişmez",
     "Her ikisi de en büyüktür",
-    "Her ikisi de en küçüktür",
-    "Geliş açısı en büyük, gölge boyu en kısadır"
+    "Geliş açısı en büyük, gölge boyu en kısadır",
+    "Her ikisi de en küçüktür"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Geliş açısı en büyük, gölge boyu en kısadır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2791,13 +2791,13 @@
    "id": "cg-214",
    "q": "21 Haziran'da kuzeye doğru gittikçe gündüz süresi nasıl değişir?",
    "choices": [
-    "Uzar",
-    "Sıfır olur",
     "Gece uzar",
+    "Sıfır olur",
+    "Uzar",
     "Kısalır",
     "Değişmez"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Uzar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2820,12 +2820,12 @@
    "q": "23 Eylül'den sonra gece ve gündüz süreleri nasıl değişir?",
    "choices": [
     "Gece kısalır",
-    "Gündüz sabit kalır",
+    "Geceler gündüzlerden uzun hâle gelir",
     "Değişmez",
     "Gündüzler uzar",
-    "Geceler gündüzlerden uzun hâle gelir"
+    "Gündüz sabit kalır"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Geceler gündüzlerden uzun hâle gelir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2835,11 +2835,11 @@
    "choices": [
     "Önce artar",
     "Artar",
-    "Ekvator'da sıfırdır",
+    "Azalır",
     "Değişmez",
-    "Azalır"
+    "Ekvator'da sıfırdır"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Azalır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2849,11 +2849,11 @@
    "choices": [
     "Sıfırlanır",
     "Kısalır",
-    "Değişmez",
+    "Uzar",
     "Kutupta kaybolur",
-    "Uzar"
+    "Değişmez"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Uzar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2861,13 +2861,13 @@
    "id": "cg-219",
    "q": "Güney yönünden kuzey yönüne gidildikçe sıcaklık nasıl değişir?",
    "choices": [
-    "Rakıma bağlı değişir",
-    "Artar",
     "Enleme bağlı olarak azalır",
+    "Artar",
+    "Rakıma bağlı değişir",
     "Boylama bağlı artar",
     "Değişmez"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Coğrafya metnine göre doğru cevap: Enleme bağlı olarak azalır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya1.pdf (MEB EKPSS Coğrafya)"
   },
@@ -2889,13 +2889,13 @@
    "id": "cg-221",
    "q": "Türkiye'nin güneyi ile kuzeyi arasındaki kuş uçumu uzaklık yaklaşık kaç km'dir (MEB kaynağı)?",
    "choices": [
-    "666 km",
     "1500 km",
+    "666 km",
     "76 km",
     "1132 km",
     "111 km"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 666 km.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -2903,13 +2903,13 @@
    "id": "cg-222",
    "q": "Türkiye'nin doğusu ile batısı arasındaki yerel saat farkı kaç dakikadır?",
    "choices": [
-    "45 dakika",
+    "76 dakika",
     "60 dakika",
     "111 dakika",
-    "76 dakika",
+    "45 dakika",
     "90 dakika"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 76 dakika.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -2918,12 +2918,12 @@
    "q": "Türkiye kaçıncı saat dilimlerinde yer alır?",
    "choices": [
     "0. ve 1.",
-    "2. ve 3. saat dilimleri",
-    "4. ve 5.",
     "1. ve 2.",
+    "4. ve 5.",
+    "2. ve 3. saat dilimleri",
     "3. ve 4."
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 2. ve 3. saat dilimleri.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -2931,13 +2931,13 @@
    "id": "cg-224",
    "q": "Türkiye'de ortak saat olarak hangi meridyenin yerel saati kullanılır?",
    "choices": [
-    "30° doğu boylamı",
-    "36° doğu boylamı",
     "45° doğu boylamı",
+    "36° doğu boylamı",
+    "30° doğu boylamı",
     "42° doğu boylamı",
     "26° doğu boylamı"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 45° doğu boylamı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -2945,13 +2945,13 @@
    "id": "cg-225",
    "q": "MEB kaynağına göre 45° doğu boylamına en yakın ilimiz hangisidir?",
    "choices": [
-    "Gökçeada",
     "Iğdır",
+    "Gökçeada",
     "Edirne",
     "Hatay",
     "Sinop"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Iğdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -2974,12 +2974,12 @@
    "q": "Mutlak konumun sonuçlarından biri hangisidir?",
    "choices": [
     "Genç bir jeolojik oluşuma sahip olması",
-    "Güneyinden kuzeyine doğru sıcaklığın azalması",
+    "Üç tarafının denizlerle çevrili olması",
     "Petrol zengini ülkelere komşu olması",
     "İki boğaza sahip olması",
-    "Üç tarafının denizlerle çevrili olması"
+    "Güneyinden kuzeyine doğru sıcaklığın azalması"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Güneyinden kuzeyine doğru sıcaklığın azalması.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -2989,11 +2989,11 @@
    "choices": [
     "Değişmez",
     "Kısalır",
-    "Önce kısalır sonra uzar",
+    "Uzar",
     "Sıfır olur",
-    "Uzar"
+    "Önce kısalır sonra uzar"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uzar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3002,12 +3002,12 @@
    "q": "Türkiye'de kuzeye gidildikçe deniz suyu tuzluluk oranı nasıl değişir?",
    "choices": [
     "Artar",
-    "Azalır",
+    "Sıfır olur",
     "Değişmez",
     "Önce artar sonra azalır",
-    "Sıfır olur"
+    "Azalır"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Azalır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3015,13 +3015,13 @@
    "id": "cg-230",
    "q": "Türkiye'de kuzeye gidildikçe kalıcı kar sınırı nasıl değişir?",
    "choices": [
-    "Değişmez",
+    "Deniz seviyesine yaklaşır",
     "Yükselir",
     "Sıfırlanır",
-    "Deniz seviyesine yaklaşır",
+    "Değişmez",
     "Kutuplara uzanır"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Deniz seviyesine yaklaşır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3031,11 +3031,11 @@
    "choices": [
     "Artar",
     "Önce artar sonra azalır",
-    "Azalır",
     "Dik olur",
+    "Azalır",
     "Değişmez"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Azalır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3044,12 +3044,12 @@
    "q": "Türkiye orta enlemlerde yer aldığı için ne yaşar?",
    "choices": [
     "Yalnızca yaz ve kış",
-    "Tek mevsim",
+    "Dört mevsimi belirgin olarak",
     "Yalnızca iki mevsim",
     "Mevsim farkı yok",
-    "Dört mevsimi belirgin olarak"
+    "Tek mevsim"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Dört mevsimi belirgin olarak.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3059,11 +3059,11 @@
    "choices": [
     "Batıyla aynıdır",
     "Değişkendir",
-    "İleridir",
     "Aynıdır",
+    "İleridir",
     "Geridir"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: İleridir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3071,13 +3071,13 @@
    "id": "cg-234",
    "q": "Türkiye'nin doğusunda güneş batıya göre nasıl doğar?",
    "choices": [
-    "Sonra doğar ve sonra batar",
-    "Önce doğar sonra batar",
     "Önce doğar ve önce batar",
+    "Önce doğar sonra batar",
+    "Sonra doğar ve sonra batar",
     "Hiç batmaz",
     "Aynı anda doğar"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Önce doğar ve önce batar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3086,12 +3086,12 @@
    "q": "Türkiye'nin hangi özelliği göreceli (özel) konumunun sonucudur?",
    "choices": [
     "Yerel saat farkının 76 dakika olması",
-    "Kuzeye gidildikçe gölge boyunun uzaması",
-    "2. ve 3. saat dilimlerinde yer alması",
     "Petrol ve doğal gaz zengini Orta Doğu ülkelerine yakın olması",
+    "2. ve 3. saat dilimlerinde yer alması",
+    "Kuzeye gidildikçe gölge boyunun uzaması",
     "36°-42° kuzey enlemlerinde yer alması"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Petrol ve doğal gaz zengini Orta Doğu ülkelerine yakın olması.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3099,13 +3099,13 @@
    "id": "cg-236",
    "q": "Aşağıdakilerden hangisi Türkiye'nin göreceli konumunun sonuçlarındandır?",
    "choices": [
-    "Kuzey Yarım Küre'de yer alması",
-    "2. ve 3. saat dilimlerinde yer alması",
     "Deprem riskinin fazla olması",
+    "2. ve 3. saat dilimlerinde yer alması",
+    "Kuzey Yarım Küre'de yer alması",
     "Kuzeye gidildikçe gölge boyunun uzaması",
     "Kuzeye gidildikçe kalıcı kar sınırının azalması"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Deprem riskinin fazla olması.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3128,12 +3128,12 @@
    "q": "Türkiye'nin dağları genel olarak hangi doğrultuda uzanır?",
    "choices": [
     "Kuzey-güney",
-    "Doğu-batı",
     "Dairesel",
+    "Doğu-batı",
     "Kuzeydoğu-güneybatı",
     "Kuzeybatı-güneydoğu"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Doğu-batı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3142,12 +3142,12 @@
    "q": "Türkiye'nin en kuzey ucu hangisidir?",
    "choices": [
     "Iğdır",
-    "Gökçeada, Avlaka Burnu",
     "Sinop, İnceburun",
+    "Gökçeada, Avlaka Burnu",
     "Hatay, Beysun Köyü",
     "Edirne"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sinop, İnceburun.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3156,12 +3156,12 @@
    "q": "Türkiye'nin en batı ucu hangisidir?",
    "choices": [
     "Sinop, İnceburun",
-    "Iğdır",
+    "Gökçeada, Avlaka Burnu",
     "Edirne",
     "Hatay, Beysun Köyü",
-    "Gökçeada, Avlaka Burnu"
+    "Iğdır"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Gökçeada, Avlaka Burnu.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3169,13 +3169,13 @@
    "id": "cg-242",
    "q": "Türkiye'nin en güney ucu hangisidir?",
    "choices": [
-    "Gökçeada, Avlaka Burnu",
+    "Hatay, Beysun Köyü",
     "Iğdır",
     "Mersin",
-    "Hatay, Beysun Köyü",
+    "Gökçeada, Avlaka Burnu",
     "Sinop, İnceburun"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Hatay, Beysun Köyü.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3211,13 +3211,13 @@
    "id": "cg-245",
    "q": "21 Haziran'da Türkiye'de gölge boyu saat 12.00'de nasıl olur?",
    "choices": [
-    "En kısa",
-    "En uzun",
     "Gün boyu aynı",
+    "En uzun",
+    "En kısa",
     "Sıfır",
     "Değişmez"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: En kısa.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3225,13 +3225,13 @@
    "id": "cg-246",
    "q": "21 Haziran'da Türkiye'de gündüz süresi güneyden kuzeye nasıl değişir?",
    "choices": [
-    "Kısalır",
+    "Uzar",
     "Sıfır olur",
     "Önce uzar sonra kısalır",
     "Değişmez",
-    "Uzar"
+    "Kısalır"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uzar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3240,12 +3240,12 @@
    "q": "21 Haziran'dan sonra gündüzler nasıl değişir?",
    "choices": [
     "Eşit olur",
-    "Uzamaya başlar",
+    "Kısalmaya başlar",
     "Değişmez",
     "Sıfırlanır",
-    "Kısalmaya başlar"
+    "Uzamaya başlar"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kısalmaya başlar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3253,13 +3253,13 @@
    "id": "cg-248",
    "q": "23 Eylül'de hangi mevsim başlar?",
    "choices": [
-    "Sonbahar",
     "Kış",
+    "Sonbahar",
     "Yaz",
     "İlkbahar",
     "Mevsim yok"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sonbahar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3267,13 +3267,13 @@
    "id": "cg-249",
    "q": "23 Eylül'de gece ve gündüz süreleri nasıldır?",
    "choices": [
-    "Eşittir",
-    "Gece uzundur",
     "Gündüz 24 saat",
+    "Gece uzundur",
+    "Eşittir",
     "Gündüz uzundur",
     "Gece 24 saat"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Eşittir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3281,13 +3281,13 @@
    "id": "cg-250",
    "q": "21 Aralık'ta hangi mevsim başlar?",
    "choices": [
-    "Yaz",
     "Kış",
+    "Yaz",
     "Sonbahar",
     "Mevsim yok",
     "İlkbahar"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kış.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3295,13 +3295,13 @@
    "id": "cg-251",
    "q": "21 Aralık'ta Türkiye'de gölge boyu saat 12.00'de nasıl olur?",
    "choices": [
-    "Değişmez",
-    "Eşit",
     "En uzun",
+    "Eşit",
+    "Değişmez",
     "Sıfır",
     "En kısa"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: En uzun.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3325,11 +3325,11 @@
    "choices": [
     "Önce kısalır sonra uzar",
     "Değişmez",
-    "Uzar",
     "Sıfır olur",
+    "Uzar",
     "Kısalır"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uzar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3339,11 +3339,11 @@
    "choices": [
     "24 saat gündüz",
     "Gündüzler gecelerden uzundur",
-    "Gece gündüz eşittir",
     "Geceler gündüzlerden uzundur",
+    "Gece gündüz eşittir",
     "Mevsim değişmez"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Geceler gündüzlerden uzundur.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3352,12 +3352,12 @@
    "q": "21 Mart'ta hangi mevsim başlar?",
    "choices": [
     "Yaz",
-    "İlkbahar",
-    "Mevsim yok",
     "Sonbahar",
+    "Mevsim yok",
+    "İlkbahar",
     "Kış"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: İlkbahar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3368,10 +3368,10 @@
     "Gündüz en uzundur",
     "Güneş ışınları en eğiktir",
     "Gece en uzundur",
-    "Gece ve gündüz süreleri eşittir",
-    "Gölge boyu en kısadır"
+    "Gölge boyu en kısadır",
+    "Gece ve gündüz süreleri eşittir"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Gece ve gündüz süreleri eşittir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3379,13 +3379,13 @@
    "id": "cg-257",
    "q": "Ekinoks tarihlerinde aynı boylam üzerindeki yerlerde güneş nasıl doğar ve batar?",
    "choices": [
-    "Aynı anda",
+    "Önce batar",
     "Yalnızca batar",
     "Farklı saatlerde",
     "Hiç doğmaz",
-    "Önce batar"
+    "Aynı anda"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Aynı anda.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3395,11 +3395,11 @@
    "choices": [
     "Sıfırdır",
     "Daha kısadır",
-    "Karşılaştırılamaz",
+    "Daha uzundur",
     "Eşittir",
-    "Daha uzundur"
+    "Karşılaştırılamaz"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Daha uzundur.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3408,12 +3408,12 @@
    "q": "Hangi ayda Türkiye'de gündüz süresi gece süresinden daha uzundur?",
    "choices": [
     "Ocak",
-    "Nisan",
-    "Aralık",
     "Şubat",
+    "Aralık",
+    "Nisan",
     "Ekim"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Nisan.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3422,12 +3422,12 @@
    "q": "Mutlak konum ile ilgili seçenek hangisidir (M/G ayrımı)?",
    "choices": [
     "Dünyanın önemli ulaşım yolları üzerinde olması",
-    "Türkiye'nin doğusu ve batısı arası yerel saat farkının 76 dakika olması",
+    "Çevresindeki ülkeler için enerji nakil merkezi olması",
     "Yer şekillerinin kısa mesafede değişmesi",
     "Üç kıtanın yaklaştığı yerde bulunması",
-    "Çevresindeki ülkeler için enerji nakil merkezi olması"
+    "Türkiye'nin doğusu ve batısı arası yerel saat farkının 76 dakika olması"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Türkiye'nin doğusu ve batısı arası yerel saat farkının 76 dakika olması.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin coğrafi konumu ve özel tarihlerde durumu)"
   },
@@ -3438,10 +3438,10 @@
     "Kuaterner (IV. zaman)",
     "Senozoik (III. zaman)",
     "Prekambriyen",
-    "Paleozoik (I. zaman)",
-    "Mezozoik (II. zaman)"
+    "Mezozoik (II. zaman)",
+    "Paleozoik (I. zaman)"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Paleozoik (I. zaman).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3449,13 +3449,13 @@
    "id": "cg-262",
    "q": "Masif arazilerin en eski alanlar olduğu jeolojik zaman hangisidir?",
    "choices": [
-    "Kuaterner",
+    "Paleozoik",
     "Üçüncü zaman",
     "Senozoik",
-    "Paleozoik",
+    "Kuaterner",
     "Mezozoik"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Paleozoik.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3466,10 +3466,10 @@
     "Erciyes Dağı",
     "Kuzey Anadolu Dağları",
     "Toros Dağları",
-    "Kırşehir çevresi",
-    "Gediz Ovası"
+    "Gediz Ovası",
+    "Kırşehir çevresi"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kırşehir çevresi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3477,13 +3477,13 @@
    "id": "cg-264",
    "q": "Masif alanlarda aşağıdakilerden hangisi azdır?",
    "choices": [
-    "Eski kayaçlar",
+    "Fay hatları ve deprem riski",
     "Aşınma",
     "Hareketsizlik",
-    "Fay hatları ve deprem riski",
+    "Eski kayaçlar",
     "Taş kömürü"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Fay hatları ve deprem riski.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3519,13 +3519,13 @@
    "id": "cg-267",
    "q": "Mezozoik'te Tethys Denizi tabanında ne birikmiştir?",
    "choices": [
-    "Volkanik küller",
+    "Kalın tortul kütleler",
     "Buzullar",
     "Kum çölleri",
-    "Kalın tortul kütleler",
+    "Volkanik küller",
     "Taş kömürü"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kalın tortul kütleler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3533,13 +3533,13 @@
    "id": "cg-268",
    "q": "Mezozoik'te Türkiye'de hangi olay yaygındır?",
    "choices": [
-    "Kara volkanizması",
+    "Deniz altı volkanizması",
     "Buzullaşma",
     "Çölleşme",
-    "Deniz altı volkanizması",
+    "Kara volkanizması",
     "Epirojenik yükselme yok"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Deniz altı volkanizması.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3564,10 +3564,10 @@
     "Prekambriyen",
     "Mezozoik",
     "Paleozoik",
-    "Senozoik",
-    "Kuaterner"
+    "Kuaterner",
+    "Senozoik"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Senozoik.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3589,13 +3589,13 @@
    "id": "cg-272",
    "q": "Ege Denizi hangi alt dönemde oluşmuştur?",
    "choices": [
-    "Kuaterner",
+    "Paleozoik",
     "Prekambriyen",
     "Mezozoik",
     "Tersiyer başı",
-    "Paleozoik"
+    "Kuaterner"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kuaterner.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3603,13 +3603,13 @@
    "id": "cg-273",
    "q": "İstanbul ve Çanakkale boğazları hangi alt dönemde oluşmuştur?",
    "choices": [
-    "Paleozoik",
+    "Kuaterner",
     "Senozoik başı",
     "Prekambriyen",
-    "Kuaterner",
+    "Paleozoik",
     "Mezozoik"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kuaterner.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3617,13 +3617,13 @@
    "id": "cg-274",
    "q": "Karadeniz'in deniz özelliği kazanması hangi alt dönemde olmuştur?",
    "choices": [
-    "Kuaterner",
+    "Paleozoik",
     "Senozoik başı",
     "Mezozoik",
-    "Paleozoik",
+    "Kuaterner",
     "Prekambriyen"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kuaterner.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3631,13 +3631,13 @@
    "id": "cg-275",
    "q": "Türkiye'nin tektonik olarak genç olması ne sonuç doğurur?",
    "choices": [
-    "Volkanizmanın olmaması",
+    "Deprem ve sıcak su kaynaklarının fazla olması",
     "Masif alanların çok olması",
     "Yükseltinin az olması",
     "Deprem riskinin az olması",
-    "Deprem ve sıcak su kaynaklarının fazla olması"
+    "Volkanizmanın olmaması"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Deprem ve sıcak su kaynaklarının fazla olması.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3647,11 +3647,11 @@
    "choices": [
     "Ormanlarla",
     "Okyanusla",
-    "Göllerle",
     "Buzullarla",
+    "Göllerle",
     "Çöllerle"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Göllerle.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3661,11 +3661,11 @@
    "choices": [
     "İlkel zaman",
     "Kuaterner",
-    "Mezozoik",
+    "Paleozoik",
     "Senozoik",
-    "Paleozoik"
+    "Mezozoik"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Paleozoik.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3687,13 +3687,13 @@
    "id": "cg-279",
    "q": "Türkiye'de kıvrım dağlarına örnek hangisidir?",
    "choices": [
-    "Toros ve Kuzey Anadolu Dağları",
     "Erciyes Dağı",
+    "Toros ve Kuzey Anadolu Dağları",
     "Yunt Dağı",
     "Bozdağlar",
     "Aydın Dağları"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Toros ve Kuzey Anadolu Dağları.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3701,13 +3701,13 @@
    "id": "cg-280",
    "q": "Türkiye'deki kıvrım dağları hangi dağ sistemine bağlıdır?",
    "choices": [
-    "Hersinyen",
+    "Alp-Himalaya dağ sistemi",
     "Kaledonya",
     "And",
     "Ural",
-    "Alp-Himalaya dağ sistemi"
+    "Hersinyen"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Alp-Himalaya dağ sistemi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3717,11 +3717,11 @@
    "choices": [
     "Güneydoğu ve Doğu Anadolu",
     "İç Anadolu ve Marmara",
-    "Ege ve Akdeniz",
+    "Karadeniz ve Doğu Anadolu",
     "Karadeniz ve Marmara",
-    "Karadeniz ve Doğu Anadolu"
+    "Ege ve Akdeniz"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ege ve Akdeniz.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3729,13 +3729,13 @@
    "id": "cg-282",
    "q": "Kırılarak yükselen kısımlara ne ad verilir?",
    "choices": [
-    "Horst",
     "Plato",
+    "Horst",
     "Delta",
     "Fay",
     "Graben"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Horst.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3745,11 +3745,11 @@
    "choices": [
     "Delta",
     "Horst",
-    "Graben",
     "Plato",
+    "Graben",
     "Kıvrım"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Graben.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3773,11 +3773,11 @@
    "choices": [
     "Büyük Menderes Ovası",
     "Küçük Menderes Ovası",
-    "Bozdağlar",
+    "Gediz Ovası",
     "Çukurova",
-    "Gediz Ovası"
+    "Bozdağlar"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Bozdağlar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3785,13 +3785,13 @@
    "id": "cg-286",
    "q": "Horst ve grabenler arasındaki kırıklara ne denir?",
    "choices": [
-    "Fay",
+    "Plato",
     "Kıvrım",
     "Delta",
     "Çöküntü",
-    "Plato"
+    "Fay"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Fay.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3815,11 +3815,11 @@
    "choices": [
     "Yalnızca yatay kayar",
     "Hareketsizdir",
-    "Tümüyle çöker",
     "Yükselir, Karadeniz ve Akdeniz çöker",
+    "Tümüyle çöker",
     "Alçalır, Ege yükselir"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Yükselir, Karadeniz ve Akdeniz çöker.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3829,11 +3829,11 @@
    "choices": [
     "Fay olduklarını",
     "Kıvrıldıklarını",
-    "Epirojenik hareketlerle çöküntüye uğradıklarını",
     "Volkanik olduklarını",
+    "Epirojenik hareketlerle çöküntüye uğradıklarını",
     "Buzullaştıklarını"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Epirojenik hareketlerle çöküntüye uğradıklarını.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3857,11 +3857,11 @@
    "choices": [
     "İç Anadolu Fay Kuşağı",
     "Marmara Fay Kuşağı",
-    "Kuzey Anadolu Fay Kuşağı",
     "Toros Fay Kuşağı",
+    "Kuzey Anadolu Fay Kuşağı",
     "Karadeniz Fay Kuşağı"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kuzey Anadolu Fay Kuşağı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3869,13 +3869,13 @@
    "id": "cg-292",
    "q": "Kuzey Anadolu Fay Kuşağı hangi noktadan başlar?",
    "choices": [
-    "Antalya",
+    "Saros Körfezi",
     "Hatay",
     "Muğla",
-    "Saros Körfezi",
+    "Antalya",
     "Van"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Saros Körfezi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3884,12 +3884,12 @@
    "q": "Kuzey Anadolu Fay Kuşağı hangi ilçeye ulaşır?",
    "choices": [
     "Ağrı'nın Doğubayazıt ilçesine",
-    "Kars'ın Sarıkamış ilçesine",
-    "Van'ın Erciş ilçesine",
     "Muş'un Varto ilçesine",
+    "Van'ın Erciş ilçesine",
+    "Kars'ın Sarıkamış ilçesine",
     "Hatay'ın Samandağ ilçesine"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Muş'un Varto ilçesine.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3927,11 +3927,11 @@
    "choices": [
     "Saros Körfezi",
     "Bolu",
-    "Konya, Karaman, Anamur arası",
+    "Gediz Ovası",
     "Erzincan",
-    "Gediz Ovası"
+    "Konya, Karaman, Anamur arası"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Konya, Karaman, Anamur arası.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3954,12 +3954,12 @@
    "q": "Günümüzde Türkiye sınırları içinde aktif volkan var mıdır?",
    "choices": [
     "Vardır, Ağrı",
-    "Yoktur",
     "Vardır, Hasandağı",
+    "Yoktur",
     "Vardır, Erciyes",
     "Vardır, Nemrut"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Yoktur.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3968,12 +3968,12 @@
    "q": "Doğu Anadolu'daki volkanik dağlara örnek hangisidir?",
    "choices": [
     "Bozdağlar, Yunt",
-    "Karacadağ, Melendiz",
-    "Erciyes, Hasandağı",
     "Nemrut, Tendürek, Süphan, Ağrı",
+    "Erciyes, Hasandağı",
+    "Karacadağ, Melendiz",
     "Toros, Kaçkar"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Nemrut, Tendürek, Süphan, Ağrı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3982,12 +3982,12 @@
    "q": "İç Anadolu'daki volkanik dağlara örnek hangisidir?",
    "choices": [
     "Tendürek, Ağrı",
-    "Kaçkar, Karçal",
     "Erciyes, Hasandağı, Melendiz, Karadağ",
+    "Kaçkar, Karçal",
     "Bozdağlar, Yunt",
     "Nemrut, Süphan"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Erciyes, Hasandağı, Melendiz, Karadağ.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -3997,11 +3997,11 @@
    "choices": [
     "Bodrum",
     "Fethiye",
-    "Kula (Manisa)",
     "Marmaris",
+    "Kula (Manisa)",
     "Çeşme"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kula (Manisa).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -4011,11 +4011,11 @@
    "choices": [
     "1-2 yıl",
     "10-15 yıl",
-    "3-5 yıl",
     "50 yıl",
+    "3-5 yıl",
     "20-30 yıl"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 3-5 yıl.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -4023,13 +4023,13 @@
    "id": "cg-303",
    "q": "Anadolu'nun III. zaman sonlarında yükselmesi akarsulara ne yaptırmıştır?",
    "choices": [
-    "Deltaları büyütmüştür",
-    "Akışı durdurmuştur",
     "Denge profilini bozup yataklarını derine kazdırmıştır",
+    "Akışı durdurmuştur",
+    "Deltaları büyütmüştür",
     "Buzullaştırmıştır",
     "Yataklarını genişletmiştir"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Denge profilini bozup yataklarını derine kazdırmıştır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -4037,13 +4037,13 @@
    "id": "cg-304",
    "q": "Türkiye hangi levhaların karşılaşma noktasında yer alır?",
    "choices": [
-    "Afrika ve Güney Amerika",
     "Avrasya, Afrika ve Arabistan",
+    "Afrika ve Güney Amerika",
     "Pasifik, Hint ve Antarktika",
     "Kuzey Amerika ve Avrasya",
     "Pasifik ve Nazca"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Avrasya, Afrika ve Arabistan.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'nin jeolojik zamanlardaki durumu ve iç kuvvetler)"
   },
@@ -4051,13 +4051,13 @@
    "id": "cg-305",
    "q": "Türkiye'de en etkili dış kuvvet hangisidir?",
    "choices": [
-    "Akarsular",
+    "Rüzgârlar",
     "Buzullar",
     "Dalgalar",
     "Yer altı suları",
-    "Rüzgârlar"
+    "Akarsular"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Akarsular.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4094,12 +4094,12 @@
    "q": "Yüksek enlem ve dağlık bölgelerde en etkili dış kuvvet hangisidir?",
    "choices": [
     "Akarsular",
-    "Buzullar",
+    "Rüzgârlar",
     "Yer altı suları",
     "Dalgalar",
-    "Rüzgârlar"
+    "Buzullar"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Buzullar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4109,11 +4109,11 @@
    "choices": [
     "Ağız",
     "Delta",
-    "Kaynak",
+    "Yatak",
     "Talveg",
-    "Yatak"
+    "Kaynak"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kaynak.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4121,13 +4121,13 @@
    "id": "cg-310",
    "q": "Akarsuyun döküldüğü yere ne denir?",
    "choices": [
-    "Ağız",
+    "Vadi",
     "Kaynak",
     "Yatak",
-    "Vadi",
+    "Ağız",
     "Talveg"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ağız.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4150,12 +4150,12 @@
    "q": "Aşındırmanın büyük ölçüde durduğu alt sınıra ne denir?",
    "choices": [
     "Kaynak",
-    "Talveg",
-    "Ağız",
     "Taban seviyesi",
+    "Ağız",
+    "Talveg",
     "Denge profili"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Taban seviyesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4191,13 +4191,13 @@
    "id": "cg-315",
    "q": "Dağların denize paralel uzandığı yerlerde akarsuların dağları dikine kesmesiyle oluşan vadiye ne denir?",
    "choices": [
-    "Boğaz (yarma) vadi",
+    "Kanyon vadi",
     "Yatık yamaçlı vadi",
     "Geniş tabanlı vadi",
     "Kertik vadi",
-    "Kanyon vadi"
+    "Boğaz (yarma) vadi"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Boğaz (yarma) vadi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4207,11 +4207,11 @@
    "choices": [
     "Boğaz vadi",
     "Kertik vadi",
-    "Geniş tabanlı vadi",
+    "Kanyon vadi",
     "Yatık yamaçlı vadi",
-    "Kanyon vadi"
+    "Geniş tabanlı vadi"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kanyon vadi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4247,13 +4247,13 @@
    "id": "cg-319",
    "q": "Dev kazanları nerede oluşur?",
    "choices": [
-    "Şelalelerin döküldüğü yerlerde",
     "Karstik ovalarda",
+    "Şelalelerin döküldüğü yerlerde",
     "Buzul vadilerinde",
     "Menderes ovalarında",
     "Delta ovalarında"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Şelalelerin döküldüğü yerlerde.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4276,12 +4276,12 @@
    "q": "Bitki örtüsünün cılız olduğu yamaçlarda sel sularının aşındırmasıyla oluşan şekle ne denir?",
    "choices": [
     "Menderes",
-    "Peribacası",
+    "Kırgıbayır (badlands)",
     "Dolin",
     "Polye",
-    "Kırgıbayır (badlands)"
+    "Peribacası"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kırgıbayır (badlands).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4291,11 +4291,11 @@
    "choices": [
     "Marmara",
     "Akdeniz",
-    "İç Anadolu",
     "Karadeniz",
+    "İç Anadolu",
     "Ege"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: İç Anadolu.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4304,12 +4304,12 @@
    "q": "Üstte dayanıklı altta dayanıksız malzemeden oluşan kulemsi yer şekli nedir?",
    "choices": [
     "Sirk",
-    "Peribacası",
-    "Kırgıbayır",
     "Traverten",
+    "Kırgıbayır",
+    "Peribacası",
     "Dolin"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Peribacası.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4317,13 +4317,13 @@
    "id": "cg-324",
    "q": "Peribacaları hangi illerde yaygındır?",
    "choices": [
-    "Van, Muş",
+    "Ürgüp, Göreme, Nevşehir",
     "Muğla, Aydın",
     "Denizli, Isparta",
-    "Ürgüp, Göreme, Nevşehir",
+    "Van, Muş",
     "Rize, Trabzon"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ürgüp, Göreme, Nevşehir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4388,12 +4388,12 @@
    "q": "Birikinti konilerinin büyüyüp birleşmesiyle ne oluşur?",
    "choices": [
     "Polye",
-    "Birikinti yelpazesi",
     "Irmak adası",
+    "Birikinti yelpazesi",
     "Dağ içi ovası",
     "Delta"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Birikinti yelpazesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4402,12 +4402,12 @@
    "q": "Birikinti yelpazelerinin birleşmesiyle oluşan ova hangisidir?",
    "choices": [
     "Polye",
-    "Dağ eteği ovası",
     "Delta ovası",
+    "Dağ eteği ovası",
     "Çöküntü ovası",
     "Dağ içi ovası"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Dağ eteği ovası.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4415,13 +4415,13 @@
    "id": "cg-331",
    "q": "Dağ eteği ovasının en güzel örneği hangisidir?",
    "choices": [
-    "Bafra",
-    "Konya Ovası",
     "Bursa Ovası",
+    "Konya Ovası",
+    "Bafra",
     "Çukurova",
     "Çarşamba"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Bursa Ovası.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4431,11 +4431,11 @@
    "choices": [
     "Polye",
     "Dağ içi ovası",
-    "Delta ovası",
+    "Dağ eteği ovası",
     "Plato",
-    "Dağ eteği ovası"
+    "Delta ovası"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Delta ovası.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4444,12 +4444,12 @@
    "q": "Delta ovası oluşumuna en uygun bölgemiz hangisidir?",
    "choices": [
     "Akdeniz",
-    "İç Anadolu",
-    "Karadeniz",
     "Ege Bölgesi",
+    "Karadeniz",
+    "İç Anadolu",
     "Marmara"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ege Bölgesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4459,11 +4459,11 @@
    "choices": [
     "Muş Ovası",
     "Bursa Ovası",
-    "Çukurova",
+    "Konya Ovası",
     "Erzurum Ovası",
-    "Konya Ovası"
+    "Çukurova"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Çukurova.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4472,12 +4472,12 @@
    "q": "Eğimin azaldığı yerlerde akarsu yatağında kum birikmesiyle oluşan şekil nedir?",
    "choices": [
     "Menderes",
-    "Irmak adası",
+    "Plato",
     "Delta",
     "Taraça",
-    "Plato"
+    "Irmak adası"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Irmak adası.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4485,13 +4485,13 @@
    "id": "cg-336",
    "q": "Aşağıdakilerden hangisi hem aşındırma hem biriktirme şekli kabul edilir?",
    "choices": [
-    "Delta",
+    "Menderes ve taraça",
     "Dev kazanı",
     "Kırgıbayır",
     "Birikinti konisi",
-    "Menderes ve taraça"
+    "Delta"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Menderes ve taraça.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4499,13 +4499,13 @@
    "id": "cg-337",
    "q": "Kalker, jips, kaya tuzu gibi kayaçların erimesiyle oluşan şekillere ne ad verilir?",
    "choices": [
-    "Karstik şekiller",
+    "Delta şekilleri",
     "Buzul şekilleri",
     "Volkanik şekiller",
-    "Delta şekilleri",
+    "Karstik şekiller",
     "Rüzgâr şekilleri"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Karstik şekiller.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4514,12 +4514,12 @@
    "q": "En küçük karstik şekil hangisidir?",
    "choices": [
     "Uvala",
-    "Lapya",
-    "Dolin",
     "Mağara",
+    "Dolin",
+    "Lapya",
     "Polye"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Lapya.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4528,12 +4528,12 @@
    "q": "Dolinlerin birleşmesiyle ne oluşur?",
    "choices": [
     "Lapya",
-    "Uvala",
+    "Polye",
     "Traverten",
     "Mağara",
-    "Polye"
+    "Uvala"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uvala.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4542,12 +4542,12 @@
    "q": "Uvalaların birleşmesiyle oluşan, çapı kilometreleri bulan en büyük karstik aşınım şekli nedir?",
    "choices": [
     "Uvala",
-    "Sütun",
-    "Dolin",
     "Polye",
+    "Dolin",
+    "Sütun",
     "Lapya"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Polye.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4556,12 +4556,12 @@
    "q": "Mağaraları birbirine bağlayan boşluklara ne ad verilir?",
    "choices": [
     "Traverten",
-    "Galeri",
     "Sütun",
+    "Galeri",
     "Lapya",
     "Dolin"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Galeri.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4570,12 +4570,12 @@
    "q": "Mağara tavanından damlayan suların oluşturduğu çıkıntıya ne ad verilir?",
    "choices": [
     "Traverten",
-    "Sarkıt",
+    "Sütun",
     "Lapya",
     "Dikit",
-    "Sütun"
+    "Sarkıt"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sarkıt.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4584,12 +4584,12 @@
    "q": "Sarkıt ile dikitin birleşmesiyle ne oluşur?",
    "choices": [
     "Uvala",
-    "Galeri",
+    "Sütun",
     "Polye",
     "Traverten",
-    "Sütun"
+    "Galeri"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sütun.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4597,13 +4597,13 @@
    "id": "cg-344",
    "q": "Basamaklı yapıda karstik birikme şekli hangisidir?",
    "choices": [
-    "Sütun",
-    "Uvala",
     "Traverten",
+    "Uvala",
+    "Sütun",
     "Lapya",
     "Dolin"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Traverten.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4613,11 +4613,11 @@
    "choices": [
     "Nevşehir",
     "Antalya",
-    "Kayseri",
+    "Denizli (Pamukkale)",
     "Isparta",
-    "Denizli (Pamukkale)"
+    "Kayseri"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Denizli (Pamukkale).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4626,12 +4626,12 @@
    "q": "Türkiye'de kalker üzerindeki karstik şekiller genellikle hangi bölgede görülür?",
    "choices": [
     "Ege",
-    "Karadeniz",
     "Akdeniz Bölgesi",
+    "Karadeniz",
     "Doğu Anadolu",
     "Marmara"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Akdeniz Bölgesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4642,10 +4642,10 @@
     "Gökgöl Mağarası",
     "Gilindire Mağarası",
     "Ayazini Mağarası",
-    "Damlataş Mağarası",
-    "Zeus Mağarası"
+    "Zeus Mağarası",
+    "Damlataş Mağarası"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Damlataş Mağarası.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4653,13 +4653,13 @@
    "id": "cg-348",
    "q": "Türkiye'de buzullara hangi yükseltinin üzerindeki dağlık alanlarda rastlanır?",
    "choices": [
-    "3500 metre",
     "2500 metre",
+    "3500 metre",
     "2000 metre",
     "1000 metre",
     "5000 metre"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 3500 metre.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4682,12 +4682,12 @@
    "q": "Buzul sirklerinin sularla dolmasıyla ne oluşur?",
    "choices": [
     "Dolin gölü",
-    "Sirk gölü",
     "Delta gölü",
+    "Sirk gölü",
     "Krater gölü",
     "Set gölü"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Sirk gölü.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4695,13 +4695,13 @@
    "id": "cg-351",
    "q": "Aşağıdakilerden hangisi sirk gölüdür?",
    "choices": [
-    "Tuz Gölü",
     "Uludağ'daki Karagöl",
+    "Tuz Gölü",
     "Van Gölü",
     "Eğirdir Gölü",
     "Beyşehir Gölü"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uludağ'daki Karagöl.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, Türkiye'de dış kuvvetler: akarsu, karst, buzul şekilleri)"
   },
@@ -4709,13 +4709,13 @@
    "id": "cg-352",
    "q": "Buzul sirklerinin sularla dolmasıyla oluşan göllere örnek hangisidir?",
    "choices": [
-    "Uludağ'daki Karagöl",
+    "Burdur Gölü",
     "Eğirdir Gölü",
     "Van Gölü",
     "Tuz Gölü",
-    "Burdur Gölü"
+    "Uludağ'daki Karagöl"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Uludağ'daki Karagöl.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4723,13 +4723,13 @@
    "id": "cg-353",
    "q": "Sander Ovası hangi dağın çevresinde görülür?",
    "choices": [
-    "Erciyes",
+    "Kaçkar",
     "Uludağ",
     "Ağrı",
     "Bolkar",
-    "Kaçkar"
+    "Erciyes"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Erciyes.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4751,13 +4751,13 @@
    "id": "cg-355",
    "q": "Günümüzde üzerinde buzul bulunan dağlarımızdan biri hangisidir?",
    "choices": [
-    "Kaçkar Dağları",
+    "Sultan Dağları",
     "Bey Dağları",
     "Aladağ",
-    "Sultan Dağları",
+    "Kaçkar Dağları",
     "Uludağ"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kaçkar Dağları.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4768,10 +4768,10 @@
     "Delta",
     "Dolin",
     "Mantar kaya",
-    "Falez",
-    "Kumullar"
+    "Kumullar",
+    "Falez"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kumullar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4781,11 +4781,11 @@
    "choices": [
     "Falez",
     "Dolin",
-    "Tombolo",
     "Mantar kaya",
+    "Tombolo",
     "Kumul"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Mantar kaya.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4793,13 +4793,13 @@
    "id": "cg-359",
    "q": "Rüzgâr şekilleri Türkiye'de hangi bölgelerde görülür?",
    "choices": [
-    "Tuz Gölü ve Karapınar çevresi, Suriye sınırı yakını, delta ovaları kenarları",
+    "Uludağ çevresi",
     "Toroslar",
     "Kaçkar Dağları",
-    "Uludağ çevresi",
+    "Tuz Gölü ve Karapınar çevresi, Suriye sınırı yakını, delta ovaları kenarları",
     "Doğu Karadeniz"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Tuz Gölü ve Karapınar çevresi, Suriye sınırı yakını, delta ovaları kenarları.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4808,12 +4808,12 @@
    "q": "Türkiye'nin kıyı şeridi MEB kaynağına göre kaç km'dir?",
    "choices": [
     "12.000 km",
-    "10.000 km",
+    "8.333 km",
     "5.000 km",
     "3.000 km",
-    "8.333 km"
+    "10.000 km"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: 8.333 km.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4822,12 +4822,12 @@
    "q": "Dalgaların bir yamacın altını oymasıyla oluşan deniz kenarındaki dik uçuruma ne denir?",
    "choices": [
     "Kıyı oku",
-    "Falez (yalıyar)",
     "Lagün",
+    "Falez (yalıyar)",
     "Kumsal",
     "Tombolo"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Falez (yalıyar).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4851,11 +4851,11 @@
    "choices": [
     "Kıyı kordonu",
     "Lagün",
-    "Tombolo",
     "Kumsal (plaj)",
+    "Tombolo",
     "Falez"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kumsal (plaj).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4863,13 +4863,13 @@
    "id": "cg-364",
    "q": "Sığ kıyılarda biriken malzemenin su yüzeyine çıkmasıyla oluşan şekle ne denir?",
    "choices": [
-    "Kıyı seti",
-    "Lagün",
     "Falez",
+    "Lagün",
+    "Kıyı seti",
     "Kıyı oku",
     "Tombolo"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Kıyı seti.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4879,11 +4879,11 @@
    "choices": [
     "Kumsal",
     "Kıyı seti",
-    "Falez",
+    "Tombolo (saplı ada)",
     "Lagün",
-    "Tombolo (saplı ada)"
+    "Falez"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Tombolo (saplı ada).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4906,12 +4906,12 @@
    "q": "Sinop'ta tombolo örneği hangisidir?",
    "choices": [
     "İnceburun",
-    "Karaburun",
     "Bozburun",
+    "Karaburun",
     "Boztepe",
     "Sivriada"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Bozburun.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4920,12 +4920,12 @@
    "q": "Koy ya da körfezin önünün kıyı setleriyle kapanıp göle dönüşmesiyle oluşan şekle ne ad verilir?",
    "choices": [
     "Kıyı oku",
-    "Lagün (deniz kulağı)",
-    "Falez",
     "Polye",
+    "Falez",
+    "Lagün (deniz kulağı)",
     "Tombolo"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Lagün (deniz kulağı).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4935,11 +4935,11 @@
    "choices": [
     "Van Gölü",
     "Beyşehir Gölü",
-    "Büyükçekmece Gölü",
     "Tuz Gölü",
+    "Büyükçekmece Gölü",
     "Eğirdir Gölü"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Büyükçekmece Gölü.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4947,13 +4947,13 @@
    "id": "cg-370",
    "q": "Fethiye'deki Ölüdeniz hangi yer şekline örnektir?",
    "choices": [
-    "Falez",
-    "Sirk gölü",
     "Lagün",
+    "Sirk gölü",
+    "Falez",
     "Krater gölü",
     "Tombolo"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Lagün.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4962,12 +4962,12 @@
    "q": "Çukurova'daki Akyatan Gölü hangi yer şekline örnektir?",
    "choices": [
     "Krater gölü",
-    "Lagün",
-    "Tombolo",
     "Falez",
+    "Tombolo",
+    "Lagün",
     "Set gölü"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Lagün.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4978,10 +4978,10 @@
     "Limanlı kıyı",
     "Dalmaçya kıyı",
     "Enine kıyı",
-    "Ria kıyı",
-    "Boyuna kıyı"
+    "Boyuna kıyı",
+    "Ria kıyı"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Boyuna kıyı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -4992,10 +4992,10 @@
     "Dağların kıyıya paralelliği",
     "Kıyı çizgisi sadeliği",
     "Düz kıyı çizgisi",
-    "Falez",
-    "Koy, körfez ve doğal liman"
+    "Koy, körfez ve doğal liman",
+    "Falez"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Koy, körfez ve doğal liman.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -5005,11 +5005,11 @@
    "choices": [
     "Limanlı kıyı",
     "Dalmaçya kıyı",
-    "Enine kıyı",
     "Boyuna kıyı",
+    "Enine kıyı",
     "Ria kıyı"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Enine kıyı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -5017,13 +5017,13 @@
    "id": "cg-375",
    "q": "Ege Denizi çevresinde hangi kıyı tipi görülür?",
    "choices": [
-    "Limanlı kıyı",
+    "Enine kıyı",
     "Fiyort kıyı",
     "Dalmaçya kıyı",
-    "Enine kıyı",
+    "Limanlı kıyı",
     "Boyuna kıyı"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Enine kıyı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -5032,12 +5032,12 @@
    "q": "Kaş-Kalkan çevresinde hangi kıyı tipi görülür?",
    "choices": [
     "Boyuna",
-    "Dalmaçya tipi",
+    "Limanlı",
     "Ria",
     "Enine",
-    "Limanlı"
+    "Dalmaçya tipi"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Dalmaçya tipi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -5045,13 +5045,13 @@
    "id": "cg-377",
    "q": "Dağlar arasındaki senklinal ve vadilerin sular altında kalmasıyla oluşan kıyı tipi nedir?",
    "choices": [
-    "Dalmaçya tipi kıyı",
-    "Enine kıyı",
     "Boyuna kıyı",
+    "Enine kıyı",
+    "Dalmaçya tipi kıyı",
     "Limanlı kıyı",
     "Ria tipi kıyı"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Dalmaçya tipi kıyı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -5059,13 +5059,13 @@
    "id": "cg-378",
    "q": "Derin yarılmış akarsu vadilerinin sular altında kalmasıyla oluşan kıyı tipi hangisidir?",
    "choices": [
-    "Ria tipi kıyı",
+    "Dalmaçya tipi",
     "Limanlı kıyı",
     "Enine kıyı",
-    "Dalmaçya tipi",
+    "Ria tipi kıyı",
     "Boyuna kıyı"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ria tipi kıyı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -5073,13 +5073,13 @@
    "id": "cg-379",
    "q": "İstanbul ve Çanakkale çevresinde hangi kıyı tipi görülür?",
    "choices": [
-    "Ria tipi",
-    "Enine",
     "Limanlı",
+    "Enine",
+    "Ria tipi",
     "Boyuna",
     "Dalmaçya"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Ria tipi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -5089,11 +5089,11 @@
    "choices": [
     "Enine",
     "Ria",
-    "Dalmaçya",
+    "Limanlı kıyı",
     "Boyuna",
-    "Limanlı kıyı"
+    "Dalmaçya"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Limanlı kıyı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -5116,12 +5116,12 @@
    "q": "Heyelan Türkiye'de en fazla hangi bölümde görülür?",
    "choices": [
     "Ege",
-    "İç Anadolu",
+    "Doğu Karadeniz Bölümü",
     "Güneydoğu Anadolu",
     "Marmara",
-    "Doğu Karadeniz Bölümü"
+    "İç Anadolu"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Doğu Karadeniz Bölümü.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },
@@ -5129,13 +5129,13 @@
    "id": "cg-383",
    "q": "Heyelan en fazla hangi mevsimde görülür?",
    "choices": [
-    "İlkbahar",
+    "Yaz",
     "Sonbahar",
     "Kış",
     "Mevsim farkı yok",
-    "Yaz"
+    "İlkbahar"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: İlkbahar.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/cografya2.pdf (MEB EKPSS Lisans Coğrafya, buzul, rüzgâr, dalga ve akıntı şekilleri, kıyı tipleri)"
   },

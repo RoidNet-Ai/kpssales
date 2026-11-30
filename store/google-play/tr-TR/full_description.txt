@@ -1,5 +1,5 @@
 📚 KPSS ve ALES için sade bir çalışma arkadaşı
-KPSS ALES Deneme ve Soru, sınava hazırlanırken her gün açıp birkaç soru çözmek, arada bir süreli deneme sınavına girmek ve yanlışlarını unutmadan tekrar etmek isteyenler için hazırlandı. Dağınık PDF'ler yerine tek bir yerde konu konu KPSS soru çözebilir, ALES çalışabilir ve neyi ne kadar bildiğini görebilirsin. Uygulamadaki bütün sorular bu uygulama için özgün olarak yazıldı; ÖSYM sorularından alınmadı.
+KPSS ALES Deneme ve Soru, sınava hazırlanırken her gün açıp birkaç soru çözmek, arada bir süreli deneme sınavına girmek ve yanlışlarını unutmadan tekrar etmek isteyenler için hazırlandı. Dağınık PDF'ler yerine tek bir yerde konu konu KPSS soru çözebilir, ALES çalışabilir ve neyi ne kadar bildiğini görebilirsin. Sorular ÖSYM sorularından alınmadı; resmî MEB EKPSS materyallerindeki konulara dayanılarak kendi cümlelerimizle yazıldı ya da hesaplanarak üretildi.
 
 🎯 Konu konu soru çözme
 Türkçe, Matematik, Tarih, Coğrafya ve Vatandaşlık konularında ayrı ayrı çalışabilirsin. Önce kısa ders notunu okuyup sonra o konunun sorularına geçmek istersen sıralama sana kalmış. Her sorunun altında doğru cevabın neden doğru olduğunu anlatan bir açıklama var, böylece yanlış yaptığında da ne öğrendiğini hemen görürsün. Aradığın bir konu ya da kelime varsa arama ekranından o soruya doğrudan gidebilir, önemli bulduğun soruları kaydedip sonra dönebilirsin.
@@ -14,7 +14,7 @@ Yanlış yaptığın her soru otomatik olarak hata defterine girer. Sonradan o s
 Doğru bildiğin sorular 1, 3, 7, 14 ve 30 gün sonra, yanlışlar ertesi gün yeniden karşına çıkar. "Bugün tekrar" listesi o gün hangi soruları çözmen gerektiğini gösterir. Tarih tarihleri, coğrafya bilgileri ve vatandaşlık maddeleri gibi ezber gerektiren konularda düzenli tekrar işe yarar.
 
 🧮 ALES çalışması
-ALES Sayısal ve ALES Sözel soruları ayrı konular olarak listelenir. Matematik ve ALES Sayısal sorularının önemli bir bölümü şablonla üretilir; el yazımı sorular ile üretilen soruların sayısı ana ekranda ayrı ayrı gösterilir, böylece bankanın neyle dolu olduğunu açıkça görürsün.
+ALES Sayısal ve ALES Sözel soruları ayrı konular olarak listelenir. Matematik ve ALES Sayısal sorularının büyük çoğunluğu şablonla hesaplanarak üretilir; el yazımı sorular ile üretilen soruların sayısı ana ekranda ayrı ayrı gösterilir, böylece bankanın neyle dolu olduğunu açıkça görürsün.
 
 🗂 Konulara kısa bakış
 Türkçede yazım kuralları, anlam bilgisi ve dil bilgisi soruları; tarihte Türk devletleri, Osmanlı, Kurtuluş Savaşı ve Atatürk dönemi; coğrafyada Türkiye'nin iklimi, yer şekilleri, harita bilgisi ve bölgeleri; vatandaşlıkta Anayasa, devlet organları ve temel haklar yer alır. Matematikte işlemler, problemler ve yüzdeler gibi sık çıkan başlıklarda çalışırsın.

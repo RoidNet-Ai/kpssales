@@ -5,13 +5,13 @@
    "id": "tr-001",
    "q": "Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?",
    "choices": [
-    "Yanlız kaldığı için üzgündü.",
-    "Herkes evine döndü.",
     "Her şey yolunda gitti.",
+    "Herkes evine döndü.",
+    "Yanlız kaldığı için üzgündü.",
     "Hiçbir şey söylemedi.",
     "Birçok kişi toplantıya katıldı."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Doğru yazım \"yalnız\"dır; \"yanlız\" yanlıştır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr"
   },
@@ -22,10 +22,10 @@
     "Ben de geleceğim.",
     "Sen de bizimle gel.",
     "O da her şeyi biliyor.",
-    "Çocuklarda bizimle geldi.",
-    "Evde de huzur bulamadı."
+    "Evde de huzur bulamadı.",
+    "Çocuklarda bizimle geldi."
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "Bağlaç olan \"de/da\" ayrı yazılır. \"Çocuklarda bizimle geldi\" cümlesinde bağlaç anlamı vardır; doğrusu \"Çocuklar da\" biçimindedir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
@@ -36,10 +36,10 @@
     "Duvardaki saat durdu.",
     "Sanki hiçbir şey olmamış gibiydi.",
     "Benimki yeşil renkli.",
-    "Öyle yorgundum ki hemen uyudum.",
-    "Dünkü toplantı uzun sürdü."
+    "Dünkü toplantı uzun sürdü.",
+    "Öyle yorgundum ki hemen uyudum."
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "Bağlaç olan \"ki\" ayrı yazılır. \"Duvardaki, benimki, dünkü\" bitişik ek; \"sanki\" ise tek sözcüktür.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
@@ -49,11 +49,11 @@
    "choices": [
     "Dün akşam geldin mi?",
     "O kitabı okudun mu?",
-    "Yarın bana gelirmisin?",
     "Bu yolu biliyor musunuz?",
+    "Yarın bana gelirmisin?",
     "Çay içecek misin?"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Soru eki \"mi\" ayrı yazılır. Doğrusu \"gelir misin?\" biçimindedir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
@@ -64,10 +64,10 @@
     "çocuk",
     "bulut",
     "arkadaş",
-    "kalem",
-    "yazar"
+    "yazar",
+    "kalem"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "Büyük ünlü uyumunda bir sözcükteki ünlülerin hepsi kalın ya da hepsi ince olmalıdır. \"Kalem\" sözcüğünde kalın (a) ve ince (e) ünlüler birlikte bulunur.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
@@ -77,11 +77,11 @@
    "choices": [
     "at + ı → atı",
     "top + u → topu",
-    "kat + ı → katı",
     "çiçek + i → çiçeği",
+    "kat + ı → katı",
     "ok + u → oku"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Çok heceli sözcüklerde sondaki p, ç, t, k ünsüzleri ünlü ile başlayan ek aldığında yumuşar (çiçek → çiçeği). Tek heceli sözcüklerin çoğunda yumuşama olmaz.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
@@ -90,12 +90,12 @@
    "q": "Aşağıdaki sözcüklerden hangisinde ünlü düşmesi vardır?",
    "choices": [
     "kitap → kitabı",
-    "burun → burnu",
+    "göz → gözü",
     "su → suyu",
     "okul → okulu",
-    "göz → gözü"
+    "burun → burnu"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Ünlü düşmesi: burun → burnu, ağız → ağzı, gönül → gönlü gibi sözcüklerde ek geldiğinde ikinci hecedeki ünlü düşer.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
@@ -104,12 +104,12 @@
    "q": "Aşağıdakilerden hangisi pekiştirmeli sıfattır?",
    "choices": [
     "kırmızı",
-    "açık",
-    "büyükçe",
     "kıpkırmızı",
+    "büyükçe",
+    "açık",
     "sarımsı"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Pekiştirme, sıfatın başına ses veya hece getirilerek yapılır: kırmızı → kıpkırmızı. \"Büyükçe\" ve \"sarımsı\" ise sıfatın anlamını azaltan eklerle türemiştir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
@@ -117,13 +117,13 @@
    "id": "tr-009",
    "q": "Aşağıdaki sözcüklerden hangisi basit (yapım eki almamış) sözcüktür?",
    "choices": [
-    "gözlük",
+    "göz",
     "gözlükçü",
     "gözcü",
-    "göz",
+    "gözlük",
     "gözlüklü"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "\"Göz\" kök durumundadır, yapım eki almamıştır. Diğerleri -lik, -cü, -lü yapım eki almış türemiş sözcüklerdir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
@@ -147,11 +147,11 @@
    "choices": [
     "geldi",
     "gelir",
-    "gelmiş",
+    "gelsin",
     "gelecek",
-    "gelsin"
+    "gelmiş"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "\"-miş\" eki duyulan geçmiş zaman kipidir. \"-di\" görülen geçmiş zamandır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · eskisehirodm.meb.gov.tr"
   },
@@ -161,11 +161,11 @@
    "choices": [
     "Özne",
     "Belirtili nesne",
-    "Yüklem",
+    "Dolaylı tümleç",
     "Zarf tümleci",
-    "Dolaylı tümleç"
+    "Yüklem"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "\"Kime?\" sorusuna cevap veren, yönelme hali eki (-e) almış sözcük dolaylı tümleçtir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
@@ -174,12 +174,12 @@
    "q": "Aşağıdaki cümlelerin hangisinde \"güzel\" sözcüğü zarf olarak kullanılmıştır?",
    "choices": [
     "Güzel bir resim çizdi.",
-    "Güzeller geçti.",
     "Çocuk resmi güzel çizdi.",
+    "Güzeller geçti.",
     "Güzel gün gelir bizim de evimize.",
     "Güzel kokular yayıldı."
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "\"Güzel çizdi\" ifadesinde \"güzel\", fiili (çizdi) niteler; bu nedenle zarftır. Diğerlerinde isim niteleyen sıfat veya isim olarak kullanılmıştır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -188,12 +188,12 @@
    "q": "Aşağıdaki tamlamalardan hangisi sıfat tamlamasıdır?",
    "choices": [
     "Ali'nin evi",
-    "okul çantası",
+    "kırmızı elma",
     "çocuk bahçesi",
     "kapı kolu",
-    "kırmızı elma"
+    "okul çantası"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Sıfat tamlamasında ilk sözcük ikincisini niteler (kırmızı elma). Diğerleri isim tamlamasıdır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mus.meb.gov.tr"
   },
@@ -216,12 +216,12 @@
    "q": "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanımı vardır?",
    "choices": [
     "Kitabı okuyup bitirdim.",
-    "Hepimiz birlikte beraber gittik.",
     "Yarın sabah kalkıp işe gideceğim.",
+    "Hepimiz birlikte beraber gittik.",
     "Toplantı saat onda başlayacak.",
     "Çocuklar bahçede oynuyor."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "\"Birlikte\" ve \"beraber\" aynı anlama geldiği için biri gereksizdir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -230,12 +230,12 @@
    "q": "Aşağıdaki cümlelerin hangisinde anlam çelişkisi (mantık hatası) vardır?",
    "choices": [
     "Çok çalıştığı için sınavı iyi geçti.",
-    "Çok yoksul olduğu için lüks bir hayat sürüyordu.",
+    "Yorgun olduğu için erken uyudu.",
     "Hava soğuk olduğundan kalın giyindik.",
     "Yağmur yağdığı için maç ertelendi.",
-    "Yorgun olduğu için erken uyudu."
+    "Çok yoksul olduğu için lüks bir hayat sürüyordu."
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Yoksulluk ile lüks bir hayat sürmek neden-sonuç ilişkisi bakımından çelişir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -243,13 +243,13 @@
    "id": "tr-018",
    "q": "Aşağıdaki cümlelerin hangisinde noktalama yanlışı vardır?",
    "choices": [
-    "Kaçta geliyorsun?",
+    "Bana neden yardım etmediğini sordu?",
     "Ne yapıyorsun?",
     "Yarın okula gidecek misin?",
     "Nereye gidiyoruz?",
-    "Bana neden yardım etmediğini sordu?"
+    "Kaçta geliyorsun?"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "Dolaylı anlatımda soru ifadesi cümle içinde kaldığında cümle soru işareti ile değil nokta ile biter: \"...sordu.\"",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · yazim.tdk.gov.tr/content/09-noktalama-isaretleri.html"
   },
@@ -287,11 +287,11 @@
    "choices": [
     "kalem",
     "defter",
-    "çocuk",
     "öğretmenler",
+    "çocuk",
     "masa"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Öğ-ret-men-ler: 4 hece. Kalem: ka-lem (2), defter: def-ter (2), çocuk: ço-cuk (2), masa: ma-sa (2).",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · siirt.meb.gov.tr"
   },
@@ -299,13 +299,13 @@
    "id": "tr-022",
    "q": "Aşağıdaki sözcük çiftlerinden hangisi eş anlamlıdır?",
    "choices": [
-    "cesur - yürekli",
-    "kısa - uzun",
     "sıcak - soğuk",
+    "kısa - uzun",
+    "cesur - yürekli",
     "yağmur - kar",
     "ev - bahçe"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Cesur ve yürekli aynı anlama gelir. Kısa-uzun, sıcak-soğuk zıt anlamlıdır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -314,12 +314,12 @@
    "q": "\"Taşıma suyla değirmen dönmez.\" atasözünün anlamı aşağıdakilerden hangisidir?",
    "choices": [
     "Değirmenler hep döner.",
-    "Su gelince değirmen çalışır.",
-    "Taşımak güzel bir iştir.",
     "Başkasının yardımıyla kalıcı iş yürütülemez.",
+    "Taşımak güzel bir iştir.",
+    "Su gelince değirmen çalışır.",
     "Su bulmak kolaydır."
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Bu atasözü, geçici ve dışarıdan sağlanan kaynaklarla sürekli bir işin yürütülemeyeceğini anlatır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr/kelime/taşıma su ile değirmen dönmez"
   },
@@ -327,13 +327,13 @@
    "id": "tr-024",
    "q": "\"Damlaya damlaya göl olur.\" atasözü hangi düşünceyi anlatır?",
    "choices": [
-    "Küçük birikimler zamanla büyük sonuç verir.",
+    "Gölde balıklar çoktur.",
     "Yağmur hep gölü doldurur.",
     "Su israf edilmemelidir.",
-    "Gölde balıklar çoktur.",
+    "Küçük birikimler zamanla büyük sonuç verir.",
     "Acele eden kazanır."
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Atasözü, az da olsa sürekli yapılan birikimin zamanla büyük sonuç doğurduğunu ifade eder.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · f.eba.gov.tr"
   },
@@ -341,13 +341,13 @@
    "id": "tr-025",
    "q": "\"Göz boyamak\" deyimi aşağıdakilerden hangisini anlatır?",
    "choices": [
-    "Gerçeği gizleyerek aldatmak",
-    "Çok uyumak",
     "Boya yapmak",
+    "Çok uyumak",
+    "Gerçeği gizleyerek aldatmak",
     "Dikkatle bakmak",
     "Çok ağlamak"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Göz boyamak: gerçekte olmadığı halde olduğu gibi göstererek karşısındakini kandırmaktır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr/kelime/göz boyamak"
   },
@@ -356,12 +356,12 @@
    "q": "\"Yüreği ağzına gelmek\" deyimi hangi anlamda kullanılır?",
    "choices": [
     "Çok yorulmak",
-    "Çok sevinmek",
     "Çok korkmak ya da heyecanlanmak",
+    "Çok sevinmek",
     "Çok susamak",
     "Çok acıkmak"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Yüreği ağzına gelmek: ani bir korku, heyecan ya da telaş yaşamaktır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ozel.sozluk.gov.tr/kelime/kalbi ağzına gelmek"
   },
@@ -383,13 +383,13 @@
    "id": "tr-028",
    "q": "\"Kulak vermek\" deyiminin anlamı aşağıdakilerden hangisidir?",
    "choices": [
-    "Dikkatle dinlemek",
+    "Fısıldamak",
     "Kulağı ağrımak",
     "Bağırmak",
-    "Fısıldamak",
+    "Dikkatle dinlemek",
     "Duymazlıktan gelmek"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Kulak vermek: söylenenleri dikkatle dinlemektir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · f.eba.gov.tr"
   },
@@ -398,12 +398,12 @@
    "q": "Aşağıdaki cümlelerin hangisinde \"yüz\" sözcüğü sayı sıfatı (sayıdır) olarak kullanılmıştır?",
    "choices": [
     "Yüzünü yıkadı.",
-    "Yüz kitap okudum.",
-    "Havuzda yüz.",
     "Yüzüme baktı.",
+    "Havuzda yüz.",
+    "Yüz kitap okudum.",
     "Elbisenin yüzü kaymıştı."
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "\"Yüz kitap\" ifadesinde yüz, 100 sayısını bildirir ve kitabı niteler; bu nedenle asıl sayı sıfatıdır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -413,11 +413,11 @@
    "choices": [
     "Çocuklar bahçede oynuyor.",
     "Ali okula gitti.",
-    "Yarın sana gelirim.",
+    "Bu çiçekler çok güzel.",
     "Kitabı masaya bıraktım.",
-    "Bu çiçekler çok güzel."
+    "Yarın sana gelirim."
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "İsim soylu yüklem, bir ad ya da sıfat sözcük ile kurulur: \"güzel\" sıfatı yüklemdir. Diğerlerinde fiil yüklemi vardır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
@@ -425,13 +425,13 @@
    "id": "tr-031",
    "q": "Aşağıdaki cümlelerden hangisi kurallı birleşik cümledir?",
    "choices": [
-    "Ders çalışmak için kütüphaneye gitti.",
-    "Ahmet geldi.",
     "Yarın gelirsen sana kitabı veririm.",
+    "Ahmet geldi.",
+    "Ders çalışmak için kütüphaneye gitti.",
     "Yağmur yağıyor.",
     "Çocuklar oynuyor."
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Kurallı birleşik cümlede yan cümle ile ana cümle bulunur; \"Yarın gelirsen\" koşul bildiren yan cümledir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
@@ -440,12 +440,12 @@
    "q": "Aşağıdaki cümlelerin hangisinde \"-ki\" eki zamir olarak kullanılmıştır?",
    "choices": [
     "Duvardaki resim güzel.",
-    "Dünkü toplantı uzun sürdü.",
     "Benimki kırmızı.",
+    "Dünkü toplantı uzun sürdü.",
     "Evdeki hesap çarşıya uymadı.",
     "Sabahki yolculuk yorucuydu."
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "\"Benimki\" ifadesinde -ki eki, aitlik bildirerek zamir görevinde kullanılmıştır. Diğerlerinde sıfat yapan -ki eki vardır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -455,11 +455,11 @@
    "choices": [
     "Hava çok sıcaktı.",
     "Öğrenciymiş.",
-    "Bu işi yapabilirmiyim?",
     "Çok yorgunmuşum.",
+    "Bu işi yapabilirmiyim?",
     "Evde değilsin."
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "\"Yapabilir miyim?\" biçiminde soru eki ayrı yazılır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
@@ -468,12 +468,12 @@
    "q": "Aşağıdakilerden hangisinde sesli harf düşmesi vardır?",
    "choices": [
     "Çocuk - çocuğu",
-    "Kitap - kitabı",
     "Gönül - gönlüm",
+    "Kitap - kitabı",
     "Ev - evde",
     "Okul - okula"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "'Gönül' sözcüğü ek alınca ikinci hecedeki 'ü' düşer: gönlüm. Diğerlerinde ünsüz yumuşaması ya da ek ekleme vardır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
@@ -483,11 +483,11 @@
    "choices": [
     "Saç - saçı",
     "Kuş - kuşu",
-    "Ev - evi",
+    "Kitap - kitabı",
     "Göz - gözü",
-    "Kitap - kitabı"
+    "Ev - evi"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "'Kitap' sözcüğündeki sondaki 'p', ünlüyle başlayan ek gelince 'b' olur: kitabı. 'Saç - saçı', 'kuş - kuşu' gibi örneklerde ise ünsüz değişmez (saçı).",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
@@ -496,12 +496,12 @@
    "q": "'Gözlük' sözcüğü hangi yolla türemiştir?",
    "choices": [
     "Fiilden ad",
-    "Ad'dan fiil",
     "Ad'dan ad",
+    "Ad'dan fiil",
     "Fiilden fiil",
     "Bileşik"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "'Göz' adına '-lük' yapım eki gelerek yeni bir ad (gözlük) türetilmiştir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
@@ -523,13 +523,13 @@
    "id": "tr-038",
    "q": "'Sınav kâğıtları öğretmen tarafından okundu.' cümlesinin yüklemi hangi çatıdadır?",
    "choices": [
-    "Etken",
-    "Dönüşlü",
     "Edilgen",
+    "Dönüşlü",
+    "Etken",
     "İşteş",
     "Oluş"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "'Okundu' fiili edilgendir; iş yapan 'tarafından' ile belirtilmiştir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
@@ -538,12 +538,12 @@
    "q": "'Yürek' sözcüğünün eş anlamlısı aşağıdakilerden hangisidir?",
    "choices": [
     "Ruh",
-    "Zihin",
+    "Kalp",
     "Göğüs",
     "Can",
-    "Kalp"
+    "Zihin"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "'Yürek' ve 'kalp' eş anlamlı sözcüklerdir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -552,12 +552,12 @@
    "q": "'Büyük' sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
    "choices": [
     "Geniş",
-    "Küçük",
-    "Ağır",
     "Uzun",
+    "Ağır",
+    "Küçük",
     "Yüksek"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "'Büyük' ile 'küçük' zıt anlamlıdır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -581,11 +581,11 @@
    "choices": [
     "Bu işe elimi sürmem.",
     "Gözden düşmüştü.",
-    "Kitabı masaya koydu.",
+    "Burnundan kıl aldırmıyordu.",
     "Dilinin ucunda bir şey vardı ama söyleyemedi.",
-    "Burnundan kıl aldırmıyordu."
+    "Kitabı masaya koydu."
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "'Kitabı masaya koydu' cümlesi düz anlamlıdır, deyim içermez.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -594,12 +594,12 @@
    "q": "'Gelmeyeceğini düşünüyordum.' cümlesinde kaç sözcük vardır?",
    "choices": [
     "1",
-    "2",
+    "5",
     "3",
     "4",
-    "5"
+    "2"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "'Gelmeyeceğini' ve 'düşünüyordum' olmak üzere iki sözcük vardır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -609,11 +609,11 @@
    "choices": [
     "2",
     "3",
-    "4",
+    "6",
     "5",
-    "6"
+    "4"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "O-ku-yu-cu: dört hecelidir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · siirt.meb.gov.tr"
   },
@@ -621,13 +621,13 @@
    "id": "tr-045",
    "q": "'Kalem' sözcüğüne getirilen hangi ek çoğul eki görevindedir?",
    "choices": [
-    "-ler",
     "-ci",
+    "-ler",
     "-lik",
     "-siz",
     "-li"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "'-ler' çoğul ekidir: kalemler.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -637,11 +637,11 @@
    "choices": [
     "Çekim eki",
     "İyelik eki",
-    "Durum eki",
+    "Yapım eki",
     "Çoğul eki",
-    "Yapım eki"
+    "Durum eki"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "'-ci' yapım ekidir, ad kökünden meslek bildiren yeni bir ad türetir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
@@ -649,13 +649,13 @@
    "id": "tr-047",
    "q": "Aşağıdaki cümlelerin hangisinde 'mi' soru eki yanlış yazılmıştır?",
    "choices": [
-    "Geldin mi?",
+    "Buraya gelirmi?",
     "Okula gidiyor musun?",
     "Hazır mısınız?",
     "Evde misin?",
-    "Buraya gelirmi?"
+    "Geldin mi?"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "Soru eki 'mi' ayrı yazılır: 'gelir mi?'.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
@@ -678,12 +678,12 @@
    "q": "Aşağıdaki sözcüklerden hangisi türemiş sözcüktür?",
    "choices": [
     "Sınıf",
-    "Kitaplık",
+    "Yol",
     "Kalem",
     "Masa",
-    "Yol"
+    "Kitaplık"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "'Kitaplık', 'kitap' köküne '-lık' yapım ekinin gelmesiyle türemiştir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
@@ -692,12 +692,12 @@
    "q": "'İşçi' sözcüğünün kökü aşağıdakilerden hangisidir?",
    "choices": [
     "Çi",
-    "İşç",
     "İş",
+    "İşç",
     "İşçi",
     "Ç"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "'İş' köküne '-çi' yapım eki gelmiştir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
@@ -708,10 +708,10 @@
     "Sanki hiç gelmeyecekmiş gibi bekliyordu.",
     "Öyle yorulmuştu ki hemen uyudu.",
     "Dedi ki bu iş bitti.",
-    "Umarım ki başarılı olursun.",
-    "Gördüğümki onu tanıyordum."
+    "Gördüğümki onu tanıyordum.",
+    "Umarım ki başarılı olursun."
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "Bağlaç olan 'ki' ayrı yazılır: 'Gördüğüm ki'. Bu cümlede bitişik yazılmıştır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · tdk.gov.tr"
   },
@@ -721,11 +721,11 @@
    "choices": [
     "Yanlız",
     "Yalınız",
-    "Yalnız",
     "Yalnıs",
+    "Yalnız",
     "Yalniz"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "TDK yazımı 'yalnız'dır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr"
   },
@@ -735,11 +735,11 @@
    "choices": [
     "Herkez",
     "Her kes",
-    "Herkes",
     "Herkeş",
+    "Herkes",
     "Hergez"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Doğru yazım 'herkes'tir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr"
   },
@@ -748,12 +748,12 @@
    "q": "Aşağıdaki sözcüklerden hangisi yanlış yazılmıştır?",
    "choices": [
     "Yanlış",
-    "Doğru",
-    "Dürüst",
     "Şöför",
+    "Dürüst",
+    "Doğru",
     "Mühendis"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Doğru yazım 'şoför'dür.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · sozluk.gov.tr"
   },
@@ -775,13 +775,13 @@
    "id": "tr-056",
    "q": "Aşağıdaki sözcüklerden hangisi bir fiildir?",
    "choices": [
-    "Gitmek",
+    "Yarın",
     "Güzellik",
     "Kitap",
     "Hızlı",
-    "Yarın"
+    "Gitmek"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "'Gitmek' bir iş bildirir; mastar hâlindeki fiildir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -791,11 +791,11 @@
    "choices": [
     "Yapım, çoğul, iyelik",
     "İyelik, çoğul, ayrılma",
-    "Çoğul, ayrılma, iyelik",
+    "Çoğul, iyelik, ayrılma",
     "Ayrılma, çoğul, iyelik",
-    "Çoğul, iyelik, ayrılma"
+    "Çoğul, ayrılma, iyelik"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "ev-ler-imiz-den: çoğul eki, 1. çoğul kişi iyelik eki, ayrılma (çıkma) hâli eki.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -803,13 +803,13 @@
    "id": "tr-058",
    "q": "'Kitapçı' sözcüğünde kaç ek vardır?",
    "choices": [
-    "0",
+    "1",
     "2",
     "3",
     "4",
-    "1"
+    "0"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "kitap-çı: yalnızca yapım eki '-çı' vardır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · ogmmateryal.eba.gov.tr"
   },
@@ -819,11 +819,11 @@
    "choices": [
     "Okula gidebilir.",
     "Okula gitti.",
-    "Okula gidecek.",
+    "Okula gitmedi.",
     "Okula gidiyor.",
-    "Okula gitmedi."
+    "Okula gidecek."
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "'Gitmedi' olumsuz fiildir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -831,13 +831,13 @@
    "id": "tr-060",
    "q": "'Dün sinemaya gittik.' cümlesinde yüklem hangisidir?",
    "choices": [
-    "Dün sinemaya",
+    "Gittik",
     "Dün",
     "Sinemaya",
     "Cümlede yüklem yok",
-    "Gittik"
+    "Dün sinemaya"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "Cümlede iş bildiren 'gittik' yüklemdir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -874,12 +874,12 @@
    "q": "'Su, hayatın kaynağıdır. Ancak israf edildiğinde yakın gelecekte kıtlık yaşanabilir.' parçasında hangi uyarı vardır?",
    "choices": [
     "Suyun tatsız olduğu",
-    "Suyun pahalı olduğu",
     "Suyun israf edilmemesi gerektiği",
+    "Suyun pahalı olduğu",
     "Suyun kirli olduğu",
     "Suyun az içilmesi gerektiği"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Parça, su israfının kıtlığa yol açabileceğini söyleyerek israfa karşı uyarır.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -901,13 +901,13 @@
    "id": "tr-066",
    "q": "'Ormanlar yok edildikçe iklim bozulur.' cümlesinde hangi ilişki vardır?",
    "choices": [
-    "Neden-sonuç",
+    "Benzetme",
     "Karşılaştırma",
     "Örnekleme",
     "Tanımlama",
-    "Benzetme"
+    "Neden-sonuç"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Ormanların yok edilmesi neden, iklimin bozulması sonuçtur.",
    "source": "Paragraf anlama ve sözel mantık"
   },
@@ -929,13 +929,13 @@
    "id": "tr-068",
    "q": "'Bir fincan kahvenin kırk yıl hatırı vardır.' atasözü hangi değeri vurgular?",
    "choices": [
-    "Gösterilen iyiliğin unutulmaması",
+    "Misafirin gitmesi",
     "Kahvenin lezzeti",
     "Kahve içmenin zararı",
     "Kırk yıl beklemenin gerekliliği",
-    "Misafirin gitmesi"
+    "Gösterilen iyiliğin unutulmaması"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Atasözü, yapılan iyiliğin uzun süre hatırlanacağını anlatır.",
    "source": "Paragraf anlama ve sözel mantık · kulturportali.gov.tr/portal/turkkahvesikulturuvegelenegi"
   },
@@ -943,13 +943,13 @@
    "id": "tr-069",
    "q": "'Ağaç yaşken eğilir.' atasözü ne anlatır?",
    "choices": [
-    "Eğitimin küçük yaşta verilmesi gerektiğini",
+    "Bahçıvanlığı",
     "Ağaçların eğik olduğunu",
     "Dalların kırıldığını",
-    "Bahçıvanlığı",
+    "Eğitimin küçük yaşta verilmesi gerektiğini",
     "Yağmuru"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Atasözü, eğitimin ve terbiyenin küçük yaşta verilmesinin önemini vurgular.",
    "source": "Paragraf anlama ve sözel mantık · sozluk.gov.tr/kelime/ağaç yaşken eğilir"
   },
@@ -958,12 +958,12 @@
    "q": "'Tatlı dil yılanı deliğinden çıkarır.' atasözü ne anlatır?",
    "choices": [
     "Yılanların tatlı sevdiğini",
-    "Güzel sözle zor işlerin başarılabileceğini",
-    "Dilin zararlı olduğunu",
     "Konuşmanın gereksiz olduğunu",
+    "Dilin zararlı olduğunu",
+    "Güzel sözle zor işlerin başarılabileceğini",
     "Sert konuşmanın yararını"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Atasözü, güler yüzlü ve nazik sözün zor durumları çözdüğünü anlatır.",
    "source": "Paragraf anlama ve sözel mantık · ozel.sozluk.gov.tr/kelime/yılanı"
   },
@@ -985,13 +985,13 @@
    "id": "tr-072",
    "q": "'Bir elin nesi var, iki elin sesi var.' atasözü hangi değeri vurgular?",
    "choices": [
-    "Alkışın güzelliği",
-    "Tek başına başarının önemi",
     "Birlikte çalışmanın gücü",
+    "Tek başına başarının önemi",
+    "Alkışın güzelliği",
     "El yıkamanın gerekliliği",
     "Ses çıkarmanın zararı"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Atasözü, iş birliğinin ve dayanışmanın değerini vurgular.",
    "source": "Paragraf anlama ve sözel mantık · sozluk.gov.tr/kelime/bir elin nesi var, iki elin sesi var"
   },
@@ -999,13 +999,13 @@
    "id": "tr-073",
    "q": "'Ağlamayan çocuğa meme vermezler.' atasözünün anlamı hangisidir?",
    "choices": [
-    "Ağlamak zararlıdır",
+    "İsteğini dile getirmeyen hakkını alamaz",
     "Çocuklar ağlamaz",
     "Bebeklerin bakımı zordur",
     "Süt önemlidir",
-    "İsteğini dile getirmeyen hakkını alamaz"
+    "Ağlamak zararlıdır"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "Atasözü, isteğini ifade etmenin gerekliliğini söyler.",
    "source": "Paragraf anlama ve sözel mantık · ozel.sozluk.gov.tr/kelime/atasözü"
   },
@@ -1013,13 +1013,13 @@
    "id": "tr-074",
    "q": "'Üzüm üzüme baka baka kararır.' atasözü hangi kavramı anlatır?",
    "choices": [
-    "Bağcılığın zorluğu",
-    "Üzümün yetişmesi",
     "Çevrenin insan üzerindeki etkisi",
+    "Üzümün yetişmesi",
+    "Bağcılığın zorluğu",
     "Renklerin önemi",
     "Meyvelerin tadı"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Atasözü, insanların çevrelerinden etkilendiğini anlatır.",
    "source": "Paragraf anlama ve sözel mantık · dogm.meb.gov.tr"
   },
@@ -1027,13 +1027,13 @@
    "id": "tr-075",
    "q": "'Taşıma su ile değirmen dönmez.' atasözünün anlamı nedir?",
    "choices": [
-    "Su çok değerlidir",
+    "Dışarıdan sağlanan geçici yardımla kalıcı iş yürümez",
     "Su taşımak kolaydır",
     "Değirmenler eskidir",
-    "Dışarıdan sağlanan geçici yardımla kalıcı iş yürümez",
+    "Su çok değerlidir",
     "Taş ağırdır"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Atasözü, kalıcı çözümün kendi kaynaklarla sağlanması gerektiğini anlatır.",
    "source": "Paragraf anlama ve sözel mantık · sozluk.gov.tr/kelime/taşıma su ile değirmen dönmez"
   },
@@ -1041,13 +1041,13 @@
    "id": "tr-076",
    "q": "'Komşu komşunun külüne muhtaçtır.' atasözünün vurguladığı değer hangisidir?",
    "choices": [
-    "Cömertlik",
+    "Komşuluk ve yardımlaşma",
     "Temizlik",
     "Ateşin önemi",
     "Misafirperverlik",
-    "Komşuluk ve yardımlaşma"
+    "Cömertlik"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "Atasözü, insanların birbirine ihtiyaç duyduğunu ve komşuluğun önemini anlatır.",
    "source": "Paragraf anlama ve sözel mantık · burdur.diyanet.gov.tr/bucak/sayfalar/contentdetail.aspx"
   },
@@ -1055,13 +1055,13 @@
    "id": "tr-077",
    "q": "'Ayağını yorganına göre uzat.' sözü ne anlatır?",
    "choices": [
-    "Gücüne ve imkânına göre harcama yapmayı",
+    "Ayakları sıcak tutmayı",
     "Uyumayı",
     "Yorgan almayı",
     "Soğuk havada dışarı çıkmamayı",
-    "Ayakları sıcak tutmayı"
+    "Gücüne ve imkânına göre harcama yapmayı"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "Söz, gelirine göre davranmayı öğütler.",
    "source": "Paragraf anlama ve sözel mantık · ayk.gov.tr"
   },
@@ -1084,12 +1084,12 @@
    "q": "'Masa' sözcüğü hangi türdendir?",
    "choices": [
     "Zamir",
-    "Soyut ad",
     "Somut ad",
+    "Soyut ad",
     "Sıfat",
     "Bağlaç"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Dokunulup görülebilen bir varlığı karşılar.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · adiyamanodm.meb.gov.tr"
   },
@@ -1097,13 +1097,13 @@
    "id": "tr-080",
    "q": "Aşağıdaki sözcüklerden hangisi özel addır?",
    "choices": [
-    "Köy",
+    "İzmir",
     "Şehir",
     "Deniz",
-    "İzmir",
+    "Köy",
     "Dağ"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Tek bir varlığa verilen ad olan 'İzmir' özel addır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · adiyamanodm.meb.gov.tr"
   },
@@ -1114,10 +1114,10 @@
     "Gece oldu.",
     "Ali geldi.",
     "Ali yarın gelecek.",
-    "Ali çok yorgun.",
-    "Ali kitabı okudu."
+    "Ali kitabı okudu.",
+    "Ali çok yorgun."
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "'Kitabı' ne? sorusuna cevap veren belirtili nesnedir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
@@ -1126,12 +1126,12 @@
    "q": "'Bu kitap benim.' cümlesinde 'bu' sözcüğü hangi türdendir?",
    "choices": [
     "Zamir",
-    "Sıfat",
+    "Bağlaç",
     "Zarf",
     "Edat",
-    "Bağlaç"
+    "Sıfat"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Burada 'bu' bir adın önünde durup onu işaret ederek niteler; işaret sıfatıdır. Cümle 'Bu kitap benim' biçiminde olduğu için 'bu' kitabı belirtir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -1154,12 +1154,12 @@
    "q": "'Aferin!' sözcüğü hangi türdendir?",
    "choices": [
     "Fiil",
-    "Zarf",
+    "Ünlem",
     "Edat",
     "Bağlaç",
-    "Ünlem"
+    "Zarf"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Duygu ve heyecan bildirir, ünlemdir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -1167,13 +1167,13 @@
    "id": "tr-085",
    "q": "'İçin' sözcüğü hangi türdendir?",
    "choices": [
-    "Edat",
     "Zamir",
+    "Edat",
     "Sıfat",
     "Fiil",
     "Ünlem"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "'İçin', ilgeç (edat) görevinde kullanılır.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları)"
   },
@@ -1211,11 +1211,11 @@
    "choices": [
     "İsim-fiil",
     "Zarf-fiil",
-    "Sıfat-fiil",
     "Yardımcı fiil",
+    "Sıfat-fiil",
     "Edat"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "'-en' eki ile türeyen ve misafirleri niteleyen sözcük sıfat-fiildir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mus.meb.gov.tr"
   },
@@ -1238,12 +1238,12 @@
    "q": "Aşağıdaki cümlelerin hangisinde fiil geniş zaman kipindedir?",
    "choices": [
     "Dün geldi.",
-    "Her sabah erkenden kalkar.",
-    "Yarın gelecek.",
     "Şimdi okuyor.",
+    "Yarın gelecek.",
+    "Her sabah erkenden kalkar.",
     "Gelmiş."
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "'Kalkar' geniş zaman kipindedir; alışkanlık bildirir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mufredat.meb.gov.tr"
   },
@@ -1252,12 +1252,12 @@
    "q": "'Okuyacağım' fiili hangi zaman kipindedir?",
    "choices": [
     "Geniş zaman",
-    "Gelecek zaman",
+    "Emir kipi",
     "Şimdiki zaman",
     "Görülen geçmiş zaman",
-    "Emir kipi"
+    "Gelecek zaman"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "'-acak' eki gelecek zaman ekidir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mufredat.meb.gov.tr"
   },
@@ -1294,12 +1294,12 @@
    "q": "'Gelirse' fiili hangi kiptedir?",
    "choices": [
     "İstek",
-    "Dilek-şart",
     "Emir",
+    "Dilek-şart",
     "Gereklilik",
     "Geniş zaman"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "'-se' dilek-şart kipi ekidir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · mufredat.meb.gov.tr"
   },
@@ -1308,12 +1308,12 @@
    "q": "'Gelmeli' fiili hangi kiptedir?",
    "choices": [
     "Dilek-şart",
-    "İstek",
+    "Gereklilik",
     "Emir",
     "Geniş zaman",
-    "Gereklilik"
+    "İstek"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "'-meli' gereklilik kipi ekidir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · eskisehirodm.meb.gov.tr"
   },
@@ -1324,10 +1324,10 @@
     "Ali yazdı.",
     "Ali geldi.",
     "Ali koşuyor.",
-    "Ali gidecek.",
-    "Ali öğretmendir."
+    "Ali öğretmendir.",
+    "Ali gidecek."
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "'Öğretmendir' ad soylu bir yüklemdir; cümle isim cümlesidir.",
    "source": "Türkçe dil bilgisi (Türk Dil Kurumu yazım kuralları) · orduodm.meb.gov.tr"
   },
@@ -1349,13 +1349,13 @@
    "id": "tr-098",
    "q": "Su, canlılar için vazgeçilmez bir kaynaktır. Ne var ki dünyadaki suyun yalnızca çok küçük bir bölümü içilebilir tatlı sudur. Üstelik bu kaynaklar hızla kirlenmekte ve tükenmektedir. Bu nedenle suyun korunması, gelecek kuşaklara karşı sorumluluğumuzdur.\n\nBu paragraftan aşağıdakilerden hangisi çıkarılabilir?",
    "choices": [
-    "Suyun korunması gerekli bir görevdir.",
+    "Kirlilik su kaynaklarını etkilemez.",
     "Su yalnızca insanlar için gereklidir.",
     "İçilebilir su kaynakları sınırsızdır.",
-    "Kirlilik su kaynaklarını etkilemez.",
+    "Suyun korunması gerekli bir görevdir.",
     "Tatlı su okyanuslarda bulunur."
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Paragraf, içilebilir suyun az ve tehdit altında olduğunu söyleyip korunmasını sorumluluk olarak belirtir.",
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
@@ -1364,12 +1364,12 @@
    "q": "Başarılı insanlar çoğu kez yetenekleriyle anılır. Oysa yeteneğin tek başına yetmediği, düzenli çalışma ve sabırla birleştiğinde anlam kazandığı gözlenmiştir.\n\nBu paragrafta asıl vurgulanmak istenen aşağıdakilerden hangisidir?",
    "choices": [
     "Yetenekli olmayanlar başarılı olamaz.",
-    "Başarı için yeteneğin yanında çalışma ve sabır da gerekir.",
+    "Çalışmak yeteneği yok eder.",
     "Sabırlı insanlar hep zengin olur.",
     "Yetenek doğuştan gelir, geliştirilemez.",
-    "Çalışmak yeteneği yok eder."
+    "Başarı için yeteneğin yanında çalışma ve sabır da gerekir."
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "Yetenek tek başına yeterli değildir; çalışma ve sabır tamamlayıcıdır.",
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
@@ -1379,11 +1379,11 @@
    "choices": [
     "Kent yaşamının yararları",
     "Beden eğitimi derslerinin önemi",
-    "Yürüyüş yolları yapımı",
+    "Doğayla temasın insana olan olumlu etkisi",
     "Hafta sonu tatil planları",
-    "Doğayla temasın insana olan olumlu etkisi"
+    "Yürüyüş yolları yapımı"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "Paragraf, doğayla (yürüyüşle) temasın bedene ve zihne iyi geldiğini anlatır.",
    "source": "Paragraf ve anlama becerisi (özgün metin)"
   },
@@ -1421,11 +1421,11 @@
    "choices": [
     "Denizaltı",
     "Denizci",
-    "Deniz",
+    "Denizlik",
     "Denizli",
-    "Denizlik"
+    "Deniz"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "Deniz kök durumundadır; ek almamıştır ve birleşik değildir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1433,13 +1433,13 @@
    "id": "tr-104",
    "q": "Aşağıdaki sözcüklerden hangisinde çekim eki vardır?",
    "choices": [
-    "Kalemsiz",
-    "Kalemlik",
     "Kalemler",
+    "Kalemlik",
+    "Kalemsiz",
     "Kalemci",
     "Kalemli"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Kalemler sözcüğündeki -ler çoğul ekidir ve çekim ekidir. Diğerlerindeki -lik, -ci, -siz, -li yapım ekidir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1463,11 +1463,11 @@
    "choices": [
     "Bağlaç",
     "Zarf",
-    "Sıfat",
     "Zamir",
+    "Sıfat",
     "Edat"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Bu sözcüğü bir adın yerini tuttuğu ve ad önünde bulunmadığı için işaret zamiridir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1476,12 +1476,12 @@
    "q": "'Ayşe, Ali kadar çalışkan.' cümlesinde 'kadar' sözcüğü hangi türdedir?",
    "choices": [
     "Zamir",
-    "Sıfat",
     "Edat",
+    "Sıfat",
     "Ünlem",
     "Fiil"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Kadar, kendinden önceki sözcükle birlikte karşılaştırma ilgisi kurduğu için edattır.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1503,13 +1503,13 @@
    "id": "tr-109",
    "q": "Aşağıdakilerden hangisi belirtili isim tamlamasıdır?",
    "choices": [
-    "Güzel ev",
+    "Çocuğun kitabı",
     "Okul çantası",
     "Kırmızı elma",
-    "Çocuğun kitabı",
+    "Güzel ev",
     "Yeşil yaprak"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Belirtili isim tamlamasında hem tamlayan hem tamlanan ek alır: çocuğun kitabı.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1532,12 +1532,12 @@
    "q": "'Çocuk hızlı koştu.' cümlesinde 'hızlı' sözcüğü hangi türdedir?",
    "choices": [
     "İsim",
-    "Zamir",
+    "Zarf",
     "Edat",
     "Sıfat",
-    "Zarf"
+    "Zamir"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Hızlı, koştu fiilini niteler; bu nedenle zarftır.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1545,13 +1545,13 @@
    "id": "tr-112",
    "q": "'Gelmişsiniz' fiili hangi kişidedir?",
    "choices": [
-    "2. çoğul kişi",
     "1. tekil kişi",
+    "2. çoğul kişi",
     "2. tekil kişi",
     "1. çoğul kişi",
     "3. tekil kişi"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "-siniz eki 2. çoğul kişi ekidir: sen-siz.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1573,13 +1573,13 @@
    "id": "tr-114",
    "q": "'Okuyordu' fiili hangi zamandadır?",
    "choices": [
-    "Şimdiki zamanın hikâyesi",
+    "Görülen geçmiş zaman",
     "Gelecek zamanın hikâyesi",
     "Şimdiki zaman",
-    "Görülen geçmiş zaman",
+    "Şimdiki zamanın hikâyesi",
     "Geniş zamanın rivayeti"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "-yor şimdiki zaman, -du hikâye ekidir: okuyor-du.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1587,13 +1587,13 @@
    "id": "tr-115",
    "q": "Aşağıdakilerden hangisi devrik cümledir?",
    "choices": [
-    "Kitabı masaya koydu.",
-    "Yarın sabah erkenden kalkacağım.",
     "Gitti arkadaşım uzaklara.",
+    "Yarın sabah erkenden kalkacağım.",
+    "Kitabı masaya koydu.",
     "Çocuklar bahçede oynuyor.",
     "Arkadaşım uzaklara gitti."
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Yüklem cümlenin başına geçtiği için devrik cümledir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1602,12 +1602,12 @@
    "q": "Aşağıdakilerden hangisi soru cümlesi değildir?",
    "choices": [
     "Saat kaç?",
-    "Yarın gelecek misin?",
-    "Nereye gidiyorsun?",
     "Ne güzel bir gün!",
+    "Nereye gidiyorsun?",
+    "Yarın gelecek misin?",
     "Kim geldi?"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Ne güzel bir gün! cümlesi duygu bildirir; ünlem cümlesidir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1616,12 +1616,12 @@
    "q": "Aşağıdakilerden hangisinde virgül sıralı sözcükleri ayırmak için kullanılmıştır?",
    "choices": [
     "Hayır, bunu hiç bilmiyorum.",
-    "Pazardan elma, armut, portakal aldım.",
     "Ali, bana kitabı ver.",
+    "Pazardan elma, armut, portakal aldım.",
     "Evet, ben de geleceğim.",
     "Ayşe, bunu sen mi yaptın?"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Elma, armut, portakal sıralı sözcüklerdir. Diğerlerinde virgül hitap veya cevap sözcüğünden sonra kullanılmıştır.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1631,11 +1631,11 @@
    "choices": [
     "Birçok",
     "Biraz",
-    "Herhangi",
+    "Hiç bir",
     "Hiçbir",
-    "Hiç bir"
+    "Herhangi"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "Doğru yazımı \"hiçbir\"dir ve bitişik yazılır.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1646,10 +1646,10 @@
     "Bugün ya da yarın gelirim.",
     "Yarın ya da öbür gün uğrarım.",
     "Sen ya da ben gideriz.",
-    "Çay ya da kahve içerim.",
-    "Çay yada kahve içerim."
+    "Çay yada kahve içerim.",
+    "Çay ya da kahve içerim."
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "Bağlaç olan \"ya da\" ayrı yazılır.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1657,13 +1657,13 @@
    "id": "tr-120",
    "q": "Aşağıdaki cümlelerin hangisinde büyük harf yanlış kullanılmıştır?",
    "choices": [
-    "Yarın Pazartesi, okula gideceğim.",
+    "Ayşe'yi dün okulda gördüm.",
     "Mehmet bugün okula erken geldi.",
     "Ben Türkçe öğrenmeyi seviyorum.",
-    "Ayşe'yi dün okulda gördüm.",
+    "Yarın Pazartesi, okula gideceğim.",
     "Atatürk, Ankara'da uzun yıllar yaşadı."
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Haftanın günleri özel ad olmadığı için küçük harfle yazılır: pazartesi.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1672,12 +1672,12 @@
    "q": "'Öğretmendir' sözcüğündeki '-dir' hangi görevdedir?",
    "choices": [
     "Çoğul eki",
-    "İyelik eki",
+    "Ek fiil",
     "Hâl eki",
     "Yapım eki",
-    "Ek fiil"
+    "İyelik eki"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Öğretmendir sözcüğünde -dir eki isme yüklemlik görevi kazandıran ek fiildir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1700,12 +1700,12 @@
    "q": "'Kabiliyet' sözcüğünün eş anlamlısı aşağıdakilerden hangisidir?",
    "choices": [
     "Çalışkanlık",
-    "Sabır",
     "Yetenek",
+    "Sabır",
     "Tembellik",
     "Dürüstlük"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Kabiliyet ve yetenek aynı anlama gelir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1713,13 +1713,13 @@
    "id": "tr-124",
    "q": "'Masanın ayağı' ve 'ayağı kırıldı' ifadelerinde 'ayak' sözcüğü hangi özelliği gösterir?",
    "choices": [
-    "Terim anlamlılık",
-    "Eş anlamlılık",
     "Çok anlamlılık",
+    "Eş anlamlılık",
+    "Terim anlamlılık",
     "Eş seslilik",
     "Zıt anlamlılık"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Ayak sözcüğü aynı kökten, benzetmeye dayalı birden çok anlam kazanmıştır; bu çok anlamlılıktır.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1730,10 +1730,10 @@
     "hatta",
     "yani",
     "çünkü",
-    "ve",
-    "ama"
+    "ama",
+    "ve"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "İki yargı birbirine karşıt olduğu için karşıtlık bağlacı ama uygundur.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1757,11 +1757,11 @@
    "choices": [
     "Bahçeye çiçek",
     "Ekti",
-    "Çiçek",
     "Bahçeye",
+    "Çiçek",
     "Cümlede dolaylı tümleç yoktur"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Kime/neye? sorusuna cevap veren, yönelme hâli eki almış bahçeye dolaylı tümleçtir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1771,11 +1771,11 @@
    "choices": [
     "Annem",
     "Aldı",
-    "Taze sebze",
+    "Taze",
     "Pazardan",
-    "Taze"
+    "Taze sebze"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "Ne aldı? sorusunun cevabı nesnedir: taze sebze.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1785,11 +1785,11 @@
    "choices": [
     "Nesne",
     "Dolaylı tümleç",
-    "Zarf tümleci",
+    "Özne",
     "Yüklem",
-    "Özne"
+    "Zarf tümleci"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "Çalışmayan, sıfat-fiil olarak adlaşmış ve özne görevinde kullanılmıştır.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1798,12 +1798,12 @@
    "q": "Aşağıdakilerden hangisinde yapım eki -lik, sözcüğe yer anlamı katmıştır?",
    "choices": [
     "Güzellik",
-    "Kitaplık",
-    "Arkadaşlık",
     "Çocukluk",
+    "Arkadaşlık",
+    "Kitaplık",
     "Mutluluk"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Kitaplık, kitapların konulduğu yeri bildirir; diğerleri durum veya nitelik adı türetir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1826,12 +1826,12 @@
    "q": "'Anne, baba ve kardeşim geldi.' cümlesindeki 've' hangi görevdedir?",
    "choices": [
     "İki cümleyi birbirine bağlar",
-    "Eş görevli sözcükleri bağlar",
     "Cümleye neden anlamı katar",
+    "Eş görevli sözcükleri bağlar",
     "İki yargı arasında karşıtlık kurar",
     "Cümleye koşul anlamı katar"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Ve bağlacı bu cümlede anne, baba ve kardeşim gibi eş görevli sözcükleri bağlamıştır.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1840,12 +1840,12 @@
    "q": "Aşağıdaki sözcüklerden hangisi ünsüz benzeşmesine uğramıştır?",
    "choices": [
     "Kitabı",
-    "Evde",
+    "Kitapçı",
     "Gözlük",
     "Okulu",
-    "Kitapçı"
+    "Evde"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "Kitap + cı → kitapçı: c ünsüzü p'den sonra ç'ye dönüşür (benzeşme).",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1856,10 +1856,10 @@
     "Dün çok güzel bir kitap okudum.",
     "Yarın akşam sinemaya gideceğiz.",
     "Çocuk salonda resim yapıyor.",
-    "Hem Ali hem Ayşe toplantıya geldi.",
-    "Soğuk olduğu için montumu giydim."
+    "Soğuk olduğu için montumu giydim.",
+    "Hem Ali hem Ayşe toplantıya geldi."
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "Soğuk olması neden, montu giymek sonuçtur.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1867,13 +1867,13 @@
    "id": "tr-136",
    "q": "Aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi vardır?",
    "choices": [
-    "Ali eve geldi, Ayşe ise işe gitti.",
     "Sağlıklı olmak için spor yapıyorum.",
+    "Ali eve geldi, Ayşe ise işe gitti.",
     "Dün akşam arkadaşlarımla sinemaya gittik.",
     "Hava çok soğuk olduğu için üşüdüm.",
     "Yağmur yağınca bütün yollar ıslandı."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Spor yapmak eylemi, sağlıklı olma amacıyla yapılmıştır.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1883,11 +1883,11 @@
    "choices": [
     "-ecek",
     "-sin",
-    "-mek",
     "-iyor",
+    "-mek",
     "-di"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "-mek mastar ekidir; fiili isim-fiil yapar.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1895,13 +1895,13 @@
    "id": "tr-138",
    "q": "Bazı bitkiler yapraklarındaki tüyler sayesinde havadaki nemi tutar. Bu sayede kurak bölgelerde de yaşayabilirler.\n\nBu paragrafa göre kurak bölgelerde yaşayan bazı bitkiler hangi özellikleri sayesinde hayatta kalır?",
    "choices": [
-    "Yapraklarındaki tüylerle nemi tutmaları",
-    "Sık sık ve bol yağmur almaları",
     "Çok hızlı büyüyüp çoğalmaları",
+    "Sık sık ve bol yağmur almaları",
+    "Yapraklarındaki tüylerle nemi tutmaları",
     "Yapraklarını mevsimine göre dökmeleri",
     "Kökleriyle çok derindeki suya ulaşmaları"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Paragraf, yapraklardaki tüylerin nemi tuttuğunu ve bu sayede kurak bölgelerde yaşanabildiğini söyler.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1909,13 +1909,13 @@
    "id": "tr-139",
    "q": "Spor yapmak yalnızca bedeni güçlendirmez. Düzenli hareket eden insanlar daha iyi uyur ve stresle daha kolay başa çıkar.\n\nBu paragrafın ana düşüncesi aşağıdakilerden hangisidir?",
    "choices": [
-    "Herkesin aynı sporu yapması gerektiği",
+    "Spor hem beden hem ruh sağlığına yarar.",
     "Uykunun sporun yerini tutabildiği",
     "Spor yapmanın çok zaman alıp yorduğu",
     "Stresin yalnızca sporla geçebildiği",
-    "Spor hem beden hem ruh sağlığına yarar."
+    "Herkesin aynı sporu yapması gerektiği"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "Paragraf, sporun bedene olduğu kadar uyku ve stres gibi ruhsal alanlara da yararını anlatır.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1938,12 +1938,12 @@
    "q": "Hızlı okumak her zaman iyi anlamak demek değildir. Çoğu zaman anlam, acele edilmeyen satırlarda saklıdır.\n\nYazar aşağıdakilerden hangisini savunmaktadır?",
    "choices": [
     "Kitapların mutlaka kısa olması gerektiği",
-    "Okumanın tamamen vakit kaybı olduğu",
     "Anlamak için okurken acele edilmemesi gerektiği",
+    "Okumanın tamamen vakit kaybı olduğu",
     "Anlamın satırlarda bulunmadığı",
     "Hızlı okuyan herkesin iyi anladığı"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Yazar, hızlı okumanın anlamayı garanti etmediğini, acele edilmeyen okumanın anlama yardım ettiğini söyler.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1954,10 +1954,10 @@
     "Geçmişle bağ kurduğuna",
     "Çocukların merakını uyandırdığına",
     "Yalnızca eski eşya saklanmadığına",
-    "Öğrenme alanı olduğuna",
-    "Giriş ücretlerinin yüksekliğine"
+    "Giriş ücretlerinin yüksekliğine",
+    "Öğrenme alanı olduğuna"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "Paragrafta müzelerin giriş ücretinden söz edilmemiştir.",
    "source": "Türkçe dil bilgisi ve anlatım (özgün)"
   },
@@ -1980,12 +1980,12 @@
    "q": "\"Ali, Veli'ye kitabı verdi.\" cümlesinde dolaylı tümleç hangisidir?",
    "choices": [
     "Ali",
-    "kitabı",
-    "Ali, Veli'ye",
     "Veli'ye",
+    "Ali, Veli'ye",
+    "kitabı",
     "verdi"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Yönelme (-e) hâlindeki \"Veli'ye\" dolaylı tümleçtir. \"kitabı\" belirtili nesnedir.",
    "source": "Dil bilgisi (özgün soru)"
   },
@@ -2022,12 +2022,12 @@
    "q": "\"Evlerimizden\" sözcüğünde kaç çekim eki vardır?",
    "choices": [
     "1",
-    "2",
     "3",
+    "2",
     "4",
     "5"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "ev + -ler (çoğul) + -imiz (iyelik) + -den (ayrılma hâli): üç çekim eki vardır.",
    "source": "Dil bilgisi (özgün soru)"
   },
@@ -2036,12 +2036,12 @@
    "q": "\"Gelecek ay tatile çıkacağız.\" cümlesinde \"gelecek\" sözcüğü hangi görevdedir?",
    "choices": [
     "Zarf",
-    "Sıfat (sıfat-fiil olarak \"ay\" sözcüğünü niteler)",
+    "Edat",
     "İsim",
     "Bağlaç",
-    "Edat"
+    "Sıfat (sıfat-fiil olarak \"ay\" sözcüğünü niteler)"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "\"gelecek\" fiilden türeyen sıfat-fiildir ve \"ay\" adını niteleyerek sıfat görevi görür.",
    "source": "Dil bilgisi (özgün soru)"
   },
@@ -2049,13 +2049,13 @@
    "id": "tr-149",
    "q": "Aşağıdakilerin hangisinde yazım yanlışı vardır?",
    "choices": [
-    "Hiçbir şey söylemedi.",
+    "Bir çok insan toplantıya katıldı.",
     "Birkaç gün bekledik.",
     "Her gün erkenden koştu.",
     "Herkes zamanında geldi.",
-    "Bir çok insan toplantıya katıldı."
+    "Hiçbir şey söylemedi."
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "\"birçok\" bitişik yazılır; \"bir çok\" yanlıştır. Diğer seçeneklerdeki yazımlar doğrudur.",
    "source": "Yazım kuralı (özgün soru; TDK Yazım Kılavuzu bu oturumda açılıp doğrulanmadı)"
   },
@@ -2064,12 +2064,12 @@
    "q": "Aşağıdaki cümlelerin hangisinde zarf-fiil vardır?",
    "choices": [
     "Açılan kapıdan çocuk girdi.",
-    "Dün akşam eve geç geldi.",
     "Koşarak okula yetişti.",
+    "Dün akşam eve geç geldi.",
     "Okumak insanı geliştirir.",
     "Güzel bir şiiri çok beğendiği için ezberledi."
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "\"koşarak\" -arak ekiyle kurulmuş zarf-fiildir. \"Okumak\" isim-fiil, \"açılan\" sıfat-fiildir.",
    "source": "Dil bilgisi (özgün soru)"
   },
@@ -2105,13 +2105,13 @@
    "id": "tr-154",
    "q": "Aşağıdakilerden hangisi sıfat tamlamasıdır?",
    "choices": [
-    "Kırmızı kalem",
-    "Kalem ve defter",
     "Kalem kutusunun kapağı",
+    "Kalem ve defter",
+    "Kırmızı kalem",
     "Kalemin ucu",
     "Kalem ucu"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "\"Kırmızı\" \"kalem\" adını niteler: sıfat tamlaması. Diğerleri isim tamlaması veya sıralamadır.",
    "source": "Dil bilgisi (özgün soru)"
   },
@@ -2134,12 +2134,12 @@
    "q": "Aşağıdaki cümlelerin hangisinde \"kırmak\" sözcüğü mecaz anlamda kullanılmıştır?",
    "choices": [
     "Bardağı yere düşürüp kırdı.",
-    "Rüzgâr ağacın dalını kırdı.",
     "Sert sözleriyle onu çok kırdı.",
+    "Rüzgâr ağacın dalını kırdı.",
     "Düşünce kolunu kırdı.",
     "Cevizi taşla kırdı."
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "\"kırdı\" yalnızca ilk cümlede \"üzmek, incitmek\" anlamındadır (mecaz). Diğerleri gerçek anlamdadır.",
    "source": "Anlam bilgisi (özgün soru)"
   },
@@ -2147,13 +2147,13 @@
    "id": "tr-157",
    "q": "Aşağıdaki cümlelerden hangisi isim cümlesidir?",
    "choices": [
-    "Çocuklar bahçede oynuyor.",
-    "Akşam eve döndü.",
     "Bu ev çok eski.",
+    "Akşam eve döndü.",
+    "Çocuklar bahçede oynuyor.",
     "Kapıyı yavaşça açtı.",
     "Yarın size geleceğim."
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Yüklemi isim olan (\"eski\") cümle isim cümlesidir. Diğerlerinin yüklemi fiildir.",
    "source": "Dil bilgisi (özgün soru)"
   },
@@ -2176,12 +2176,12 @@
    "q": "Aşağıdaki cümlelerin hangisinde \"da\" bağlacı TDK kuralına uygun yazılmıştır?",
    "choices": [
     "Ya,da sen gel.",
-    "Gelip da görmemek var.",
+    "Gidip de gelmemek var.",
     "Ayşe'de geldi.",
     "Gidip te gelmemek var.",
-    "Gidip de gelmemek var."
+    "Gelip da görmemek var."
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "TDK: Ayrı yazılan da/de hiçbir zaman ta/te biçiminde yazılmaz ve önceki kelimeden kesmeyle ayrılmaz.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/"
   },
@@ -2189,13 +2189,13 @@
    "id": "tr-160",
    "q": "Aşağıdakilerden hangisinde para birimi TDK kuralına uygun yazılmıştır?",
    "choices": [
-    "Cebimde elli LİRA vardı.",
+    "Cebimde elli lira vardı.",
     "Cebimde elli LİRA'lık vardı.",
     "Cebimde elli Lira vardı.",
-    "Cebimde elli lira vardı.",
+    "Cebimde elli LİRA vardı.",
     "Cebimde elli Lira'lık vardı."
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "TDK: Para birimleri büyük harfle başlamaz: avro, dinar, dolar, lira, kuruş vb.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
   },
@@ -2204,12 +2204,12 @@
    "q": "Aşağıdakilerin hangisinde büyük harf kullanımı TDK kuralına uygundur?",
    "choices": [
     "Van GÖLÜ",
-    "Van Gölü",
-    "van gölü",
     "van Gölü",
+    "van gölü",
+    "Van Gölü",
     "Van gölü"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "TDK: Yer adlarında ilk isimden sonra gelen ve deniz, nehir, göl, dağ, boğaz gibi tür bildiren ikinci isimler büyük harfle başlar.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
   },
@@ -2217,13 +2217,13 @@
    "id": "tr-163",
    "q": "Aşağıdakilerden hangisinde kitap adı TDK kuralına uygun yazılmıştır?",
    "choices": [
-    "Suç ve Ceza",
     "SUÇ ve CEZA",
+    "Suç ve Ceza",
     "suç ve ceza",
     "Suç Ve ceza",
     "Suç Ve Ceza"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "TDK: Kitap adı gibi özel adlarda ve, ile, ya, veya, yahut, ki, da, de sözleri ve soru eki küçük harfle yazılır.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
   },
@@ -2245,13 +2245,13 @@
    "id": "tr-165",
    "q": "Aşağıdaki ifadelerden hangisinde \"doğu\" sözünün ilk harfi büyük yazılmalıdır?",
    "choices": [
-    "Evin doğu yanı",
     "Doğu mistisizmi",
+    "Evin doğu yanı",
     "Evin doğu kapısı",
     "Okulun doğu cephesi",
     "Doğu rüzgârı esiyor"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "TDK: Düşünce, hayat tarzı, politika gibi anlamlar bildirdiğinde doğu ve batı sözlerinin ilk harfi büyük yazılır (Batı medeniyeti, Doğu mistisizmi).",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
   },
@@ -2260,12 +2260,12 @@
    "q": "Aşağıdakilerden hangisi, TDK'ye göre kısaltma kuralına uygun yazılmıştır?",
    "choices": [
     "T.B.M.M.",
-    "TBMM",
+    "tbmm",
     "T.b.m.m.",
     "Tbmm",
-    "tbmm"
+    "TBMM"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "TDK: Kuruluş adı kısaltmaları her kelimenin ilk harfinin büyük yazılmasıyla yapılır; gelenekleşmiş T.C. ve T. dışında büyük harfli kısaltmalarda nokta kullanılmaz.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/"
   },
@@ -2275,11 +2275,11 @@
    "choices": [
     "BOTAŞın",
     "BOTAŞ'ın'ı",
-    "BOTAŞ'ın",
     "BOTAŞ'in",
+    "BOTAŞ'ın",
     "BOTAŞ'un"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "TDK: Büyük harflerle yapılıp kelime gibi okunan kısaltmalara getirilen eklerde kısaltmanın okunuşu esas alınır: ASELSAN'da, BOTAŞ'ın, NATO'dan.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/"
   },
@@ -2287,13 +2287,13 @@
    "id": "tr-168",
    "q": "\"cm\" kısaltmasına belirtme eki getirildiğinde TDK'ye göre doğru yazılış aşağıdakilerden hangisidir?",
    "choices": [
-    "cm'ı",
     "cm'yi",
+    "cm'ı",
     "cmi",
     "cm'yı",
     "cm'i"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "TDK: Küçük harflerle yapılan kısaltmalara getirilen eklerde kelimenin okunuşu esas alınır: cm'yi, kg'dan, mm'den.",
    "source": "Resmi kurum sayfası · tdk.gov.tr/icerik/yazim-kurallari/kisaltmalar/"
   },
@@ -2315,13 +2315,13 @@
    "id": "tr-170",
    "q": "Aşağıdakilerden hangisinde birleşik sözcük TDK yazım kurallarına uygun yazılmıştır?",
    "choices": [
-    "birçok",
+    "bir-çok",
     "bir çok",
     "Bir çok",
-    "bir-çok",
+    "birçok",
     "bir çok,"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "TDK yazım kurallarına göre doğru yazım: birçok.",
    "source": "Resmi kurum sayfası · yazim.tdk.gov.tr/content/06-birlesik-kelimelerin-yazilisi.html (TDK Yazım Kılavuzu)"
   },
@@ -2344,12 +2344,12 @@
    "q": "Bir sözcüğün ilk ve asıl anlamına ne ad verilir?",
    "choices": [
     "Mecaz anlam",
-    "Gerçek (temel) anlam",
+    "Soyut anlam",
     "Yan anlam",
     "Terim anlam",
-    "Soyut anlam"
+    "Gerçek (temel) anlam"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Gerçek (temel) anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2358,12 +2358,12 @@
    "q": "Temel anlamla bağlantılı olarak zamanla ortaya çıkan anlama ne denir?",
    "choices": [
     "Gerçek anlam",
-    "Yan anlam",
-    "Mecaz anlam",
     "Terim anlam",
+    "Mecaz anlam",
+    "Yan anlam",
     "Somut anlam"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yan anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2372,12 +2372,12 @@
    "q": "Yan anlam kazanmada genellikle hangi ilişki etkilidir?",
    "choices": [
     "Kısaltma",
-    "Yakıştırma ve benzerlik",
-    "Zıtlık",
     "Ses benzerliği",
+    "Zıtlık",
+    "Yakıştırma ve benzerlik",
     "Yabancı dil etkisi"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yakıştırma ve benzerlik.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2387,11 +2387,11 @@
    "choices": [
     "Terim anlam",
     "Yan anlam",
-    "Mecaz anlam",
     "Genel anlam",
+    "Mecaz anlam",
     "Gerçek anlam"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2401,11 +2401,11 @@
    "choices": [
     "Eş seslilik vardır",
     "Yakıştırma vardır",
-    "Anlamsal bir ilgi yoktur",
     "Zıtlık vardır",
+    "Anlamsal bir ilgi yoktur",
     "Benzerlik ilgisi vardır"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Anlamsal bir ilgi yoktur.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2414,12 +2414,12 @@
    "q": "Temel anlam ile yan anlam arasında nasıl bir ilgi vardır?",
    "choices": [
     "Ses benzerliği vardır",
-    "Terimleşme vardır",
-    "Yalnızca zıtlık vardır",
     "Yakıştırma veya benzerlik ilgisi vardır",
+    "Yalnızca zıtlık vardır",
+    "Terimleşme vardır",
     "Hiçbir ilgi yoktur"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yakıştırma veya benzerlik ilgisi vardır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2430,10 +2430,10 @@
     "Eş anlamlı",
     "Mecaz",
     "Deyim",
-    "Atasözü",
-    "Terim"
+    "Terim",
+    "Atasözü"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Terim.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2442,12 +2442,12 @@
    "q": "Terimler nasıl sözcüklerdir?",
    "choices": [
     "Anlamı kişiye göre değişir",
-    "Kesin anlamlı sözcüklerdir",
+    "Yalnızca yan anlamlıdır",
     "Birden çok anlamlıdır",
     "Mecaz anlamlıdır",
-    "Yalnızca yan anlamlıdır"
+    "Kesin anlamlı sözcüklerdir"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Kesin anlamlı sözcüklerdir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2455,13 +2455,13 @@
    "id": "tr-180",
    "q": "Aşağıdakilerden hangisi bir edebiyat terimidir?",
    "choices": [
-    "Uyak",
+    "Karekök",
     "Fotosentez",
     "Enlem",
-    "Karekök",
+    "Uyak",
     "Narkoz"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Uyak.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2470,12 +2470,12 @@
    "q": "Aşağıdakilerden hangisi bir biyoloji terimidir?",
    "choices": [
     "Boylam",
-    "Üçgen",
-    "Mısra",
     "Hücre",
+    "Mısra",
+    "Üçgen",
     "Stetoskop"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hücre.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2483,13 +2483,13 @@
    "id": "tr-182",
    "q": "Aşağıdakilerden hangisi bir matematik terimidir?",
    "choices": [
-    "Boylam",
+    "Karekök",
     "Hücre",
     "Narkoz",
     "Uyak",
-    "Karekök"
+    "Boylam"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Karekök.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2499,11 +2499,11 @@
    "choices": [
     "Mani",
     "Açı",
-    "Fotosentez",
     "Stetoskop",
+    "Fotosentez",
     "Ova"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Stetoskop.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2511,13 +2511,13 @@
    "id": "tr-184",
    "q": "Aşağıdakilerden hangisi bir coğrafya terimidir?",
    "choices": [
-    "Neşter",
+    "Enlem",
     "Mani",
     "Üçgen",
-    "Enlem",
+    "Neşter",
     "Fotosentez"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Enlem.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2525,13 +2525,13 @@
    "id": "tr-185",
    "q": "\"Köprünün ayağı çok yüksekti.\" cümlesinde \"ayak\" sözcüğü hangi anlamdadır?",
    "choices": [
-    "Yan anlam",
+    "Soyut anlam",
     "Gerçek anlam",
     "Mecaz anlam",
     "Terim anlam",
-    "Soyut anlam"
+    "Yan anlam"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yan anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2541,11 +2541,11 @@
    "choices": [
     "Gerçek anlam",
     "Yan anlam",
-    "Mecaz anlam",
+    "Somut anlam",
     "Terim anlam",
-    "Somut anlam"
+    "Mecaz anlam"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2553,13 +2553,13 @@
    "id": "tr-187",
    "q": "\"Ayağım ağrıyor.\" cümlesinde \"ayak\" sözcüğü hangi anlamdadır?",
    "choices": [
-    "Gerçek anlam",
+    "Terim anlam",
     "Soyut anlam",
     "Yan anlam",
     "Mecaz anlam",
-    "Terim anlam"
+    "Gerçek anlam"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Gerçek anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2567,13 +2567,13 @@
    "id": "tr-188",
    "q": "\"Uçağın kanatlarından birinde hasar oluştu.\" cümlesinde \"kanat\" hangi anlamdadır?",
    "choices": [
-    "Deyim anlamı",
     "Yan anlam",
+    "Deyim anlamı",
     "Mecaz anlam",
     "Gerçek anlam",
     "Terim anlam"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yan anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2584,10 +2584,10 @@
     "Gerçek anlam",
     "Genel anlam",
     "Terim anlam",
-    "Soyut anlam",
-    "Yan anlam"
+    "Yan anlam",
+    "Soyut anlam"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yan anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2598,10 +2598,10 @@
     "Zıt anlamlı sözcükler",
     "Genel anlamlı sözcükler",
     "Eş sesli sözcükler",
-    "Eş anlamlı sözcükler",
-    "Yakın anlamlı sözcükler"
+    "Yakın anlamlı sözcükler",
+    "Eş anlamlı sözcükler"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Eş anlamlı sözcükler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2611,11 +2611,11 @@
    "choices": [
     "Güzel - çirkin",
     "Dost - düşman",
-    "Zengin - varsıl",
+    "Borç - alacak",
     "Uzak - yakın",
-    "Borç - alacak"
+    "Zengin - varsıl"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Zengin - varsıl.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2623,13 +2623,13 @@
    "id": "tr-193",
    "q": "Yazılışları farklı ve anlamca birbirinin tersi olan sözcüklere ne denir?",
    "choices": [
-    "Zıt (karşıt) anlamlı sözcükler",
+    "Eş sesli sözcükler",
     "Genel anlamlı sözcükler",
     "Yakın anlamlı sözcükler",
-    "Eş sesli sözcükler",
+    "Zıt (karşıt) anlamlı sözcükler",
     "Eş anlamlı sözcükler"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Zıt (karşıt) anlamlı sözcükler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2637,13 +2637,13 @@
    "id": "tr-194",
    "q": "Aşağıdakilerden hangisi zıt anlamlı bir çifttir?",
    "choices": [
-    "Konuk - misafir",
+    "Uzak - yakın",
     "Zengin - varsıl",
     "Orijinal - özgün",
     "Anı - hatıra",
-    "Uzak - yakın"
+    "Konuk - misafir"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Uzak - yakın.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2665,13 +2665,13 @@
    "id": "tr-196",
    "q": "\"Gelmek\" sözcüğünün olumsuzu hangisidir?",
    "choices": [
-    "Çıkmak",
+    "Gelmemek",
     "Gitmek",
     "Dönmek",
     "Varmak",
-    "Gelmemek"
+    "Çıkmak"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Gelmemek.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2694,12 +2694,12 @@
    "q": "Bir sözcüğün olumsuzu, o sözcüğün zıt anlamlısı mıdır?",
    "choices": [
     "Yalnızca fiillerde",
-    "Evet, her zaman",
-    "Yalnızca sıfatlarda",
     "Hayır, değildir",
+    "Yalnızca sıfatlarda",
+    "Evet, her zaman",
     "Yalnızca isimlerde"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hayır, değildir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2710,10 +2710,10 @@
     "Islak",
     "Sulu",
     "Yaş",
-    "Taze",
-    "Nemli"
+    "Nemli",
+    "Taze"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Taze.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2722,12 +2722,12 @@
    "q": "Eş anlamlı gibi görünen ama aralarında anlam ayrıntısı bulunan sözcüklere ne denir?",
    "choices": [
     "Eş sesli sözcükler",
-    "Zıt anlamlı sözcükler",
     "Yakın anlamlı sözcükler",
+    "Zıt anlamlı sözcükler",
     "Eş anlamlı sözcükler",
     "Somut sözcükler"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yakın anlamlı sözcükler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2735,13 +2735,13 @@
    "id": "tr-201",
    "q": "Aşağıdakilerden hangisi yakın anlamlı bir çifttir?",
    "choices": [
-    "Zengin - varsıl",
-    "Konuk - misafir",
     "Mutluluk - sevinç",
+    "Konuk - misafir",
+    "Zengin - varsıl",
     "Anı - hatıra",
     "Orijinal - özgün"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mutluluk - sevinç.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2751,11 +2751,11 @@
    "choices": [
     "Zıt anlamlı sözcükler",
     "Eş anlamlı sözcükler",
-    "Genel anlamlı sözcükler",
     "Eş sesli (sesteş) sözcükler",
+    "Genel anlamlı sözcükler",
     "Yakın anlamlı sözcükler"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Eş sesli (sesteş) sözcükler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2764,12 +2764,12 @@
    "q": "\"Kara\" sözcüğü hangi iki anlamıyla eş seslidir?",
    "choices": [
     "Siyah ve koyu",
-    "Siyah ve beyaz",
+    "Siyah ve toprak parçası",
     "Toprak ve deniz",
     "Yer ve gök",
-    "Siyah ve toprak parçası"
+    "Siyah ve beyaz"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Siyah ve toprak parçası.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2778,12 +2778,12 @@
    "q": "\"Kır\" sözcüğü hangi iki anlamıyla eş seslidir?",
    "choices": [
     "Siyah ve toprak parçası",
-    "Beyaz ve şehir dışındaki geniş boş yer",
+    "Sarı ve yeşil",
     "Dağ ve ova",
     "Kırmak ve onarmak",
-    "Sarı ve yeşil"
+    "Beyaz ve şehir dışındaki geniş boş yer"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Beyaz ve şehir dışındaki geniş boş yer.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2807,11 +2807,11 @@
    "choices": [
     "Soyut sözcükler",
     "Genel anlamlı sözcükler",
-    "Somut sözcükler",
+    "Özel anlamlı sözcükler",
     "Terimler",
-    "Özel anlamlı sözcükler"
+    "Somut sözcükler"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Özel anlamlı sözcükler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2819,13 +2819,13 @@
    "id": "tr-207",
    "q": "Aşağıdakilerden hangisi genel anlamlı sözcüktür?",
    "choices": [
-    "Papatya",
+    "Bitki",
     "Kanarya",
     "Hamsi",
     "Pendik",
-    "Bitki"
+    "Papatya"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Bitki.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2835,11 +2835,11 @@
    "choices": [
     "Ülke",
     "Canlı",
-    "Bitki",
     "Papatya",
+    "Bitki",
     "Varlık"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Papatya.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2889,13 +2889,13 @@
    "id": "tr-212",
    "q": "Aşağıdakilerden hangisi somut anlamlı sözcüktür?",
    "choices": [
-    "Çiçek",
+    "Hayal",
     "Korku",
     "Nefret",
     "Kıskançlık",
-    "Hayal"
+    "Çiçek"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Çiçek.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2906,10 +2906,10 @@
     "Kökenine",
     "Harf sayısına",
     "Yazılışına",
-    "Kullanıldığı cümleye",
-    "Hecelerine"
+    "Hecelerine",
+    "Kullanıldığı cümleye"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Kullanıldığı cümleye.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2917,13 +2917,13 @@
    "id": "tr-214",
    "q": "\"Çok ince düşüncelisiniz.\" cümlesinde \"ince\" sözcüğü hangi anlamdadır?",
    "choices": [
-    "Genel anlam",
+    "Soyut anlam",
     "Eş sesli anlam",
     "Somut anlam",
-    "Soyut anlam",
+    "Genel anlam",
     "Terim anlam"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Soyut anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2934,10 +2934,10 @@
     "Yan anlamla aynıdır",
     "Her zaman terimdir",
     "Mecaz anlamla aynıdır",
-    "Mecaz ya da yan anlamla karıştırılmamalıdır",
-    "Her zaman soyuttur"
+    "Her zaman soyuttur",
+    "Mecaz ya da yan anlamla karıştırılmamalıdır"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz ya da yan anlamla karıştırılmamalıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Sözcükte anlam ve anlam ilişkileri)"
   },
@@ -2945,13 +2945,13 @@
    "id": "tr-216",
    "q": "Sayılabilen, ölçülebilen, artıp azalabilen varlıkları anlatan sözcüklere ne denir?",
    "choices": [
-    "Eş sesli sözcükler",
+    "Nicel anlamlı sözcükler",
     "Nitel anlamlı sözcükler",
     "Terim sözcükler",
     "Soyut anlamlı sözcükler",
-    "Nicel anlamlı sözcükler"
+    "Eş sesli sözcükler"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nicel anlamlı sözcükler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -2961,11 +2961,11 @@
    "choices": [
     "Terim sözcükler",
     "Özel anlamlı sözcükler",
-    "Genel anlamlı sözcükler",
     "Nitel anlamlı sözcükler",
+    "Genel anlamlı sözcükler",
     "Nicel anlamlı sözcükler"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nitel anlamlı sözcükler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -2974,12 +2974,12 @@
    "q": "\"Tatlı portakalların suyunu içmeyi çok seviyor.\" cümlesinde \"tatlı\" sözcüğü nasıl bir anlamdadır?",
    "choices": [
     "Terim",
-    "Nitel",
+    "Genel",
     "Nicel",
     "Eş sesli",
-    "Genel"
+    "Nitel"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nitel.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -2989,11 +2989,11 @@
    "choices": [
     "Terim",
     "Mecaz",
-    "Soyut",
+    "Nicel",
     "Nitel",
-    "Nicel"
+    "Soyut"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nicel.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3002,12 +3002,12 @@
    "q": "\"Şehirdeki park evimize yakındı.\" cümlesinde \"yakın\" sözcüğü nasıl kullanılmıştır?",
    "choices": [
     "Terim anlamlı",
-    "Nicel (ölçülebilen mesafe)",
     "Nitel (içten, sıkı)",
+    "Nicel (ölçülebilen mesafe)",
     "Mecaz anlamlı",
     "Soyut anlamlı"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nicel (ölçülebilen mesafe).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3017,11 +3017,11 @@
    "choices": [
     "Terim anlamlı",
     "Nicel (mesafe)",
-    "Nitel (içten, sıkı)",
     "Somut anlamlı",
+    "Nitel (içten, sıkı)",
     "Gerçek anlamlı"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nitel (içten, sıkı).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3029,13 +3029,13 @@
    "id": "tr-222",
    "q": "Aşağıdakilerden hangisinde nicel anlamda bir sözcük kullanılmamıştır?",
    "choices": [
-    "Arkadaşlarıyla tatlı konuşmalarından büyük keyif alıyor.",
+    "Sıcak bir yaz gününde yaylaya çıkıp piknik yaparlardı.",
     "Uzun boylu olmasına rağmen raftan bardağı alamadı.",
     "Küçük tabakla aldığı yemeği bitirmek için odasına gitti.",
-    "Sıcak bir yaz gününde yaylaya çıkıp piknik yaparlardı.",
+    "Arkadaşlarıyla tatlı konuşmalarından büyük keyif alıyor.",
     "Yazın ılık suda duş almayı çok seviyorum."
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Arkadaşlarıyla tatlı konuşmalarından büyük keyif alıyor..",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3074,10 +3074,10 @@
     "Terim",
     "Soyut",
     "Mecaz",
-    "Nitel",
-    "Nicel"
+    "Nicel",
+    "Nitel"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nicel.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3087,11 +3087,11 @@
    "choices": [
     "Atasözü",
     "İkileme",
-    "Deyim",
+    "Yansıma",
     "Özdeyiş",
-    "Yansıma"
+    "Deyim"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Deyim.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3113,13 +3113,13 @@
    "id": "tr-229",
    "q": "Deyimler genellikle hangi anlamdadır?",
    "choices": [
-    "Yalnızca soyuttur",
     "Mecaz anlamlıdır",
+    "Yalnızca soyuttur",
     "Terim anlamlıdır",
     "Gerçek anlamlıdır",
     "Yalnızca somuttur"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz anlamlıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3127,13 +3127,13 @@
    "id": "tr-230",
    "q": "Aşağıdakilerden hangisi gerçek anlamlı bir deyimdir?",
    "choices": [
-    "Bin pişman olmak",
+    "Ölü toprağı serpilmek",
     "Eşeğini sağlam kazığa bağlamak",
     "Çam devirmek",
-    "Ölü toprağı serpilmek",
+    "Bin pişman olmak",
     "Bir taşla iki kuş vurmak"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Bin pişman olmak.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3143,11 +3143,11 @@
    "choices": [
     "Büyük başarı",
     "Pişmanlık",
-    "Hızlı gelişme",
     "İsteksizlik, tepkisizlik, hareketsizlik",
+    "Hızlı gelişme",
     "Aşırı öfke"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: İsteksizlik, tepkisizlik, hareketsizlik.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3157,11 +3157,11 @@
    "choices": [
     "Utanıp kaçmak",
     "Çok sevinmek",
-    "Yapılan işin olumsuz sonucunu görüp üzülmek",
+    "Öfkelenmek",
     "Çok korkmak",
-    "Öfkelenmek"
+    "Yapılan işin olumsuz sonucunu görüp üzülmek"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yapılan işin olumsuz sonucunu görüp üzülmek.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3170,12 +3170,12 @@
    "q": "\"Çam devirmek\" deyimi hangi anlamdadır?",
    "choices": [
     "Ağaç kesmek",
-    "Çok yemek yemek",
+    "Farkında olmadan karşısındakini kıracak söz veya davranışta bulunmak",
     "Hızlı koşmak",
     "Yüksek sesle konuşmak",
-    "Farkında olmadan karşısındakini kıracak söz veya davranışta bulunmak"
+    "Çok yemek yemek"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Farkında olmadan karşısındakini kıracak söz veya davranışta bulunmak.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3183,13 +3183,13 @@
    "id": "tr-235",
    "q": "\"Eyere de gelir semere de\" deyimi hangi anlamdadır?",
    "choices": [
-    "Pahalıdır",
+    "Her işe yarar, her türlü işi görebilir",
     "Çok hızlıdır",
     "Çok yorulmuştur",
-    "Her işe yarar, her türlü işi görebilir",
+    "Pahalıdır",
     "Hiçbir işe yaramaz"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Her işe yarar, her türlü işi görebilir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3200,10 +3200,10 @@
     "Saçını boyamak",
     "Saçı uzamak",
     "Saçı dökülmek",
-    "Saçı ağarmaya başlamak, yaşlanmak",
-    "Saçını kesmek"
+    "Saçını kesmek",
+    "Saçı ağarmaya başlamak, yaşlanmak"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Saçı ağarmaya başlamak, yaşlanmak.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3213,11 +3213,11 @@
    "choices": [
     "Boyacılık yapmak",
     "Resim yapmak",
-    "Hasta olmak",
     "Korkudan veya utançtan yüzünün rengi değişmek",
+    "Hasta olmak",
     "Giysi değiştirmek"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Korkudan veya utançtan yüzünün rengi değişmek.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3240,12 +3240,12 @@
    "q": "\"Kafa patlamak\" deyimindeki \"kafa\" yerine \"baş\" konulabilir mi?",
    "choices": [
     "Evet, her zaman",
-    "Hayır, deyimlerde sözcükler değiştirilemez",
+    "Evet, eş anlamlıdır",
     "Yalnızca şiirlerde",
     "Yalnızca atasözlerinde",
-    "Evet, eş anlamlıdır"
+    "Hayır, deyimlerde sözcükler değiştirilemez"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hayır, deyimlerde sözcükler değiştirilemez.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3269,11 +3269,11 @@
    "choices": [
     "Eş anlamlı sözcüklerle değiştirilebilir",
     "Söyleyeni bellidir",
-    "Kalıplaşmamıştır",
     "Söyleyeni belli değildir, ulusun ortak malıdır",
+    "Kalıplaşmamıştır",
     "Yalnızca bir kişiye aittir"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Söyleyeni belli değildir, ulusun ortak malıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3281,13 +3281,13 @@
    "id": "tr-242",
    "q": "Atasözlerinin hepsi hangi yargıyı bildirir?",
    "choices": [
-    "Eksik yargı",
+    "Tamamlanmış bir yargı (cümle biçimindedir)",
     "Söz öbeği",
     "Yalnızca soru",
     "Yalnızca ünlem",
-    "Tamamlanmış bir yargı (cümle biçimindedir)"
+    "Eksik yargı"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Tamamlanmış bir yargı (cümle biçimindedir).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3309,13 +3309,13 @@
    "id": "tr-245",
    "q": "\"Körle yatan, şaşı kalkar.\" atasözü hangi anlamdadır?",
    "choices": [
-    "Anlamsızdır",
     "Yalnızca mecaz anlamlıdır",
+    "Anlamsızdır",
     "Terim anlamlıdır",
     "Yalnızca gerçek anlamlıdır",
     "Hem gerçek hem mecaz"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yalnızca mecaz anlamlıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3323,13 +3323,13 @@
    "id": "tr-246",
    "q": "\"Dost ile ye, iç; alışveriş etme.\" atasözü hangi anlamdadır?",
    "choices": [
-    "Hem gerçek hem mecaz",
     "Yalnızca gerçek anlamlıdır",
+    "Hem gerçek hem mecaz",
     "Terim anlamlıdır",
     "Yalnızca mecaz anlamlıdır",
     "Deyimdir"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yalnızca gerçek anlamlıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3339,11 +3339,11 @@
    "choices": [
     "Anlamı yoktur",
     "Yalnızca gerçek anlamlıdır",
-    "Yalnızca mecaz anlamlıdır",
+    "Hem gerçek hem mecaz anlam taşır",
     "Yalnızca terim anlamlıdır",
-    "Hem gerçek hem mecaz anlam taşır"
+    "Yalnızca mecaz anlamlıdır"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hem gerçek hem mecaz anlam taşır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3380,12 +3380,12 @@
    "q": "\"Çok gezen çok bilir.\" atasözü neyi anlatır?",
    "choices": [
     "Çok çalışanın yorulacağını",
-    "Çok konuşanın haklı çıkacağını",
-    "Çok uyuyanın unutacağını",
     "Çok gezen kişinin yeni yerler görüp yeni bilgiler öğrendiğini",
+    "Çok uyuyanın unutacağını",
+    "Çok konuşanın haklı çıkacağını",
     "Çok yemek yiyenin hasta olacağını"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Çok gezen kişinin yeni yerler görüp yeni bilgiler öğrendiğini.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3393,13 +3393,13 @@
    "id": "tr-251",
    "q": "Aşağıdakilerden hangisi bir söz öbeği türü değildir?",
    "choices": [
-    "Atasözü",
+    "Zarf",
     "Deyim",
     "İkileme",
     "Vecize (özdeyiş)",
-    "Zarf"
+    "Atasözü"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Zarf.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3408,12 +3408,12 @@
    "q": "Aşağıdakilerden hangisi doğadaki sesleri taklit eden sözcük türüdür?",
    "choices": [
     "Vecize",
-    "Yansıma sözcük",
     "Atasözü",
+    "Yansıma sözcük",
     "İkileme",
     "Deyim"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yansıma sözcük.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
   },
@@ -3423,11 +3423,11 @@
    "choices": [
     "İkileme",
     "Atasözü",
-    "Deyim",
     "Özdeyiş (vecize)",
+    "Deyim",
     "Yansıma sözcük"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Özdeyiş (vecize).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3436,12 +3436,12 @@
    "q": "Vecizeler ile atasözleri arasındaki temel fark nedir?",
    "choices": [
     "İkisi de aynı kalıplaşmışlıktadır",
-    "Vecize cümle değildir",
     "Vecizenin söyleyeni bellidir, atasözünün söyleyeni belli değildir",
+    "Vecize cümle değildir",
     "Atasözünün söyleyeni bellidir",
     "Atasözü yoğun düşünce içerir, vecize içermez"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Vecizenin söyleyeni bellidir, atasözünün söyleyeni belli değildir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3449,13 +3449,13 @@
    "id": "tr-255",
    "q": "\"Paylaştığın senindir, biriktirdiğin değil.\" sözü kime aittir (MEB kitabına göre)?",
    "choices": [
-    "Yunus Emre",
-    "Ziya Gökalp",
     "Mustafa Kemal Atatürk",
+    "Ziya Gökalp",
+    "Yunus Emre",
     "Namık Kemal",
     "Mevlânâ"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yunus Emre.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3478,12 +3478,12 @@
    "q": "\"Şan şöhret\" ikilemesi nasıl oluşmuştur?",
    "choices": [
     "Hâl ekiyle",
-    "Karşıt anlamlı sözcüklerle",
-    "İki anlamsız sözcükle",
     "Eş anlamlı sözcüklerin tekrarıyla",
+    "İki anlamsız sözcükle",
+    "Karşıt anlamlı sözcüklerle",
     "Yansıma sözcüklerle"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Eş anlamlı sözcüklerin tekrarıyla.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3494,10 +3494,10 @@
     "İki anlamsız sözcükle",
     "Eş anlamlı sözcüklerle",
     "Yansıma sözcüklerle",
-    "Karşıt anlamlı sözcüklerle",
-    "Yakın anlamlı sözcüklerle"
+    "Yakın anlamlı sözcüklerle",
+    "Karşıt anlamlı sözcüklerle"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yakın anlamlı sözcüklerle.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3508,10 +3508,10 @@
     "Yakın anlamlı sözcüklerle",
     "Karşıt anlamlı sözcüklerle",
     "Hâl ekiyle",
-    "Aynı sözcüğün yinelenmesiyle",
-    "\"m\" sesiyle"
+    "\"m\" sesiyle",
+    "Aynı sözcüğün yinelenmesiyle"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Aynı sözcüğün yinelenmesiyle.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3562,12 +3562,12 @@
    "q": "\"Güzeller güzeli\" ikilemesi nasıl oluşmuştur?",
    "choices": [
     "Karşıt anlamlı sözcüklerle",
-    "\"m\" sesiyle",
     "İsim tamlaması biçiminde",
+    "\"m\" sesiyle",
     "Eş anlamlı sözcüklerle",
     "Hâl ekiyle"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: İsim tamlaması biçiminde.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3589,13 +3589,13 @@
    "id": "tr-266",
    "q": "\"Para mara\" ikilemesi nasıl oluşmuştur?",
    "choices": [
-    "\"m\" sesinin sözün başına getirilmesiyle",
-    "Yansıma sözcükle",
     "Karşıt anlamlı sözcüklerle",
+    "Yansıma sözcükle",
+    "\"m\" sesinin sözün başına getirilmesiyle",
     "Hâl ekiyle",
     "İsim tamlaması biçiminde"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: \"m\" sesinin sözün başına getirilmesiyle.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3619,11 +3619,11 @@
    "choices": [
     "Allak bullak",
     "Kapış kapış",
-    "Çat pat",
+    "Alış veriş",
     "Konu komşu",
-    "Alış veriş"
+    "Çat pat"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Alış veriş.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3633,11 +3633,11 @@
    "choices": [
     "İkilemeler",
     "Deyimler",
-    "Terimler",
+    "Yansıma sözcükler",
     "Eş sesliler",
-    "Yansıma sözcükler"
+    "Terimler"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yansıma sözcükler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3647,11 +3647,11 @@
    "choices": [
     "Mırıltı",
     "Vızıltı",
-    "Çıtçıt",
+    "Şırıl şırıl",
     "Tıkırtı",
-    "Şırıl şırıl"
+    "Çıtçıt"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Çıtçıt.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3659,13 +3659,13 @@
    "id": "tr-271",
    "q": "\"Vız\" yansıma sözcüğünden türeyen sözcük hangisidir?",
    "choices": [
-    "Tıkırtı",
-    "Çıtırtı",
     "Vızıltı",
+    "Çıtırtı",
+    "Tıkırtı",
     "Mırıltı",
     "Gümbürtü"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Vızıltı.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3674,12 +3674,12 @@
    "q": "Söyleyenin kişisel duygu ve düşüncelerini yansıtan, kanıtlanamayan cümlelere ne denir?",
    "choices": [
     "Deyim cümleleri",
-    "Olumsuz cümleler",
+    "Öznel yargılı cümleler",
     "Soru cümleleri",
     "Nesnel yargılı cümleler",
-    "Öznel yargılı cümleler"
+    "Olumsuz cümleler"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Öznel yargılı cümleler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3688,12 +3688,12 @@
    "q": "Kanıtlanabilen, deney ve gözleme dayanan tarafsız yargılı cümlelere ne denir?",
    "choices": [
     "Soru cümleleri",
-    "Öznel yargılı cümleler",
     "Nesnel yargılı cümleler",
+    "Öznel yargılı cümleler",
     "Olumsuz cümleler",
     "Deyim cümleleri"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nesnel yargılı cümleler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3701,13 +3701,13 @@
    "id": "tr-274",
    "q": "Öznel yargılar hangi anlamı taşır?",
    "choices": [
-    "\"Bence, bana göre\"",
-    "\"Herkesçe\"",
     "\"Kesinlikle\"",
+    "\"Herkesçe\"",
+    "\"Bence, bana göre\"",
     "\"Ölçüme göre\"",
     "\"Deneye göre\""
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: \"Bence, bana göre\".",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3743,13 +3743,13 @@
    "id": "tr-277",
    "q": "\"Öykünün kahramanı küçük bir kız çocuğuydu.\" cümlesi nasıl bir yargı taşır?",
    "choices": [
-    "Mecaz",
     "Nesnel",
+    "Mecaz",
     "Deyim",
     "Soyut",
     "Öznel"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nesnel.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3758,12 +3758,12 @@
    "q": "\"Gürültülü ortamlardan hoşlanmam.\" cümlesi nasıl bir yargı taşır?",
    "choices": [
     "Deyim",
-    "Öznel",
+    "Atasözü",
     "Terim",
     "Nesnel",
-    "Atasözü"
+    "Öznel"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Öznel.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3771,13 +3771,13 @@
    "id": "tr-279",
    "q": "Nesnel cümleler üzerinde yorum yapılabilir mi?",
    "choices": [
-    "Evet, her zaman",
+    "Hayır, doğruluğu herkesçe aynıdır",
     "Yalnızca şiirde yapılır",
     "Yalnızca soru cümlesinde yapılır",
     "Yalnızca öğretmen yapar",
-    "Hayır, doğruluğu herkesçe aynıdır"
+    "Evet, her zaman"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hayır, doğruluğu herkesçe aynıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3785,13 +3785,13 @@
    "id": "tr-280",
    "q": "\"İşleyen demir ışıldar.\" atasözü hangi anlama gelir?",
    "choices": [
-    "Çalışan kişi kendini gösterir, açılır",
     "Tembel kişi rahat eder",
+    "Çalışan kişi kendini gösterir, açılır",
     "Alet iş görür",
     "Parlayan her şey altın değildir",
     "Demir pahalıdır"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Çalışan kişi kendini gösterir, açılır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3799,13 +3799,13 @@
    "id": "tr-281",
    "q": "\"Bana karşı soğuk davranışların beni üzdü.\" cümlesinde \"soğuk\" hangi anlamdadır?",
    "choices": [
-    "Gerçek anlam",
+    "Mecaz anlam",
     "Terim anlam",
     "Yan anlam",
-    "Mecaz anlam",
+    "Gerçek anlam",
     "Somut anlam"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   },
@@ -3827,13 +3827,13 @@
    "id": "tr-283",
    "q": "Bir sözcüğün sözlükte yer alan ilk, akla ilk gelen anlamına ne denir?",
    "choices": [
-    "Soyut anlam",
+    "Gerçek (temel) anlam",
     "Yan anlam",
     "Mecaz anlam",
     "Terim anlam",
-    "Gerçek (temel) anlam"
+    "Soyut anlam"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Gerçek (temel) anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -3855,13 +3855,13 @@
    "id": "tr-285",
    "q": "\"Masanın gözünde kitaplarım kaldı.\" cümlesinde \"göz\" hangi anlamdadır?",
    "choices": [
-    "Yan anlam",
+    "Gerçek anlam",
     "Soyut anlam",
     "Terim anlam",
     "Mecaz anlam",
-    "Gerçek anlam"
+    "Yan anlam"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yan anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -3884,12 +3884,12 @@
    "q": "\"Yaşananlara karşı kör ve sağır davranıyordu.\" cümlesinde \"kör\" hangi anlamdadır?",
    "choices": [
     "Terim anlam",
-    "Genel anlam",
     "Mecaz anlam (duyarlılığını yitirmiş)",
+    "Genel anlam",
     "Yan anlam",
     "Gerçek anlam"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Mecaz anlam (duyarlılığını yitirmiş).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -3897,13 +3897,13 @@
    "id": "tr-288",
    "q": "\"Trafikte kör bir adama yardım ettim.\" cümlesinde \"kör\" hangi anlamdadır?",
    "choices": [
-    "Gerçek anlam",
+    "Terim anlam",
     "Soyut anlam",
     "Mecaz anlam",
     "Yan anlam",
-    "Terim anlam"
+    "Gerçek anlam"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Gerçek anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -3911,13 +3911,13 @@
    "id": "tr-289",
    "q": "Aşağıdakilerden hangisi tiyatro terimidir?",
    "choices": [
-    "Sufle",
     "Solfej",
+    "Sufle",
     "Fonksiyon",
     "Faul",
     "Akor"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Sufle.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -3925,13 +3925,13 @@
    "id": "tr-290",
    "q": "Aşağıdakilerden hangisi müzik terimidir?",
    "choices": [
-    "Perde (tiyatro)",
-    "Sufle",
     "Solfej",
+    "Sufle",
+    "Perde (tiyatro)",
     "Faul",
     "Fonksiyon"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Solfej.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -3942,10 +3942,10 @@
     "Sufle",
     "Üçgen",
     "Solfej",
-    "Taç",
-    "Akor"
+    "Akor",
+    "Taç"
    ],
-   "answer": 3,
+   "answer": 4,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Taç.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -3953,13 +3953,13 @@
    "id": "tr-292",
    "q": "\"Bu tiyatro iki perdelikti.\" cümlesinde \"perde\" hangi anlamdadır?",
    "choices": [
-    "Terim anlam",
     "Gerçek anlam",
+    "Terim anlam",
     "Yan anlam",
     "Mecaz anlam",
     "Soyut anlam"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Terim anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -3967,13 +3967,13 @@
    "id": "tr-293",
    "q": "\"Aşkından gözlerine perde indi.\" cümlesinde \"perde\" hangi anlamdadır?",
    "choices": [
-    "Mecaz anlam",
-    "Somut anlam",
     "Yan anlam",
+    "Somut anlam",
+    "Mecaz anlam",
     "Gerçek anlam",
     "Terim anlam"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Mecaz anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -3981,13 +3981,13 @@
    "id": "tr-294",
    "q": "\"Annem dün bütün perdeleri yıkadı.\" cümlesinde \"perde\" hangi anlamdadır?",
    "choices": [
-    "Soyut anlam",
-    "Yan anlam",
     "Gerçek anlam",
+    "Yan anlam",
+    "Soyut anlam",
     "Mecaz anlam",
     "Terim anlam"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Gerçek anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4010,12 +4010,12 @@
    "q": "\"Hastayken içtiğim sıcak çorba beni kendime getirdi.\" cümlesinde \"sıcak\" hangi anlamdadır?",
    "choices": [
     "Soyut anlam",
-    "Yan anlam",
-    "Terim anlam",
     "Gerçek anlam",
+    "Terim anlam",
+    "Yan anlam",
     "Mecaz anlam"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Gerçek anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4024,12 +4024,12 @@
    "q": "\"Yeni komşularımız bizi sıcak karşıladı.\" cümlesinde \"sıcak\" hangi anlamdadır?",
    "choices": [
     "Gerçek anlam",
-    "Mecaz anlam",
-    "Terim anlam",
     "Yan anlam",
+    "Terim anlam",
+    "Mecaz anlam",
     "Somut anlam"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Mecaz anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4039,11 +4039,11 @@
    "choices": [
     "Somut anlam",
     "Terim anlam",
-    "Gerçek anlam (adet belirlemek)",
     "Mecaz anlam (değer vermek)",
+    "Gerçek anlam (adet belirlemek)",
     "Yan anlam"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Mecaz anlam (değer vermek).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4051,13 +4051,13 @@
    "id": "tr-299",
    "q": "\"Kök, bitkinin toprakla bağlantısını sağlar.\" cümlesinde \"kök\" hangi anlamdadır?",
    "choices": [
-    "Mecaz anlam",
-    "Soyut anlam",
     "Terim anlam",
+    "Soyut anlam",
+    "Mecaz anlam",
     "Yan anlam",
     "Gerçek anlam dışında bir anlam"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Terim anlam.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4065,13 +4065,13 @@
    "id": "tr-300",
    "q": "Eş anlamlı sözcüklerin özelliği hangisidir?",
    "choices": [
-    "Yazılışları ve okunuşları farklı, anlamları aynıdır",
     "Anlamca birbirinin zıddıdır",
+    "Yazılışları ve okunuşları farklı, anlamları aynıdır",
     "Yazılışları aynı, anlamları farklıdır",
     "Her zaman terimdir",
     "Yalnızca fiillerdir"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yazılışları ve okunuşları farklı, anlamları aynıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4081,11 +4081,11 @@
    "choices": [
     "Yalnızca deyimlerde",
     "Yalnızca fiillerde",
-    "Yalnızca özel adlarda",
+    "Yabancı dillerden giren sözcüklerde",
     "Yalnızca yansımalarda",
-    "Yabancı dillerden giren sözcüklerde"
+    "Yalnızca özel adlarda"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yabancı dillerden giren sözcüklerde.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4109,11 +4109,11 @@
    "choices": [
     "Arapça",
     "İngilizce",
-    "Türkçe",
+    "Farsça",
     "Fransızca",
-    "Farsça"
+    "Türkçe"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Türkçe.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4121,13 +4121,13 @@
    "id": "tr-304",
    "q": "\"Kara bahtlı insanlardı hepsi.\" cümlesinde \"kara\" sözcüğünün eş anlamlısı hangisidir?",
    "choices": [
-    "Yer",
     "Kötü",
+    "Yer",
     "Koyu",
     "Siyah",
     "Toprak"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Kötü.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4137,11 +4137,11 @@
    "choices": [
     "Yalnızca isimlerin vardır",
     "Yalnızca fiillerin vardır",
-    "Evet, her sözcüğün vardır",
     "Hayır, her sözcüğün zıt anlamlısı yoktur",
+    "Evet, her sözcüğün vardır",
     "Yalnızca sıfatların vardır"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Hayır, her sözcüğün zıt anlamlısı yoktur.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4164,12 +4164,12 @@
    "q": "Cümlede verilmek istenen mesaja ne denir?",
    "choices": [
     "Amaç",
-    "Yüklem",
+    "Ana fikir",
     "Konu",
     "Üslup",
-    "Ana fikir"
+    "Yüklem"
    ],
-   "answer": 4,
+   "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Ana fikir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4191,13 +4191,13 @@
    "id": "tr-309",
    "q": "Kurallı cümlede yüklem nerede bulunur?",
    "choices": [
-    "Daima sonda",
+    "Ortada",
     "Daima başta",
     "Nesnenin önünde",
-    "Ortada",
+    "Daima sonda",
     "Yeri değişmez değildir, rastgele"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Daima sonda.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4206,12 +4206,12 @@
    "q": "Eylemin hangi gerekçeyle yapıldığını bildiren cümleler hangisidir?",
    "choices": [
     "Karşılaştırma cümleleri",
-    "Neden-sonuç cümleleri",
-    "Amaç-sonuç cümleleri",
     "Benzetme cümleleri",
+    "Amaç-sonuç cümleleri",
+    "Neden-sonuç cümleleri",
     "Koşul cümleleri"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Neden-sonuç cümleleri.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4221,11 +4221,11 @@
    "choices": [
     "Neden-sonuç cümleleri",
     "Abartma cümleleri",
-    "Koşul cümleleri",
     "Amaç-sonuç cümleleri",
+    "Koşul cümleleri",
     "Örneklendirme cümleleri"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Amaç-sonuç cümleleri.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4235,11 +4235,11 @@
    "choices": [
     "Karşılaştırma",
     "Benzetme",
-    "Amaç-sonuç",
+    "Neden-sonuç",
     "Koşul-sonuç",
-    "Neden-sonuç"
+    "Amaç-sonuç"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Neden-sonuç.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4247,13 +4247,13 @@
    "id": "tr-313",
    "q": "\"Koşu yapmak için dere kenarına gitti.\" cümlesi hangi türdedir?",
    "choices": [
-    "Benzetme",
-    "Karşılaştırma",
     "Amaç-sonuç",
+    "Karşılaştırma",
+    "Benzetme",
     "Neden-sonuç",
     "Koşul-sonuç"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Amaç-sonuç.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4290,12 +4290,12 @@
    "q": "Koşul cümleleri genellikle hangi ekle kurulur?",
    "choices": [
     "-ıp, -ip",
-    "-dı, -di",
     "Şart kipi eki -sa, -se",
+    "-dı, -di",
     "-ken",
     "-mek, -mak"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Şart kipi eki -sa, -se.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4306,10 +4306,10 @@
     "Amaç-sonuç",
     "Neden-sonuç",
     "Benzetme",
-    "Abartma",
-    "Koşul-sonuç"
+    "Koşul-sonuç",
+    "Abartma"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Koşul-sonuç.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4318,12 +4318,12 @@
    "q": "\"İşler dağ gibi birikmişti.\" cümlesi hangi türdedir?",
    "choices": [
     "Üslup cümlesi",
-    "Benzetme cümlesi",
+    "Koşul cümlesi",
     "Abartma cümlesi",
     "Neden-sonuç cümlesi",
-    "Koşul cümlesi"
+    "Benzetme cümlesi"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Benzetme cümlesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4331,13 +4331,13 @@
    "id": "tr-319",
    "q": "Bir şeyi olduğundan çok veya az göstererek ifade eden cümleler hangisidir?",
    "choices": [
-    "Karşılaştırma cümleleri",
     "Abartma cümleleri",
+    "Karşılaştırma cümleleri",
     "Benzetme cümleleri",
     "Örneklendirme cümleleri",
     "İçerik cümleleri"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Abartma cümleleri.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4346,12 +4346,12 @@
    "q": "\"Yazar bu eserinde sade ve akıcı bir dil kullanmış.\" cümlesi hangi türdedir?",
    "choices": [
     "Koşul cümlesi",
-    "Abartma cümlesi",
-    "Benzetme cümlesi",
     "Üslup cümlesi",
+    "Benzetme cümlesi",
+    "Abartma cümlesi",
     "İçerik cümlesi"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Üslup cümlesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4360,12 +4360,12 @@
    "q": "\"Bu romanda Hacı Bayram'ın hayatı anlatılmıştır.\" cümlesi hangi türdedir?",
    "choices": [
     "Üslup cümlesi",
-    "İçerik cümlesi",
-    "Koşul cümlesi",
     "Abartma cümlesi",
+    "Koşul cümlesi",
+    "İçerik cümlesi",
     "Benzetme cümlesi"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: İçerik cümlesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4375,11 +4375,11 @@
    "choices": [
     "Ne zaman yazılmış?",
     "Kim yazmış?",
-    "Yazar duygu ve düşüncesini nasıl anlatmış?",
+    "Ne anlatılmış?",
     "Neden söz edilmiş?",
-    "Ne anlatılmış?"
+    "Yazar duygu ve düşüncesini nasıl anlatmış?"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yazar duygu ve düşüncesini nasıl anlatmış?.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4387,13 +4387,13 @@
    "id": "tr-323",
    "q": "En az iki varlığı, olayı veya durumu birbiriyle kıyaslayan cümleler hangisidir?",
    "choices": [
-    "Karşılaştırma cümleleri",
     "Abartma cümleleri",
+    "Karşılaştırma cümleleri",
     "Üslup cümleleri",
     "Örneklendirme cümleleri",
     "Benzetme cümleleri"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Karşılaştırma cümleleri.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Sözcükte anlam, Cümlede anlam)"
   },
@@ -4404,10 +4404,10 @@
     "Örneklendirme cümleleri",
     "Benzetme cümleleri",
     "Koşul cümleleri",
-    "Abartma cümleleri",
-    "Aşamalı durum bildiren cümleler"
+    "Aşamalı durum bildiren cümleler",
+    "Abartma cümleleri"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Aşamalı durum bildiren cümleler.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4415,13 +4415,13 @@
    "id": "tr-325",
    "q": "Aşamalı durum bildiren cümlelerde durumlar arasındaki süre nasıldır?",
    "choices": [
-    "Her zaman kısadır",
+    "Sabittir",
     "Belirsizdir",
     "Değişkendir",
     "Her zaman uzundur",
-    "Sabittir"
+    "Her zaman kısadır"
    ],
-   "answer": 4,
+   "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Sabittir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4430,12 +4430,12 @@
    "q": "\"Kardeşim her geçen gün daha da iyiye gidiyor.\" cümlesi hangi türdedir?",
    "choices": [
     "Koşul cümlesi",
-    "Aşamalı durum bildiren cümle",
-    "Abartma cümlesi",
     "İçerik cümlesi",
+    "Abartma cümlesi",
+    "Aşamalı durum bildiren cümle",
     "Üslup cümlesi"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Aşamalı durum bildiren cümle.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4445,11 +4445,11 @@
    "choices": [
     "Abartma",
     "Benzetme",
-    "Dolaylı anlatım",
     "Doğrudan anlatım",
+    "Dolaylı anlatım",
     "Örneklendirme"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Doğrudan anlatım.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4459,11 +4459,11 @@
    "choices": [
     "Benzetme",
     "Abartma",
-    "Doğrudan anlatım",
+    "Dolaylı anlatım",
     "Örneklendirme",
-    "Dolaylı anlatım"
+    "Doğrudan anlatım"
    ],
-   "answer": 4,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Dolaylı anlatım.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4473,11 +4473,11 @@
    "choices": [
     "Koşul",
     "Benzetme",
-    "Doğrudan anlatım",
     "Abartma",
+    "Doğrudan anlatım",
     "Dolaylı anlatım"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Doğrudan anlatım.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4485,13 +4485,13 @@
    "id": "tr-330",
    "q": "\"Bugün dışarı çıkamayacağını söyledi.\" cümlesi hangi türdedir?",
    "choices": [
-    "Dolaylı anlatım",
-    "Koşul",
     "Benzetme",
+    "Koşul",
+    "Dolaylı anlatım",
     "Abartma",
     "Doğrudan anlatım"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Dolaylı anlatım.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4500,12 +4500,12 @@
    "q": "Neden-sonuç cümleleriyle amaç-sonuç cümlelerini ayırmak için neden/amaç anlamı veren sözcüğün yerine hangi sözcük getirilir?",
    "choices": [
     "\"Gibi\"; bozulma olmazsa benzetmedir",
-    "\"Amacıyla\"; bozulma olmazsa amaç-sonuçtur",
     "\"Eğer\"; bozulma olmazsa koşuldur",
+    "\"Amacıyla\"; bozulma olmazsa amaç-sonuçtur",
     "\"Daha\"; bozulma olmazsa karşılaştırmadır",
     "\"Çünkü\"; bozulma olmazsa amaç-sonuçtur"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: \"Amacıyla\"; bozulma olmazsa amaç-sonuçtur.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4527,13 +4527,13 @@
    "id": "tr-333",
    "q": "\"Kardeşimden ayrıldım diye çok ağladı.\" cümlesi hangi türdedir?",
    "choices": [
-    "Neden-sonuç",
+    "Amaç-sonuç",
     "Abartma",
     "Koşul-sonuç",
     "Benzetme",
-    "Amaç-sonuç"
+    "Neden-sonuç"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Neden-sonuç.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4542,12 +4542,12 @@
    "q": "\"Gezmek üzere Karadeniz'e gitti.\" cümlesinde \"gezmek üzere\" neyi bildirir?",
    "choices": [
     "Benzetme",
-    "Karşılaştırma",
     "Amaç",
+    "Karşılaştırma",
     "Neden",
     "Koşul"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Amaç.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4557,11 +4557,11 @@
    "choices": [
     "Koşul",
     "Neden",
-    "Amaç",
     "Karşılaştırma",
+    "Amaç",
     "Benzetme"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Amaç.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4585,11 +4585,11 @@
    "choices": [
     "Konuları",
     "Sınav",
-    "Sınavda başarılı oldum",
+    "Anladığım",
     "Konuları anladığım için",
-    "Anladığım"
+    "Sınavda başarılı oldum"
    ],
-   "answer": 2,
+   "answer": 4,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Sınavda başarılı oldum.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4597,13 +4597,13 @@
    "id": "tr-338",
    "q": "\"Konuşmayı bıraksa da beni dinlese.\" cümlesindeki -sa, -se eki hangi anlamı verir?",
    "choices": [
-    "Amaç",
     "İstek, dilek",
+    "Amaç",
     "Koşul",
     "Neden",
     "Karşılaştırma"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: İstek, dilek.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4625,13 +4625,13 @@
    "id": "tr-340",
    "q": "\"Osman'ın boyu arkadaşlarına göre uzundu.\" cümlesi hangi türdedir?",
    "choices": [
-    "Karşılaştırma cümlesi",
+    "Örneklendirme cümlesi",
     "Abartma cümlesi",
     "Benzetme cümlesi",
     "Koşul cümlesi",
-    "Örneklendirme cümlesi"
+    "Karşılaştırma cümlesi"
    ],
-   "answer": 0,
+   "answer": 4,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Karşılaştırma cümlesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4639,13 +4639,13 @@
    "id": "tr-341",
    "q": "\"Yazmak ruhu temizleyen bir denizdir.\" cümlesi hangi türdedir?",
    "choices": [
-    "Abartma cümlesi",
+    "Benzetme cümlesi",
     "Koşul cümlesi",
     "Üslup cümlesi",
-    "Benzetme cümlesi",
+    "Abartma cümlesi",
     "Karşılaştırma cümlesi"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Benzetme cümlesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4654,12 +4654,12 @@
    "q": "\"Buradan yüz bin kere geçsem yine de yolumu bulamam.\" cümlesi hangi türdedir?",
    "choices": [
     "Koşul cümlesi",
-    "Abartma cümlesi",
+    "Benzetme cümlesi",
     "Karşılaştırma cümlesi",
     "Örneklendirme cümlesi",
-    "Benzetme cümlesi"
+    "Abartma cümlesi"
    ],
-   "answer": 1,
+   "answer": 4,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Abartma cümlesi.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4683,11 +4683,11 @@
    "choices": [
     "İçerik",
     "Ana fikir",
-    "Üslup (biçem)",
     "Konu",
+    "Üslup (biçem)",
     "Ses"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Üslup (biçem).",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4726,10 +4726,10 @@
     "Genel bilgiyle tamamlamalıdır",
     "Cümleyi değiştirmelidir",
     "Kendi görüşünü eklemelidir",
-    "Sezgisel sonuç çıkarmalıdır",
-    "Yorum yapmadan cümlenin içeriğine bağlı kalmalıdır"
+    "Yorum yapmadan cümlenin içeriğine bağlı kalmalıdır",
+    "Sezgisel sonuç çıkarmalıdır"
    ],
-   "answer": 4,
+   "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Yorum yapmadan cümlenin içeriğine bağlı kalmalıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   },
@@ -4738,12 +4738,12 @@
    "q": "\"Pınar her yıl memleketi Rize'ye giderdi ama bu yıl gidemedi.\" cümlesinden hangisi çıkarılamaz?",
    "choices": [
     "Pınar Rize'ye ziyaret için gidermiş",
-    "Pınar Rize dışında başka bir yere gitmemektedir",
     "Pınar'ın memleketi Rize'dir",
+    "Pınar Rize dışında başka bir yere gitmemektedir",
     "Pınar daha önceki yıllarda Rize'ye gitmiş",
     "Pınar bu sene Rize'ye gitmemiş"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Pınar Rize dışında başka bir yere gitmemektedir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce1.pdf (MEB EKPSS Türkçe, Cümlede anlam ilişkileri)"
   }
