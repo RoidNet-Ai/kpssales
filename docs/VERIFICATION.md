@@ -252,3 +252,6 @@ Türkçe: sözcükte anlam ve cümlede anlam soruları, kaynak MEB EKPSS Türkç
 
 ## Pass 7a
 Türkçe: cümlede anlam ilişkileri (neden/amaç/koşul, anlatım türleri), kaynak MEB EKPSS Türkçe (turkce1.pdf).
+
+## Pass 7b
+Vatandaşlık: yasama (TBMM, milletvekilliği, YSK), kaynak MEB EKPSS Lisans Vatandaşlık (vatandaslik2.pdf).

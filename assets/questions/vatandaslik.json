@@ -5684,6 +5684,636 @@
    "answer": 0,
    "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: İçişleri Bakanı, Danıştay.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik1.pdf (MEB EKPSS Vatandaşlık, Ortaöğretim ve Ön Lisans)"
+  },
+  {
+   "id": "vt-418",
+   "q": "TBMM her yıl hangi ayın ilk günü kendiliğinden toplanır?",
+   "choices": [
+    "Kasım",
+    "Eylül",
+    "Ocak",
+    "Ekim",
+    "Mart"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Ekim.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-419",
+   "q": "Meclis bir yasama yılında en fazla kaç ay tatil yapabilir?",
+   "choices": [
+    "6 ay",
+    "4 ay",
+    "1 ay",
+    "3 ay",
+    "2 ay"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 3 ay.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-420",
+   "q": "TBMM bir yasama yılında Genel Kurul kararıyla en fazla kaç gün ara verebilir?",
+   "choices": [
+    "10 gün",
+    "45 gün",
+    "7 gün",
+    "15 gün",
+    "30 gün"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 15 gün.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-421",
+   "q": "Tatil ve ara verme dönemlerinde Meclisi toplantıya doğrudan kimler çağırabilir?",
+   "choices": [
+    "Yalnızca Yargıtay Başkanı",
+    "Yalnızca Danıştay Başkanı",
+    "Yalnızca Başbakan",
+    "Yalnızca Anayasa Mahkemesi Başkanı",
+    "Cumhurbaşkanı ve TBMM Başkanı"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Cumhurbaşkanı ve TBMM Başkanı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-422",
+   "q": "Tatil veya ara verme sırasında Meclisi toplantıya çağırma isteğinde bulunabilmek için üye tam sayısının kaçta kaçı gerekir?",
+   "choices": [
+    "1/2",
+    "2/3",
+    "1/10",
+    "1/5",
+    "1/3"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1/5.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-423",
+   "q": "TBMM'nin toplantı yeter sayısı kaçtır?",
+   "choices": [
+    "Üye tam sayısının 1/5'i",
+    "Üye tam sayısının 3/5'i",
+    "Üye tam sayısının 1/2'si",
+    "Üye tam sayısının 2/3'ü",
+    "Üye tam sayısının 1/3'ü"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Üye tam sayısının 1/3'ü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-424",
+   "q": "TBMM'de karar yeter sayısı en az kaç milletvekilinden az olamaz (üye tam sayısının 1/4'ünün bir fazlası)?",
+   "choices": [
+    "200",
+    "120",
+    "151",
+    "360",
+    "301"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 151.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-425",
+   "q": "TBMM üye tam sayısının 1/5'i kaç milletvekilidir?",
+   "choices": [
+    "301",
+    "151",
+    "100",
+    "200",
+    "120"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 120.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-426",
+   "q": "TBMM üye tam sayısının salt çoğunluğu kaç milletvekilidir?",
+   "choices": [
+    "301",
+    "300",
+    "360",
+    "400",
+    "151"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 301.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-427",
+   "q": "TBMM üye tam sayısının 3/5'i kaç milletvekilidir?",
+   "choices": [
+    "360",
+    "301",
+    "300",
+    "400",
+    "200"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 360.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-428",
+   "q": "Genel ve özel af ilanı için TBMM üye tam sayısının kaçta kaçı gerekir?",
+   "choices": [
+    "1/3",
+    "3/5",
+    "3/4",
+    "2/3",
+    "1/2"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 3/5.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-429",
+   "q": "Cumhurbaşkanı, yardımcıları ve bakanların Yüce Divana sevki için gereken çoğunluk nedir?",
+   "choices": [
+    "Toplantıya katılanların çoğunluğu",
+    "Üye tam sayısının 1/5'i",
+    "Üye tam sayısının 2/3'ünün gizli oyu",
+    "Salt çoğunluk",
+    "Üye tam sayısının 3/5'i"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Üye tam sayısının 2/3'ünün gizli oyu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-430",
+   "q": "TBMM ve Cumhurbaşkanlığı seçimlerinin yenilenmesine karar vermek için kaç oy gerekir?",
+   "choices": [
+    "151",
+    "301",
+    "400",
+    "360 (üye tam sayısının 3/5'i)",
+    "200"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 360 (üye tam sayısının 3/5'i).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-431",
+   "q": "Aşağıdakilerden hangisi özel nitelikli kanunlardan biridir?",
+   "choices": [
+    "İş kanunu",
+    "Vergi kanunu",
+    "Bütçe Kanunu",
+    "Medeni kanun",
+    "Ceza kanunu"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Bütçe Kanunu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-432",
+   "q": "Milletvekili seçilme yaşı kaçtır (2017 değişikliği)?",
+   "choices": [
+    "18",
+    "30",
+    "40",
+    "21",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 18.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-433",
+   "q": "Milletvekili seçilebilmek için en az hangi okul mezunu olmak gerekir?",
+   "choices": [
+    "Okuryazar olmak yeterlidir",
+    "İlkokul",
+    "Üniversite",
+    "Ortaokul",
+    "Lise"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: İlkokul.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-434",
+   "q": "Aşağıdakilerden hangisi milletvekili adayı olmak için görevden çekilmesi gerekenlerden biri değildir?",
+   "choices": [
+    "Yükseköğretimdeki öğretim elemanları",
+    "Hâkimler ve savcılar",
+    "Silahlı Kuvvetler mensupları",
+    "Memur statüsündeki kamu görevlileri",
+    "İşçi niteliğindeki kamu görevlileri"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: İşçi niteliğindeki kamu görevlileri.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-435",
+   "q": "Milletvekillerinin Meclis çalışmalarındaki söz ve düşüncelerinden dolayı sorumlu tutulmamasına ne denir?",
+   "choices": [
+    "Yargı bağımsızlığı",
+    "Yasama sorumsuzluğu",
+    "Af",
+    "Kamu denetçiliği",
+    "Yasama dokunulmazlığı"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yasama sorumsuzluğu.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-436",
+   "q": "Yasama sorumsuzluğu için aşağıdakilerden hangisi doğrudur?",
+   "choices": [
+    "Yalnızca ceza davalarından korur",
+    "Yalnızca bakanlara tanınır",
+    "Vekillik bitince sona erer",
+    "Meclis kararıyla kaldırılabilir",
+    "Mutlaktır ve kaldırılamaz"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Mutlaktır ve kaldırılamaz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-437",
+   "q": "Seçimlerden önce veya sonra suç işlediği iddiasıyla milletvekilinin tutulamaması, sorgulanamaması ve yargılanamamasına ne denir?",
+   "choices": [
+    "Af",
+    "Kesin hüküm",
+    "Yasama dokunulmazlığı",
+    "Yasama sorumsuzluğu",
+    "Seçilme yeterliliği"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yasama dokunulmazlığı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-438",
+   "q": "Milletvekilliğinin kendiliğinden düştüğü hallerden biri hangisidir?",
+   "choices": [
+    "Bağımsız aday olmak",
+    "Partisinin kapatılmasına neden olmak",
+    "Partisinden istifa etmek",
+    "Dokunulmazlığın kaldırılması",
+    "Cumhurbaşkanı seçilmek"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Cumhurbaşkanı seçilmek.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-439",
+   "q": "Aşağıdakilerden hangisinde milletvekilliği düşmez?",
+   "choices": [
+    "Kısıtlanma",
+    "Partisinden istifa etme",
+    "Bakan olarak atanma",
+    "Kesin hüküm giyme",
+    "Ölüm"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Partisinden istifa etme.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-440",
+   "q": "Milletvekilinin Meclis çalışmalarına 1 ay içinde toplam kaç birleşim günü katılmaması milletvekilliğinin düşmesine yol açabilir?",
+   "choices": [
+    "7",
+    "3",
+    "10",
+    "5",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 5.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-441",
+   "q": "TBMM kararıyla milletvekilliği düşen vekil kaç gün içinde Anayasa Mahkemesine iptal davası açabilir?",
+   "choices": [
+    "60 gün",
+    "30 gün",
+    "15 gün",
+    "7 gün",
+    "3 gün"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 7 gün.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-442",
+   "q": "Yüksek Seçim Kurulu kaç üyeden oluşur (asıl ve yedek toplamı)?",
+   "choices": [
+    "11",
+    "7",
+    "17",
+    "15",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 11.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-443",
+   "q": "YSK'nın 7 asıl üyesinin kaçı Yargıtay üyelerinden seçilir?",
+   "choices": [
+    "6",
+    "7",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 6.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-444",
+   "q": "YSK'nın 7 asıl üyesinin kaçı Danıştay üyelerinden seçilir?",
+   "choices": [
+    "3",
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 5.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-445",
+   "q": "Yüksek Seçim Kurulu kararlarına karşı hangi yola başvurulabilir?",
+   "choices": [
+    "Anayasa Mahkemesi'ne her zaman",
+    "Yargıtay'a",
+    "Yargı yolu kapalıdır",
+    "Danıştay'a",
+    "Sayıştay'a"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yargı yolu kapalıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-446",
+   "q": "Seçim sisteminde ilkelerden biri olan baraj yüzde kaçtır (MEB kitabına göre)?",
+   "choices": [
+    "%5",
+    "%20",
+    "%10",
+    "%7",
+    "%15"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: %10.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-447",
+   "q": "Milletvekili seçimlerinde hangi dağılım sistemi uygulanır (MEB kitabına göre)?",
+   "choices": [
+    "D'Hondt sistemi",
+    "Çoğunluk sistemi",
+    "Dar çevre sistemi",
+    "Karma sistem",
+    "Tek tur sistem"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: D'Hondt sistemi.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-448",
+   "q": "Seçimler yalnızca hangi sebeple her defasında en fazla 1 yıl geriye bırakılabilir?",
+   "choices": [
+    "Ekonomik kriz",
+    "Savaş",
+    "Salgın",
+    "Siyasi kriz",
+    "Doğal afet"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Savaş.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-449",
+   "q": "Çıkaracağı milletvekili sayısı 18'e kadar olan il kaç seçim çevresine ayrılır?",
+   "choices": [
+    "4",
+    "2",
+    "5",
+    "3",
+    "1"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 1.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-450",
+   "q": "TBMM Başkanlık Divanı bir yasama dönemi içinde kaç defa seçilir?",
+   "choices": [
+    "Her yıl",
+    "Üç defa",
+    "Dört defa",
+    "İki defa",
+    "Bir defa"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: İki defa.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-451",
+   "q": "TBMM Başkanlık Divanının ilk seçimlerinin görev süresi kaç yıldır?",
+   "choices": [
+    "1 yıl",
+    "3 yıl",
+    "2 yıl",
+    "5 yıl",
+    "4 yıl"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 2 yıl.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-452",
+   "q": "TBMM Başkanı seçimi kaç turda yapılır?",
+   "choices": [
+    "1 turda gizli oyla",
+    "5 turda açık oyla",
+    "4 turda gizli oyla",
+    "2 turda açık oyla",
+    "3 turda açık oyla"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 4 turda gizli oyla.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-453",
+   "q": "TBMM Başkanı seçiminin ilk iki turunda hangi çoğunluk aranır?",
+   "choices": [
+    "1/2'den bir fazla katılan",
+    "3/5",
+    "Salt çoğunluk",
+    "1/3",
+    "Üye tam sayısının 2/3'ü"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Üye tam sayısının 2/3'ü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-454",
+   "q": "TBMM Başkanı seçiminin 4. turuna hangi adaylar kalır?",
+   "choices": [
+    "İlk turdaki ilk üç aday",
+    "3. turda en çok oy alan iki aday",
+    "Yalnızca bağımsız adaylar",
+    "En az oy alan iki aday",
+    "Tüm adaylar"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 3. turda en çok oy alan iki aday.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-455",
+   "q": "Siyasi parti grupları TBMM Başkanlığına aday gösterebilir mi?",
+   "choices": [
+    "Evet, her zaman",
+    "Yalnızca bağımsızlar",
+    "Yalnızca ana muhalefet",
+    "Hayır, gösteremez",
+    "Yalnızca iktidar grubu"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Hayır, gösteremez.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-456",
+   "q": "2017 değişikliğiyle Cumhurbaşkanını temsil yetkisi kime verilmiştir?",
+   "choices": [
+    "TBMM Başkanına",
+    "Cumhurbaşkanı yardımcılarına",
+    "Yargıtay Başkanına",
+    "Anayasa Mahkemesi Başkanına",
+    "Başbakana"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Cumhurbaşkanı yardımcılarına.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-457",
+   "q": "Aşağıdakilerden hangisi parlamento kararlarından biridir?",
+   "choices": [
+    "Genelge",
+    "Kanun",
+    "Yönetmelik",
+    "Cumhurbaşkanlığı kararnamesi",
+    "TBMM İçtüzüğü"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: TBMM İçtüzüğü.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-458",
+   "q": "Parlamento kararları için aşağıdakilerden hangisi doğrudur?",
+   "choices": [
+    "Anayasa Mahkemesi'ne gönderilemez",
+    "Cumhurbaşkanı onayı gerekir",
+    "Resmî Gazete'de yayımlanmaz",
+    "Yargı denetimine tabi değildir",
+    "Cumhurbaşkanı onayına gerek yoktur"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Cumhurbaşkanı onayına gerek yoktur.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-459",
+   "q": "Sayıştay üye ve başkanını kim seçer?",
+   "choices": [
+    "Cumhurbaşkanı",
+    "Danıştay",
+    "TBMM",
+    "Hâkimler ve Savcılar Kurulu",
+    "Yargıtay"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: TBMM.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-460",
+   "q": "HSK'ya TBMM kaç üye seçer (2017 değişikliği)?",
+   "choices": [
+    "11",
+    "3",
+    "5",
+    "7",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 7.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-461",
+   "q": "TBMM Anayasa Mahkemesine kaç üye seçer (2010 değişikliği)?",
+   "choices": [
+    "12",
+    "7",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: 3.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
+  },
+  {
+   "id": "vt-462",
+   "q": "TBMM Başkanı milletvekili olmak zorunda mıdır?",
+   "choices": [
+    "Yalnızca iktidar partisinden",
+    "Yalnızca bağımsız",
+    "Hayır",
+    "Evet",
+    "Yalnızca yargı mensubu"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Evet.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Lisans Vatandaşlık, Yasama)"
   }
  ]
 }
