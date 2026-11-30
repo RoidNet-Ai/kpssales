@@ -243,3 +243,6 @@ Türkçe: sözcükte anlam ve anlam ilişkileri soruları, kaynak MEB EKPSS Lisa
 
 ## Pass 6x
 Türkçe: nicel-nitel, deyim, atasözü soruları, kaynak MEB EKPSS Lisans Türkçe (turkce2.pdf).
+
+## Pass 6y
+Türkçe: vecize, ikileme, yansıma, öznel-nesnel soruları, kaynak MEB EKPSS Lisans Türkçe (turkce2.pdf).

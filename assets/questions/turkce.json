@@ -3416,6 +3416,412 @@
    "answer": 1,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yansıma sözcük.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Nicel-nitel anlam, Deyimler, Atasözleri)"
+  },
+  {
+   "id": "tr-253",
+   "q": "Bir düşünceyi kısa ve kesin biçimde anlatan, kim tarafından söylendiği bilinen özlü sözlere ne denir?",
+   "choices": [
+    "İkileme",
+    "Atasözü",
+    "Deyim",
+    "Özdeyiş (vecize)",
+    "Yansıma sözcük"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Özdeyiş (vecize).",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-254",
+   "q": "Vecizeler ile atasözleri arasındaki temel fark nedir?",
+   "choices": [
+    "İkisi de aynı kalıplaşmışlıktadır",
+    "Vecize cümle değildir",
+    "Vecizenin söyleyeni bellidir, atasözünün söyleyeni belli değildir",
+    "Atasözünün söyleyeni bellidir",
+    "Atasözü yoğun düşünce içerir, vecize içermez"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Vecizenin söyleyeni bellidir, atasözünün söyleyeni belli değildir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-255",
+   "q": "\"Paylaştığın senindir, biriktirdiğin değil.\" sözü kime aittir (MEB kitabına göre)?",
+   "choices": [
+    "Yunus Emre",
+    "Ziya Gökalp",
+    "Mustafa Kemal Atatürk",
+    "Namık Kemal",
+    "Mevlânâ"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yunus Emre.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-256",
+   "q": "Cümlede anlamı pekiştirmek amacıyla kullanılan söz öbeklerine ne denir?",
+   "choices": [
+    "Vecize",
+    "Deyim",
+    "Atasözü",
+    "Terim",
+    "İkileme"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: İkileme.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-257",
+   "q": "\"Şan şöhret\" ikilemesi nasıl oluşmuştur?",
+   "choices": [
+    "Hâl ekiyle",
+    "Karşıt anlamlı sözcüklerle",
+    "İki anlamsız sözcükle",
+    "Eş anlamlı sözcüklerin tekrarıyla",
+    "Yansıma sözcüklerle"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Eş anlamlı sözcüklerin tekrarıyla.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-258",
+   "q": "\"Eş dost\" ikilemesi nasıl oluşmuştur?",
+   "choices": [
+    "İki anlamsız sözcükle",
+    "Eş anlamlı sözcüklerle",
+    "Yansıma sözcüklerle",
+    "Karşıt anlamlı sözcüklerle",
+    "Yakın anlamlı sözcüklerle"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yakın anlamlı sözcüklerle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-259",
+   "q": "\"Koşa koşa\" ikilemesi nasıl oluşmuştur?",
+   "choices": [
+    "Yakın anlamlı sözcüklerle",
+    "Karşıt anlamlı sözcüklerle",
+    "Hâl ekiyle",
+    "Aynı sözcüğün yinelenmesiyle",
+    "\"m\" sesiyle"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Aynı sözcüğün yinelenmesiyle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-260",
+   "q": "\"İyi kötü\" ikilemesi nasıl oluşmuştur?",
+   "choices": [
+    "Eş anlamlı sözcüklerle",
+    "İki anlamsız sözcükle",
+    "Karşıt anlamlı sözcüklerle",
+    "Yakın anlamlı sözcüklerle",
+    "Aynı sözcüğün yinelenmesiyle"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Karşıt anlamlı sözcüklerle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-261",
+   "q": "\"Eğri büğrü\" ikilemesi nasıl oluşmuştur?",
+   "choices": [
+    "Hâl ekiyle",
+    "İki anlamsız sözcükle",
+    "Yansıma sözcüklerle",
+    "Biri anlamlı, biri anlamsız iki sözcükle",
+    "Karşıt anlamlı sözcüklerle"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Biri anlamlı, biri anlamsız iki sözcükle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-262",
+   "q": "\"Abur cubur\" ikilemesi nasıl oluşmuştur?",
+   "choices": [
+    "Aynı sözcüğün yinelenmesiyle",
+    "Karşıt anlamlı sözcüklerle",
+    "Eş anlamlı sözcüklerle",
+    "İki anlamsız sözcükle",
+    "Biri anlamlı, biri anlamsız sözcükle"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: İki anlamsız sözcükle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-264",
+   "q": "\"Güzeller güzeli\" ikilemesi nasıl oluşmuştur?",
+   "choices": [
+    "Karşıt anlamlı sözcüklerle",
+    "\"m\" sesiyle",
+    "İsim tamlaması biçiminde",
+    "Eş anlamlı sözcüklerle",
+    "Hâl ekiyle"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: İsim tamlaması biçiminde.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-265",
+   "q": "\"Baştan başa\" ikilemesi nasıl oluşmuştur?",
+   "choices": [
+    "İki anlamsız sözcükle",
+    "Yansıma sözcükle",
+    "\"m\" sesiyle",
+    "İsim tamlaması biçiminde",
+    "Hâl eki alarak"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hâl eki alarak.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-266",
+   "q": "\"Para mara\" ikilemesi nasıl oluşmuştur?",
+   "choices": [
+    "\"m\" sesinin sözün başına getirilmesiyle",
+    "Yansıma sözcükle",
+    "Karşıt anlamlı sözcüklerle",
+    "Hâl ekiyle",
+    "İsim tamlaması biçiminde"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: \"m\" sesinin sözün başına getirilmesiyle.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-267",
+   "q": "İkilemeyi oluşturan sözcükler arasına hangi noktalama işareti konur?",
+   "choices": [
+    "İki nokta",
+    "Kısa çizgi",
+    "Hiçbiri konmaz",
+    "Noktalı virgül",
+    "Virgül"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hiçbiri konmaz.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-268",
+   "q": "Aşağıdakilerden hangisinin yazımında yanlışlık vardır?",
+   "choices": [
+    "Allak bullak",
+    "Kapış kapış",
+    "Çat pat",
+    "Konu komşu",
+    "Alış veriş"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Alış veriş.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-269",
+   "q": "Doğadaki seslerin taklit edilmesiyle oluşan sözcüklere ne denir?",
+   "choices": [
+    "İkilemeler",
+    "Deyimler",
+    "Terimler",
+    "Eş sesliler",
+    "Yansıma sözcükler"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Yansıma sözcükler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-270",
+   "q": "Aşağıdakilerden hangisi bir varlığın kalıcı adı olmuş yansıma sözcüktür?",
+   "choices": [
+    "Mırıltı",
+    "Vızıltı",
+    "Çıtçıt",
+    "Tıkırtı",
+    "Şırıl şırıl"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Çıtçıt.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-271",
+   "q": "\"Vız\" yansıma sözcüğünden türeyen sözcük hangisidir?",
+   "choices": [
+    "Tıkırtı",
+    "Çıtırtı",
+    "Vızıltı",
+    "Mırıltı",
+    "Gümbürtü"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Vızıltı.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-272",
+   "q": "Söyleyenin kişisel duygu ve düşüncelerini yansıtan, kanıtlanamayan cümlelere ne denir?",
+   "choices": [
+    "Deyim cümleleri",
+    "Olumsuz cümleler",
+    "Soru cümleleri",
+    "Nesnel yargılı cümleler",
+    "Öznel yargılı cümleler"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Öznel yargılı cümleler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-273",
+   "q": "Kanıtlanabilen, deney ve gözleme dayanan tarafsız yargılı cümlelere ne denir?",
+   "choices": [
+    "Soru cümleleri",
+    "Öznel yargılı cümleler",
+    "Nesnel yargılı cümleler",
+    "Olumsuz cümleler",
+    "Deyim cümleleri"
+   ],
+   "answer": 2,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nesnel yargılı cümleler.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-274",
+   "q": "Öznel yargılar hangi anlamı taşır?",
+   "choices": [
+    "\"Bence, bana göre\"",
+    "\"Herkesçe\"",
+    "\"Kesinlikle\"",
+    "\"Ölçüme göre\"",
+    "\"Deneye göre\""
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: \"Bence, bana göre\".",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-275",
+   "q": "\"İzmir, doğal ve tarihi güzellikleriyle eşsiz bir şehirdir.\" cümlesi nasıl bir yargı taşır?",
+   "choices": [
+    "Deyim",
+    "Öznel",
+    "Terim",
+    "Atasözü",
+    "Nesnel"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Öznel.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-276",
+   "q": "\"Konserde dört müzisyen yer aldı.\" cümlesi nasıl bir yargı taşır?",
+   "choices": [
+    "Soyut",
+    "Mecaz",
+    "Öznel",
+    "Deyim",
+    "Nesnel"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nesnel.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-277",
+   "q": "\"Öykünün kahramanı küçük bir kız çocuğuydu.\" cümlesi nasıl bir yargı taşır?",
+   "choices": [
+    "Mecaz",
+    "Nesnel",
+    "Deyim",
+    "Soyut",
+    "Öznel"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Nesnel.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-278",
+   "q": "\"Gürültülü ortamlardan hoşlanmam.\" cümlesi nasıl bir yargı taşır?",
+   "choices": [
+    "Deyim",
+    "Öznel",
+    "Terim",
+    "Nesnel",
+    "Atasözü"
+   ],
+   "answer": 1,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Öznel.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-279",
+   "q": "Nesnel cümleler üzerinde yorum yapılabilir mi?",
+   "choices": [
+    "Evet, her zaman",
+    "Yalnızca şiirde yapılır",
+    "Yalnızca soru cümlesinde yapılır",
+    "Yalnızca öğretmen yapar",
+    "Hayır, doğruluğu herkesçe aynıdır"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Hayır, doğruluğu herkesçe aynıdır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-280",
+   "q": "\"İşleyen demir ışıldar.\" atasözü hangi anlama gelir?",
+   "choices": [
+    "Çalışan kişi kendini gösterir, açılır",
+    "Tembel kişi rahat eder",
+    "Alet iş görür",
+    "Parlayan her şey altın değildir",
+    "Demir pahalıdır"
+   ],
+   "answer": 0,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Çalışan kişi kendini gösterir, açılır.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-281",
+   "q": "\"Bana karşı soğuk davranışların beni üzdü.\" cümlesinde \"soğuk\" hangi anlamdadır?",
+   "choices": [
+    "Gerçek anlam",
+    "Terim anlam",
+    "Yan anlam",
+    "Mecaz anlam",
+    "Somut anlam"
+   ],
+   "answer": 3,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Mecaz anlam.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
+  },
+  {
+   "id": "tr-282",
+   "q": "Temel anlamıyla terim olan bir sözcük cümlede nasıl kullanılabilir?",
+   "choices": [
+    "Her zaman terim anlamdadır",
+    "Hiçbir zaman başka anlamda kullanılamaz",
+    "Yalnızca soyut olur",
+    "Yalnızca deyimde kullanılır",
+    "Terim anlamı dışında da kullanılabilir"
+   ],
+   "answer": 4,
+   "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Terim anlamı dışında da kullanılabilir.",
+   "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/turkce2.pdf (MEB EKPSS Lisans Türkçe, Vecize, İkileme, Yansıma, Öznel-nesnel)"
   }
  ]
 }
