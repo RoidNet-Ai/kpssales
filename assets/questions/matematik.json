@@ -5859,7 +5859,7 @@
   },
   {
    "id": "mt-367",
-   "q": "Babanın yaşı oğlunun yaşının 3 katıdır. 12 yıl önce babanın ve oğlunun yaşları toplamı -4 olduğuna göre babanın şimdiki yaşı kaçtır?",
+   "q": "Babanın yaşı oğlunun yaşının 3 katıdır. 2 yıl önce babanın ve oğlunun yaşları toplamı 16 olduğuna göre babanın şimdiki yaşı kaçtır?",
    "choices": [
     "15",
     "11",
@@ -5868,7 +5868,7 @@
     "17"
    ],
    "answer": 0,
-   "explanation": "Oğul x ise baba 3x. 12 yıl önce toplam: 3x + x − 24 = -4 ⇒ 4x = 20 ⇒ x = 5. Baba = 15.",
+   "explanation": "Oğul x ise baba 3x. 2 yıl önce toplam: 3x + x − 4 = 16 ⇒ 4x = 20 ⇒ x = 5. Baba = 15.",
    "source": "Temel matematik kuralları",
    "fixed": true,
    "generated": true
