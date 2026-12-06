@@ -13,7 +13,6 @@ import 'package:kpssales/features/quiz/session.dart';
 import 'package:kpssales/features/stats/stats_page.dart';
 import 'package:kpssales/features/practice/practice_page.dart';
 import 'package:kpssales/features/review/review_page.dart';
-import 'package:kpssales/features/settings/settings_page.dart';
 import 'package:kpssales/features/search/search_page.dart';
 import 'package:kpssales/core/data/question_repository.dart';
 import 'package:kpssales/core/state/app_state.dart';
@@ -149,8 +148,22 @@ void main() {
       matchesGoldenFile('screenshots/02_quiz_answered.png'),
     );
 
-    // Scroll the body so the explanation card and source chip lead the frame.
-    await tester.drag(find.byType(ListView).first, const Offset(0, -560));
+    // Second quiz: a Tarih question answered wrong (explanation + source).
+    final tq = (await repo.questionsFor('tarih')).take(5).toList();
+    final tquiz = QuizConfig(
+      title: 'Tarih',
+      questions: tq,
+      mode: QuizMode.practice,
+      categoryId: 'tarih',
+    );
+    await tester.pumpWidget(const SizedBox());
+    await _pumpScreen(tester, QuizPage(config: tquiz), prefs);
+    // The session skips already-attempted ids, so answer the question that
+    // is actually on screen.
+    final shown = tq.firstWhere((x) => find.text(x.question).evaluate().isNotEmpty);
+    await tester.tap(find.text(shown.choices[(shown.answerIndex + 1) % 5]));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(FilledButton));
     await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
@@ -168,11 +181,10 @@ void main() {
       find.byType(MaterialApp),
       matchesGoldenFile('screenshots/07_review.png'),
     );
-    await _snap(tester, const SettingsPage(), prefs, '08_settings');
 
     // Search with a real query so results lead the frame.
     await _pumpScreen(tester, const SearchPage(), prefs);
-    await tester.enterText(find.byType(TextField), 'denklem');
+    await tester.enterText(find.byType(TextField), 'Anayasa');
     await tester.pumpAndSettle();
     await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 1)));
     await tester.pumpAndSettle();
