@@ -6,7 +6,7 @@ Checked locally, nothing published or submitted.
 |---|---|
 | flutter analyze | no issues |
 | flutter test (all) | pass, except test/screenshot_test.dart which is a golden generator and passes with --update-goldens |
-| Questions | 24,649 total: 2,148 hand-written/sourced (MEB material, own wording), 22,501 template-generated (Matematik 11,487, ALES Sayısal 11,014), all tagged `generated` and shown separately on the home card |
+| Questions | 24,648 total: 2,147 hand-written/sourced (MEB material, own wording), 22,501 template-generated (Matematik 11,487, ALES Sayısal 11,014), all tagged `generated` and shown separately on the home card |
 | Answer slots (A-E) | rebalanced; every file is now 19.5-21.2% per slot (was slot 2 at 30%). 54 questions with "hepsi / yukarıdakilerin" style choices keep their order |
 | Longest-answer bias | 8.3% of questions have the longest choice as the answer (limit 45%) |
 | Choices | 0 questions without 5 unique choices, 0 without a source, 0 duplicate ids |

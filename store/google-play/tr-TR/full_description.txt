@@ -14,7 +14,7 @@ Yanlış yaptığın her soru otomatik olarak hata defterine girer. Sonradan o s
 Doğru bildiğin sorular 1, 3, 7, 14 ve 30 gün sonra, yanlışlar ertesi gün yeniden karşına çıkar. "Bugün tekrar" listesi o gün hangi soruları çözmen gerektiğini gösterir. Tarih tarihleri, coğrafya bilgileri ve vatandaşlık maddeleri gibi ezber gerektiren konularda düzenli tekrar işe yarar.
 
 🧮 ALES çalışması
-ALES Sayısal ve ALES Sözel soruları ayrı konular olarak listelenir. Matematik ve ALES Sayısal sorularının büyük çoğunluğu şablonla hesaplanarak üretilir; el yazımı sorular ile üretilen soruların sayısı ana ekranda ayrı ayrı gösterilir, böylece bankanın neyle dolu olduğunu açıkça görürsün. Toplam 24.649 sorunun 2.148'i elle yazılmış (Türkçe 339, Tarih 713, Coğrafya 368, Vatandaşlık 662, ALES Sözel 66), 22.501'i şablonla üretilmiştir (Matematik 11.487, ALES Sayısal 11.014). ALES Sözel bölümü şimdilik küçüktür.
+ALES Sayısal ve ALES Sözel soruları ayrı konular olarak listelenir. Matematik ve ALES Sayısal sorularının büyük çoğunluğu şablonla hesaplanarak üretilir; el yazımı sorular ile üretilen soruların sayısı ana ekranda ayrı ayrı gösterilir, böylece bankanın neyle dolu olduğunu açıkça görürsün. Toplam 24.648 sorunun 2.147'si elle yazılmış (Türkçe 339, Tarih 713, Coğrafya 368, Vatandaşlık 661, ALES Sözel 66), 22.501'i şablonla üretilmiştir (Matematik 11.487, ALES Sayısal 11.014). ALES Sözel bölümü şimdilik küçüktür.
 
 📖 Sözlük
 Sözlükte sık geçen 24 temel terimin kısa tanımı var; terim arayarak bulabilirsin.

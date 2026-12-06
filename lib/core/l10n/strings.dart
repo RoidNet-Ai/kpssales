@@ -21,7 +21,7 @@ class Strings {
   static const Map<String, Map<String, String>> _table = {
     'tr': {
       'planTitle': 'Çalışma planı',
-      'planReadiness': 'Çalışma doğruluğun',
+      'planReadiness': 'Konu ağırlıklı doğruluğun',
       'planReadinessNote': 'Çözdüğün sorulardaki ve denemelerdeki kendi doğruluk oranına dayanır. Gerçek sınav sonucu hakkında bir şey söylemez.',
       'planExamDate': 'Sınav tarihi',
       'planNoDate': 'Tarih seçilmedi',
@@ -290,7 +290,7 @@ class Strings {
     },
     'ar': {
       'planTitle': 'خطة المذاكرة',
-      'planReadiness': 'دقة تدريبك',
+      'planReadiness': 'دقتك حسب وزن الموضوع',
       'planReadinessNote': 'تعتمد على نسبة صحة إجاباتك في الأسئلة والاختبارات التجريبية. لا تقول شيئًا عن نتيجة أي اختبار حقيقي.',
       'planExamDate': 'موعد الاختبار',
       'planNoDate': 'لم يحدد موعد',
