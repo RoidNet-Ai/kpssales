@@ -6,6 +6,9 @@ import 'package:material_ui/material_ui.dart';
 /// meets WCAG AA (>= 4.5:1) against the current theme's surfaces.
 class AppColors {
   static const Color seed = Color(0xFF6D4C41); // bronze brown
+  static const Color heroA = Color(0xFF3E2723);
+  static const Color heroB = Color(0xFF8D6E63);
+  static const Color gold = Color(0xFFFFD54F);
 
   // Light-theme shades: AA on surface (#F7F9FE) and cards.
   static const Color _correctLight = Color(0xFF1B7340); // 5.6:1 / 5.0:1
@@ -53,26 +56,40 @@ class AppTheme {
           .apply(fontFamily: 'PT Serif', fontFamilyFallback: const ['Almarai'])
           .copyWith(
             titleLarge: const TextStyle(
-                fontSize: 22, height: 1.4, fontWeight: FontWeight.w600),
+              fontSize: 22,
+              height: 1.4,
+              fontWeight: FontWeight.w600,
+            ),
             titleMedium: const TextStyle(
-                fontSize: 18, height: 1.35, fontWeight: FontWeight.w600),
+              fontSize: 18,
+              height: 1.35,
+              fontWeight: FontWeight.w600,
+            ),
             bodyLarge: const TextStyle(fontSize: 18, height: 1.45),
             bodyMedium: const TextStyle(fontSize: 17, height: 1.45),
             bodySmall: const TextStyle(fontSize: 14, height: 1.4),
             labelLarge: const TextStyle(
-                fontSize: 16, height: 1.3, fontWeight: FontWeight.w600),
+              fontSize: 16,
+              height: 1.3,
+              fontWeight: FontWeight.w600,
+            ),
             labelMedium: const TextStyle(fontSize: 14, height: 1.3),
             labelSmall: const TextStyle(fontSize: 13, height: 1.3),
           )
-          .apply(
-            bodyColor: scheme.onSurface,
-            displayColor: scheme.onSurface,
-          ),
+          .apply(bodyColor: scheme.onSurface, displayColor: scheme.onSurface),
+      scaffoldBackgroundColor: brightness == Brightness.light
+          ? const Color(0xFFF8F4F1)
+          : null,
       cardTheme: CardThemeData(
         elevation: 0,
         margin: EdgeInsets.zero,
-        color: scheme.surfaceContainerHighest.withValues(alpha: 0.5),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        color: brightness == Brightness.light
+            ? Colors.white
+            : scheme.surfaceContainerHigh,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(20),
+          side: BorderSide(color: scheme.outlineVariant.withValues(alpha: 0.5)),
+        ),
       ),
       appBarTheme: const AppBarTheme(centerTitle: false),
       chipTheme: ChipThemeData(
