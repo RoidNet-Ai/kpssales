@@ -220,7 +220,7 @@ class _Hero extends StatelessWidget {
     final frac = total == 0
         ? 0.0
         : (progress.answeredCount / total).clamp(0.0, 1.0);
-    final pct = (frac * 100).round();
+    final pct = progress.answeredCount > 0 ? (frac * 100).ceil().clamp(1, 100) : 0;
     final t = Theme.of(context).textTheme;
     return Container(
       padding: const EdgeInsets.all(20),
