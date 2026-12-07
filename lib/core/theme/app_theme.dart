@@ -5,7 +5,7 @@ import 'package:material_ui/material_ui.dart';
 /// [AppColors.wrong] or [AppColors.warning], which return a shade that
 /// meets WCAG AA (>= 4.5:1) against the current theme's surfaces.
 class AppColors {
-  static const Color seed = Color(0xFF1565C0); // highway blue
+  static const Color seed = Color(0xFF6D4C41); // bronze brown
 
   // Light-theme shades: AA on surface (#F7F9FE) and cards.
   static const Color _correctLight = Color(0xFF1B7340); // 5.6:1 / 5.0:1
@@ -45,12 +45,12 @@ class AppTheme {
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
-      fontFamily: 'Inter',
-      fontFamilyFallback: const ['NotoNaskhArabic'],
+      fontFamily: 'PT Serif',
+      fontFamilyFallback: const ['Almarai'],
       // Large, clear type for long study sessions: question text 22,
       // choices and body 17, minimum label size 13.
       textTheme: base
-          .apply(fontFamily: 'Inter', fontFamilyFallback: const ['NotoNaskhArabic'])
+          .apply(fontFamily: 'PT Serif', fontFamilyFallback: const ['Almarai'])
           .copyWith(
             titleLarge: const TextStyle(
                 fontSize: 22, height: 1.4, fontWeight: FontWeight.w600),
