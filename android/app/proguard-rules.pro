@@ -7,3 +7,11 @@
 -dontwarn com.google.firebase.**
 -keep class com.google.android.gms.** { *; }
 -dontwarn com.google.android.gms.**
+
+# WorkManager + Room: WorkDatabase_Impl is instantiated via reflection
+# (stripped by R8 otherwise; AdMob SDK pulls in androidx.work).
+-keep class androidx.work.** { *; }
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+-keepclasseswithmembernames class * { @androidx.room.* <methods>; }
+-dontwarn androidx.work.**
+-dontwarn androidx.room.**
