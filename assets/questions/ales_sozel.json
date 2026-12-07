@@ -339,7 +339,7 @@
   },
   {
    "id": "sz-027",
-   "q": "4 kişi bir sırada yan yana oturuyor. Emre, Eren'den daha solda oturuyor. Metin ile Elif yan yanadır. Emre, Elif'den daha solda oturuyor. Metin, Elif'den daha sağda oturuyor. Metin, Eren'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
+   "q": "4 kişi bir sırada yan yana oturuyor. Emre, Eren'den daha solda oturuyor. Metin ile Elif yan yanadır. Emre, Elif'ten daha solda oturuyor. Metin, Elif'ten daha sağda oturuyor. Metin, Eren'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
    "choices": [
     "Metin",
     "Cem",
@@ -395,7 +395,7 @@
   },
   {
    "id": "sz-031",
-   "q": "4 kişi bir sırada yan yana oturuyor. Eren, Elif'den daha sağda oturuyor. Cem, Deniz'den daha solda oturuyor. Eren ile Deniz yan yanadır. Eren, Deniz'den daha solda oturuyor. Elif, Cem'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
+   "q": "4 kişi bir sırada yan yana oturuyor. Eren, Elif'ten daha sağda oturuyor. Cem, Deniz'den daha solda oturuyor. Eren ile Deniz yan yanadır. Eren, Deniz'den daha solda oturuyor. Elif, Cem'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
    "choices": [
     "Eren",
     "Emre",
@@ -409,7 +409,7 @@
   },
   {
    "id": "sz-032",
-   "q": "4 kişi bir sırada yan yana oturuyor. Deniz ile Metin yan yanadır. Ece, Metin'den daha sağda oturuyor. Ece, Elif'den daha sağda oturuyor. Deniz, Metin'den daha sağda oturuyor. Elif, Metin'den daha sağda oturuyor.\n\nBuna göre en solda kimdir?",
+   "q": "4 kişi bir sırada yan yana oturuyor. Deniz ile Metin yan yanadır. Ece, Metin'den daha sağda oturuyor. Ece, Elif'ten daha sağda oturuyor. Deniz, Metin'den daha sağda oturuyor. Elif, Metin'den daha sağda oturuyor.\n\nBuna göre en solda kimdir?",
    "choices": [
     "Cem",
     "Elif",
@@ -437,7 +437,7 @@
   },
   {
    "id": "sz-034",
-   "q": "5 kişi bir sırada yan yana oturuyor. Selim ile Deniz yan yanadır. Elif, Cem'den daha solda oturuyor. Ece, Elif'den daha solda oturuyor. Deniz, Cem'den daha solda oturuyor. Ece ile Selim yan yanadır. Selim, Deniz'den daha sağda oturuyor.\n\nBuna göre en solda kimdir?",
+   "q": "5 kişi bir sırada yan yana oturuyor. Selim ile Deniz yan yanadır. Elif, Cem'den daha solda oturuyor. Ece, Elif'ten daha solda oturuyor. Deniz, Cem'den daha solda oturuyor. Ece ile Selim yan yanadır. Selim, Deniz'den daha sağda oturuyor.\n\nBuna göre en solda kimdir?",
    "choices": [
     "Ece",
     "Selim",
@@ -451,7 +451,7 @@
   },
   {
    "id": "sz-035",
-   "q": "5 kişi bir sırada yan yana oturuyor. Ece, Selim'den daha sağda oturuyor. Deniz, Ece'den daha solda oturuyor. Elif ile Ece yan yanadır. Deniz ile Selim yan yanadır. Emre ile Elif yan yanadır. Deniz, Selim'den daha solda oturuyor. Emre, Elif'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
+   "q": "5 kişi bir sırada yan yana oturuyor. Ece, Selim'den daha sağda oturuyor. Deniz, Ece'den daha solda oturuyor. Elif ile Ece yan yanadır. Deniz ile Selim yan yanadır. Emre ile Elif yan yanadır. Deniz, Selim'den daha solda oturuyor. Emre, Elif'ten daha solda oturuyor.\n\nBuna göre en solda kimdir?",
    "choices": [
     "Emre",
     "Elif",
@@ -465,7 +465,7 @@
   },
   {
    "id": "sz-036",
-   "q": "4 kişi bir sırada yan yana oturuyor. Elif, Deniz'den daha solda oturuyor. Emre, Cem'den daha sağda oturuyor. Emre, Elif'den daha solda oturuyor.\n\nBuna göre en sağda kimdir?",
+   "q": "4 kişi bir sırada yan yana oturuyor. Elif, Deniz'den daha solda oturuyor. Emre, Cem'den daha sağda oturuyor. Emre, Elif'ten daha solda oturuyor.\n\nBuna göre en sağda kimdir?",
    "choices": [
     "Cem",
     "Selim",
@@ -493,7 +493,7 @@
   },
   {
    "id": "sz-038",
-   "q": "4 kişi bir sırada yan yana oturuyor. Selim, Ece'den daha sağda oturuyor. Selim ile Metin yan yanadır. Ece, Elif'den daha solda oturuyor. Selim, Elif'den daha sağda oturuyor. Selim ile Elif yan yanadır.\n\nBuna göre en sağda kimdir?",
+   "q": "4 kişi bir sırada yan yana oturuyor. Selim, Ece'den daha sağda oturuyor. Selim ile Metin yan yanadır. Ece, Elif'ten daha solda oturuyor. Selim, Elif'ten daha sağda oturuyor. Selim ile Elif yan yanadır.\n\nBuna göre en sağda kimdir?",
    "choices": [
     "Cem",
     "Metin",
@@ -521,7 +521,7 @@
   },
   {
    "id": "sz-040",
-   "q": "4 kişi bir sırada yan yana oturuyor. Emre, Deniz'den daha solda oturuyor. Eren ile Elif yan yanadır. Eren, Deniz'den daha solda oturuyor. Eren, Elif'den daha solda oturuyor. Eren, Emre'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
+   "q": "4 kişi bir sırada yan yana oturuyor. Emre, Deniz'den daha solda oturuyor. Eren ile Elif yan yanadır. Eren, Deniz'den daha solda oturuyor. Eren, Elif'ten daha solda oturuyor. Eren, Emre'den daha solda oturuyor.\n\nBuna göre en solda kimdir?",
    "choices": [
     "Eren",
     "Deniz",
