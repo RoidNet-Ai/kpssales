@@ -32,6 +32,16 @@ Future<void> _loadFonts() async {
     ..addFont(Future.value(
         File('assets/fonts/Inter.ttf').readAsBytesSync().buffer.asByteData()));
   await inter.load();
+  Future<ByteData> f(String p) async =>
+      File(p).readAsBytesSync().buffer.asByteData();
+  final pts = FontLoader('PT Serif')
+    ..addFont(f('assets/fonts/ptserif/PTSerif-Regular.ttf'))
+    ..addFont(f('assets/fonts/ptserif/PTSerif-Bold.ttf'));
+  await pts.load();
+  final alm = FontLoader('Almarai')
+    ..addFont(f('assets/fonts/almarai/Almarai-Regular.ttf'))
+    ..addFont(f('assets/fonts/almarai/Almarai-Bold.ttf'));
+  await alm.load();
   final icons = FontLoader('MaterialIcons')
     ..addFont(bytes('MaterialIcons-Regular.otf'));
   await icons.load();
