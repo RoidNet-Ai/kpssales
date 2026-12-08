@@ -31,7 +31,7 @@ void localeFallbackTest() {
   test('Arabic table covers every Turkish key with the same placeholders', () {
     final ar = Strings('ar');
     final tr = Strings('tr');
-    const sameInBoth = {'resultsPct', 'exam_ales', 'langTr', 'langAr'};
+    const sameInBoth = {'resultsPct', 'exam_ales', 'langTr', 'langAr', 'pwColPro'}; // pwColPro: 'Pro' is a brand token, identical in every locale
     final ph = RegExp(r'\{[a-z]+\}');
     for (final k in Strings.trKeys) {
       expect(ar.t(k).trim(), isNotEmpty, reason: k);
