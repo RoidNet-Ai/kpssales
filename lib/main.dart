@@ -73,16 +73,23 @@ Future<void> _askTrackingPermission() async {
 
 Future<void> _startAds() async {
   await _askTrackingPermission();
+  Future<void> startAdsWhenAllowed() async {
+    if (await ConsentInformation.instance.canRequestAds()) {
+      await MobileAds.instance.initialize();
+      AdConfig.adsReady.value = true;
+    }
+  }
+
   ConsentInformation.instance.requestConsentInfoUpdate(
     ConsentRequestParameters(),
     () async {
       await ConsentForm.loadAndShowConsentFormIfRequired((_) {});
-      if (await ConsentInformation.instance.canRequestAds()) {
-        await MobileAds.instance.initialize();
-        AdConfig.adsReady.value = true;
-      }
+      await startAdsWhenAllowed();
     },
-    (_) {},
+    (_) {
+      // Consent-info failure must not silently kill ads: start when allowed.
+      startAdsWhenAllowed();
+    },
   );
 }
 
