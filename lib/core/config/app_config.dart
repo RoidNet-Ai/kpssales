@@ -22,7 +22,7 @@ class AppConfig {
   static const String website =
       'https://roidnet.com/?utm_source=$packageSuffix';
   static const String whatsapp =
-      'https://wa.me/905417121571?utm_source=$packageSuffix';
+      'https://wa.me/963933025098?utm_source=$packageSuffix';
   /// Legal pages. Passed at build time (`--dart-define=PRIVACY_URL=...`,
   /// `--dart-define=TERMS_URL=...`); when empty the in-app text is shown.
   static const String _privacyRaw = String.fromEnvironment('PRIVACY_URL');
