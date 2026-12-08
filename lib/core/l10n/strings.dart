@@ -20,6 +20,12 @@ class Strings {
 
   static const Map<String, Map<String, String>> _table = {
     'tr': {
+      'adLabel': 'Reklam',
+      'limitTitle': 'Günlük ücretsiz sınır doldu',
+      'limitBody': 'Bugün 10 cevap daha için kısa bir reklam izleyin ya da sınırsız çalışma için Pro\'ya geçin.',
+      'watchAdBonus': '+10 için reklam izle',
+      'seePro': 'Pro planlarını gör',
+      'notNow': 'Şimdi değil',
       'planTitle': 'Çalışma planı',
       'planReadiness': 'Konu ağırlıklı doğruluğun',
       'planReadinessNote': 'Çözdüğün sorulardaki ve denemelerdeki kendi doğruluk oranına dayanır. Gerçek sınav sonucu hakkında bir şey söylemez.',
@@ -304,6 +310,12 @@ class Strings {
       'langNote': 'Arapça arayüz ana dili Arapça olan biri tarafından gözden geçirilmedi. Sorular, açıklamalar ve konu adları Türkçe kalır.',
     },
     'ar': {
+      'adLabel': 'إعلان',
+      'limitTitle': 'وصلت إلى الحد المجاني اليومي',
+      'limitBody': 'شاهد إعلاناً قصيراً لتحصل على 10 إجابات إضافية اليوم، أو اشترك في Pro للتدريب غير المحدود.',
+      'watchAdBonus': 'شاهد إعلاناً مقابل +10',
+      'seePro': 'عرض خطط Pro',
+      'notNow': 'ليس الآن',
       'planTitle': 'خطة المذاكرة',
       'planReadiness': 'دقتك حسب وزن الموضوع',
       'planReadinessNote': 'تعتمد على نسبة صحة إجاباتك في الأسئلة والاختبارات التجريبية. لا تقول شيئًا عن نتيجة أي اختبار حقيقي.',

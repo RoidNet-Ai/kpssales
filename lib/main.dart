@@ -11,8 +11,17 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
+import 'core/ads/fullscreen_ads.dart';
 import 'core/ads/ad_config.dart';
 import 'core/state/app_state.dart';
+
+class _AdLifecycle extends WidgetsBindingObserver {
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused) FullScreenAds.onAppPaused();
+    if (state == AppLifecycleState.resumed) FullScreenAds.onAppResumed();
+  }
+}
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -39,6 +48,8 @@ Future<void> main() async {
     unawaited(_startAds());
   }
 
+  FullScreenAds.markLaunchSeen();
+  WidgetsBinding.instance.addObserver(_AdLifecycle());
   runApp(ProviderScope(
     overrides: [prefsProvider.overrideWithValue(prefs)],
     child: const KpssAlesApp(),
