@@ -2,11 +2,11 @@ KPSS Genel Kültür ve ALES için özgün sorular, tek uygulamada.
 
 Konular: Türkçe, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve ALES Sözel.
 
-✅ Açıklamalı çözümler
-✅ Süreli deneme sınavı
-✅ Konu bazlı istatistik ve yanlış listesi
-✅ Sözlük ve kısa notlar
-✅ İnternet olmadan çalışır, hesap yok
+- Açıklamalı çözümler
+- Süreli deneme sınavı
+- Konu bazlı istatistik ve yanlış listesi
+- Sözlük ve kısa notlar
+- İnternet olmadan çalışır, hesap yok
 
 Ücretsiz kullanım mümkündür. Pro: tüm reklamları kaldır ve tüm içeriğin kilidini aç.
 
