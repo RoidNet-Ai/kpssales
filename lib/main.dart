@@ -48,7 +48,6 @@ Future<void> main() async {
     unawaited(_startAds());
   }
 
-  FullScreenAds.markLaunchSeen();
   WidgetsBinding.instance.addObserver(_AdLifecycle());
   runApp(ProviderScope(
     overrides: [prefsProvider.overrideWithValue(prefs)],
