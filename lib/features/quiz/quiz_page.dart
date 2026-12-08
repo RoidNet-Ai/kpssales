@@ -128,6 +128,17 @@ class _QuizPageState extends ConsumerState<QuizPage> {
 
   Future<void> _check() async {
     if (_picked == null) return;
+    // Free tier: a capped number of checked practice answers per day.
+    if (config.mode == QuizMode.practice &&
+        ref.read(billingProvider).gating &&
+        ref.read(progressProvider).practiceTodayCount >=
+            AppConfig.freePracticePerDay) {
+      context.push(
+        '/paywall',
+        extra: const PaywallArgs(source: PaywallSource.practiceLimit),
+      );
+      return;
+    }
     final q = config.questions[_index];
     setState(() {
       _checked = true;
@@ -178,7 +189,8 @@ class _QuizPageState extends ConsumerState<QuizPage> {
       final notifier = ref.read(progressProvider.notifier);
       for (final e in _answers.entries) {
         final q = config.questions[e.key];
-        await notifier.recordAnswer(q.id, e.value == q.answerIndex);
+        await notifier.recordAnswer(q.id, e.value == q.answerIndex,
+            practice: false);
       }
       await notifier.recordExam(
         ExamResult(
@@ -223,7 +235,14 @@ class _QuizPageState extends ConsumerState<QuizPage> {
 
   @override
   Widget build(BuildContext context) {
-    final q = config.questions[_index];
+    if (config.questions.isEmpty) {
+      // Never crash to the release grey screen on a bad session payload.
+      return Scaffold(
+        appBar: AppBar(),
+        body: Center(child: Text(context.tr('smartEmpty'))),
+      );
+    }
+    final q = config.questions[_index.clamp(0, config.questions.length - 1)];
     final progress = ref.watch(progressProvider);
     final bookmarked = progress.bookmarks.contains(q.id);
     final isExam = config.mode == QuizMode.exam;
