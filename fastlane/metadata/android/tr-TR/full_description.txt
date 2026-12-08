@@ -8,7 +8,7 @@ Konular: Türkçe, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve ALES Sözel
 - Sözlük ve kısa notlar
 - İnternet olmadan çalışır, hesap yok
 
-Ücretsiz kullanım mümkündür. Pro: tüm reklamları kaldır ve tüm içeriğin kilidini aç.
+Ücretsiz: günde 25 alıştırma cevabı ve günde 1 tam deneme, reklamlarla. Pro: sınırsız alıştırma ve deneme, tüm reklamlar kaldırılır.
 
 Uygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.
 
