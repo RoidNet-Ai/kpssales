@@ -26,11 +26,12 @@ class AppConfig {
       'https://roidnet.com/?utm_source=$packageSuffix';
   static const String whatsapp =
       'https://wa.me/963933025098?utm_source=$packageSuffix';
-  /// Legal pages. Passed at build time (`--dart-define=PRIVACY_URL=...`,
-  /// `--dart-define=TERMS_URL=...`); when empty the in-app text is shown.
-  static const String _privacyRaw = String.fromEnvironment('PRIVACY_URL');
+  /// Legal pages. The privacy page URL is fixed; the terms page can be
+  /// passed at build time (`--dart-define=TERMS_URL=...`), and when empty
+  /// the in-app text is shown.
+  static String get privacyUrl =>
+      _withUtm('https://roidnet.com/links/app-privacy.html');
   static const String _termsRaw = String.fromEnvironment('TERMS_URL');
-  static String get privacyUrl => _withUtm(_privacyRaw);
   static String get termsUrl => _withUtm(_termsRaw);
 
   static String _withUtm(String url) => url.isEmpty
