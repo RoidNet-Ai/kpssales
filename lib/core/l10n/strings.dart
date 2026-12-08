@@ -109,7 +109,7 @@ class Strings {
       'homeQuickMissed': 'Bugünün tekrarı',
       'homeDue': '{n} soru tekrar zamanı geldi',
       'homeDueNone': 'Bugün tekrar edilecek soru yok',
-      'comingSoon': 'Yakında',
+      'comingSoon': 'Henüz yok',
       'questionsCount': '{n} soru',
       'doneSuffix': '{n} çözüldü',
       'notesTitle': 'Konu özeti',
@@ -243,7 +243,7 @@ class Strings {
       // Disclaimer
       'disclaimerTitle': 'Hakkında ve uyarı',
       'disclaimerBody':
-          'Bu uygulamadaki sorular RoidNet tarafından resmî MEB EKPSS materyallerindeki konulara dayanarak yazılmış veya hesaplanarak üretilmiştir. ÖSYM sorularından alınmamıştır ve resmî sınav soruları değildir. '
+          'Bu uygulamadaki sorular, KPSS ve ALES\'in resmî konu kapsamı esas alınarak RoidNet tarafından yazılmış veya hesaplanarak üretilmiştir. ÖSYM sorularından alınmamıştır ve resmî sınav soruları değildir. '
           'Gerçek sınavda hangi soruların çıkacağını kimse bilemez.\n\n'
           'Uygulama bir başarı veya puan garantisi vermez. Hukuki ve resmî bilgiler zamanla değişebilir; '
           'kesin bilgi için her zaman ÖSYM, mevzuat ve resmî kaynakları kontrol et.\n\n'
@@ -393,7 +393,7 @@ class Strings {
       'homeQuickMissed': 'مراجعة اليوم',
       'homeDue': 'حان موعد مراجعة {n} سؤال',
       'homeDueNone': 'لا توجد أسئلة للمراجعة اليوم',
-      'comingSoon': 'قريبًا',
+      'comingSoon': 'لا شيء بعد',
       'questionsCount': '{n} سؤال',
       'doneSuffix': 'تم حل {n}',
       'notesTitle': 'ملخص الموضوع',
