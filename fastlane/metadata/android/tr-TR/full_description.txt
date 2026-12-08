@@ -1,12 +1,13 @@
-KPSS Genel Kültür ve ALES için özgün sorular, tek uygulamada.
+KPSS (Genel Yetenek - Genel Kültür) ve ALES için özgün sorular, tek uygulamada. Lisans, Önlisans ve Ortaöğretim düzeyleri.
 
-Konular: Türkçe, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve ALES Sözel.
+Konular: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve ALES Sözel.
 
 - Açıklamalı çözümler
 - Süreli deneme sınavı
 - Konu bazlı istatistik ve yanlış listesi
 - Sözlük ve kısa notlar
 - İnternet olmadan çalışır, hesap yok
+- İsteğe bağlı: günde +10 ek cevap için kısa bir reklam izle
 
 Ücretsiz: günde 25 alıştırma cevabı ve günde 1 tam deneme, reklamlarla. Pro: sınırsız alıştırma ve deneme, tüm reklamlar kaldırılır.
 
