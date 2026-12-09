@@ -6,11 +6,15 @@ import 'package:kpssales/core/config/free_tier.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('a free user opens the first 100 questions of a bank, not a share', () {
+  test('a free user opens 35 percent of a bank, capped at 100 questions', () {
+    // 35% of the bank, rounded to the nearest question, capped at 100.
     expect(freeCountFor(339), 100);
-    expect(freeCountFor(100), 100);
-    expect(freeCountFor(101), 100);
-    expect(freeCountFor(66), 66);
+    expect(freeCountFor(400), 100);
+    expect(freeCountFor(285), 100);
+    expect(freeCountFor(284), 99);
+    expect(freeCountFor(100), 35);
+    expect(freeCountFor(66), 23);
+    expect(freeCountFor(10), 4);
     expect(freeCountFor(0), 0);
   });
 

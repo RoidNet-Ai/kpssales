@@ -8,8 +8,15 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// [AppConfig.freeMocksPerDay] (one timed mock a day); all three apply at once.
 const int kFreeQuestionsPerBank = 100;
 
-/// Questions a free user may open in a bank of [n] questions.
-int freeCountFor(int n) => n < kFreeQuestionsPerBank ? n : kFreeQuestionsPerBank;
+/// Questions a free user may open in a bank of [n] questions: 35% of the
+/// bank, rounded to the nearest question and capped at [kFreeQuestionsPerBank].
+/// Integer arithmetic on purpose: (n * 0.35).round() turns 10 into 3, because
+/// 0.35 is stored as 0.34999... and 3.5 then rounds down.
+int freeCountFor(int n) {
+  if (n <= 0) return 0;
+  final c = (n * 35 + 50) ~/ 100;
+  return c < kFreeQuestionsPerBank ? c : kFreeQuestionsPerBank;
+}
 
 /// Per-bank unlocks earned by watching a rewarded video, valid for one day.
 class BankUnlocks {
