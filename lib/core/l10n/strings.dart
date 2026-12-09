@@ -43,7 +43,9 @@ class Strings {
     'في', 'من', 'إلى', 'الى', 'على', 'عن', 'ب', 'ل', 'خلال', 'نحو', 'مع',
     'حتى', 'مذ', 'منذ', 'بعد', 'قبل', 'بين', 'لدى', 'ضمن',
     // construct (idafa) heads also govern the genitive: سلسلة يومين
-    'سلسلة', 'مراجعة',
+    'سلسلة', 'مراجعة', 'أصل',
+    // verbs governing the accusative: تم حل سؤالين
+    'حل',
   };
 
   /// True when [placeholder] in [value] directly follows an Arabic
@@ -74,6 +76,7 @@ class Strings {
     'questionsCount': {'n': question},
     'examQuestions': {'n': question},
     'settingsDailyGoalSub': {'n': question},
+    'homeOfBank': {'done': question, 'total': question},
   };
   static const List<String> day = ['يوم واحد', 'يومان', 'N أيام', 'N يومًا', 'يومين'];
   static const List<String> question = ['سؤال واحد', 'سؤالان', 'N أسئلة', 'N سؤالًا', 'سؤالين'];
@@ -448,7 +451,7 @@ class Strings {
       'homeGreeting': 'أي موضوع تدرس اليوم؟',
       'homeReadiness': 'تقدّم البنك',
       'homeBankSplit': '{hand} سؤالًا مكتوبًا يدويًا، و{gen} سؤالًا عدديًا مولّدًا بالقوالب',
-      'homeOfBank': 'تم حل {done} من أصل {total} سؤال',
+      'homeOfBank': 'تم حل {done} من أصل {total}',
       'homeContinue': 'تابع',
       'homeDailyProgress': 'اليوم {done} / {goal}',
       'homeStreak': 'سلسلة {n}',
