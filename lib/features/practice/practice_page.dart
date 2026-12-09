@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/ads/banner_ad_bar.dart';
+import '../../core/ads/fullscreen_ads.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -146,7 +147,7 @@ class _PracticeTile extends ConsumerWidget {
             })),
             if (ref.watch(billingProvider).gating) ...[
               const SizedBox(height: 4),
-              _BankFreeLine(count: questions.length),
+              _BankUnlockRow(bankId: category.id, count: questions.length),
             ],
           ],
         ),
@@ -303,33 +304,78 @@ class _SmartModes extends ConsumerWidget {
   }
 }
 
-/// How many questions of this bank stay free and how many need Pro. The lock
-/// marker is what tells a free user where the boundary is before they hit it.
-class _BankFreeLine extends StatelessWidget {
-  const _BankFreeLine({required this.count});
+/// How many questions of this bank stay free and how many need Pro, plus the
+/// opt-in rewarded entry: one video opens 10 more questions in this bank for
+/// the rest of the day, capped so it can never open the whole bank.
+class _BankUnlockRow extends ConsumerStatefulWidget {
+  const _BankUnlockRow({required this.bankId, required this.count});
+  final String bankId;
   final int count;
+
+  @override
+  ConsumerState<_BankUnlockRow> createState() => _BankUnlockRowState();
+}
+
+class _BankUnlockRowState extends ConsumerState<_BankUnlockRow> {
+  int _unlocked = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _load();
+  }
+
+  Future<void> _load() async {
+    final n = await BankUnlocks.of(widget.bankId);
+    if (mounted) setState(() => _unlocked = n);
+  }
+
+  Future<void> _watch() async {
+    var earned = false;
+    final shown = await FullScreenAds.showRewarded(onEarned: () => earned = true);
+    if (!shown || !earned) return;
+    final free = freeCountFor(widget.count);
+    final granted = await BankUnlocks.grant(widget.bankId, 10, widget.count - free);
+    if (!mounted) return;
+    await _load();
+    if (!mounted || granted <= 0) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(context.tr('bankUnlockDone', {'n': '$granted'}))),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
     final cs = Theme.of(context).colorScheme;
-    final free = freeCountFor(count);
-    final paid = count - free;
-    return Row(
+    final free = freeCountFor(widget.count) + _unlocked;
+    final paid = widget.count - free;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Icon(Icons.lock_outline_rounded, size: 14, color: cs.onSurfaceVariant),
-        const SizedBox(width: 4),
-        Expanded(
-          child: Text(
-            paid <= 0
-                ? context.tr('bankFreePart', {'n': '$free'})
-                : '${context.tr('bankFreePart', {'n': '$free'})} · '
-                    '${context.tr('bankPaidPart', {'n': '$paid'})}',
-            style: Theme.of(context)
-                .textTheme
-                .bodySmall
-                ?.copyWith(color: cs.onSurfaceVariant),
-          ),
+        Row(
+          children: [
+            Icon(Icons.lock_outline_rounded, size: 14, color: cs.onSurfaceVariant),
+            const SizedBox(width: 4),
+            Expanded(
+              child: Text(
+                paid <= 0
+                    ? context.tr('bankFreePart', {'n': '$free'})
+                    : '${context.tr('bankFreePart', {'n': '$free'})} · '
+                        '${context.tr('bankPaidPart', {'n': '$paid'})}',
+                style: Theme.of(context)
+                    .textTheme
+                    .bodySmall
+                    ?.copyWith(color: cs.onSurfaceVariant),
+              ),
+            ),
+          ],
         ),
+        if (paid > 0)
+          TextButton.icon(
+            onPressed: _watch,
+            icon: const Icon(Icons.play_circle_outline, size: 18),
+            label: Text(context.tr('bankUnlockAd')),
+          ),
       ],
     );
   }
