@@ -109,7 +109,7 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
                   padding: const EdgeInsets.symmetric(horizontal: 12),
                   children: [
                     for (final c in [
-                      ('all', 'Tümü'),
+                      ('all', context.tr('flashcardsAll')),
                       ...cats
                           .where(
                             (c) =>
@@ -149,8 +149,9 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
             children: [
               Text(
                 _queue.isEmpty
-                    ? 'Bugün tekrar edilecek kart yok.'
-                    : 'Tur bitti: $_known / ${_queue.length} kart bilindi.',
+                    ? context.tr('flashcardsEmpty')
+                    : context.tr('flashcardsRoundDone',
+                        {'known': '$_known', 'total': '${_queue.length}'}),
                 style: Theme.of(context).textTheme.titleMedium,
                 textAlign: TextAlign.center,
               ),
@@ -198,7 +199,7 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
                               Text(q.question, style: t.titleMedium),
                               const SizedBox(height: 24),
                               Text(
-                                'Cevabı görmek için dokun',
+                                context.tr('flashcardsTap'),
                                 style: t.bodySmall,
                               ),
                             ],
