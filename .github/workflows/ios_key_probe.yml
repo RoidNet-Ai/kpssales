@@ -1,0 +1,34 @@
+name: iOS key shape probe (one-shot, read-only)
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Report secret shapes (no content ever printed)
+        env:
+          A: ${{ secrets.IOS_KEY_A }}
+          B: ${{ secrets.IOS_KEY_B }}
+        run: |
+          python3 - <<'PYEOF'
+          import os, base64, hashlib, json
+          for name in ('A','B'):
+              v = os.environ.get(name,'') or ''
+              info = {'len': len(v)}
+              info['pem'] = v.lstrip().startswith('-----BEGIN')
+              if info['pem']:
+                  info['pem_label'] = v.lstrip().split('-----')[1]
+              info['lines'] = v.count('\n') + 1
+              info['has_colon'] = ':' in v
+              info['has_dot'] = '.' in v
+              info['json'] = v.lstrip().startswith('{')
+              try:
+                  raw = base64.b64decode(v, validate=True)
+                  info['b64'] = True
+                  info['decoded_len'] = len(raw)
+                  info['decoded_magic'] = raw[:2].hex()
+              except Exception:
+                  info['b64'] = False
+              info['sha256_8'] = hashlib.sha256(v.encode()).hexdigest()[:8]
+              print(f"KEY_{name}: " + json.dumps(info))
+          PYEOF
