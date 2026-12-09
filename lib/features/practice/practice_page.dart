@@ -10,6 +10,7 @@ import '../../core/state/app_state.dart';
 import '../../core/config/app_config.dart';
 import '../../core/config/free_tier.dart';
 import '../../core/billing/billing.dart';
+import '../paywall/paywall_page.dart';
 import '../quiz/session.dart';
 
 /// Category list with per-category mode choice (all / unseen / missed).
@@ -45,19 +46,38 @@ class _PracticeTile extends ConsumerWidget {
   const _PracticeTile({required this.category});
   final QuizCategory category;
 
-  void _start(BuildContext context, WidgetRef ref, List<Question> pool,
-      String suffix) {
+  Future<void> _start(BuildContext context, WidgetRef ref, List<Question> pool,
+      String suffix) async {
     if (pool.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(content: Text(context.tr('emptyCategoryBody'))));
       return;
     }
+    // A free user opens the first 100 questions of a bank plus whatever a
+    // rewarded video unlocked today; the rest of the bank is Pro.
+    var open = pool;
+    if (ref.read(billingProvider).gating) {
+      final all =
+          ref.read(categoryQuestionsProvider(category.id)).value ?? const [];
+      final unlocked = await BankUnlocks.of(category.id);
+      final openIds = all
+          .take(freeCountFor(all.length) + unlocked)
+          .map((q) => q.id)
+          .toSet();
+      open = pool.where((q) => openIds.contains(q.id)).toList();
+      if (open.isEmpty) {
+        if (!context.mounted) return;
+        context.push('/paywall', extra: const PaywallArgs());
+        return;
+      }
+    }
+    if (!context.mounted) return;
     ref.read(progressProvider.notifier).setLastCategory(category.id);
     context.push(
       '/quiz',
       extra: QuizConfig(
         title: '${context.cat(category.id, context.cat(category.id, category.title))}$suffix',
-        questions: List.of(pool)..shuffle(),
+        questions: List.of(open)..shuffle(),
         mode: QuizMode.practice,
         categoryId: category.id,
       ),
