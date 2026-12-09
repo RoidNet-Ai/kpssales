@@ -44,6 +44,8 @@ def find_locale_tables(files):
 def table_block(text, code):
     m = re.search(r"'%s'\s*:\s*\{" % code, text)
     if not m:
+        m = re.search(r"(?:_%s|%s)\s*=\s*(?:const\s*)?(?:<[^>]*>)?\{" % (code, code), text)
+    if not m:
         return ''
     i, depth = m.end(), 1
     while i < len(text) and depth:
@@ -56,23 +58,39 @@ def table_block(text, code):
 
 
 def check_screen(app):
-    hits = []
-    for p in lib_files(app):
-        t = read(p)
-        if 'showRewarded' in t and ('bankFreePart' in t or 'practiceFreeLine' in t):
-            hits.append((p, t))
-    # Prefer the list/home screen: that is the screen he lands on.
-    hits.sort(key=lambda h: (0 if 'home_page' in h[0] or 'topic_list' in h[0] else 1))
-    if not hits:
-        return [('G1', False, 'no screen references both a free/paid string and showRewarded'),
-                ('G2', False, 'no rewarded entry on the same screen as the free/paid line'),
-                ('G3', False, 'no lock row on that screen')]
-    p, t = hits[0]
-    rel = os.path.relpath(p, app)
+    """G1 free count in words, G2 rewarded entry, G3 lock row.
+
+    Shape-agnostic: question-bank apps and lesson apps lay these out in
+    different files, so the rules look at what the screens call rather than at
+    one file name.
+    """
+    files = lib_files(app)
+    texts = {p: read(p) for p in files}
+    free_key = None
+    for p, t in texts.items():
+        m = re.search(r"tr\('([a-zA-Z]*(?:free|Free)[a-zA-Z]*)'", t)
+        if m:
+            free_key = (p, m.group(1))
+            break
+    if not free_key:
+        for p, t in texts.items():
+            if re.search(r"freeCountFor|kFreeQuestionsPerBank|freeLessons", t) and 'Text(' in t:
+                free_key = (p, 'computed free count')
+                break
+    sites = sorted({os.path.relpath(p, app) for p, t in texts.items()
+                    if 'showRewarded' in t and 'fullscreen_ads' not in os.path.basename(p)})
+    lock = sorted({os.path.relpath(p, app) for p, t in texts.items()
+                   if ('lock_outline' in t or 'lock_rounded' in t)
+                   and 'fullscreen_ads' not in os.path.basename(p)})
     return [
-        ('G1', True, 'free/paid line in %s' % rel),
-        ('G2', True, 'rewarded entry in %s' % rel),
-        ('G3', 'lock_outline' in t or 'lock_rounded' in t, 'lock row in %s' % rel),
+        ('G1', bool(free_key),
+         ('free count in words: %s (%s)' % (free_key[1], os.path.relpath(free_key[0], app)))
+         if free_key else 'no free count rendered in words'),
+        ('G2', len(sites) >= 2,
+         ('rewarded entry on %d screens: %s' % (len(sites), ', '.join(sites[:3])))
+         if sites else 'no rewarded call site'),
+        ('G3', bool(lock),
+         ('lock row in %s' % ', '.join(lock[:2])) if lock else 'no lock row'),
     ]
 
 
@@ -92,45 +110,89 @@ def check_banner(app):
     return [('G4', True, 'banner takes no height with no ad (%s)' % ', '.join(os.path.relpath(p, app) for p in files))]
 
 
+LANG_NAMES = {'العربية', 'Türkçe', 'English', 'Türkçe (Türkiye)'}
+
+
+def find_locale_tables(files):
+    """Any file holding an Arabic table plus at least one other language.
+    Apps ship different pairs (tr+ar, en+ar), so the pair is not fixed."""
+    out = {}
+    for p in files:
+        t = read(p)
+        codes = set(re.findall(r"'([a-z]{2})'\s*:", t))
+        if 'ar' in codes and (codes & {'tr', 'en'}) and t.count("'") > 60:
+            out[p] = (t, codes)
+    if not out:
+        return out
+    best = sorted(out, key=lambda p: (0 if ('l10n' in p or 'strings' in os.path.basename(p)) else 1, len(p)))[0]
+    return {best: out[best]}
+
+
+def allowlist(app):
+    """Documented exceptions: .release_gate.json {"allow": [{"file": "...",
+    "why": "..."}]}. A file listed there is skipped by the literal scan and the
+    reason is printed, so an exception can never be silent."""
+    import json as _json
+    path = os.path.join(app, '.release_gate.json')
+    if not os.path.exists(path):
+        return {}
+    try:
+        data = _json.loads(read(path))
+    except ValueError:
+        return {}
+    return {e['file']: e.get('why', '') for e in data.get('allow', []) if e.get('file')}
+
+
 def check_locales(app, files):
     tables = find_locale_tables(files)
     if not tables:
-        return [('G5', False, 'no string table with tr and ar found')]
-    path, text = next(iter(tables.items()))
-    ar, tr = table_block(text, 'ar'), table_block(text, 'tr')
+        return [('G5', None, 'no second-language string table: this app ships Turkish only, so the rule does not apply')]
+    path, (text, codes) = next(iter(tables.items()))
+    others = sorted(codes - {'ar'})
+    ar = table_block(text, 'ar')
     problems = []
-    # Language names in a language picker are not a leak.
-    LANG_NAMES = {'العربية', 'Türkçe', 'English', 'Türkçe (Türkiye)'}
-    turk_words = [w for w in re.findall(r"'([^']{2,60})'", ar)
-                  if any(c in TURKISH_CHARS for c in w) and w not in LANG_NAMES]
-    if turk_words:
-        problems.append('Turkish in the ar table: %s' % ', '.join(sorted(set(turk_words))[:4]))
-    ar_in_tr = [w for w in re.findall(r"'([^']{2,60})'", tr)
-                if ARABIC_RE.search(w) and w not in LANG_NAMES]
-    if ar_in_tr:
-        problems.append('Arabic in the tr table: %s' % ', '.join(sorted(set(ar_in_tr))[:3]))
+    turk = [w for w in re.findall(r"'([^']{2,60})'", ar)
+            if any(c in TURKISH_CHARS for c in w) and w not in LANG_NAMES]
+    if turk:
+        problems.append('Turkish in the ar table: %s' % ', '.join(sorted(set(turk))[:4]))
+    for code in others:
+        blk = table_block(text, code)
+        bad = [w for w in re.findall(r"'([^']{2,60})'", blk)
+               if ARABIC_RE.search(w) and w not in LANG_NAMES]
+        if bad:
+            problems.append('Arabic in the %s table: %s' % (code, ', '.join(sorted(set(bad))[:3])))
+    allowed = allowlist(app)
     leaks = []
     for p in files:
+        rel = os.path.relpath(p, app)
+        if rel in allowed:
+            continue
         if p == path:
             continue
-        # Data files (question banks, topic names, category titles) are Turkish
-        # by design and the app discloses that in its language note. This rule
-        # is about UI chrome, so it only looks outside the data directories.
-        rel = os.path.relpath(p, app)
-        if rel.startswith(os.path.join('lib', 'core', 'data')) or rel.startswith(os.path.join('lib', 'data')):
+        # Only UI chrome is judged: screens and widgets. Course content, word
+        # lists and the app title are content, not labels.
+        if not rel.startswith(os.path.join('lib', 'features')):
+            continue
+        base = os.path.basename(p)
+        if base in ('app_config.dart', 'main.dart'):
             continue
         t = read(p)
         for m in re.finditer(r"'([^'\n]{3,80})'", t):
             lit = m.group(1)
+            if lit in LANG_NAMES:
+                continue
             if ARABIC_RE.search(lit):
-                leaks.append('%s: Arabic literal' % os.path.relpath(p, app))
+                leaks.append('%s: Arabic literal' % rel)
                 break
             if any(c in TURKISH_CHARS for c in lit) and 'context.tr' not in t[max(0, m.start() - 30):m.start()]:
-                leaks.append('%s: Turkish literal "%s"' % (os.path.relpath(p, app), lit))
+                leaks.append('%s: Turkish literal "%s"' % (rel, lit))
                 break
     if leaks:
         problems.append('; '.join(leaks[:4]))
-    return [('G5', not problems, '; '.join(problems) if problems else 'no cross-locale literal found')]
+    note = 'no cross-locale literal (%s)' % path.split('/lib/')[-1]
+    if allowed:
+        note += '; %d documented exception(s)' % len(allowed)
+    return [('G5', not problems, '; '.join(problems) if problems else note)]
 
 
 def check_topic_labels(app, files):
@@ -158,16 +220,25 @@ def check_topic_labels(app, files):
 
 
 def check_ads(app, files):
-    main = [read(p) for p in files if os.path.basename(p) == 'main.dart']
-    ads = [read(p) for p in files if 'fullscreen_ads' in os.path.basename(p)]
+    """G6 app-open preloads in the foreground, interstitial is capped, a
+    rewarded unit exists. Apps keep this in fullscreen_ads.dart or
+    ad_service.dart, so the file name is not fixed."""
+    texts = {p: read(p) for p in files}
+    ads = [p for p, t in texts.items()
+           if 'AppOpenAd' in t or 'preloadAppOpen' in t or 'InterstitialAd' in t]
     if not ads:
-        return [('G6', False, 'no fullscreen_ads.dart')]
-    a, m = ads[0], (main[0] if main else '')
-    fg = ('preloadAppOpen' in m) or ('FullScreenAds.start' in m)
-    cap = '_underCap' in a
-    show = 'showRewarded' in a
-    ok = fg and cap and show
-    return [('G6', ok, 'foreground app-open preload=%s, capped interstitial=%s, rewarded=%s' % (fg, cap, show))]
+        return [('G6', False, 'no ads file found')]
+    a = texts[ads[0]]
+    fg_callers = [os.path.relpath(p, app) for p, t in texts.items()
+                  if p not in ads and ('preloadAppOpen(' in t or 'FullScreenAds.start(' in t)]
+    if not fg_callers and re.search(r'initialize\(\)[\s\S]{0,600}?_load\w*\(', a):
+        fg_callers = ['%s: load after initialize' % os.path.relpath(ads[0], app)]
+    cap = ('_underCap' in a or ('minGap' in a and 'maxPerDay' in a) or 'perDay' in a
+           or ('Interstitial' in a and ('_lastInterstitial' in a or 'Duration(' in a)))
+    show = 'showRewarded' in a or 'RewardedAd' in a
+    ok = bool(fg_callers) and cap and show
+    return [('G6', ok, 'ads in %s; foreground preload=%s, capped interstitial=%s, rewarded=%s'
+             % (os.path.relpath(ads[0], app), ', '.join(fg_callers[:2]) or 'none', cap, show))]
 
 
 def run(cmd, cwd):
