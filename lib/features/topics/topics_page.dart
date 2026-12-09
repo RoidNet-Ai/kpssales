@@ -46,6 +46,7 @@ class TopicsPage extends ConsumerWidget {
                   for (final s in _sorted(stats.where((s) => s.categoryId == c.id)))
                     _TopicTile(
                       stat: s,
+                      locale: progress.localeCode,
                       onDrill: () {
                         final pool = all
                             .where((q) =>
@@ -55,7 +56,7 @@ class TopicsPage extends ConsumerWidget {
                           ..shuffle();
                         context.push('/quiz',
                             extra: QuizConfig(
-                              title: s.topic,
+                              title: topicLabel(s.topic, progress.localeCode),
                               questions: pool.take(20).toList(),
                               mode: QuizMode.practice,
                               categoryId: s.categoryId,
@@ -82,9 +83,14 @@ class TopicsPage extends ConsumerWidget {
 }
 
 class _TopicTile extends StatelessWidget {
-  const _TopicTile({required this.stat, required this.onDrill});
+  const _TopicTile({
+    required this.stat,
+    required this.onDrill,
+    this.locale = 'tr',
+  });
   final TopicStat stat;
   final VoidCallback onDrill;
+  final String locale;
 
   @override
   Widget build(BuildContext context) {
@@ -99,7 +105,7 @@ class _TopicTile extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Row(children: [
-                Expanded(child: Text(stat.topic)),
+                Expanded(child: Text(topicLabel(stat.topic, locale))),
                 Text(pct),
                 const SizedBox(width: 4),
                 const Icon(Icons.play_arrow, size: 18),

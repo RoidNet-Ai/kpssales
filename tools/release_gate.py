@@ -133,6 +133,30 @@ def check_locales(app, files):
     return [('G5', not problems, '; '.join(problems) if problems else 'no cross-locale literal found')]
 
 
+def check_topic_labels(app, files):
+    """G8: every topic name rendered on screen needs an Arabic label.
+
+    Topic names are labels, so they must not stay Turkish in Arabic mode. The
+    question stems, options and explanations are exam content and may stay
+    Turkish. This lists what is missing instead of passing it silently.
+    """
+    data = [p for p in files if p.endswith('topics.dart')]
+    if not data:
+        return [('G8', None, 'no topics.dart, app has no topic tracker')]
+    t = read(data[0])
+    names = set(re.findall(r"TopicRule\('([^']+)'", t))
+    gen = re.search(r"const _general = '([^']+)'", t)
+    if gen:
+        names.add(gen.group(1))
+    mapm = re.search(r"topicNamesAr\s*=\s*\{(.*?)\n\};", t, re.S)
+    have = set(re.findall(r"'([^']+)'\s*:", mapm.group(1))) if mapm else set()
+    missing = sorted(names - have)
+    if missing:
+        return [('G8', False, '%d topic names have no Arabic label: %s'
+                 % (len(missing), ', '.join(missing[:6])))]
+    return [('G8', True, 'all %d topic names have an Arabic label' % len(names))]
+
+
 def check_ads(app, files):
     main = [read(p) for p in files if os.path.basename(p) == 'main.dart']
     ads = [read(p) for p in files if 'fullscreen_ads' in os.path.basename(p)]
@@ -175,6 +199,7 @@ def main():
     rows += check_screen(app)
     rows += check_banner(app)
     rows += check_locales(app, files)
+    rows += check_topic_labels(app, files)
     rows += check_ads(app, files)
     rows += check_build(app, args.skip_tests)
     failed = [r for r in rows if r[1] is False]

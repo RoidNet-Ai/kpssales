@@ -11,6 +11,45 @@ class TopicRule {
 
 const _general = 'Genel';
 
+/// Arabic labels for every topic name. Question stems, options and
+/// explanations stay Turkish on purpose (the exam is Turkish), but a topic
+/// name is a label on a screen and is read in the app language.
+const Map<String, String> topicNamesAr = {
+  'Genel': 'عام',
+  'Anayasa ve temel haklar': 'الدستور والحقوق الأساسية',
+  'Dil bilgisi': 'قواعد اللغة',
+  'Diziler ve sayı örüntüleri': 'المتتابعات والأنماط العددية',
+  'Geometri': 'الهندسة',
+  'Hız ve zaman problemleri': 'مسائل السرعة والزمن',
+  'Konum ve harita': 'الموقع والخريطة',
+  'Kurtuluş Savaşı ve inkılaplar': 'حرب الاستقلال والإصلاحات',
+  'Nüfus ve ekonomi': 'السكان والاقتصاد',
+  'Olasılık ve sayma': 'الاحتمال والعد',
+  'Oran ve orantı': 'النسبة والتناسب',
+  'Osmanlı Devleti': 'الدولة العثمانية',
+  'Paragraf': 'الفقرة',
+  'Paragraf ve anlam': 'الفقرة والمعنى',
+  'Sayılar ve denklemler': 'الأعداد والمعادلات',
+  'Sayısal mantık': 'المنطق العددي',
+  'Sözcük ve anlam': 'الكلمة والمعنى',
+  'Sıralama ve mantık': 'الترتيب والمنطق',
+  'Sıralama ve yerleşim': 'الترتيب والتوزيع',
+  'Yasama, yürütme, yargı': 'السلطات التشريعية والتنفيذية والقضائية',
+  'Yazım ve noktalama': 'الإملاء وعلامات الترقيم',
+  'Yer şekilleri ve akarsu-göl': 'التضاريس والأنهار والبحيرات',
+  'Yüzde, faiz ve kâr-zarar': 'النسبة المئوية والفائدة والربح والخسارة',
+  'Önermeler ve çıkarım': 'القضايا والاستدلال',
+  'İdare hukuku ve uluslararası kuruluşlar': 'القانون الإداري والمنظمات الدولية',
+  'İklim': 'المناخ',
+  'İslam öncesi ve Türk-İslam devletleri': 'دول ما قبل الإسلام والدول التركية الإسلامية',
+};
+
+/// The topic name to show for [name] in [localeCode]: Arabic gets the Arabic
+/// label, every other language keeps the Turkish one.
+String topicLabel(String name, String localeCode) =>
+    localeCode == 'ar' ? (topicNamesAr[name] ?? name) : name;
+
+
 const Map<String, List<TopicRule>> topicRules = {
   'matematik': _math,
   'ales_sayisal': _math,

@@ -56,9 +56,6 @@ class SettingsPage extends ConsumerWidget {
                         .read(progressProvider.notifier)
                         .setLocale(v.first),
                   ),
-                  const SizedBox(height: 8),
-                  Text(context.tr('langNote'),
-                      style: Theme.of(context).textTheme.bodySmall),
                 ],
               ),
             ),
