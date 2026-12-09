@@ -51,107 +51,113 @@ class HomePage extends ConsumerWidget {
           ),
         ],
       ),
-      bottomNavigationBar: const BannerAdBar(),
-      body: ListView(
-        padding: const EdgeInsets.all(16),
+      body: Column(
         children: [
-          Padding(
-            padding: const EdgeInsets.only(bottom: 12, left: 4, right: 4),
-            child: Text(
-              context.tr('homeGreeting'),
-              style: Theme.of(context).textTheme.titleLarge
-                  ?.copyWith(fontWeight: FontWeight.w800),
+          Expanded(
+            child: ListView(
+              padding: const EdgeInsets.all(16),
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 12, left: 4, right: 4),
+                  child: Text(
+                    context.tr('homeGreeting'),
+                    style: Theme.of(context).textTheme.titleLarge
+                        ?.copyWith(fontWeight: FontWeight.w800),
+                  ),
+                ),
+                _Hero(
+                  progress: progress,
+                  total: total,
+                  onContinue: () {
+                    final id = cats.any((c) => c.id == progress.lastCategory)
+                        ? progress.lastCategory
+                        : (cats.isNotEmpty ? cats.first.id : '');
+                    if (id.isEmpty) return;
+                    final c = cats.firstWhere((c) => c.id == id);
+                    final qs =
+                        ref.read(categoryQuestionsProvider(id)).value ??
+                        const <Question>[];
+                    if (qs.isEmpty) return;
+                    context.push(
+                      '/quiz',
+                      extra: QuizConfig(
+                        title: context.cat(c.id, c.title),
+                        questions: List.of(qs)..shuffle(),
+                        mode: QuizMode.practice,
+                        categoryId: c.id,
+                      ),
+                    );
+                  },
+                ),
+                if (readiness != null)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 8, left: 4),
+                    child: Text(
+                      '${context.tr('planReadiness')}: ${readiness.percent}%',
+                      key: const Key('home_readiness'),
+                      style: Theme.of(context).textTheme.bodySmall,
+                    ),
+                  ),
+                const SizedBox(height: 14),
+                Row(
+                  children: [
+                    Expanded(
+                      child: _QuickAction(
+                        icon: Icons.timer_outlined,
+                        tint: const Color(0xFF8D6E63),
+                        label: context.tr('homeQuickExam'),
+                        onTap: () => context.go('/exam'),
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: _QuickAction(
+                        icon: Icons.replay_outlined,
+                        tint: const Color(0xFFC0562F),
+                        label: progress.dueToday.isEmpty
+                            ? context.tr('homeQuickMissed')
+                            : '${context.tr('homeQuickMissed')} (${progress.dueToday.length})',
+                        onTap: () => context.go('/review'),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 8),
+                Row(
+                  children: [
+                    Expanded(
+                      child: _QuickAction(
+                        icon: Icons.event_note_outlined,
+                        tint: const Color(0xFFB7791F),
+                        label: context.tr('planTitle'),
+                        onTap: () => context.push('/plan'),
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: _QuickAction(
+                        icon: Icons.menu_book_outlined,
+                        tint: const Color(0xFF2E7D6B),
+                        label: context.tr('glossaryTitle'),
+                        onTap: () => context.push('/glossary'),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 20),
+                Text(
+                  context.tr('homeCategories'),
+                  style: Theme.of(context).textTheme.titleMedium,
+                ),
+                const SizedBox(height: 8),
+                for (final c in cats) ...[
+                  _CategoryTile(category: c, icons: _icons),
+                  const SizedBox(height: 8),
+                ],
+              ],
             ),
           ),
-          _Hero(
-            progress: progress,
-            total: total,
-            onContinue: () {
-              final id = cats.any((c) => c.id == progress.lastCategory)
-                  ? progress.lastCategory
-                  : (cats.isNotEmpty ? cats.first.id : '');
-              if (id.isEmpty) return;
-              final c = cats.firstWhere((c) => c.id == id);
-              final qs =
-                  ref.read(categoryQuestionsProvider(id)).value ??
-                  const <Question>[];
-              if (qs.isEmpty) return;
-              context.push(
-                '/quiz',
-                extra: QuizConfig(
-                  title: context.cat(c.id, c.title),
-                  questions: List.of(qs)..shuffle(),
-                  mode: QuizMode.practice,
-                  categoryId: c.id,
-                ),
-              );
-            },
-          ),
-          if (readiness != null)
-            Padding(
-              padding: const EdgeInsets.only(top: 8, left: 4),
-              child: Text(
-                '${context.tr('planReadiness')}: ${readiness.percent}%',
-                key: const Key('home_readiness'),
-                style: Theme.of(context).textTheme.bodySmall,
-              ),
-            ),
-          const SizedBox(height: 14),
-          Row(
-            children: [
-              Expanded(
-                child: _QuickAction(
-                  icon: Icons.timer_outlined,
-                  tint: const Color(0xFF8D6E63),
-                  label: context.tr('homeQuickExam'),
-                  onTap: () => context.go('/exam'),
-                ),
-              ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: _QuickAction(
-                  icon: Icons.replay_outlined,
-                  tint: const Color(0xFFC0562F),
-                  label: progress.dueToday.isEmpty
-                      ? context.tr('homeQuickMissed')
-                      : '${context.tr('homeQuickMissed')} (${progress.dueToday.length})',
-                  onTap: () => context.go('/review'),
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 8),
-          Row(
-            children: [
-              Expanded(
-                child: _QuickAction(
-                  icon: Icons.event_note_outlined,
-                  tint: const Color(0xFFB7791F),
-                  label: context.tr('planTitle'),
-                  onTap: () => context.push('/plan'),
-                ),
-              ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: _QuickAction(
-                  icon: Icons.menu_book_outlined,
-                  tint: const Color(0xFF2E7D6B),
-                  label: context.tr('glossaryTitle'),
-                  onTap: () => context.push('/glossary'),
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 20),
-          Text(
-            context.tr('homeCategories'),
-            style: Theme.of(context).textTheme.titleMedium,
-          ),
-          const SizedBox(height: 8),
-          for (final c in cats) ...[
-            _CategoryTile(category: c, icons: _icons),
-            const SizedBox(height: 8),
-          ],
+          const BannerAdBar(),
         ],
       ),
     );
@@ -220,7 +226,9 @@ class _Hero extends StatelessWidget {
     final frac = total == 0
         ? 0.0
         : (progress.answeredCount / total).clamp(0.0, 1.0);
-    final pct = progress.answeredCount > 0 ? (frac * 100).ceil().clamp(1, 100) : 0;
+    final pct = progress.answeredCount > 0
+        ? (frac * 100).ceil().clamp(1, 100)
+        : 0;
     final t = Theme.of(context).textTheme;
     return Container(
       padding: const EdgeInsets.all(20),
