@@ -246,15 +246,32 @@ def run(cmd, cwd):
     return p.returncode, (p.stdout or '') + (p.stderr or '')
 
 
+GOLDEN_TESTS = ('screenshot_test.dart', 'shots_test.dart', 'review_shots_test.dart')
+
+
 def check_build(app, skip):
+    """G7 analyze and the assertion tests. Golden-screenshot tests only render
+    store images and compare against files that are not in the repo, so they
+    are excluded here and stay a separate, deliberate command."""
     if skip:
         return [('G7', None, 'skipped (--skip-tests)')]
     rc_a, out_a = run('flutter analyze', app)
     ok_a = rc_a == 0 and 'No issues found' in out_a
-    rc_t, out_t = run('flutter test', app)
+    test_dir = os.path.join(app, 'test')
+    files = []
+    if os.path.isdir(test_dir):
+        for f in sorted(os.listdir(test_dir)):
+            if f.endswith('_test.dart') and f not in GOLDEN_TESTS:
+                files.append(os.path.join('test', f))
+    cmd = ('flutter test ' + ' '.join(files)) if files else 'flutter test'
+    rc_t, out_t = run(cmd, app)
     ok_t = rc_t == 0
     ok = ok_a and ok_t
-    detail = 'analyze=%s test=%s' % ('clean' if ok_a else 'FAILED', 'clean' if ok_t else 'FAILED')
+    detail = 'analyze=%s test=%s (%d files)' % (
+        'clean' if ok_a else 'FAILED', 'clean' if ok_t else 'FAILED', len(files))
+    if not ok:
+        tail = '\n'.join((out_a if not ok_a else out_t).strip().splitlines()[-12:])
+        detail += '\n' + tail
     return [('G7', ok, detail)]
 
 
