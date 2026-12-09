@@ -326,7 +326,8 @@ class _PlanCard extends StatelessWidget {
                   ),
                 ),
                 Padding(
-                  padding: const EdgeInsets.only(left: 12),
+                  // Directional so the price inset mirrors in Arabic.
+                  padding: const EdgeInsetsDirectional.only(start: 12),
                   child: Text(price,
                       style: Theme.of(context).textTheme.titleMedium),
                 ),

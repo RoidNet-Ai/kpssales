@@ -3,6 +3,8 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/ads/banner_ad_bar.dart';
+import '../../core/ads/fullscreen_ads.dart';
+import '../../core/config/free_tier.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -334,6 +336,19 @@ class _CategoryTile extends ConsumerWidget {
   final QuizCategory category;
   final Map<String, IconData> icons;
 
+  /// Ten more questions in this bank for the rest of the day, from an
+  /// explicit button tap. The reward is granted only when the SDK confirms it.
+  Future<void> _watchForTen(BuildContext context, int paid) async {
+    var earned = false;
+    final shown = await FullScreenAds.showRewarded(onEarned: () => earned = true);
+    if (!shown || !earned) return;
+    final granted = await BankUnlocks.grant(category.id, 10, paid);
+    if (!context.mounted || granted <= 0) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(context.tr('bankUnlockDone', {'n': '$granted'}))),
+    );
+  }
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final questions =
@@ -343,6 +358,12 @@ class _CategoryTile extends ConsumerWidget {
         .where((q) => progress.attempts.containsKey(q.id))
         .length;
     final empty = questions.isEmpty;
+    // The freemium model, stated in words on the first screen of every bank:
+    // how many questions are free, how many need Pro, and a rewarded button
+    // that opens ten more for the day. Before this the model only became
+    // visible once the free part was already used up.
+    final free = freeCountFor(questions.length);
+    final paid = questions.length - free;
 
     return Card(
       child: ListTile(
@@ -370,13 +391,55 @@ class _CategoryTile extends ConsumerWidget {
             Flexible(child: Text(context.cat(category.id, category.title))),
           ],
         ),
-        subtitle: Text(
-          empty
-              ? context.tr('comingSoon')
-              : context.tr('questionsCount', {'n': '${questions.length}'}) +
-                    (answered > 0
-                        ? '  ·  ${context.tr('doneSuffix', {'n': '$answered'})}'
-                        : ''),
+        subtitle: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              empty
+                  ? context.tr('comingSoon')
+                  : context.tr('questionsCount', {
+                          'n': '${questions.length}',
+                        }) +
+                        (answered > 0
+                            ? '  ·  ${context.tr('doneSuffix', {'n': '$answered'})}'
+                            : ''),
+            ),
+            if (!empty) ...[
+              const SizedBox(height: 4),
+              Row(
+                children: [
+                  Icon(
+                    Icons.lock_outline_rounded,
+                    size: 13,
+                    color: Theme.of(context).colorScheme.onSurfaceVariant,
+                  ),
+                  const SizedBox(width: 4),
+                  Flexible(
+                    child: Text(
+                      paid <= 0
+                          ? context.tr('bankFreePart', {'n': '$free'})
+                          : '${context.tr('bankFreePart', {'n': '$free'})} · '
+                              '${context.tr('bankPaidPart', {'n': '$paid'})}',
+                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                            color: Theme.of(context).colorScheme.onSurfaceVariant,
+                          ),
+                    ),
+                  ),
+                ],
+              ),
+              if (paid > 0)
+                TextButton.icon(
+                  onPressed: () => _watchForTen(context, paid),
+                  icon: const Icon(Icons.ondemand_video_rounded, size: 16),
+                  label: Text(context.tr('watchAdBonus')),
+                  style: TextButton.styleFrom(
+                    padding: EdgeInsets.zero,
+                    visualDensity: VisualDensity.compact,
+                    tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                  ),
+                ),
+            ],
+          ],
         ),
         trailing: empty
             ? null
