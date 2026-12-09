@@ -32,15 +32,6 @@ def lib_files(app):
     return list(walk(os.path.join(app, 'lib')))
 
 
-def find_locale_tables(files):
-    out = {}
-    for p in files:
-        t = read(p)
-        if re.search(r"'ar'\s*:\s*\{", t) and re.search(r"'tr'\s*:\s*\{", t):
-            out[p] = t
-    return out
-
-
 def table_block(text, code):
     m = re.search(r"'%s'\s*:\s*\{" % code, text)
     if not m:
@@ -107,7 +98,9 @@ def check_banner(app):
             bad.append('%s falls back to a reserved height' % os.path.relpath(p, app))
     if bad:
         return [('G4', False, '; '.join(bad))]
-    return [('G4', True, 'banner takes no height with no ad (%s)' % ', '.join(os.path.relpath(p, app) for p in files))]
+    # Honest scope: catches a reserved-height constant and a fallback to one.
+    # A widget that reserves space another way would pass this rule.
+    return [('G4', True, 'no reserved-height constant or fallback (%s); pattern check only, fixed height or padding elsewhere is not caught' % ', '.join(os.path.relpath(p, app) for p in files))]
 
 
 LANG_NAMES = {'العربية', 'Türkçe', 'English', 'Türkçe (Türkiye)'}
@@ -290,7 +283,12 @@ def main():
     rows += check_topic_labels(app, files)
     rows += check_ads(app, files)
     rows += check_build(app, args.skip_tests)
+    REQUIRED = {'G1', 'G2', 'G3', 'G4', 'G6'}
+    for i, (rid, ok, detail) in enumerate(rows):
+        if ok is None and rid in REQUIRED:
+            rows[i] = (rid, False, 'required check skipped: ' + detail)
     failed = [r for r in rows if r[1] is False]
+    skipped = [r for r in rows if r[1] is None]
     if args.json:
         print(json.dumps({'app': os.path.basename(app), 'passed': len(rows) - len(failed),
                           'failed': len(failed),
@@ -300,7 +298,8 @@ def main():
         for rid, ok, detail in rows:
             label = 'SKIP' if ok is None else ('PASS' if ok else 'FAIL')
             print('%-4s %-3s %s' % (label, rid, detail))
-        print('%d/%d passed' % (len(rows) - len(failed), len(rows)))
+        print('%d/%d passed, %d failed, %d skipped' % (
+            len(rows) - len(failed) - len(skipped), len(rows), len(failed), len(skipped)))
     return 1 if failed else 0
 
 
