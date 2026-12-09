@@ -42,7 +42,7 @@ class HomePage extends ConsumerWidget {
           ),
           IconButton(
             icon: const Icon(Icons.style_outlined),
-            tooltip: 'Bilgi kartları',
+            tooltip: context.tr('flashcardsTitle'),
             onPressed: () => context.push('/flashcards'),
           ),
           IconButton(

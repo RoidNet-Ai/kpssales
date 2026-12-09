@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/question_repository.dart';
+import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 
@@ -93,7 +94,7 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
     final all = ref.watch(allQuestionsProvider);
     final cats = ref.watch(categoriesProvider).value ?? const <QuizCategory>[];
     return Scaffold(
-      appBar: AppBar(title: const Text('Bilgi kartları')),
+      appBar: AppBar(title: Text(context.tr('flashcardsTitle'))),
       body: all.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error: (e, _) => Center(child: Text('$e')),
@@ -156,7 +157,7 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
               const SizedBox(height: 16),
               FilledButton(
                 onPressed: () => setState(() => _build(qs)),
-                child: const Text('Yeni tur'),
+                child: Text(context.tr('flashcardsNewRound')),
               ),
             ],
           ),
@@ -214,14 +215,14 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
                 Expanded(
                   child: OutlinedButton(
                     onPressed: () => _rate(false),
-                    child: const Text('Tekrar'),
+                    child: Text(context.tr('flashcardsAgain')),
                   ),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
                   child: FilledButton(
                     onPressed: () => _rate(true),
-                    child: const Text('Biliyordum'),
+                    child: Text(context.tr('flashcardsKnew')),
                   ),
                 ),
               ],
@@ -229,7 +230,7 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
           else
             FilledButton(
               onPressed: () => setState(() => _flipped = true),
-              child: const Text('Cevabı göster'),
+              child: Text(context.tr('flashcardsShowAnswer')),
             ),
         ],
       ),

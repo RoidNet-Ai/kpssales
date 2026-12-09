@@ -190,6 +190,11 @@ class Strings {
 
       // Practice
       'practiceTitle': 'Konular',
+      'flashcardsTitle': 'Bilgi kartları',
+      'flashcardsNewRound': 'Yeni tur',
+      'flashcardsAgain': 'Tekrar',
+      'flashcardsKnew': 'Biliyordum',
+      'flashcardsShowAnswer': 'Cevabı göster',
       'smartModes': 'Hızlı çalışma',
       'smartRandom': 'Karışık 20 soru',
       'smartRandomSub': 'Tüm konulardan karışık sorular',
@@ -475,6 +480,11 @@ class Strings {
       'notesTitle': 'ملخص الموضوع',
       'notesOpen': 'افتح ملخص الموضوع',
       'practiceTitle': 'المواضيع',
+      'flashcardsTitle': 'بطاقات المعرفة',
+      'flashcardsNewRound': 'جولة جديدة',
+      'flashcardsAgain': 'مرة أخرى',
+      'flashcardsKnew': 'كنت أعرفها',
+      'flashcardsShowAnswer': 'أظهر الجواب',
       'smartModes': 'دراسة سريعة',
       'smartRandom': '20 سؤالًا عشوائيًا',
       'smartRandomSub': 'أسئلة مختلطة من كل المواضيع',
