@@ -8,6 +8,8 @@ import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/config/app_config.dart';
+import '../../core/config/free_tier.dart';
+import '../../core/billing/billing.dart';
 import '../quiz/session.dart';
 
 /// Category list with per-category mode choice (all / unseen / missed).
@@ -27,6 +29,7 @@ class PracticePage extends ConsumerWidget {
               children: [
                 const _SmartModes(),
                 const SizedBox(height: 8),
+                _FreeSummary(cats: cats),
                 for (final c in cats) _PracticeTile(category: c),
               ],
             ),
@@ -113,11 +116,20 @@ class _PracticeTile extends ConsumerWidget {
     return Card(
       child: ExpansionTile(
         title: Text(context.cat(category.id, category.title)),
-        subtitle: Text(context.tr('practiceProgress', {
-          'total': '${questions.length}',
-          'done': '$answered',
-          'missed': '${missed.length}'
-        })),
+        subtitle: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(context.tr('practiceProgress', {
+              'total': '${questions.length}',
+              'done': '$answered',
+              'missed': '${missed.length}'
+            })),
+            if (ref.watch(billingProvider).gating) ...[
+              const SizedBox(height: 4),
+              _BankFreeLine(count: questions.length),
+            ],
+          ],
+        ),
         childrenPadding:
             const EdgeInsets.only(left: 16, right: 16, bottom: 12),
         children: [
@@ -267,6 +279,79 @@ class _SmartModes extends ConsumerWidget {
                 timeLimitSec: 30 * AppConfig.examTimePerQuestionSec)),
         const SizedBox(height: 16),
       ],
+    );
+  }
+}
+
+/// How many questions of this bank stay free and how many need Pro. The lock
+/// marker is what tells a free user where the boundary is before they hit it.
+class _BankFreeLine extends StatelessWidget {
+  const _BankFreeLine({required this.count});
+  final int count;
+
+  @override
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    final free = freeCountFor(count);
+    final paid = count - free;
+    return Row(
+      children: [
+        Icon(Icons.lock_outline_rounded, size: 14, color: cs.onSurfaceVariant),
+        const SizedBox(width: 4),
+        Expanded(
+          child: Text(
+            paid <= 0
+                ? context.tr('bankFreePart', {'n': '$free'})
+                : '${context.tr('bankFreePart', {'n': '$free'})} · '
+                    '${context.tr('bankPaidPart', {'n': '$paid'})}',
+            style: Theme.of(context)
+                .textTheme
+                .bodySmall
+                ?.copyWith(color: cs.onSurfaceVariant),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// One line above the bank list: the whole free allowance and the whole paid
+/// part, so the boundary is visible before the first question is opened.
+class _FreeSummary extends ConsumerWidget {
+  const _FreeSummary({required this.cats});
+  final List<QuizCategory> cats;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    if (!ref.watch(billingProvider).gating) return const SizedBox.shrink();
+    var free = 0;
+    var paid = 0;
+    for (final c in cats) {
+      final n =
+          (ref.watch(categoryQuestionsProvider(c.id)).value ?? const []).length;
+      final f = freeCountFor(n);
+      free += f;
+      paid += n - f;
+    }
+    if (free == 0 && paid == 0) return const SizedBox.shrink();
+    final cs = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Row(
+        children: [
+          Icon(Icons.lock_open_rounded, size: 16, color: cs.primary),
+          const SizedBox(width: 6),
+          Expanded(
+            child: Text(
+              context.tr('practiceFreeLine', {'free': '$free', 'paid': '$paid'}),
+              style: Theme.of(context)
+                  .textTheme
+                  .bodySmall
+                  ?.copyWith(color: cs.onSurfaceVariant),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
