@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
+import '../../core/l10n/num_format.dart';
 import '../../core/l10n/explanation_text.dart';
 import '../../core/theme/app_theme.dart';
 import '../paywall/paywall_page.dart';
@@ -27,9 +28,10 @@ class ResultsPage extends ConsumerWidget {
     final wrong = outcome.missedIndexes.length;
     final blank = total - correct - wrong;
     final net = correct - wrong / 4;
-    final netText = net == net.roundToDouble()
-        ? net.toStringAsFixed(0)
-        : net.toStringAsFixed(2).replaceAll('.', ',');
+    // A comma was being written unconditionally here, so an English reader
+    // saw "13,00" in an app that writes points everywhere else.
+    final netText =
+        formatNet(Localizations.localeOf(context).languageCode, net);
     final isExam = outcome.config.mode == QuizMode.exam;
 
     return Scaffold(
