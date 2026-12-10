@@ -393,7 +393,6 @@ class Strings {
       'langSystem': 'Sistem',
       'langTr': 'Türkçe',
       'langAr': 'العربية',
-      'langNote': 'Arapça arayüz ana dili Arapça olan biri tarafından gözden geçirilmedi. Sorular, açıklamalar ve konu adları Türkçe kalır.',
     },
     'ar': {
       'adLabel': 'إعلان',
@@ -660,7 +659,6 @@ class Strings {
       'langSystem': 'النظام',
       'langTr': 'Türkçe',
       'langAr': 'العربية',
-      'langNote': 'الواجهة العربية لم تُراجع من متحدث أصلي. الأسئلة وشروحها وأسماء المواضيع تبقى بالتركية.',
     },
   };
 }
