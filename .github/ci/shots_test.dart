@@ -184,6 +184,33 @@ Offset? ctaButton(WidgetTester t) {
   return best;
 }
 
+// An answer option: each one is an InkWell inside a choice tile, so the topmost
+// one below the question is the first option.
+Offset? firstOption(WidgetTester t) {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  Offset? best;
+  for (final e in find.byType(InkWell).evaluate()) {
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (c.dy < size.height * 0.3 || c.dy > size.height * 0.95) continue;
+      if (best == null || c.dy < best.dy) best = c;
+    } catch (_) {}
+  }
+  return best;
+}
+
+// The check button under the options: a FilledButton pinned to the bottom.
+Offset? bottomButton(WidgetTester t) {
+  Offset? best;
+  for (final e in find.byType(FilledButton).evaluate()) {
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (best == null || c.dy > best.dy) best = c;
+    } catch (_) {}
+  }
+  return best;
+}
+
 void main() {
   final b = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('store shots', (t) async {
@@ -384,6 +411,25 @@ void main() {
         await t.tapAt(cta);
         await pumpFor(t, 3000);
         await shotScreen('cta');
+      }
+    }
+    if (n < 9) {
+      // The question answered: the app colours the right option, marks the picked
+      // one and opens its explanation card. A question nobody answered is a
+      // different screen, so answering is part of the step.
+      final opt = firstOption(t);
+      if (opt == null) {
+        debugPrint('NOTE answer: no question on screen to answer');
+      } else {
+        debugPrint('STEP answer');
+        await t.tapAt(opt);
+        await pumpFor(t, 1200);
+        final check = bottomButton(t);
+        if (check != null) {
+          await t.tapAt(check);
+          await pumpFor(t, 1800);
+        }
+        await shotScreen('answer');
       }
     }
     if (n < 9) {
