@@ -713,8 +713,8 @@ packages:
     dependency: "direct dev"
     description:
       path: "tool/qa_guards"
-      ref: main
-      resolved-ref: dc047b72692290ef055742769118ec4410f62460
+      ref: "0a185152a47dce4fd57d251a350ac6589fbc5c81"
+      resolved-ref: "0a185152a47dce4fd57d251a350ac6589fbc5c81"
       url: "https://github.com/RoidNet-Ai/ykstytdeneme.git"
     source: git
     version: "1.0.0"

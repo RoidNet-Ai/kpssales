@@ -90,6 +90,10 @@ class Strings {
   /// Keys of the Turkish table, for the full-table test.
   static Set<String> get trKeys => _table['tr']!.keys.toSet();
 
+  /// The whole table, for the test that proves every locale carries every
+  /// key. Read-only and test-facing; nothing in the app reads it.
+  static Map<String, Map<String, String>> get debugTables => _table;
+
   static const Map<String, Map<String, String>> _table = {
     'tr': {
       'adLabel': 'Reklam',
