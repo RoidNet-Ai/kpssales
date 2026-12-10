@@ -2,6 +2,11 @@
 //   flutter test test/screenshot_test.dart --update-goldens
 // Goldens land in test/screenshots/*.png and are uploaded by CI.
 // NOT part of the default test run (goldens are generated, not compared).
+// The tag is what makes `flutter test --exclude-tags screenshots` skip it, so
+// CI never compares against goldens that are not in git.
+
+@Tags(['screenshots'])
+library;
 
 import 'dart:convert';
 import 'dart:io';
