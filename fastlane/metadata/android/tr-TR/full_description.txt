@@ -9,7 +9,7 @@ Konular: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, ALES Sayısal ve 
 - İnternet olmadan çalışır, hesap yok
 - İsteğe bağlı: günde +10 ek cevap için kısa bir reklam izle
 
-Ücretsiz: günde 25 alıştırma cevabı ve günde 1 tam deneme, reklamlarla. Pro: sınırsız alıştırma ve deneme, tüm reklamlar kaldırılır.
+Ücretsiz: her bankanın %35'i (en fazla 100 soru), günde 25 alıştırma cevabı ve günde 1 tam deneme, reklamlarla. Pro: sınırsız alıştırma ve deneme, tüm reklamlar kaldırılır.
 
 Uygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.
 
