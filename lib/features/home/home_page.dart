@@ -331,10 +331,37 @@ class _Hero extends StatelessWidget {
   }
 }
 
-class _CategoryTile extends ConsumerWidget {
+class _CategoryTile extends ConsumerStatefulWidget {
   const _CategoryTile({required this.category, required this.icons});
   final QuizCategory category;
   final Map<String, IconData> icons;
+
+  @override
+  ConsumerState<_CategoryTile> createState() => _CategoryTileState();
+}
+
+class _CategoryTileState extends ConsumerState<_CategoryTile> {
+  /// Videos still worth offering today for this bank. Zero hides the entry, so
+  /// no ad ever plays for zero questions.
+  int _videosLeft = BankUnlocks.kAdGrantsPerBankPerDay;
+  int _unlocked = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadVideos();
+  }
+
+  Future<void> _loadVideos() async {
+    final v = await BankUnlocks.grantsLeft(widget.category.id);
+    final u = await BankUnlocks.of(widget.category.id);
+    if (mounted) {
+      setState(() {
+        _videosLeft = v;
+        _unlocked = u;
+      });
+    }
+  }
 
   /// Ten more questions in this bank for the rest of the day, from an
   /// explicit button tap. The reward is granted only when the SDK confirms it.
@@ -342,7 +369,8 @@ class _CategoryTile extends ConsumerWidget {
     var earned = false;
     final shown = await FullScreenAds.showRewarded(onEarned: () => earned = true);
     if (!shown || !earned) return;
-    final granted = await BankUnlocks.grant(category.id, 10, paid);
+    final granted = await BankUnlocks.grant(widget.category.id, 10, paid);
+    await _loadVideos();
     if (!context.mounted || granted <= 0) return;
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(content: Text(context.tr('bankUnlockDone', {'n': '$granted'}))),
@@ -350,9 +378,9 @@ class _CategoryTile extends ConsumerWidget {
   }
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
     final questions =
-        ref.watch(categoryQuestionsProvider(category.id)).value ?? const [];
+        ref.watch(categoryQuestionsProvider(widget.category.id)).value ?? const [];
     final progress = ref.watch(progressProvider);
     final answered = questions
         .where((q) => progress.attempts.containsKey(q.id))
@@ -380,7 +408,7 @@ class _CategoryTile extends ConsumerWidget {
             borderRadius: BorderRadius.circular(14),
           ),
           child: Icon(
-            icons[category.icon] ?? Icons.school,
+            widget.icons[widget.category.icon] ?? Icons.school,
             color: empty
                 ? Theme.of(context).disabledColor
                 : Theme.of(context).colorScheme.primary,
@@ -388,7 +416,7 @@ class _CategoryTile extends ConsumerWidget {
         ),
         title: Row(
           children: [
-            Flexible(child: Text(context.cat(category.id, category.title))),
+            Flexible(child: Text(context.cat(widget.category.id, widget.category.title))),
           ],
         ),
         subtitle: Column(
@@ -427,7 +455,9 @@ class _CategoryTile extends ConsumerWidget {
                   ),
                 ],
               ),
-              if (paid > 0)
+              if (paid > 0 &&
+                  _videosLeft > 0 &&
+                  BankUnlocks.roomFor(paid, _unlocked) > 0)
                 TextButton.icon(
                   onPressed: () => _watchForTen(context, paid),
                   icon: const Icon(Icons.ondemand_video_rounded, size: 16),
@@ -451,14 +481,14 @@ class _CategoryTile extends ConsumerWidget {
             : () {
                 ref
                     .read(progressProvider.notifier)
-                    .setLastCategory(category.id);
+                    .setLastCategory(widget.category.id);
                 context.push(
                   '/quiz',
                   extra: QuizConfig(
-                    title: context.cat(category.id, category.title),
+                    title: context.cat(widget.category.id, widget.category.title),
                     questions: List.of(questions)..shuffle(),
                     mode: QuizMode.practice,
-                    categoryId: category.id,
+                    categoryId: widget.category.id,
                   ),
                 );
               },
