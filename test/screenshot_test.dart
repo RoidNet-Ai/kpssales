@@ -11,6 +11,7 @@ library;
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:kpssales/core/l10n/strings.dart';
 import 'package:kpssales/features/exam/exam_page.dart';
 import 'package:kpssales/features/home/home_page.dart';
 import 'package:kpssales/features/quiz/quiz_page.dart';
@@ -27,6 +28,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+const _lang = String.fromEnvironment('SHOT_LANG', defaultValue: 'tr');
+final _dir = _lang == 'tr' ? 'screenshots' : 'screenshots/$_lang';
 
 Future<void> _loadFonts() async {
   // Fonts bundled with the Flutter SDK, so renders are valid offline.
@@ -72,7 +76,7 @@ Future<void> _pumpScreen(
         // These are the Turkish store screenshots. The test platform reports an
         // English locale, which is now a real app language, so the locale is
         // pinned here rather than left to the host machine.
-        locale: const Locale('tr'),
+        locale: Locale(_lang),
         supportedLocales: const [Locale('tr'), Locale('ar'), Locale('en')],
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
         home: child,
@@ -96,7 +100,7 @@ Future<void> _snap(
   await _pumpScreen(tester, child, prefs, brightness: brightness);
   await expectLater(
     find.byType(MaterialApp),
-    matchesGoldenFile('screenshots/$name.png'),
+    matchesGoldenFile('$_dir/$name.png'),
   );
 }
 
@@ -166,7 +170,7 @@ void main() {
     await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
-      matchesGoldenFile('screenshots/02_quiz_answered.png'),
+      matchesGoldenFile('$_dir/02_quiz_answered.png'),
     );
 
     // Second quiz: a Tarih question answered wrong (explanation + source).
@@ -188,7 +192,7 @@ void main() {
     await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
-      matchesGoldenFile('screenshots/03_explanation.png'),
+      matchesGoldenFile('$_dir/03_explanation.png'),
     );
 
     await _snap(tester, const ExamPage(), prefs, '04_exam');
@@ -196,11 +200,11 @@ void main() {
     await _snap(tester, const PracticePage(), prefs, '06_practice');
     // Review tab: show the populated error notebook, not the empty today tab.
     await _pumpScreen(tester, const ReviewPage(), prefs);
-    await tester.tap(find.textContaining('Hata defteri'));
+    await tester.tap(find.textContaining(Strings(_lang).t('reviewMissed')));
     await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
-      matchesGoldenFile('screenshots/07_review.png'),
+      matchesGoldenFile('$_dir/07_review.png'),
     );
 
     // Search with a real query so results lead the frame.
@@ -211,7 +215,7 @@ void main() {
     await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
-      matchesGoldenFile('screenshots/09_search.png'),
+      matchesGoldenFile('$_dir/09_search.png'),
     );
 
     await _snap(tester, const HomePage(), prefs, '10_home_dark',
