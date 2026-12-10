@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:roidnet_qa_guards/turkish_text.dart';
 
 /// The interface reads its words from the table in lib/core/l10n/strings.dart.
 ///
@@ -12,25 +13,16 @@ const _exempt = <String, String>{
       'the subject and topic names label Turkish exam content, Turkish by design',
   'lib/core/models/question.dart':
       'the source reference is Turkish and the option pattern matches Turkish answer text',
+  'lib/core/config/app_config.dart':
+      "the app's own name is a proper name, the same in every language",
 };
 
-final _turkishLetter = RegExp(r'[çğıöşüÇĞİÖŞÜ]');
-final _literal = RegExp(r"""(['"])((?:\\.|(?!\1).){2,})\1""");
-
-List<(int, String)> turkishLiterals(String source) {
-  final out = <(int, String)>[];
-  final lines = source.split('\n');
-  for (var i = 0; i < lines.length; i++) {
-    final t = lines[i].trimLeft();
-    if (t.startsWith('//')) continue;
-    for (final m in _literal.allMatches(lines[i])) {
-      final text = m.group(2)!;
-      if (text.startsWith('package:') || text.startsWith('assets/')) continue;
-      if (_turkishLetter.hasMatch(text)) out.add((i + 1, text));
-    }
-  }
-  return out;
-}
+/// What counts as Turkish lives in one shared place, roidnet_qa_guards, so this
+/// guard and ykstytdeneme's cannot drift apart on it. It skips keys, storage
+/// keys, map keys and imports, and it bites on Turkish letters and on the
+/// Turkish chrome words that carry none.
+List<(int, String)> turkishLiterals(String source) =>
+    turkishLiteralsIn(source);
 
 void main() {
   test('no Turkish literal in the app outside the table', () {
@@ -49,9 +41,12 @@ void main() {
             '${offenders.join('\n')}');
   });
 
-  test('the exempt set is exactly the two content files, each with a reason', () {
-    expect(_exempt.keys.toSet(),
-        {'lib/core/data/topics.dart', 'lib/core/models/question.dart'});
+  test('the exempt set is exactly the pinned files, each with a reason', () {
+    expect(_exempt.keys.toSet(), {
+      'lib/core/data/topics.dart',
+      'lib/core/models/question.dart',
+      'lib/core/config/app_config.dart',
+    });
     for (final e in _exempt.entries) {
       expect(File(e.key).existsSync(), isTrue, reason: '${e.key} is exempt but gone');
       expect(e.value.trim(), isNotEmpty, reason: '${e.key} has no reason');
@@ -60,6 +55,10 @@ void main() {
 
   test('the guard sees a Turkish literal in a widget', () {
     expect(turkishLiterals("Text('Ayarları kaydet'),"), isNotEmpty);
+    expect(turkishLiterals("Text('Kaydet'),"), isNotEmpty,
+        reason: 'a Turkish word with no Turkish letter is still Turkish');
+    expect(turkishLiterals("Text('Cevap'),"), isNotEmpty);
     expect(turkishLiterals("Text(context.tr('settingsTitle')),"), isEmpty);
+    expect(turkishLiterals("Text('Save the settings'),"), isEmpty);
   });
 }

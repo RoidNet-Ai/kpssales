@@ -13,7 +13,10 @@ class ResultsPage extends ConsumerWidget {
   const ResultsPage({super.key, required this.outcome});
   final QuizOutcome outcome;
 
-  String _fmt(int sec) => '${sec ~/ 60} dk ${sec % 60} sn';
+  String _fmt(BuildContext context, int sec) => context.tr('resultsDuration', {
+        'm': '${sec ~/ 60}',
+        's': '${sec % 60}',
+      });
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -72,7 +75,7 @@ class ResultsPage extends ConsumerWidget {
                       'b': '$blank'
                     })),
                   ],
-                  Text(context.tr('resultsTime', {'time': _fmt(outcome.secondsUsed)})),
+                  Text(context.tr('resultsTime', {'time': _fmt(context, outcome.secondsUsed)})),
                   const SizedBox(height: 12),
                   LinearProgressIndicator(
                     value: total == 0 ? 0 : correct / total,
