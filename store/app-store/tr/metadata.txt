@@ -2,5 +2,5 @@ Name: KPSS ALES Deneme ve Soru 2027
 Subtitle: Konu testi, hata defteri
 Promotional text: Özgün sorular, süreli denemeler ve aralıklı tekrar ile düzenli çalış.
 Keywords: soru bankası,genel yetenek,genel kültür,tarih,coğrafya,vatandaşlık,matematik,türkçe,sınav
-Description: (full_description.txt ile aynı; fiyat veya abonelik ifadesi içermez)
+Description: (full_description.txt ile aynı; fiyat veya abonelik ifadesi içermez; ücretsiz bölüm: her bankanın %35'i, en fazla 100 soru)
 Support: info@roidnet.com
