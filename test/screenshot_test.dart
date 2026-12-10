@@ -64,6 +64,12 @@ Future<void> _pumpScreen(
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         theme: AppTheme.build(brightness),
+        // These are the Turkish store screenshots. The test platform reports an
+        // English locale, which is now a real app language, so the locale is
+        // pinned here rather than left to the host machine.
+        locale: const Locale('tr'),
+        supportedLocales: const [Locale('tr'), Locale('ar'), Locale('en')],
+        localizationsDelegates: GlobalMaterialLocalizations.delegates,
         home: child,
       ),
     ),

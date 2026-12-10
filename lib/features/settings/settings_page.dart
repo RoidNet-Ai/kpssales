@@ -50,6 +50,8 @@ class SettingsPage extends ConsumerWidget {
                           value: 'tr', label: Text(context.tr('langTr'))),
                       ButtonSegment(
                           value: 'ar', label: Text(context.tr('langAr'))),
+                      ButtonSegment(
+                          value: 'en', label: Text(context.tr('langEn'))),
                     ],
                     selected: {ref.watch(progressProvider).localeCode},
                     onSelectionChanged: (v) => ref

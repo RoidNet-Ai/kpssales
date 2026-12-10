@@ -149,9 +149,14 @@ class KpssAlesApp extends ConsumerWidget {
       darkTheme: AppTheme.build(Brightness.dark),
       themeMode: mode,
       locale: progress.localeCode == 'system' ? null : Locale(progress.localeCode),
-      supportedLocales: const [Locale('tr'), Locale('ar')],
-      localeResolutionCallback: (device, supported) =>
-          device?.languageCode == 'ar' ? const Locale('ar') : const Locale('tr'),
+      supportedLocales: const [Locale('tr'), Locale('ar'), Locale('en')],
+      // System language: Arabic and English when the phone asks for them, and
+      // Turkish for everything else, which is the language the content is in.
+      localeResolutionCallback: (device, supported) => switch (device?.languageCode) {
+        'ar' => const Locale('ar'),
+        'en' => const Locale('en'),
+        _ => const Locale('tr'),
+      },
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
     );
   }

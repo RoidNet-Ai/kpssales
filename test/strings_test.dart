@@ -44,9 +44,31 @@ void localeFallbackTest() {
     }
   });
 
+  test('English table covers every Turkish key with the same placeholders', () {
+    final en = Strings('en');
+    final tr = Strings('tr');
+    // Names and brand tokens are the same words in both languages; everything
+    // else being identical would mean English was never written.
+    const sameInBoth = {
+      // Names and brand tokens, the same words in every language.
+      'appName', 'exam_lisans', 'exam_onlisans', 'exam_ortaogretim', 'exam_ales',
+      'contactWhatsapp', 'pwColPro', 'langTr', 'langAr', 'resultsNet',
+    };
+    final ph = RegExp(r'\{[a-z]+\}');
+    for (final k in Strings.trKeys) {
+      expect(en.t(k).trim(), isNotEmpty, reason: k);
+      if (!sameInBoth.contains(k)) {
+        expect(en.t(k), isNot(tr.t(k)), reason: 'en still Turkish: $k');
+      }
+      expect(ph.allMatches(en.t(k)).map((m) => m.group(0)).toSet(),
+          ph.allMatches(tr.t(k)).map((m) => m.group(0)).toSet(),
+          reason: 'placeholders differ: $k');
+    }
+  });
+
   test('unknown locale codes fall back to Turkish, never to raw keys', () {
     final tr = Strings('tr');
-    for (final code in ['en', 'de', '']) {
+    for (final code in ['de', 'fr', '']) {
       final s = Strings(code);
       for (final k in Strings.trKeys) {
         expect(s.t(k), tr.t(k), reason: '$code/$k');
