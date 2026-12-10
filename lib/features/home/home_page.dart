@@ -467,6 +467,18 @@ class _CategoryTileState extends ConsumerState<_CategoryTile> {
                     visualDensity: VisualDensity.compact,
                     tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                   ),
+                )
+              // The button used to vanish here, which reads as a broken screen.
+              // Say the day's unlocks are used up instead.
+              else if (paid > 0)
+                Padding(
+                  padding: const EdgeInsets.only(top: 4),
+                  child: Text(
+                    context.tr('bankUnlockSpent'),
+                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                          color: Theme.of(context).colorScheme.onSurfaceVariant,
+                        ),
+                  ),
                 ),
             ],
           ],
