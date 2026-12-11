@@ -3456,7 +3456,7 @@
     "Adalet Bakanlığı Müsteşarı"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Adalet Bakanlığı Müsteşarı.",
+   "explanation": "Kurulun tabii üyesi Adalet Bakanlığı Müsteşarıdır; Adalet Bakanı ise Kurulun başkanıdır. İki makam ayrıdır ve ikisi de atamayla gelir, seçimle değil - Yargıtay, Danıştay ve Başsavcı bu Kurulda tabii üyelik taşımaz.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
   },
   {
@@ -3470,7 +3470,7 @@
     "Bir yıl"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Dört yıl.",
+   "explanation": "Dört yıl. Anayasa m. 159 Kurul üyelerinin süresini dört yıl olarak belirler; iki ve sekiz yıllık seçenekler başka kurulların ya da eski düzenlemelerin süreleridir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
   },
   {
@@ -3484,7 +3484,7 @@
     "Bir kez daha seçilebilirler"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Bir kez daha seçilebilirler.",
+   "explanation": "Süresi biten Kurul üyesi bir kez daha seçilebilir. Sınır ikidir: yeniden seçilme bir kez tanınır, üç ve daha fazla dönem m. 159'un koyduğu sınırı aşar.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
   },
   {
@@ -3498,7 +3498,7 @@
     "Altmış gün"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Otuz gün.",
+   "explanation": "Seçim, üyelerin görev süresinin dolmasından önceki otuz gün içinde yapılır. Sürenin öne alınması Kurulun boş üyeyle çalışmaması içindir; doksan ve altmış günlük süreler maddeye eklenmiştir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
   },
   {
@@ -3512,7 +3512,7 @@
     "Danıştay"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "explanation": "Cumhurbaşkanı. m. 159, adli yargıdan üç ve idari yargıdan bir hâkim ve savcı olmak üzere dört üyeyi Cumhurbaşkanının seçmesini öngörür. Yargıtay ve Danıştay kendi üyelerini bu dörtlüğe göndermez.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
   },
   {
@@ -3526,7 +3526,7 @@
     "Anayasa Mahkemesi"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Yargıtay.",
+   "explanation": "Yargıtay. Üç üye, Yargıtay Genel Kurulunun kendi üyeleri arasından göstereceği adaylar içinden TBMM tarafından seçilir; Sayıştay, Uyuşmazlık Mahkemesi ve Askerî Yargıtay bu kontenjanda yoktur.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
   },
   {
@@ -3540,7 +3540,7 @@
     "Sayıştay"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Danıştay.",
+   "explanation": "Danıştay. İdari yargının Kuruldaki temsili bir üyeyle sınırlıdır ve o üye Danıştay Genel Kurulunun göstereceği adaylar arasından TBMM'de seçilir. Yargıtay'ın üç üyesi vardır, Danıştay'ın bir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
   },
   {
@@ -3554,7 +3554,7 @@
     "Doktorlar"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 159 metnine göre doğru cevap: Avukatlar.",
+   "explanation": "Avukatlar. m. 159, TBMM'nin seçeceği üç üyeyi hukuk, iktisat ve siyasal bilgiler dallarında görev yapan öğretim üyeleri ile avukatlar arasından seçtirir; noter, mühendis ve mali müşavir bu havuzda sayılmaz.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 159)"
   },
   {
@@ -3568,7 +3568,7 @@
     "Barış zamanında her suç için"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 142 metnine göre doğru cevap: Savaş hâlinde, asker kişilerin görevleriyle ilgili suçları için.",
+   "explanation": "Askerî mahkemeler disiplin mahkemeleri dışında yalnızca savaş hâlinde kurulabilir ve yalnızca asker kişilerin görevleriyle ilgili suçlarına bakar (m. 142). Barış zamanında asker kişilerin sivil suçları da adli yargıya gider.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 142)"
   },
   {
@@ -3582,7 +3582,7 @@
     "Onbir"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 146 metnine göre doğru cevap: Onbeş.",
+   "explanation": "Onbeş üye. Anayasa m. 146 Anayasa Mahkemesinin onbeş üyeden kurulacağını yazar; onyedi 2017 öncesi sayıdır, onbir ve yirmi ise hiçbir metinde bu kurulun sayısı olmamıştır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 146)"
   },
   {
@@ -3596,7 +3596,7 @@
     "Onbirden dokuza"
    ],
    "answer": 1,
-   "explanation": "Anayasa m. 146 metnine göre doğru cevap: Onyediden onbeşe.",
+   "explanation": "Onyediden onbeşe. 6771 sayılı Kanun Anayasa Mahkemesinin üye sayısını on yediye değil on beşe indirmiştir; seçeneklerin çoğu sayıları ters çevirerek kurulmuş tuzaklardır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 146)"
   },
   {
@@ -3610,7 +3610,7 @@
     "Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 146 metnine göre doğru cevap: Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi.",
+   "explanation": "Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesinin gösterdiği üyelikler kaldırıldı. Bu iki mahkeme 2017 değişikliğiyle kapatıldığı için Anayasa Mahkemesine üye göndermeleri de sona erdi; Yargıtay, Danıştay ve Sayıştay'ın kontenjanları sürüyor.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 146)"
   },
   {
@@ -3624,7 +3624,7 @@
     "Kırk beş gün"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Yetmişbeş gün.",
+   "explanation": "Yetmişbeş gün. Cumhurbaşkanı bütçe kanun teklifini malî yılbaşından en az yetmişbeş gün önce TBMM'ye sunar (m. 161); kırk beş ve otuz günlük süreler komisyon aşamasıyla karıştırılan sürelerdir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3638,7 +3638,7 @@
     "Anayasa Komisyonunda"
    ],
    "answer": 1,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Bütçe Komisyonunda.",
+   "explanation": "Bütçe teklifi Bütçe Komisyonunda görüşülür. Adalet, Dışişleri ve Anayasa komisyonları bütçeyi görüşmez; Plan ve Bütçe Komisyonu adı kısaltılmış hâliyle bu komisyondur.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3652,7 +3652,7 @@
     "Ellibeş gün"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Ellibeş gün.",
+   "explanation": "Ellibeş gün. Bütçe Komisyonu kendisine gelen metni ellibeş gün içinde kabul eder (m. 161). Yetmişbeş gün teklifin sunulma süresidir; iki sayı sık karıştırılır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3666,7 +3666,7 @@
     "Ek bütçe kanunu"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Geçici bütçe kanunu.",
+   "explanation": "Geçici bütçe kanunu. Bütçe kanunu süresinde yürürlüğe konulamazsa geçici bütçe kanunu çıkarılır ki devlet harcamasız kalmasın. Kesinhesap geçmiş yılın denetimidir, ek bütçe ise yıl içinde ek ödenek demektir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3680,7 +3680,7 @@
     "Vergi oranları"
    ],
    "answer": 3,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Bütçe ile ilgili hükümler dışında hiçbir hüküm.",
+   "explanation": "Bütçe kanununa bütçe ile ilgili hükümler dışında hiçbir hüküm konulamaz. Gelir, gider ve ödenek hükümleri bütçenin kendi içeriğidir; madde, bütçeye yabancı düzenleme eklenmesini yasaklar.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3694,7 +3694,7 @@
     "İki ay"
    ],
    "answer": 3,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Altı ay.",
+   "explanation": "Altı ay. Merkezî yönetim kesinhesap kanunu teklifi malî yılın sonundan itibaren en geç altı ay içinde TBMM'ye sunulur (m. 161); üç ve dokuz aylık süreler maddenin süresi değildir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3708,7 +3708,7 @@
     "TBMM Başkanı"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "explanation": "Cumhurbaşkanı. Kesinhesap kanunu teklifini TBMM'ye Cumhurbaşkanı sunar; Sayıştay denetler ve genel uygunluk bildirimini ayrıca Meclise gönderir. İki belge iki ayrı makamdan gelir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3722,7 +3722,7 @@
     "Yüz gün"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Yetmişbeş gün.",
+   "explanation": "Yetmişbeş gün. Sayıştay genel uygunluk bildirimini, kesinhesap teklifinin verilmesinden başlayarak en geç yetmişbeş gün içinde Meclise sunar (m. 161); altmış ve otuz günlük seçenekler maddeye eklenmiştir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
