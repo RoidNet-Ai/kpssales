@@ -9,6 +9,9 @@ export PATH="${FLUTTER_BIN:-/tmp/fl/bin}:$PATH"
 export GIT_ASKPASS="${GIT_ASKPASS:-/tmp/roidnet-askpass}" GIT_TERMINAL_PROMPT=0
 if [ "$#" -gt 0 ]; then git add -- "$@" || exit 2; fi
 if git diff --cached --quiet; then echo "REFUSED: nothing staged, so there is nothing to commit"; exit 1; fi
+# Untracked work in the tree is what a `git add -A` turns into a commit nobody meant to
+# make, so it is refused here, by name, before any gate runs.
+if [ -x tool/untracked_guard.sh ]; then bash tool/untracked_guard.sh || exit 1; fi
 regen=${REGEN:-/home/sandbox/dev/basics-template/tools/regen.py}
 g=0; b=0; a=0; t=0; s=0; u=0; skipped=""
 if [ -f pubspec.yaml ] && [ -d lib ]; then
