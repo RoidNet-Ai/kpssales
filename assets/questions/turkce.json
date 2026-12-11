@@ -78,7 +78,7 @@
     "at + ı → atı",
     "top + u → topu",
     "çiçek + i → çiçeği",
-    "kat + ı → katı",
+    "kat + ı → katı (yumuşama yok)",
     "ok + u → oku"
    ],
    "answer": 2,
@@ -103,7 +103,7 @@
    "id": "tr-008",
    "q": "Aşağıdakilerden hangisi pekiştirmeli sıfattır?",
    "choices": [
-    "kırmızı",
+    "kırmızı (pekiştirme yok)",
     "kıpkırmızı",
     "büyükçe",
     "açık",
@@ -286,7 +286,7 @@
    "q": "Aşağıdakilerden hangisi dört heceli bir sözcüktür?",
    "choices": [
     "kalem",
-    "defter",
+    "defter (iki heceli)",
     "öğretmenler",
     "çocuk",
     "masa"
@@ -329,7 +329,7 @@
    "choices": [
     "Gölde balıklar çoktur.",
     "Yağmur hep gölü doldurur.",
-    "Su israf edilmemelidir.",
+    "Su israf edilmemelidir, damlalar boşa gitmemelidir.",
     "Küçük birikimler zamanla büyük sonuç verir.",
     "Acele eden kazanır."
    ],
@@ -357,7 +357,7 @@
    "choices": [
     "Çok yorulmak",
     "Çok korkmak ya da heyecanlanmak",
-    "Çok sevinmek",
+    "Çok sevinmek, sevinç duyup coşmak",
     "Çok susamak",
     "Çok acıkmak"
    ],
@@ -482,7 +482,7 @@
    "q": "Aşağıdaki sözcüklerin hangisinde ünsüz yumuşaması vardır?",
    "choices": [
     "Saç - saçı",
-    "Kuş - kuşu",
+    "Kuş - kuşu (ünsüz yumuşaması yok)",
     "Kitap - kitabı",
     "Göz - gözü",
     "Ev - evi"
@@ -761,7 +761,7 @@
    "id": "tr-055",
    "q": "'Güzel' sözcüğünün zıt anlamlısı hangisidir?",
    "choices": [
-    "Büyük",
+    "Büyük (küçük değil)",
     "Tatlı",
     "Çirkin",
     "Hızlı",
@@ -889,7 +889,7 @@
    "choices": [
     "Çok olması",
     "Geri gelmemesi",
-    "Durağanlığı",
+    "Durağanlığı, yani hep aynı kalması",
     "Pahalılığı",
     "Soğukluğu"
    ],
@@ -944,7 +944,7 @@
    "q": "'Ağaç yaşken eğilir.' atasözü ne anlatır?",
    "choices": [
     "Bahçıvanlığı",
-    "Ağaçların eğik olduğunu",
+    "Ağaçların eğik olduğunu ve budanması gerektiğini",
     "Dalların kırıldığını",
     "Eğitimin küçük yaşta verilmesi gerektiğini",
     "Yağmuru"
@@ -1015,7 +1015,7 @@
    "choices": [
     "Çevrenin insan üzerindeki etkisi",
     "Üzümün yetişmesi",
-    "Bağcılığın zorluğu",
+    "Bağcılığın zorluğu ve emek istemesi",
     "Renklerin önemi",
     "Meyvelerin tadı"
    ],
@@ -1029,7 +1029,7 @@
    "choices": [
     "Dışarıdan sağlanan geçici yardımla kalıcı iş yürümez",
     "Su taşımak kolaydır",
-    "Değirmenler eskidir",
+    "Değirmenler eskidir, çoğu yıkılmış ve kullanılmaz haldedir",
     "Su çok değerlidir",
     "Taş ağırdır"
    ],
@@ -1058,7 +1058,7 @@
     "Ayakları sıcak tutmayı",
     "Uyumayı",
     "Yorgan almayı",
-    "Soğuk havada dışarı çıkmamayı",
+    "Soğuk havada dışarı çıkmamayı, evde oturmayı",
     "Gücüne ve imkânına göre harcama yapmayı"
    ],
    "answer": 4,
@@ -1239,7 +1239,7 @@
    "choices": [
     "Dün geldi.",
     "Şimdi okuyor.",
-    "Yarın gelecek.",
+    "Yarın gelecek, henüz gelmedi.",
     "Her sabah erkenden kalkar.",
     "Gelmiş."
    ],
@@ -1265,7 +1265,7 @@
    "id": "tr-092",
    "q": "'Okudu' fiili hangi zaman kipindedir?",
    "choices": [
-    "Şimdiki zaman",
+    "Şimdiki zaman (-yor eki)",
     "Gelecek zaman",
     "Geniş zaman",
     "Görülen geçmiş zaman",
@@ -1405,7 +1405,7 @@
    "id": "tr-102",
    "q": "Aşağıdakilerden hangisi birleşik sözcüktür?",
    "choices": [
-    "Kitaplık",
+    "Kitaplık (türemiş sözcük)",
     "Güzellik",
     "Karabiber",
     "Okuyucu",
@@ -1504,7 +1504,7 @@
    "q": "Aşağıdakilerden hangisi belirtili isim tamlamasıdır?",
    "choices": [
     "Çocuğun kitabı",
-    "Okul çantası",
+    "Okul çantası (belirtisiz tamlama)",
     "Kırmızı elma",
     "Güzel ev",
     "Yeşil yaprak"
@@ -1745,7 +1745,7 @@
     "Genişletir",
     "Ufkunu",
     "Kitap",
-    "Okumak"
+    "Okumak (isim-fiil)"
    ],
    "answer": 1,
    "explanation": "İş bildiren ve cümlenin sonunda çekimli olan sözcük genişletir'dir.",
@@ -1841,7 +1841,7 @@
    "choices": [
     "Kitabı",
     "Kitapçı",
-    "Gözlük",
+    "Gözlük (benzeşme yok)",
     "Okulu",
     "Evde"
    ],
@@ -1913,7 +1913,7 @@
     "Uykunun sporun yerini tutabildiği",
     "Spor yapmanın çok zaman alıp yorduğu",
     "Stresin yalnızca sporla geçebildiği",
-    "Herkesin aynı sporu yapması gerektiği"
+    "Herkesin aynı sporu yapması gerektiği, tek bir sporun yeterli olduğu"
    ],
    "answer": 0,
    "explanation": "Paragraf, sporun bedene olduğu kadar uyku ve stres gibi ruhsal alanlara da yararını anlatır.",
@@ -2037,7 +2037,7 @@
    "choices": [
     "Zarf",
     "Edat",
-    "İsim",
+    "İsim (ad tamlaması kurar)",
     "Bağlaç",
     "Sıfat (sıfat-fiil olarak \"ay\" sözcüğünü niteler)"
    ],
@@ -2121,7 +2121,7 @@
    "choices": [
     "Çok sevinmek",
     "Birine zarar vermek",
-    "Görme duyusunu kaybetmek",
+    "Görme duyusunu kaybetmek, kör olmak",
     "Değerini ve itibarını yitirmek",
     "Bir şeyi tamamen unutmak"
    ],
@@ -2162,7 +2162,7 @@
    "q": "Aşağıdakilerden hangisi, TDK yazım kurallarına göre bitişik yazılan \"ki\" örneklerinden biri değildir?",
    "choices": [
     "Demek ki",
-    "Oysaki",
+    "Oysaki (oysa ki biçimiyle de yazılır)",
     "Hâlbuki",
     "Belki",
     "Çünkü"
@@ -2343,7 +2343,7 @@
    "id": "tr-172",
    "q": "Bir sözcüğün ilk ve asıl anlamına ne ad verilir?",
    "choices": [
-    "Mecaz anlam",
+    "Mecaz anlam (gerçek anlamın karşıtı)",
     "Soyut anlam",
     "Yan anlam",
     "Terim anlam",
@@ -2413,7 +2413,7 @@
    "id": "tr-177",
    "q": "Temel anlam ile yan anlam arasında nasıl bir ilgi vardır?",
    "choices": [
-    "Ses benzerliği vardır",
+    "Ses benzerliği vardır, anlam ilgisi yoktur",
     "Yakıştırma veya benzerlik ilgisi vardır",
     "Yalnızca zıtlık vardır",
     "Terimleşme vardır",
@@ -2484,7 +2484,7 @@
    "q": "Aşağıdakilerden hangisi bir matematik terimidir?",
    "choices": [
     "Karekök",
-    "Hücre",
+    "Hücre (biyoloji terimi)",
     "Narkoz",
     "Uyak",
     "Boylam"
@@ -2609,7 +2609,7 @@
    "id": "tr-191",
    "q": "Aşağıdakilerden hangisi eş anlamlı bir çifttir?",
    "choices": [
-    "Güzel - çirkin",
+    "Güzel - çirkin (karşıt anlamlı)",
     "Dost - düşman",
     "Borç - alacak",
     "Uzak - yakın",
@@ -2625,7 +2625,7 @@
    "choices": [
     "Eş sesli sözcükler",
     "Genel anlamlı sözcükler",
-    "Yakın anlamlı sözcükler",
+    "Yakın anlamlı sözcükler (anlamdaş)",
     "Zıt (karşıt) anlamlı sözcükler",
     "Eş anlamlı sözcükler"
    ],
@@ -2791,7 +2791,7 @@
    "id": "tr-205",
    "q": "Ortak nitelikleri olan varlıkların tümünü veya bir bölümünü anlatan sözcüklere ne denir?",
    "choices": [
-    "Özel anlamlı sözcükler",
+    "Özel anlamlı sözcükler (tek varlık)",
     "Genel anlamlı sözcükler",
     "Somut sözcükler",
     "Terimler",
@@ -2933,7 +2933,7 @@
    "choices": [
     "Yan anlamla aynıdır",
     "Her zaman terimdir",
-    "Mecaz anlamla aynıdır",
+    "Mecaz anlamla aynıdır, aralarında fark yoktur",
     "Her zaman soyuttur",
     "Mecaz ya da yan anlamla karıştırılmamalıdır"
    ],
@@ -3144,7 +3144,7 @@
     "Büyük başarı",
     "Pişmanlık",
     "İsteksizlik, tepkisizlik, hareketsizlik",
-    "Hızlı gelişme",
+    "Hızlı gelişme, hızla ilerleme ve büyüyüp serpilme",
     "Aşırı öfke"
    ],
    "answer": 2,
@@ -3172,7 +3172,7 @@
     "Ağaç kesmek",
     "Farkında olmadan karşısındakini kıracak söz veya davranışta bulunmak",
     "Hızlı koşmak",
-    "Yüksek sesle konuşmak",
+    "Yüksek sesle konuşmak, bağırıp çağırmak ve ortalığı gürültüye boğmak",
     "Çok yemek yemek"
    ],
    "answer": 1,
@@ -3199,7 +3199,7 @@
    "choices": [
     "Saçını boyamak",
     "Saçı uzamak",
-    "Saçı dökülmek",
+    "Saçı dökülmek, saçları seyrekleşmek",
     "Saçını kesmek",
     "Saçı ağarmaya başlamak, yaşlanmak"
    ],
@@ -3284,7 +3284,7 @@
     "Tamamlanmış bir yargı (cümle biçimindedir)",
     "Söz öbeği",
     "Yalnızca soru",
-    "Yalnızca ünlem",
+    "Yalnızca ünlem cümlesi biçiminde söylenirler",
     "Eksik yargı"
    ],
    "answer": 0,
@@ -3354,7 +3354,7 @@
     "Hem gerçek hem mecaz anlam taşır",
     "Yalnızca terim anlamlıdır",
     "Yalnızca mecaz anlamlıdır",
-    "Yalnızca gerçek anlamlıdır",
+    "Yalnızca gerçek anlamlıdır, mecaz taşımaz",
     "Anlamı yoktur"
    ],
    "answer": 0,
@@ -3425,7 +3425,7 @@
     "Atasözü",
     "Özdeyiş (vecize)",
     "Deyim",
-    "Yansıma sözcük"
+    "Yansıma sözcük (ses taklidi)"
    ],
    "answer": 2,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Özdeyiş (vecize).",
@@ -3480,7 +3480,7 @@
     "Hâl ekiyle",
     "Eş anlamlı sözcüklerin tekrarıyla",
     "İki anlamsız sözcükle",
-    "Karşıt anlamlı sözcüklerle",
+    "Karşıt anlamlı sözcüklerle kurulmuştur",
     "Yansıma sözcüklerle"
    ],
    "answer": 1,
@@ -3537,7 +3537,7 @@
     "İki anlamsız sözcükle",
     "Yansıma sözcüklerle",
     "Biri anlamlı, biri anlamsız iki sözcükle",
-    "Karşıt anlamlı sözcüklerle"
+    "Karşıt anlamlı sözcüklerle kurulmuş ikileme"
    ],
    "answer": 3,
    "explanation": "MEB EKPSS Lisans Türkçe kitabına göre doğru cevap: Biri anlamlı, biri anlamsız iki sözcükle.",
@@ -3589,7 +3589,7 @@
    "id": "tr-266",
    "q": "\"Para mara\" ikilemesi nasıl oluşmuştur?",
    "choices": [
-    "Karşıt anlamlı sözcüklerle",
+    "Karşıt anlamlı sözcüklerle kurulan ikileme",
     "Yansıma sözcükle",
     "\"m\" sesinin sözün başına getirilmesiyle",
     "Hâl ekiyle",
@@ -3704,7 +3704,7 @@
     "\"Kesinlikle\"",
     "\"Herkesçe\"",
     "\"Bence, bana göre\"",
-    "\"Ölçüme göre\"",
+    "\"Ölçüme göre, ölçüm sonucuna bakarak\"",
     "\"Deneye göre\""
    ],
    "answer": 2,
@@ -3729,7 +3729,7 @@
    "id": "tr-276",
    "q": "\"Konserde dört müzisyen yer aldı.\" cümlesi nasıl bir yargı taşır?",
    "choices": [
-    "Soyut",
+    "Soyut (somut değil)",
     "Mecaz",
     "Öznel",
     "Deyim",
@@ -3773,7 +3773,7 @@
    "choices": [
     "Hayır, doğruluğu herkesçe aynıdır",
     "Yalnızca şiirde yapılır",
-    "Yalnızca soru cümlesinde yapılır",
+    "Yalnızca soru cümlesinde yapılır, düz cümlede yapılmaz",
     "Yalnızca öğretmen yapar",
     "Evet, her zaman"
    ],
@@ -3829,7 +3829,7 @@
    "choices": [
     "Gerçek (temel) anlam",
     "Yan anlam",
-    "Mecaz anlam",
+    "Mecaz anlam (yan anlamla karışır)",
     "Terim anlam",
     "Soyut anlam"
    ],
@@ -3842,7 +3842,7 @@
    "q": "Gerçek anlamın diğer adı aşağıdakilerden hangisidir?",
    "choices": [
     "Yan anlam",
-    "Deyim anlamı",
+    "Deyim anlamı (kalıplaşmış)",
     "Sözlük anlamı",
     "Mecaz anlam",
     "Terim anlam"
@@ -4293,7 +4293,7 @@
     "Şart kipi eki -sa, -se",
     "-dı, -di",
     "-ken",
-    "-mek, -mak"
+    "-mek, -mak (isim-fiil eki)"
    ],
    "answer": 1,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Şart kipi eki -sa, -se.",
@@ -4401,7 +4401,7 @@
    "id": "tr-324",
    "q": "Bir durumun kademeli olarak olumlu veya olumsuz ilerlediğini bildiren cümlelere ne denir?",
    "choices": [
-    "Örneklendirme cümleleri",
+    "Örneklendirme cümleleri (örnek veren)",
     "Benzetme cümleleri",
     "Koşul cümleleri",
     "Aşamalı durum bildiren cümleler",
@@ -4446,7 +4446,7 @@
     "Abartma",
     "Benzetme",
     "Doğrudan anlatım",
-    "Dolaylı anlatım",
+    "Dolaylı anlatım (aktaran kişi kendi sözcükleriyle)",
     "Örneklendirme"
    ],
    "answer": 2,
@@ -4475,7 +4475,7 @@
     "Benzetme",
     "Abartma",
     "Doğrudan anlatım",
-    "Dolaylı anlatım"
+    "Dolaylı anlatım (aktarma)"
    ],
    "answer": 3,
    "explanation": "MEB EKPSS Türkçe kitabına göre doğru cevap: Doğrudan anlatım.",
@@ -4501,7 +4501,7 @@
    "choices": [
     "\"Gibi\"; bozulma olmazsa benzetmedir",
     "\"Eğer\"; bozulma olmazsa koşuldur",
-    "\"Amacıyla\"; bozulma olmazsa amaç-sonuçtur",
+    "\"Amacıyla\"; bozulma olmazsa cümle neden-sonuçtur",
     "\"Daha\"; bozulma olmazsa karşılaştırmadır",
     "\"Çünkü\"; bozulma olmazsa amaç-sonuçtur"
    ],
