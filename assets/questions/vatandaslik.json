@@ -4114,7 +4114,7 @@
     "Yazılı anayasa"
    ],
    "answer": 4,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Yazılı anayasa.",
+   "explanation": "Kuralların tek bir belgede toplanması yazılılığın ölçütüdür; cevap bu yüzden yazılı anayasadır. Maddi anlamda anayasa ise devletin temel kuruluşunu düzenleyen kuralları anlatır ve bunlar yazılı olmayabilir, iki kavram karıştırılmamalıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4128,7 +4128,7 @@
     "Kazuistik anayasa"
    ],
    "answer": 0,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Sert anayasa.",
+   "explanation": "Ölçüt metnin uzunluğu değil, değişiklik usulünün ağırlığıdır. Değiştirilmesi özel usullere ve nitelikli çoğunluklara bağlanmış anayasaya sert (katı) anayasa denir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4142,7 +4142,7 @@
     "Yazısız (geleneksel) anayasa"
    ],
    "answer": 4,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Yazısız (geleneksel) anayasa.",
+   "explanation": "Yazılı bir belgede toplanmamış, gelenek ve göreneğe dayanan ama bağlayıcı sayılan kurallar bütünü yazısız (geleneksel) anayasadır. İngiltere bu tipin klasik örneğidir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4156,7 +4156,7 @@
     "Almanya"
    ],
    "answer": 3,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: İngiltere.",
+   "explanation": "İngiltere'de anayasal kurallar tek bir belgede toplanmamıştır; Magna Carta ve Petition of Right gibi belgeler, mahkeme kararları ve teamüller düzeni birlikte kurar. MEB kaynağı da yazısız anayasa örneği olarak İngiltere'yi gösterir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4170,7 +4170,7 @@
     "Çerçeve anayasa"
    ],
    "answer": 4,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Çerçeve anayasa.",
+   "explanation": "Ayrıntıya girmeyen, temel ilkeleri çizip düzenlemeyi kanunlara bırakan anayasa çerçeve anayasadır. Ayrıntılı olanın adı kazuistik anayasadır; ikisi aynı ölçeğin iki ucudur.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4184,7 +4184,7 @@
     "Şekli anlamda anayasa"
    ],
    "answer": 1,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Kazuistik anayasa.",
+   "explanation": "Her konuyu tek tek, uzun ve ayrıntılı düzenleyen anayasalara kazuistik anayasa denir. 1982 Anayasası'nın ilk metni bu yönde eleştirilmiştir; ayrıntı değişikliği zorlaştırır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4198,7 +4198,7 @@
     "1924 Anayasası"
    ],
    "answer": 1,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: 1921 Anayasası (Teşkilatı Esasiye).",
+   "explanation": "MEB kaynağı 1921 Anayasası'nı hem yumuşak hem çerçeve sayar: değişikliği özel bir usule bağlamadığı için yumuşak, yalnız temel ilkeleri çizip ayrıntıyı kanunlara bıraktığı için çerçevedir. Kanunu Esasi ile 1961 ve 1982 anayasaları ayrıntılıdır ve sert usuller içerir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4212,7 +4212,7 @@
     "Şekli anlamda anayasa"
    ],
    "answer": 1,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Maddi anlamda anayasa.",
+   "explanation": "Ölçüt belgenin adı değil içeriğidir: devletin kuruluşunu, temel organların işleyişini ve temel hak ve özgürlükleri düzenleyen kurallar maddi anlamda anayasayı oluşturur. Şekli anlamda anayasa ise usulüne göre yapılan ve diğer kanunlardan farklı bir usulle değiştirilen belgedir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4226,7 +4226,7 @@
     "Yasama iktidarı"
    ],
    "answer": 1,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Asli kurucu iktidar.",
+   "explanation": "Savaş, darbe ya da rejim değişikliği gibi bir kopuş anında, önceden var olan bir usule bağlı olmadan anayasayı yapan iktidar asli kurucu iktidardır. Hukuku kuran iktidar olduğu için önceki hukukla sınırlı değildir.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4240,7 +4240,7 @@
     "Yargı iktidarı"
    ],
    "answer": 1,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Tali kurucu iktidar.",
+   "explanation": "Var olan anayasanın gösterdiği usullerle onu değiştiren iktidar tali kurucu iktidardır; anayasa değişikliği teklifi ve halkoylaması bu iktidarın işidir. Asli kurucu iktidardan farkı, yetkisini önceki anayasadan almasıdır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4254,7 +4254,7 @@
     "Tali kurucu iktidar"
    ],
    "answer": 2,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Kurulmuş iktidar.",
+   "explanation": "Yasama, yürütme ve yargı yetkilerini anayasanın çizdiği esaslara göre kullanan olağan iktidar kurulmuş iktidardır; anayasayı yapmaz, ona uyar. Kurucu iktidar ise anayasayı yapan iktidardır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
@@ -4268,7 +4268,7 @@
     "Yetkisi sınırlıdır"
    ],
    "answer": 2,
-   "explanation": "MEB EKPSS Vatandaşlık metnine göre doğru cevap: Hukuk dışıdır ve yetkisi sınırsızdır.",
+   "explanation": "Asli kurucu iktidar hukuku kuran iktidardır, bu yüzden onu bağlayan önceki bir hukuk kuralı yoktur ve yetkisi bu anlamda sınırsızdır. Tali kurucu iktidarın ise anayasadaki usullerden gelen bir sınırı vardır.",
    "source": "Resmi kurum sayfası · orgm.meb.gov.tr/ekpssmebozel/content/magazines/pdf/vatandaslik2.pdf (MEB EKPSS Vatandaşlık, Lisans)"
   },
   {
