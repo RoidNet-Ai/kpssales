@@ -7,6 +7,7 @@ import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../quiz/session.dart';
+import '../../core/l10n/text_direction.dart';
 
 /// Spaced-repetition queue, error notebook (missed questions) and bookmarks.
 class ReviewPage extends ConsumerWidget {
@@ -90,8 +91,9 @@ class _QuestionList extends ConsumerWidget {
         for (final q in questions)
           Card(
             child: ListTile(
-              title: Text(q.question, maxLines: 2, overflow: TextOverflow.ellipsis),
-              subtitle: Text(q.source,
+              title: Text(isolateRun(q.question, Directionality.of(context)),
+                  maxLines: 2, overflow: TextOverflow.ellipsis),
+              subtitle: Text(isolateRun(q.source, Directionality.of(context)),
                   style: Theme.of(context).textTheme.labelSmall),
               trailing: IconButton(
                 icon: const Icon(Icons.bookmark_remove_outlined),

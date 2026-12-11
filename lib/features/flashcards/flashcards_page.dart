@@ -7,6 +7,7 @@ import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
+import '../../core/l10n/text_direction.dart';
 
 /// Leitner schedule: days until a card is due again, per box.
 const _intervals = [0, 1, 3, 7, 14, 30];
@@ -185,18 +186,22 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
-                                q.choices[q.answerIndex],
+                                isolateRun(q.choices[q.answerIndex],
+                                    Directionality.of(context)),
                                 style: t.titleLarge,
                               ),
                               const SizedBox(height: 12),
-                              Text(q.explanation),
+                              Text(isolateRun(q.explanation,
+                                  Directionality.of(context))),
                               const SizedBox(height: 12),
-                              Text(q.source, style: t.bodySmall),
+                              Text(isolateRun(q.source, Directionality.of(context)),
+                                  style: t.bodySmall),
                             ],
                           )
                         : Column(
                             children: [
-                              Text(q.question, style: t.titleMedium),
+                              Text(isolateRun(q.question, Directionality.of(context)),
+                                  style: t.titleMedium),
                               const SizedBox(height: 24),
                               Text(
                                 context.tr('flashcardsTap'),

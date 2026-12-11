@@ -17,6 +17,7 @@ import '../../core/billing/billing.dart';
 import '../../core/l10n/explanation_text.dart';
 import '../paywall/paywall_page.dart';
 import 'session.dart';
+import '../../core/l10n/text_direction.dart';
 
 class QuizPage extends ConsumerStatefulWidget {
   const QuizPage({super.key, required this.config});
@@ -372,7 +373,7 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                   ),
                   const SizedBox(height: 8),
                   Text(
-                    q.question,
+                    isolateRun(q.question, Directionality.of(context)),
                     style: Theme.of(context).textTheme.headlineSmall
                         ?.copyWith(fontWeight: FontWeight.w800, height: 1.35),
                   ),
@@ -596,7 +597,9 @@ class _ExplanationCard extends StatelessWidget {
                   const SizedBox(width: 8),
                   Expanded(
                     child: Text(
-                      '${context.tr('sourceLabel')}: ${question.source}',
+                      isolateRun(
+                          '${context.tr('sourceLabel')}: ${question.source}',
+                          Directionality.of(context)),
                       style: Theme.of(context).textTheme.labelSmall,
                     ),
                   ),
