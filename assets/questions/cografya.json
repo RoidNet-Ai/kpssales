@@ -243,7 +243,7 @@
    "id": "cg-019",
    "q": "Türkiye'de taş kömürü yatakları en çok hangi ilimiz çevresinde bulunur?",
    "choices": [
-    "Kütahya",
+    "Kütahya (Tavşanlı)",
     "Zonguldak",
     "Muğla",
     "Sivas",
@@ -369,7 +369,7 @@
    "id": "cg-028",
    "q": "Türkiye'de kıyılarda sıcaklık farklarının az olmasının temel nedeni aşağıdakilerden hangisidir?",
    "choices": [
-    "Rüzgar yönünün sabit olması",
+    "Rüzgar yönünün sabit olması ve sürekli aynı yönden esmesi",
     "Yüksekliğin artması",
     "Denizin ısıyı geç alıp geç vermesi",
     "Bitki örtüsünün sıklığı",
@@ -397,7 +397,7 @@
    "id": "cg-030",
    "q": "Bir noktanın deniz seviyesinden yüksekliğine ne ad verilir?",
    "choices": [
-    "Ölçek",
+    "Ölçek (haritadaki küçültme oranı)",
     "Enlem",
     "Rakım (yükselti)",
     "Eğim",
@@ -496,7 +496,7 @@
    "q": "Aşağıdakilerden hangisi Türkiye'nin kapalı havzalarından biridir?",
    "choices": [
     "Fırat Havzası",
-    "Karadeniz Havzası",
+    "Karadeniz Havzası (Sakarya dâhil)",
     "Dicle Havzası",
     "Ege Havzası",
     "Konya Kapalı Havzası"
@@ -720,7 +720,7 @@
    "q": "Türkiye'nin en batı ucu hangi ildedir?",
    "choices": [
     "Muğla",
-    "Edirne",
+    "Edirne (Meriç kıyısı)",
     "Çanakkale",
     "İzmir",
     "Hatay"
@@ -932,7 +932,7 @@
     "Afrika",
     "Avrupa",
     "Okyanusya (Avustralya)",
-    "Güney Amerika",
+    "Güney Amerika kıtası (12 ülke)",
     "Antarktika"
    ],
    "answer": 2,
@@ -971,7 +971,7 @@
    "id": "cg-081",
    "q": "Dünya'nın kendi ekseni etrafında dönmesinin sonucu hangisidir?",
    "choices": [
-    "Yılın 365 gün olması",
+    "Yılın 365 gün olması ve artık yıl",
     "Mevsimlerin oluşması",
     "Gece ve gündüzün oluşması",
     "Dönenceler",
@@ -986,7 +986,7 @@
    "q": "Mevsimlerin oluşmasının temel nedeni nedir?",
    "choices": [
     "Ay'ın hareketi",
-    "Dünya'nın yalnızca kendi ekseninde dönmesi",
+    "Dünya'nın yalnızca kendi ekseninde dönmesi ve Ay'ın hareketi",
     "Dünya'nın Güneş çevresindeki hareketi ve eksen eğikliği",
     "Rüzgârlar",
     "Okyanus akıntıları"
@@ -1126,7 +1126,7 @@
    "q": "İzoterm eğrileri neyi gösterir?",
    "choices": [
     "Eşit sıcaklık noktalarını",
-    "Eşit yükselti",
+    "Eşit yükselti noktalarını (izohips)",
     "Eşit basınç",
     "Eşit yağış",
     "Eşit nem"
@@ -1170,7 +1170,7 @@
     "Her mevsim kurak",
     "Her mevsim yağışlı",
     "Yazlar sıcak, kışlar soğuk ve kar yağışlı",
-    "Yazlar serin, kışlar ılık",
+    "Yazlar serin, kışlar ılık ve her mevsim yağışlı",
     "Yazları yağışlı"
    ],
    "answer": 2,
@@ -1729,7 +1729,7 @@
    "choices": [
     "Hazar Gölü",
     "Marmara Denizi",
-    "Ege Denizi",
+    "Ege Denizi'ne, Ege kıyılarındaki körfezler boyunca",
     "Karadeniz",
     "Akdeniz"
    ],
@@ -1770,7 +1770,7 @@
    "q": "Türkiye'nin en batı ucu aşağıdakilerden hangisidir?",
    "choices": [
     "İzmir, Çeşme",
-    "Kırklareli, İğneada",
+    "Kırklareli, İğneada (Istranca kıyıları)",
     "Edirne, Meriç",
     "Çanakkale, Gökçeada Avlaka Burnu",
     "Muğla, Datça"
@@ -1784,7 +1784,7 @@
    "q": "Türkiye'nin en güney ucu aşağıdakilerden hangisidir?",
    "choices": [
     "Antalya, Kaş",
-    "Muğla, Marmaris",
+    "Muğla, Marmaris (Ege kıyısı)",
     "Şırnak, Cizre",
     "Mersin, Anamur",
     "Hatay, Beysun Köyü"
@@ -1981,7 +1981,7 @@
    "choices": [
     "Yalnızca Akdeniz kıyıları",
     "Yalnızca Ege kıyıları",
-    "Yalnızca Karadeniz kıyıları",
+    "Yalnızca Karadeniz kıyıları ve kıyıya yakın yaylalar boyunca her yerde",
     "Yalnızca Marmara kıyıları",
     "İç, Doğu ve Güneydoğu Anadolu bölgeleri ile Trakya'nın iç kısmı"
    ],
@@ -2136,7 +2136,7 @@
     "Yazları serin ve yağışlı",
     "Yazları sıcak ve kurak, kışları ılık ve yağışlı",
     "Kışları çok soğuk ve karlı",
-    "Yazları sıcak ve nemli, kışları kurak",
+    "Yazları sıcak ve nemli, kışları kurak ve yağışsız",
     "Her mevsim yağışlı"
    ],
    "answer": 1,
@@ -2193,7 +2193,7 @@
     "Karaçam, sedir ve köknar",
     "Makiler",
     "Muz",
-    "Kızıl çam"
+    "Kızıl çam, fıstık çamı ve maki"
    ],
    "answer": 1,
    "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karaçam, sedir ve köknar.",
@@ -2217,7 +2217,7 @@
    "id": "cg-173",
    "q": "Marmara iklimi Marmara Bölgesi'nin hangi kesiminde görülür?",
    "choices": [
-    "Yalnızca kuzey kesiminde",
+    "Yalnızca kuzey kesiminde, Ergene havzası ile Istranca kütlesi boyunca",
     "Yalnızca Doğu Marmara kıyısında",
     "Yalnızca Çanakkale'de",
     "Güney kesiminde (kuzey Ege'yi de içine alacak şekilde)",
@@ -2234,7 +2234,7 @@
     "Deniz etkilerinin iç kesimlere girmesini engeller",
     "Rüzgârı keser",
     "Yağışları artırır",
-    "Karasallığı azaltır",
+    "Karasallığı azaltır ve deniz etkisini iç kesimlere taşır",
     "Sıcaklığı sabitler"
    ],
    "answer": 0,
@@ -2261,7 +2261,7 @@
    "choices": [
     "Sıcaklık",
     "Basınç",
-    "Nispi nem",
+    "Nispi nem (bağıl nem)",
     "Yağış",
     "Rakım gruplandırması"
    ],
@@ -2275,7 +2275,7 @@
    "choices": [
     "İkisi aynı",
     "Hava durumu kısa süreli, iklim uzun süreli ortalama hava şartlarıdır",
-    "Hava durumu uzun, iklim kısa süreli",
+    "Hava durumu uzun süreli, iklim ise kısa süreli gözlemlerin ortalamasıdır",
     "İklim yalnızca sıcaklığı gösterir",
     "Hava durumu yalnızca yağıştır"
    ],
@@ -2766,7 +2766,7 @@
     "23 Eylül",
     "21 Haziran",
     "21 Mart",
-    "21 Aralık",
+    "21 Aralık (gün dönümü)",
     "1 Ocak"
    ],
    "answer": 1,
@@ -3043,7 +3043,7 @@
    "id": "cg-232",
    "q": "Türkiye orta enlemlerde yer aldığı için ne yaşar?",
    "choices": [
-    "Yalnızca yaz ve kış",
+    "Yalnızca yaz ve kış mevsimleri",
     "Dört mevsimi belirgin olarak",
     "Yalnızca iki mevsim",
     "Mevsim farkı yok",
@@ -3312,7 +3312,7 @@
     "Evet, en uzun gece ve en kısa gündüz yaşanır",
     "Gece ve gündüz eşittir",
     "24 saat gündüz olur",
-    "Hayır, en kısa gece yaşanır",
+    "Hayır, en kısa gece ve en uzun gündüz yaşanır",
     "Gölge boyu sıfırdır"
    ],
    "answer": 0,
@@ -3479,7 +3479,7 @@
    "choices": [
     "Fay hatları ve deprem riski",
     "Aşınma",
-    "Hareketsizlik",
+    "Hareketsizlik ve sert kütle yapısı",
     "Eski kayaçlar",
     "Taş kömürü"
    ],
@@ -3522,7 +3522,7 @@
     "Kalın tortul kütleler",
     "Buzullar",
     "Kum çölleri",
-    "Volkanik küller",
+    "Volkanik küller ve lav akıntıları",
     "Taş kömürü"
    ],
    "answer": 0,
@@ -3632,7 +3632,7 @@
    "q": "Türkiye'nin tektonik olarak genç olması ne sonuç doğurur?",
    "choices": [
     "Deprem ve sıcak su kaynaklarının fazla olması",
-    "Masif alanların çok olması",
+    "Masif alanların çok olması ve bu alanlarda deprem riskinin düşük kalması",
     "Yükseltinin az olması",
     "Deprem riskinin az olması",
     "Volkanizmanın olmaması"
@@ -3705,7 +3705,7 @@
     "Kaledonya",
     "And",
     "Ural",
-    "Hersinyen"
+    "Hersinyen (Variskan) dağ oluşumu"
    ],
    "answer": 0,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Alp-Himalaya dağ sistemi.",
@@ -3844,7 +3844,7 @@
     "Kıyı ve akarsu taraçalarının oluşumuna",
     "Volkan konilerine",
     "Buzul göllerine",
-    "Kıvrım dağlarına",
+    "Kıvrım dağlarına ve bu dağların oluşturduğu kıvrım sistemlerine",
     "Fay hatlarına"
    ],
    "answer": 0,
@@ -3915,7 +3915,7 @@
     "Bakırçay, Büyük Menderes, Küçük Menderes, Gediz",
     "Ergene, Konya",
     "Bafra, Çarşamba",
-    "Çukurova, Amik"
+    "Çukurova, Amik ve Asi Deltası ovaları (Akdeniz)"
    ],
    "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Bakırçay, Büyük Menderes, Küçük Menderes, Gediz.",
@@ -3969,7 +3969,7 @@
    "choices": [
     "Bozdağlar, Yunt",
     "Nemrut, Tendürek, Süphan, Ağrı",
-    "Erciyes, Hasandağı",
+    "Erciyes, Hasandağı ve Melendiz",
     "Karacadağ, Melendiz",
     "Toros, Kaçkar"
    ],
@@ -3984,7 +3984,7 @@
     "Tendürek, Ağrı",
     "Erciyes, Hasandağı, Melendiz, Karadağ",
     "Kaçkar, Karçal",
-    "Bozdağlar, Yunt",
+    "Bozdağlar, Yunt ve Aydın Dağları (Ege)",
     "Nemrut, Süphan"
    ],
    "answer": 1,
@@ -4039,7 +4039,7 @@
    "choices": [
     "Avrasya, Afrika ve Arabistan",
     "Afrika ve Güney Amerika",
-    "Pasifik, Hint ve Antarktika",
+    "Pasifik, Hint ve Antarktika levhaları",
     "Kuzey Amerika ve Avrasya",
     "Pasifik ve Nazca"
    ],
@@ -4083,7 +4083,7 @@
     "Rüzgârlar",
     "Yer altı suları",
     "Dalgalar",
-    "Akarsular"
+    "Akarsular (yüzeysel akış)"
    ],
    "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Yer altı suları.",
@@ -4153,7 +4153,7 @@
     "Taban seviyesi",
     "Ağız",
     "Talveg",
-    "Denge profili"
+    "Denge profili (yıpranma düzlüğü)"
    ],
    "answer": 1,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Taban seviyesi.",
@@ -4291,7 +4291,7 @@
    "choices": [
     "Marmara",
     "Akdeniz",
-    "Karadeniz",
+    "Karadeniz Bölgesi",
     "İç Anadolu",
     "Ege"
    ],
@@ -4446,7 +4446,7 @@
     "Akdeniz",
     "Ege Bölgesi",
     "Karadeniz",
-    "İç Anadolu",
+    "İç Anadolu Bölgesi",
     "Marmara"
    ],
    "answer": 1,
@@ -4611,7 +4611,7 @@
    "id": "cg-345",
    "q": "Travertenler Türkiye'de hangi ilde bulunur?",
    "choices": [
-    "Nevşehir",
+    "Nevşehir (Kapadokya)",
     "Antalya",
     "Denizli (Pamukkale)",
     "Isparta",
@@ -4628,7 +4628,7 @@
     "Ege",
     "Akdeniz Bölgesi",
     "Karadeniz",
-    "Doğu Anadolu",
+    "Doğu Anadolu Bölgesi",
     "Marmara"
    ],
    "answer": 1,
@@ -4723,7 +4723,7 @@
    "id": "cg-353",
    "q": "Sander Ovası hangi dağın çevresinde görülür?",
    "choices": [
-    "Kaçkar",
+    "Kaçkar Dağı",
     "Uludağ",
     "Ağrı",
     "Bolkar",
@@ -4821,7 +4821,7 @@
    "id": "cg-361",
    "q": "Dalgaların bir yamacın altını oymasıyla oluşan deniz kenarındaki dik uçuruma ne denir?",
    "choices": [
-    "Kıyı oku",
+    "Kıyı oku ve kıyı kordonu",
     "Lagün",
     "Falez (yalıyar)",
     "Kumsal",
@@ -4835,7 +4835,7 @@
    "id": "cg-362",
    "q": "Falezler Türkiye'de hangi kıyılarda görülür?",
    "choices": [
-    "Güneydoğu kıyıları",
+    "Güneydoğu kıyıları ve İskenderun körfezi boyunca",
     "Hiçbiri",
     "Marmara kıyıları",
     "Ege kıyıları",
@@ -4849,7 +4849,7 @@
    "id": "cg-363",
    "q": "Kum ve çakılların kıyı boyunca depolanmasıyla oluşan şekil nedir?",
    "choices": [
-    "Kıyı kordonu",
+    "Kıyı kordonu (kıyı seti)",
     "Lagün",
     "Kumsal (plaj)",
     "Tombolo",
@@ -4866,7 +4866,7 @@
     "Falez",
     "Lagün",
     "Kıyı seti",
-    "Kıyı oku",
+    "Kıyı oku ve kıyı kordonu",
     "Tombolo"
    ],
    "answer": 2,
@@ -4892,7 +4892,7 @@
    "q": "Tombolo örneği hangisidir?",
    "choices": [
     "Kapıdağ Yarımadası",
-    "Karacadağ",
+    "Karacadağ (volkanik)",
     "Karagöl",
     "Kapadokya",
     "Kaçkar"
@@ -4919,7 +4919,7 @@
    "id": "cg-368",
    "q": "Koy ya da körfezin önünün kıyı setleriyle kapanıp göle dönüşmesiyle oluşan şekle ne ad verilir?",
    "choices": [
-    "Kıyı oku",
+    "Kıyı oku, tombolo ve kumsal",
     "Polye",
     "Falez",
     "Lagün (deniz kulağı)",
@@ -4934,7 +4934,7 @@
    "q": "Aşağıdakilerden hangisi lagündür?",
    "choices": [
     "Van Gölü",
-    "Beyşehir Gölü",
+    "Beyşehir Gölü (tektonik-karstik)",
     "Tuz Gölü",
     "Büyükçekmece Gölü",
     "Eğirdir Gölü"
@@ -5091,7 +5091,7 @@
     "Ria",
     "Limanlı kıyı",
     "Boyuna",
-    "Dalmaçya"
+    "Dalmaçya kıyı tipi"
    ],
    "answer": 2,
    "explanation": "MEB EKPSS Lisans coğrafya kitabına göre doğru cevap: Limanlı kıyı.",
