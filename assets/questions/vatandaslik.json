@@ -3736,7 +3736,7 @@
     "Soru soramaz"
    ],
    "answer": 1,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Gider artırıcı veya gelirleri azaltıcı önerilerde bulunamaz.",
+   "explanation": "Gider artırıcı veya gelirleri azaltıcı öneri getiremezler. m. 161 bu yasağı koyar ki bütçe görüşmesi bütçenin dengesini bozan bir teklif trafiğine dönmesin; konuşma, soru ve oy hakkı ise sürer.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3750,7 +3750,7 @@
     "Cumhurbaşkanlığı bütçesi"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak.",
+   "explanation": "Bir önceki yılın bütçesi, yeniden değerleme oranına göre artırılarak uygulanır. Bu, devletin bütçesiz kalmasını önleyen son çaredir; geçici bütçe çıkarılamazsa idare bu yolla harcamaya devam eder.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3764,7 +3764,7 @@
     "Borç miktarını"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Harcanabilecek tutarın sınırını.",
+   "explanation": "Ödenek harcanabilecek tutarın sınırını gösterir, harcanması zorunlu tutarı değil. Bu yüzden ödenek \"harcanabilir\" demektir; kamu idaresi bu sınırın altında kalabilir ama üstüne çıkamaz.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3778,7 +3778,7 @@
     "Af kanunuyla"
    ],
    "answer": 1,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Yeni yıl bütçe kanunu teklifiyle.",
+   "explanation": "Yeni yıl bütçe kanunu teklifiyle birlikte görüşülür. Geçmiş yılın hesabı ile gelecek yılın planı aynı komisyonda ve aynı oturum düzeninde ele alınır; bu, Meclisin iki yılı birlikte görme usulüdür.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3792,7 +3792,7 @@
     "Karar defteriyle"
    ],
    "answer": 3,
-   "explanation": "Anayasa m. 161 metnine göre doğru cevap: Yıllık bütçelerle.",
+   "explanation": "Yıllık bütçelerle. Kamu idarelerinin harcamaları yıllık bütçelerle yapılır (m. 161); beş yıllık plan bir kalkınma belgesidir, harcama yetkisi vermez.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 161)"
   },
   {
@@ -3806,7 +3806,7 @@
     "Üçte iki"
    ],
    "answer": 1,
-   "explanation": "Anayasa m. 89 metnine göre doğru cevap: Üye tamsayısının salt çoğunluğu.",
+   "explanation": "Geri gönderilen kanun TBMM'de yeniden kabul edilirse üye tamsayısının salt çoğunluğu aranır; basit çoğunluk yetmez. Eşiğin yüksek tutulması, Cumhurbaşkanının geri gönderme yetkisinin anlamsızlaşmaması içindir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 89)"
   },
   {
@@ -3820,7 +3820,7 @@
     "Yargı denetimi"
    ],
    "answer": 3,
-   "explanation": "Anayasa m. 108 metnine göre doğru cevap: İdari soruşturma.",
+   "explanation": "İdari soruşturma. Devlet Denetleme Kurulu, 6771 sayılı Kanunla değişik m. 108 uyarınca idarenin hukuka uygunluğunu denetlemenin yanında idari soruşturma yapma yetkisini de taşır; ceza soruşturması yürütme organının işi değildir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 108)"
   },
   {
@@ -3834,7 +3834,7 @@
     "Cumhurbaşkanı danışmanları"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 118 metnine göre doğru cevap: Cumhurbaşkanı yardımcıları.",
+   "explanation": "Cumhurbaşkanı yardımcıları. Milli Güvenlik Kurulunun kuruluşu m. 118'de sayılırken Başbakan ve Başbakan yardımcılarının yerini Cumhurbaşkanı yardımcıları almıştır; çünkü 2017 değişikliği Başbakanlık makamını kaldırmıştır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 118)"
   },
   {
@@ -3848,7 +3848,7 @@
     "Cumhurbaşkanının tek başına yapacağı işlemler ile Yüksek Askerî Şuranın kararları yargı denetimi dışındadır"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 125 metnine göre doğru cevap: Cumhurbaşkanının tek başına yapacağı işlemler ile Yüksek Askerî Şuranın kararları yargı denetimi dışındadır.",
+   "explanation": "\"Cumhurbaşkanının tek başına yapacağı işlemler ile Yüksek Askerî Şuranın kararları yargı denetimi dışındadır\" ibaresi çıkarılmıştır. m. 125 artık her türlü idari işlemi yargı denetimine açık tutar; yürütmenin takdir alanı geniş olsa da denetim dışı değildir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 125)"
   },
   {
@@ -3876,7 +3876,7 @@
     "79 uncu madde"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 77 metnine göre doğru cevap: 101 inci madde.",
+   "explanation": "101 inci madde. m. 77 ilk oylamada çoğunluk sağlanamazsa ikinci oylamanın m. 101'deki usule göre yapılacağını söyler; ikinci tura en çok oy alan iki aday katılır ve oylama izleyen ikinci pazar günü yapılır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 77)"
   },
   {
@@ -3890,7 +3890,7 @@
     "Başsavcının emirlerine göre"
    ],
    "answer": 0,
-   "explanation": "2802 sayılı Kanun m. 4 metnine göre doğru cevap: Mahkemelerin bağımsızlığı ve hâkimlik teminatı esaslarına göre.",
+   "explanation": "Mahkemelerin bağımsızlığı ve hâkimlik teminatı esaslarına göre. 2802 sayılı Kanun m. 4 bu esası Anayasa m. 138 ve 139'a bağlar; Yargıtay genelgesi, bakanlık talimatı ve kamuoyu beklentisi hâkimi bağlayan kaynaklar değildir.",
    "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 4)"
   },
   {
@@ -3904,7 +3904,7 @@
     "Hiçbir organ, makam, merci veya kişi"
    ],
    "answer": 4,
-   "explanation": "2802 sayılı Kanun m. 4 metnine göre doğru cevap: Hiçbir organ, makam, merci veya kişi.",
+   "explanation": "Hiçbir organ, makam, merci veya kişi. Emir ve talimat yasağı mutlaktır; yalnızca TBMM, Yargıtay ya da Cumhurbaşkanı için istisna yazmak 2802 m. 4'ün kurduğu yasağı ortadan kaldırırdı.",
    "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 4)"
   },
   {
@@ -3918,7 +3918,7 @@
     "Bakanlık görüşüne göre"
    ],
    "answer": 2,
-   "explanation": "2802 sayılı Kanun m. 4 metnine göre doğru cevap: Anayasaya, kanuna ve hukuka uygun olarak vicdani kanaatlerine göre.",
+   "explanation": "Anayasaya, kanuna ve hukuka uygun olarak vicdani kanaatlerine göre. Hâkim önceki kararlarla bağlı değildir; içtihat yol gösterir ama hükmün dayanağı vicdani kanaattir, bu yüzden savcının talebi hükmü belirlemez.",
    "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 4)"
   },
   {
@@ -3932,7 +3932,7 @@
     "Bütün idari mahkemeler üzerinde"
    ],
    "answer": 1,
-   "explanation": "2802 sayılı Kanun m. 5 metnine göre doğru cevap: Bütün adalet mahkemeleri üzerinde.",
+   "explanation": "Bütün adalet mahkemeleri üzerinde. 2802 m. 5, Yargıtayın adalet mahkemeleri üzerinde yargı denetimi ve gözetimi yaptığını yazar; Anayasa Mahkemesi ve idari mahkemeler bu gözetimin dışındadır.",
    "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 5)"
   },
   {
@@ -3946,7 +3946,7 @@
     "Anayasa Mahkemesi"
    ],
    "answer": 0,
-   "explanation": "2802 sayılı Kanun m. 5 metnine göre doğru cevap: Bütün idari mahkemeler.",
+   "explanation": "Bütün idari mahkemeler. Danıştayın gözetimi idari yargı alanıyla sınırlıdır; adli mahkemeler Yargıtayın, idari mahkemeler Danıştayın denetimindedir. Askerî mahkemeler 2017'de kaldırıldığı için o seçenek karşılıksızdır.",
    "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 5)"
   },
   {
@@ -3960,7 +3960,7 @@
     "Karar değiştirme hakkını"
    ],
    "answer": 3,
-   "explanation": "2802 sayılı Kanun m. 5 metnine göre doğru cevap: Yargı yetkisinin kullanılmasına ilişkin görevler hariç gözetim hakkını.",
+   "explanation": "Yargı yetkisinin kullanılmasına ilişkin görevler hariç gözetim hakkını. Adalet Bakanı hâkim ve savcı üzerinde idari bir gözetim taşır ama yargısal işlere karışamaz; karar bozma, hüküm verme ve dava açma yetkisi onun elinde değildir.",
    "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 5)"
   },
   {
@@ -3974,7 +3974,7 @@
     "Yargıtaya"
    ],
    "answer": 0,
-   "explanation": "2802 sayılı Kanun m. 5 metnine göre doğru cevap: Adalet Bakanlığına.",
+   "explanation": "Adalet Bakanlığına. Hâkim ve savcılar yargısal görevlerinde bağımsızdır, idari görevleri yönünden Adalet Bakanlığına bağlıdır (2802 m. 5). Bu ayrım, atama ve özlük işlerinin bir makamda toplanması içindir.",
    "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 5)"
   },
   {
@@ -3988,7 +3988,7 @@
     "Yirmibeş"
    ],
    "answer": 0,
-   "explanation": "2802 sayılı Kanun m. 8 metnine göre doğru cevap: Otuzbeş.",
+   "explanation": "Otuzbeş. 2802 m. 8 giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmayı arar; kırk yaş sınırı başka kadrolar için düşünülebilecek bir sayıdır, hâkim yardımcılığı için değil.",
    "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 8)"
   },
   {
@@ -4002,7 +4002,7 @@
     "Yurt dışında doğmuş olmak"
    ],
    "answer": 2,
-   "explanation": "2802 sayılı Kanun m. 8 metnine göre doğru cevap: Türk vatandaşı olmak.",
+   "explanation": "Türk vatandaşı olmak. 2802 m. 8'in saydığı şartların ilki vatandaşlıktır; çifte vatandaşlık ya da doğuştan vatandaşlık ayrımı maddeye eklenmiştir, yurt dışında doğmuş olmak ise ne şart ne engeldir.",
    "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 8)"
   },
   {
@@ -4016,7 +4016,7 @@
     "İktisat fakültesi"
    ],
    "answer": 2,
-   "explanation": "2802 sayılı Kanun m. 8 metnine göre doğru cevap: Hukuk fakültesi.",
+   "explanation": "Hukuk fakültesi. Adli yargı hâkim ve savcı yardımcılığı için hukuk fakültesi mezuniyeti aranır (2802 m. 8); siyasal bilgiler, iktisat ve işletme mezunları bu kadroya başvuramaz, ilahiyat hiç sayılmaz.",
    "source": "Resmi kurum sayfası · mevzuat.gov.tr/MevzuatMetin/1.5.2802.htm (2802 sayılı Kanun m. 8)"
   },
   {
