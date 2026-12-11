@@ -273,7 +273,7 @@
    "choices": [
     "Üye tamsayısının en az üçte biri",
     "Üye tamsayısının yarısı",
-    "Üye tamsayısının üçte ikisi",
+    "Üye tamsayısının üçte ikisi, 400 imza",
     "Üye tamsayısının beşte üçü",
     "Üye tamsayısının onda biri"
    ],
@@ -554,7 +554,7 @@
     "Avrupa Adalet Divanı",
     "Anayasa Mahkemesi",
     "Avrupa İnsan Hakları Mahkemesi (AİHM)",
-    "Uluslararası Ceza Mahkemesi",
+    "Uluslararası Ceza Mahkemesi (Lahey, Roma Statüsü)",
     "Uluslararası Adalet Divanı"
    ],
    "answer": 2,
@@ -594,7 +594,7 @@
    "q": "Türkiye'de vergi ödevi Anayasa'ya göre aşağıdakilerden hangisine dayanır?",
    "choices": [
     "Herkes kamu giderlerini karşılamak için mali gücüne göre vergi ödemekle yükümlüdür.",
-    "Vergi yalnızca gelir sahipleri içindir.",
+    "Vergi yalnızca gelir sahipleri içindir, geliri olmayan kimse vergi ödemekle yükümlü değildir.",
     "Vergi gönüllülük esasıdır.",
     "Vergi yabancılardan alınmaz.",
     "Vergi Cumhurbaşkanının kararıdır."
@@ -667,7 +667,7 @@
     "Türk Milleti adına bağımsız mahkemelerce",
     "TBMM adına",
     "Hükümet adına",
-    "Cumhurbaşkanı adına"
+    "Cumhurbaşkanı adına, devlet başkanı adına"
    ],
    "answer": 1,
    "explanation": "Anayasa m. 9: Yargı yetkisi Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılır.",
@@ -762,7 +762,7 @@
    "q": "Danıştay'ın temel görevi nedir?",
    "choices": [
     "Vergi toplamak",
-    "Ceza davalarına bakmak",
+    "Ceza davalarına bakmak, ceza yargısı",
     "İdari yargıda son merci olmak",
     "Seçimleri yönetmek",
     "Kanun çıkarmak"
@@ -846,7 +846,7 @@
    "q": "TBMM Başkanı kaç yıllık dönem için seçilir?",
    "choices": [
     "Altı ay",
-    "Tüm dönem boyunca",
+    "Tüm dönem boyunca, beş yıl kesintisiz",
     "İlk iki yıl ve sonraki üç yıl",
     "Dört yıl",
     "Bir yıl"
@@ -1083,7 +1083,7 @@
    "id": "vt-088",
    "q": "Kanun teklif etme yetkisi kime aittir?",
    "choices": [
-    "Cumhurbaşkanı",
+    "Cumhurbaşkanı (hükümet)",
     "Yargıtay",
     "Milletvekillerine",
     "Bakanlar",
@@ -1171,7 +1171,7 @@
     "Yalnızca vatandaşları",
     "Yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri",
     "Yalnızca yargı organlarını",
-    "Yalnızca idare makamlarını"
+    "Yalnızca idare makamlarını, memurları, kamu görevlilerini ve diğer kuruluşları ve kişileri"
    ],
    "answer": 2,
    "explanation": "Anayasa m. 11: Anayasa hükümleri yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır.",
@@ -1183,7 +1183,7 @@
    "choices": [
     "Kişiliğe bağlı, dokunulmaz, devredilmez ve vazgeçilmezdir",
     "Yalnızca belirli bir süre için tanınır",
-    "Devredilebilir ve gerektiğinde vazgeçilebilir",
+    "Devredilebilir ve gerektiğinde vazgeçilebilir, başkasına devredilebilir",
     "Yalnızca yurt içinde yaşayanlara aittir",
     "Yalnızca olağanüstü hâlde geçerlidir"
    ],
@@ -1212,7 +1212,7 @@
     "Suç ve cezaların kanuniliği",
     "Hak arama hürriyeti",
     "Konut dokunulmazlığı",
-    "Dernek kurma hürriyeti",
+    "Dernek kurma hürriyeti, örgütlenme özgürlüğü",
     "Kanun önünde eşitlik"
    ],
    "answer": 0,
@@ -1758,7 +1758,7 @@
     "Bilimsel ve tıbbî deneyler",
     "Vergi incelemesi",
     "Sağlık taraması",
-    "Aşılama programları",
+    "Aşılama programları, salgın önlemleri",
     "Nüfus sayımı"
    ],
    "answer": 0,
@@ -1856,7 +1856,7 @@
     "Yalnızca gündüz saatlerinde",
     "Önceden izin almadan, silahsız ve saldırısız",
     "Kolluk eşliğinde izinle",
-    "Yalnızca silahsız fakat izinle",
+    "Yalnızca silahsız fakat izinle, önceden izin alarak",
     "Valilikten izin alınarak"
    ],
    "answer": 1,
@@ -1867,7 +1867,7 @@
    "id": "vt-144",
    "q": "Anayasa m. 36'ya göre hiçbir mahkeme hangi davaya bakmaktan kaçınamaz?",
    "choices": [
-    "Yüksek maliyetli davaya",
+    "Yüksek maliyetli davaya, pahalı davaya",
     "Kamu davasına",
     "Siyasi nitelikli davaya",
     "Yabancı unsurlu davaya",
@@ -2162,7 +2162,7 @@
    "q": "Anayasa m. 6'ya göre egemenliğin kullanılması kime bırakılamaz?",
    "choices": [
     "Yalnızca mahkemelere",
-    "Yalnızca Cumhurbaşkanına",
+    "Yalnızca Cumhurbaşkanına, yürütmenin başına",
     "Seçilmiş organlara",
     "Hiçbir kişiye, zümreye veya sınıfa",
     "Yalnızca TBMM'ye"
@@ -2275,7 +2275,7 @@
    "choices": [
     "Yalnızca konut hakkına",
     "Yalnızca eğitim hakkına",
-    "Yalnızca seyahat vergisine",
+    "Yalnızca seyahat vergisine, yol vergisi",
     "Kişi hürriyeti ve güvenliğine",
     "Yalnızca sendika hakkına"
    ],
@@ -2317,7 +2317,7 @@
    "choices": [
     "Din hürriyetini",
     "Yerleşme ve seyahat hürriyetini",
-    "Dernek kurma hürriyetini",
+    "Dernek kurma hürriyetini, örgütlenmeyi",
     "Toplantı hürriyetini",
     "Basın hürriyetini"
    ],
@@ -2371,7 +2371,7 @@
    "id": "vt-180",
    "q": "Anayasa m. 34 hangi hakkı düzenler?",
    "choices": [
-    "Dernek kurma hakkını",
+    "Dernek kurma hakkını, örgütlenme ve üye olma hakkını",
     "Toplantı ve gösteri yürüyüşü düzenleme hakkını",
     "Dilekçe hakkını",
     "Seçme hakkını",
@@ -2388,7 +2388,7 @@
     "Mahkemeyi seçme hakkına",
     "Yalnızca avukat seçme hakkına",
     "Yalnızca savcılık yapma hakkına",
-    "Yalnızca temyiz hakkına",
+    "Yalnızca temyiz hakkına, üst mahkemeye başvuru, kararı yeniden inceletme imkânı",
     "Meşrû vasıta ve yollardan faydalanarak iddia ve savunma ile adil yargılanma hakkına"
    ],
    "answer": 4,
@@ -2403,7 +2403,7 @@
     "Seyahat hakkından",
     "Seçme hakkından",
     "Eğitim ve öğrenim hakkından",
-    "Mülkiyet hakkından"
+    "Mülkiyet hakkından, mal edinmeden"
    ],
    "answer": 3,
    "explanation": "Anayasa m. 42: \"Kimse, eğitim ve öğrenim hakkından yoksun bırakılamaz.\" Aynı madde ilköğretimin zorunlu ve Devlet okullarında parasız olduğunu söyler; dernek, seyahat, seçme ve mülkiyet hakları başka maddelerdedir.",
@@ -2472,7 +2472,7 @@
     "Yalnızca yayıncıları",
     "Sanat faaliyetlerini ve sanatçıyı",
     "Yalnızca ticareti",
-    "Yalnızca spor kulüplerini",
+    "Yalnızca spor kulüplerini, sporcuları",
     "Yalnızca üniversiteleri"
    ],
    "answer": 1,
@@ -2484,7 +2484,7 @@
    "q": "Anayasa m. 65'e göre Devlet sosyal ve ekonomik görevlerini hangi ölçüde yerine getirir?",
    "choices": [
     "Her koşulda sınırsız",
-    "Yalnızca vergi gelirleriyle",
+    "Yalnızca vergi gelirleriyle, başka kaynak yok",
     "Malî kaynaklarının yeterliliği ölçüsünde",
     "Yalnızca dış kaynakla",
     "Yalnızca ihtiyaç hâlinde"
@@ -2610,7 +2610,7 @@
    "q": "Anayasa m. 87'ye göre para basılmasına kim karar verir?",
    "choices": [
     "Maliye Bakanı",
-    "Merkez Bankası",
+    "Merkez Bankası (TCMB), para basan kurum",
     "Cumhurbaşkanı",
     "Hazine",
     "Türkiye Büyük Millet Meclisi"
@@ -2892,7 +2892,7 @@
     "Anayasa Mahkemesi adına",
     "Hükümet adına",
     "Genelkurmay adına",
-    "Millî Savunma Bakanı adına",
+    "Millî Savunma Bakanı adına, bakanlık adına",
     "Türkiye Büyük Millet Meclisi adına"
    ],
    "answer": 4,
@@ -3183,7 +3183,7 @@
    "id": "vt-238",
    "q": "Anayasa m. 106'ya göre Cumhurbaşkanlığı makamının boşalması hâlinde kaç gün içinde Cumhurbaşkanı seçimi yapılır?",
    "choices": [
-    "On beş gün",
+    "On beş gün (iki hafta)",
     "Otuz gün",
     "Altmış gün",
     "Doksan gün",
@@ -3842,7 +3842,7 @@
    "q": "6771 sayılı Kanunla m. 125'ten çıkarılan ibare hangisidir?",
    "choices": [
     "Yargı denetimi ancak kanunla kaldırılır",
-    "Her türlü idari işlem yargı denetimine açıktır",
+    "Her türlü idari işlem yargı denetimine açıktır, hiçbir idari işlem yargı denetiminin dışında bırakılamaz ve bu kural kanunla değiştirilemez",
     "Bakanlar Kurulu kararları denetlenemez",
     "Danıştay kararları kesindir",
     "Cumhurbaşkanının tek başına yapacağı işlemler ile Yüksek Askerî Şuranın kararları yargı denetimi dışındadır"
@@ -3899,7 +3899,7 @@
    "choices": [
     "Yalnızca TBMM",
     "Yalnızca Yargıtay",
-    "Yalnızca Cumhurbaşkanı",
+    "Yalnızca Cumhurbaşkanı, başka hiçbir makam",
     "Yalnızca Adalet Bakanı",
     "Hiçbir organ, makam, merci veya kişi"
    ],
@@ -3911,7 +3911,7 @@
    "id": "vt-290",
    "q": "2802 sayılı Kanun m. 4'e göre hâkimler hükmü neye göre verirler?",
    "choices": [
-    "Önceki kararlara bağlı kalarak",
+    "Önceki kararlara bağlı kalarak, içtihatla bağlı, emsal kararlara uyarak",
     "Savcının talebine göre",
     "Anayasaya, kanuna ve hukuka uygun olarak vicdani kanaatlerine göre",
     "Kamuoyu görüşüne göre",
@@ -3957,7 +3957,7 @@
     "Dava açma hakkını",
     "Hüküm verme hakkını",
     "Yargı yetkisinin kullanılmasına ilişkin görevler hariç gözetim hakkını",
-    "Karar değiştirme hakkını"
+    "Karar değiştirme hakkını, verilen hükmü bozma ve yeniden yazma yetkisini"
    ],
    "answer": 3,
    "explanation": "Yargı yetkisinin kullanılmasına ilişkin görevler hariç gözetim hakkını. Adalet Bakanı hâkim ve savcı üzerinde idari bir gözetim taşır ama yargısal işlere karışamaz; karar bozma, hüküm verme ve dava açma yetkisi onun elinde değildir.",
@@ -4068,7 +4068,7 @@
     "Yaşlarına göre",
     "Başarı derecelerine göre",
     "Kura ile",
-    "Aile durumlarına göre",
+    "Aile durumlarına göre, ailenin haline bakılarak",
     "Mezuniyet yılına göre"
    ],
    "answer": 1,
@@ -4097,7 +4097,7 @@
     "Noterler",
     "Yargıtay tetkik hâkimleri",
     "Bilirkişiler",
-    "İcra memurları"
+    "İcra memurları (icra müdürü)"
    ],
    "answer": 2,
    "explanation": "Yargıtay tetkik hâkimleri. 2802 sayılı Kanun m. 3, adli yargıda hâkim sayılanlar arasında mahkeme başkan ve üyelerini, hâkimleri ve Yargıtay tetkik hâkimlerini sayar. Avukat, noter, bilirkişi ve icra memuru hâkim değildir; Kanun bunları ayrı başlıklarda tanımlar.",
@@ -4262,7 +4262,7 @@
    "q": "Aşağıdakilerden hangisi asli kurucu iktidarın özelliğidir?",
    "choices": [
     "Yasama organı kullanır",
-    "Anayasadaki usullere bağlıdır",
+    "Anayasadaki usullere bağlıdır, usule uyar",
     "Hukuk dışıdır ve yetkisi sınırsızdır",
     "Sadece anayasayı değiştirir",
     "Yetkisi sınırlıdır"
@@ -4319,7 +4319,7 @@
    "choices": [
     "Kanunu Esasi",
     "Sened-i İttifak",
-    "Tanzimat Fermanı",
+    "Tanzimat Fermanı (1839)",
     "Islahat Fermanı (1856)",
     "1961 Anayasası"
    ],
@@ -4389,7 +4389,7 @@
    "choices": [
     "1961 Anayasası",
     "Kanunu Esasi",
-    "1924 Anayasası",
+    "1924 Anayasası (Teşkilatı Esasiye Kanunu)",
     "1921 Anayasası (Teşkilatı Esasiye)",
     "1982 Anayasası"
    ],
@@ -4458,7 +4458,7 @@
    "q": "1961 Anayasası hangi organ tarafından hazırlanmıştır?",
    "choices": [
     "Bakanlar Kurulu",
-    "Büyük Millet Meclisi",
+    "Büyük Millet Meclisi (TBMM, 1961'de kurucu)",
     "Millî Birlik Komitesi (Kurucu Meclis)",
     "Anayasa Mahkemesi",
     "Danıştay"
@@ -4513,7 +4513,7 @@
    "id": "vt-333",
    "q": "Aşağıdakilerden hangisi 1961 Anayasası ile kurulan kurumlardandır?",
    "choices": [
-    "Meclis Başkanlığı",
+    "Meclis Başkanlığı (TBMM Başkanlığı)",
     "Bakanlar Kurulu",
     "Sayıştay",
     "Cumhurbaşkanlığı",
@@ -4599,7 +4599,7 @@
    "choices": [
     "Af ilan etme",
     "Yasa teklif etme",
-    "Anayasa değiştirme",
+    "Anayasa değiştirme, anayasa teklifi verme ve referanduma sunma",
     "Referandum yapma",
     "Kanun hükmünde kararname (KHK) çıkarma"
    ],
@@ -4976,7 +4976,7 @@
    "q": "1982 Anayasası'nın değiştirilemez hükümleri arasında hangi madde vardır?",
    "choices": [
     "90. madde",
-    "104. madde",
+    "104. madde (Cumhurbaşkanının görevleri)",
     "1. madde (Devletin şekli: Cumhuriyet)",
     "19. madde",
     "10. madde"
@@ -5213,7 +5213,7 @@
    "id": "vt-384",
    "q": "TBMM toplantı yeter sayısı en az kaçtır (MEB kaynağına göre)?",
    "choices": [
-    "360",
+    "360 (üye tamsayısı)",
     "200 (1/3)",
     "151",
     "301",
@@ -5242,7 +5242,7 @@
    "q": "Genel af ilanı için en az kaç milletvekilinin oyu gerekir?",
    "choices": [
     "200",
-    "400",
+    "400 (üye tamsayısı)",
     "360 (3/5)",
     "151",
     "301"
@@ -5943,7 +5943,7 @@
    "choices": [
     "Af",
     "Kesin hüküm",
-    "Yasama sorumsuzluğu",
+    "Yasama sorumsuzluğu, sözlerden sorumlu olmama",
     "Yasama dokunulmazlığı",
     "Seçilme yeterliliği"
    ],
@@ -6181,7 +6181,7 @@
    "choices": [
     "İlk turdaki ilk üç aday",
     "Tüm adaylar",
-    "Yalnızca bağımsız adaylar",
+    "Yalnızca bağımsız adaylar, parti dışı olanlar",
     "En az oy alan iki aday",
     "3. turda en çok oy alan iki aday"
    ],
@@ -6489,7 +6489,7 @@
    "choices": [
     "Perseverance",
     "Vision",
-    "Fortitude",
+    "Fortitude (dayanıklılık)",
     "Ingenuity",
     "Curiosity"
    ],
@@ -6587,7 +6587,7 @@
    "choices": [
     "Evet, TBMM'den",
     "Hayır, önceden izin almadan kurulabilir",
-    "Evet, İçişleri Bakanlığından",
+    "Evet, İçişleri Bakanlığından izin alınmalıdır",
     "Evet, Yargıtaydan",
     "Evet, Cumhurbaşkanlığından"
    ],
@@ -6726,7 +6726,7 @@
    "q": "Siyasi parti kapatma davasını kim açar?",
    "choices": [
     "Adalet Bakanı",
-    "Danıştay Başsavcısı",
+    "Danıştay Başsavcısı, idari yargı savcısı",
     "Yargıtay Cumhuriyet Başsavcısı",
     "Cumhurbaşkanı",
     "TBMM Başkanı"
@@ -6911,7 +6911,7 @@
     "Çalışma hakkı",
     "Mülkiyet hakkı",
     "Din ve vicdan özgürlüğü",
-    "Seyahat özgürlüğü"
+    "Seyahat özgürlüğü, yer değiştirme"
    ],
    "answer": 3,
    "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Din ve vicdan özgürlüğü.",
@@ -7356,7 +7356,7 @@
    "q": "Anayasa'nın ilk üç maddesi için hangisi doğrudur?",
    "choices": [
     "Üçte iki çoğunlukla değiştirilebilir",
-    "Cumhurbaşkanı kararıyla değiştirilebilir",
+    "Cumhurbaşkanı kararıyla değiştirilebilir, kararnameyle",
     "Değiştirilemez, değiştirilmesi teklif edilemez",
     "Halk oylamasıyla değiştirilebilir",
     "Yalnızca 1. madde değiştirilemez"
@@ -7370,7 +7370,7 @@
    "q": "Anayasa'nın 1. maddesi neyi düzenler?",
    "choices": [
     "Devletin şeklini (Türkiye Devleti bir Cumhuriyettir)",
-    "Cumhuriyetin niteliklerini",
+    "Cumhuriyetin niteliklerini, 2. maddede sayılan nitelikleri",
     "Egemenliği",
     "Devletin bütünlüğünü",
     "Yasama yetkisini"
@@ -7611,7 +7611,7 @@
     "Yasama ve yürütmenin yargı denetimine tabi olması",
     "Kanunların kişiye özel olması",
     "Yargının yürütmeye bağlı olması",
-    "Yürütmenin yargı denetimi dışında olması"
+    "Yürütmenin yargı denetimi dışında olması, denetlenememesi"
    ],
    "answer": 1,
    "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: Yasama ve yürütmenin yargı denetimine tabi olması.",
@@ -8013,7 +8013,7 @@
    "id": "vt-587",
    "q": "Uzun ve ayrıntılı anayasalara ne denir?",
    "choices": [
-    "Çerçeve anayasa",
+    "Çerçeve anayasa (kısa, ilkeli)",
     "Yazısız anayasa",
     "Maddi anayasa",
     "Yumuşak anayasa",
@@ -8030,7 +8030,7 @@
     "Yazısız (geleneksel) anayasa",
     "Çerçeve anayasa",
     "Sert anayasa",
-    "Kazuistik anayasa",
+    "Kazuistik anayasa (ayrıntılı)",
     "Yazılı anayasa"
    ],
    "answer": 0,
@@ -8199,7 +8199,7 @@
     "V. Murat",
     "II. Abdülhamit",
     "Abdülmecit",
-    "II. Mahmut"
+    "II. Mahmut (1808-1839)"
    ],
    "answer": 2,
    "explanation": "MEB EKPSS Lisans Vatandaşlık kitabına göre doğru cevap: II. Abdülhamit.",
@@ -8687,7 +8687,7 @@
    "choices": [
     "Pamuk ve mısır",
     "Çay ve fındık",
-    "Kayısı ve üzüm",
+    "Kayısı ve üzüm (Malatya)",
     "İncir ve zeytin",
     "Elma ve gül"
    ],
