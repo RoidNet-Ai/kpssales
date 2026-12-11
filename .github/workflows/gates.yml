@@ -26,5 +26,16 @@ jobs:
           repository: RoidNet-Ai/exam-gates
           path: .exam-gates
           ref: ${{ steps.pin.outputs.sha || 'main' }}
+      # A gate that certifies a tree it never compiled is not a gate: this job passed a
+      # push whose flutter analyze was failing in the other workflow, so the two answers
+      # disagreed and the green one was the one people would read. The analyzer runs here
+      # as well, and it fails on error.
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: The app compiles
+        run: flutter analyze
       - name: The gate files are the pinned canonical bytes
         run: python3 .exam-gates/tools/sync_gates.py check --repo . --require-pin
