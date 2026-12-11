@@ -652,7 +652,7 @@
     "Okumanın yanında düşünmek de gereklidir.",
     "Okumak zararlıdır.",
     "Düşünmek gereksizdir.",
-    "Sadece düşünmek yeterlidir.",
+    "Yalnızca düşünmek yeterlidir, okumaya gerek yoktur.",
     "İnsan hiç okumamalıdır."
    ],
    "answer": 0,
@@ -708,7 +708,7 @@
     "Cömertlik",
     "Sabır",
     "Zamanı iyi kullanmak",
-    "Misafirperverlik",
+    "Misafirperverlik ve ikram",
     "Dürüstlük"
    ],
    "answer": 2,
@@ -918,7 +918,7 @@
     "Başka dillerin zorluğu",
     "Dilin tarihi",
     "Dili doğru ve özenle kullanmanın önemi",
-    "Yazım kurallarının gereksizliği",
+    "Yazım kurallarının tamamen gereksiz olduğu",
     "Dilin değişmezliği"
    ],
    "answer": 2,
