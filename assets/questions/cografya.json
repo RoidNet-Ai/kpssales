@@ -1963,7 +1963,7 @@
   },
   {
    "id": "cg-155",
-   "q": "Karasal iklimin dört alt tipinden biri değildir?",
+   "q": "Aşağıdakilerden hangisi karasal iklimin dört alt tipinden biri değildir?",
    "choices": [
     "Güneydoğu Anadolu Karasal İklimi",
     "İç Anadolu Karasal İklimi",
@@ -1972,7 +1972,7 @@
     "Karadeniz Karasal İklimi"
    ],
    "answer": 4,
-   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karadeniz Karasal İklimi.",
+   "explanation": "MGM Türkiye İklimi metnine göre doğru cevap: Karadeniz Karasal İklimi. Türkiye'de karasal iklimin dört alt tipi İç Anadolu, Doğu Anadolu, Güneydoğu Anadolu ve Trakya karasal iklimleridir. Karadeniz kıyıları her mevsim yağışlı ve nemli olduğu için karasal iklimin alt tipi sayılmaz.",
    "source": "Resmi kurum sayfası · mgm.gov.tr/FILES/iklim/yayinlar/turkiye_iklimi.pdf"
   },
   {
