@@ -35,7 +35,7 @@
    "choices": [
     "Uygurlar ve Tibet",
     "Göktürkler ve Çin",
-    "Selçuklular ve Bizans",
+    "Selçuklular ve Bizans (1071)",
     "Hunlar ve Romalılar",
     "Karluklar ve Abbasiler ile Çin (Tang)"
    ],
@@ -159,7 +159,7 @@
    "id": "th-012",
    "q": "Osmanlı Devleti'nin Balkanlar'daki ilerleyişini hızlandıran ve I. Murat döneminde Sırplara karşı kazanılan savaş hangisidir?",
    "choices": [
-    "Niğbolu",
+    "Niğbolu (1396)",
     "Çaldıran",
     "Varna",
     "Mohaç",
@@ -272,7 +272,7 @@
    "q": "II. Mahmud döneminde padişah ile ayanlar arasında imzalanan belge aşağıdakilerden hangisidir?",
    "choices": [
     "Sened-i İttifak (1808)",
-    "Tanzimat Fermanı",
+    "Tanzimat Fermanı (1839)",
     "Islahat Fermanı",
     "Kanun-i Esasi",
     "Amasya Genelgesi"
@@ -289,7 +289,7 @@
     "1839, Mustafa Reşit Paşa",
     "1876, Mithat Paşa",
     "1856, Ali Paşa",
-    "1826, Mahmut Nedim Paşa"
+    "1826, Mahmut Nedim Paşa (Yeniçeri Ocağı'nın kaldırılışı)"
    ],
    "answer": 1,
    "explanation": "Gülhane Hatt-ı Hümayunu (Tanzimat Fermanı) 1839'da Sultan Abdülmecit döneminde Mustafa Reşit Paşa tarafından okunmuştur. Can, mal ve ırz güvenliği teminat altına alınmıştır.",
@@ -383,7 +383,7 @@
    "id": "th-028",
    "q": "Misak-ı Milli (Milli Ant) kararları hangi mecliste kabul edilmiştir?",
    "choices": [
-    "Büyük Millet Meclisi",
+    "Büyük Millet Meclisi (Ankara, 23 Nisan 1920)",
     "Son Osmanlı Mebusan Meclisi (1920)",
     "Sivas Kongresi",
     "Erzurum Kongresi",
@@ -427,7 +427,7 @@
    "choices": [
     "Saltanat kaldırılmıştır.",
     "Mustafa Kemal'e Gazilik unvanı ve Mareşallik rütbesi verilmiştir.",
-    "Lozan Antlaşması imzalanmıştır.",
+    "Lozan Antlaşması imzalanmıştır, savaş sona ermiş ve barış imzalanmıştır.",
     "Cumhuriyet ilan edilmiştir.",
     "Halifelik kaldırılmıştır."
    ],
@@ -552,7 +552,7 @@
    "q": "Boğazlar üzerindeki Türk egemenliğini sağlayan sözleşme hangisidir?",
    "choices": [
     "Montrö Boğazlar Sözleşmesi (1936)",
-    "Lozan Boğazlar Sözleşmesi",
+    "Lozan Boğazlar Sözleşmesi (1923, Boğazlar Komisyonu)",
     "Sevr",
     "Mudanya",
     "Londra"
@@ -775,7 +775,7 @@
    "id": "th-064",
    "q": "Sakarya Meydan Muharebesi'nin ardından Mustafa Kemal'e hangi unvan verilmiştir?",
    "choices": [
-    "Başkomutan",
+    "Başkomutan (ordu komutanı)",
     "Paşa",
     "Ata",
     "Mareşal ve Gazi",
@@ -820,7 +820,7 @@
     "Alparslan",
     "Çağrı Bey",
     "Melikşah",
-    "Tuğrul Bey",
+    "Tuğrul Bey (1040)",
     "Kutalmışoğlu Süleyman Şah"
    ],
    "answer": 4,
@@ -832,7 +832,7 @@
    "q": "Kösedağ Savaşı hangi devletle Moğollar arasında yapılmıştır?",
    "choices": [
     "Bizans",
-    "Harezmşahlar",
+    "Harezmşahlar (1243)",
     "Memlükler",
     "Anadolu Selçuklu",
     "Eyyubiler"
@@ -876,7 +876,7 @@
     "Tüccarlar",
     "Yeniçeri ve devlet adamları",
     "Sanatkârlar",
-    "Din adamları",
+    "Din adamları, ulema sınıfı",
     "Çiftçiler"
    ],
    "answer": 1,
@@ -889,7 +889,7 @@
    "choices": [
     "Eyyubiler",
     "Bulgar Çarlığı",
-    "Venedik Cumhuriyeti",
+    "Venedik Cumhuriyeti (denizci devlet)",
     "Macar Krallığı",
     "Trabzon Rum İmparatorluğu"
    ],
@@ -1111,7 +1111,7 @@
    "id": "th-099",
    "q": "Selçuklularda Nizamiye Medreselerini kuran vezir kimdir?",
    "choices": [
-    "Alparslan",
+    "Alparslan (1071)",
     "Kutalmış",
     "Nizamülmülk",
     "Piri Reis",
@@ -1170,7 +1170,7 @@
     "Ocak",
     "Tımar",
     "Divan",
-    "Devşirme",
+    "Devşirme (devlet hizmeti)",
     "Ahilik/Lonca"
    ],
    "answer": 4,
@@ -1210,7 +1210,7 @@
    "q": "Yunus Emre hangi dönem şairidir?",
    "choices": [
     "Tanzimat dönemi",
-    "Cumhuriyet dönemi",
+    "Cumhuriyet dönemi (1923 sonrası)",
     "Karahanlı dönemi",
     "Göktürk dönemi",
     "Anadolu Selçuklu ve Beylikler dönemi"
@@ -1224,7 +1224,7 @@
    "q": "Malazgirt Savaşı'nın sonuçlarından biri hangisidir?",
    "choices": [
     "Osmanlı kurulmuştur",
-    "Haçlı Seferleri sona ermiştir",
+    "Haçlı Seferleri sona ermiştir, Avrupa barışmıştır",
     "Moğol istilası başlamıştır",
     "Bizans yıkılmıştır",
     "Anadolu'nun kapıları Türklere açılmıştır"
@@ -1283,7 +1283,7 @@
     "Harf inkılabı",
     "Medeni Kanunun kabulü",
     "Soyadı Kanunu",
-    "Kıyafet düzenlemesi"
+    "Kıyafet düzenlemesi (Şapka Kanunu)"
    ],
    "answer": 2,
    "explanation": "Medeni Kanun (1926) hukuk alanındaki inkılaptır.",
@@ -1293,7 +1293,7 @@
    "id": "th-112",
    "q": "Atatürk dönemi eğitim alanındaki inkılaplardan hangisi 1924'te yapılmıştır?",
    "choices": [
-    "Üniversite Reformu",
+    "Üniversite Reformu (1933)",
     "Harf İnkılabı",
     "Millet Mektepleri",
     "Türk Tarih Kurumu",
@@ -1307,7 +1307,7 @@
    "id": "th-113",
    "q": "Atatürk'ün 'Yurtta sulh, cihanda sulh' ilkesi hangi alanla ilgilidir?",
    "choices": [
-    "Ekonomi",
+    "Ekonomi (iktisat)",
     "Dış politika",
     "Eğitim",
     "Sanat",
@@ -1420,7 +1420,7 @@
    "q": "Mohaç Savaşı (1526) hangi padişah döneminde kazanılmıştır?",
    "choices": [
     "Fatih",
-    "Yavuz Sultan Selim",
+    "Yavuz Sultan Selim (1512-1520)",
     "II. Selim",
     "III. Murad",
     "Kanuni Sultan Süleyman"
@@ -1449,7 +1449,7 @@
    "choices": [
     "Orhan ve Bizans",
     "Fatih ve Uzun Hasan",
-    "Kanuni ve Şah Tahmasp",
+    "Kanuni ve Şah Tahmasp (1555)",
     "Yıldırım Bayezid ve Timur",
     "Mete ve Çin"
    ],
@@ -1576,7 +1576,7 @@
     "Kağan (Han)",
     "Sultan",
     "Şah",
-    "Bey",
+    "Bey (boy başı)",
     "Emir"
    ],
    "answer": 0,
@@ -1605,7 +1605,7 @@
     "Arap alfabesi",
     "Göktürk (Orhun) alfabesi",
     "Kiril alfabesi",
-    "Yunan alfabesi"
+    "Yunan alfabesi (Fenike kökenli)"
    ],
    "answer": 2,
    "explanation": "Bilinen ilk Türk yazısı Göktürk (Orhun) alfabesidir.",
@@ -1618,7 +1618,7 @@
     "Ocak",
     "Tımar",
     "Onlu sistem",
-    "Devşirme",
+    "Devşirme (devlet hizmeti)",
     "Vakıf"
    ],
    "answer": 2,
@@ -1646,7 +1646,7 @@
     "Sencer",
     "Alparslan",
     "Melikşah",
-    "Barkyaruk",
+    "Barkyaruk (1094-1105)",
     "Tuğrul Bey"
    ],
    "answer": 4,
@@ -1671,7 +1671,7 @@
    "id": "th-141",
    "q": "Osmanlı Devleti'nde 'şeyhülislam' hangi alanın başındaki kişidir?",
    "choices": [
-    "Kalemiye",
+    "Kalemiye (maliye)",
     "Seyfiye",
     "İlmiye (din ve hukuk)",
     "Askerî",
@@ -1730,7 +1730,7 @@
     "Yeniçeri",
     "Asakir-i Mansure-i Muhammediye",
     "Nizam-ı Cedit",
-    "Timarlı Sipahi",
+    "Timarlı Sipahi (tımar eri)",
     "Akıncı"
    ],
    "answer": 1,
@@ -1843,7 +1843,7 @@
     "Yeniçeriler",
     "Donanma",
     "Millî Kuvvetler (halk direniş birlikleri)",
-    "Saray muhafızları"
+    "Saray muhafızları, padişahın koruma birliği"
    ],
    "answer": 3,
    "explanation": "Kuva-yi Milliye, Millî Mücadele'nin başında yerel direniş birlikleridir.",
@@ -1926,7 +1926,7 @@
     "24 Temmuz 1923",
     "30 Ekim 1918",
     "11 Ekim 1922",
-    "23 Nisan 1920",
+    "23 Nisan 1920, TBMM'nin açılışı",
     "10 Ağustos 1920"
    ],
    "answer": 4,
@@ -1939,7 +1939,7 @@
    "choices": [
     "Mondros Ateşkes Antlaşması",
     "Sevr Antlaşması",
-    "Mudanya Mütarekesi",
+    "Mudanya Mütarekesi (1922)",
     "Ankara Antlaşması",
     "Lozan Antlaşması"
    ],
@@ -2345,7 +2345,7 @@
    "choices": [
     "25 Kasım 1925",
     "17 Şubat 1926",
-    "24 Mayıs 1928",
+    "24 Mayıs 1928, uluslararası rakamlar",
     "26 Aralık 1925",
     "1 Kasım 1928"
    ],
@@ -2568,7 +2568,7 @@
    "q": "Amasya Genelgesi hangi tarihlerde yayımlanmıştır?",
    "choices": [
     "23 Temmuz 1919",
-    "20/22 Ekim 1919",
+    "20/22 Ekim 1919, Amasya görüşmeleri",
     "4 Eylül 1919",
     "28 Mayıs 1919",
     "21/22 Haziran 1919"
@@ -2683,7 +2683,7 @@
     "Kurmay Yüzbaşı",
     "Binbaşı",
     "Teğmen",
-    "Kurmay Albay"
+    "Kurmay Albay (üst rütbe)"
    ],
    "answer": 1,
    "explanation": "MEB Atatürk kronolojisi: 11 Ocak 1905'te Harp Akademisi'nden Kurmay Yüzbaşı rütbesiyle mezun oldu.",
@@ -2889,7 +2889,7 @@
    "id": "th-239",
    "q": "29 Ekim 1923'te kabul edilen 364 sayılı Kanunla anayasaya hangi hüküm getirilmiştir?",
    "choices": [
-    "Kadınlara seçme ve seçilme hakkı verildiği",
+    "Kadınlara seçme ve seçilme hakkı verildiği (1934)",
     "Devletin laik olduğu",
     "Devletin yönetim şeklinin Cumhuriyet olduğu",
     "Halifeliğin kaldırıldığı",
@@ -2934,7 +2934,7 @@
     "Anayasa tamamen yürürlükten kalkmıştır",
     "Laiklik anayasaya girmiştir",
     "Cumhuriyet ilan edilmiştir",
-    "Kadınlara milletvekilliği hakkı verilmiştir",
+    "Kadınlara milletvekilliği hakkı verilmiştir (1934)",
     "Dili Türkçeleştirilmiş ve adı \"Anayasa\" olmuştur"
    ],
    "answer": 4,
@@ -2946,7 +2946,7 @@
    "q": "Atatürkçü düşünce sisteminin dayanağı olan en temel ilke hangisidir?",
    "choices": [
     "Halkçılık",
-    "İnkılapçılık",
+    "İnkılapçılık (devrimcilik)",
     "Laiklik",
     "Devletçilik",
     "Cumhuriyetçilik"
@@ -2959,7 +2959,7 @@
    "id": "th-244",
    "q": "Cumhuriyetçilik ilkesinin temel felsefesi hangisidir?",
    "choices": [
-    "Hanedan hâkimiyeti",
+    "Hanedan hâkimiyeti, saltanat",
     "Din birliği",
     "Sınıf çatışması",
     "Devlet ekonomisi",
@@ -2988,7 +2988,7 @@
    "q": "Aşağıdakilerden hangisi cumhuriyetçilik ilkesi doğrultusunda yapılmıştır?",
    "choices": [
     "Kadınlara seçme ve seçilme hakkı verilmesi",
-    "Aşar vergisinin kaldırılması",
+    "Aşar vergisinin kaldırılması, köylünün yükünün hafifletilmesi",
     "Medreselerin kapatılması",
     "Gümrük Koruma Kanunu",
     "Teşvik-i Sanayi Kanunu"
@@ -3173,7 +3173,7 @@
     "Herkesin kanun önünde eşitliği ve hiçbir kişiye ayrıcalık tanınmaması",
     "Tek parti yönetimi",
     "Devletin her sektörde tekel olması",
-    "Dinî otoritenin yönetime katılması"
+    "Dinî otoritenin yönetime katılması, din adamlarının karar vermesi ve mecliste söz sahibi olması"
    ],
    "answer": 1,
    "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Herkesin kanun önünde eşitliği ve hiçbir kişiye ayrıcalık tanınmaması.",
@@ -3186,7 +3186,7 @@
     "Laiklik ve devletçilik",
     "Cumhuriyetçilik ve milliyetçilik",
     "Halkçılık ve laiklik",
-    "Devletçilik ve inkılapçılık",
+    "Devletçilik ve inkılapçılık ilkeleri",
     "Laiklik ve inkılapçılık"
    ],
    "answer": 1,
@@ -3271,7 +3271,7 @@
     "Liberalizm",
     "Serbest piyasacılık",
     "Sosyalizm",
-    "Tam merkezî planlama"
+    "Tam merkezî planlama, ekonominin her kaleminin tek elden devlet elinde yönetilmesi"
    ],
    "answer": 0,
    "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Herhangi bir ekonomik görüşe bağlı olmayan, Türkiye'ye özgü ılımlı devletçilik.",
@@ -3341,7 +3341,7 @@
     "Dinin yasaklanması",
     "Dinî eğitimin kaldırılması",
     "Dinin devlete hâkim olması",
-    "Yalnızca bir dinin korunması"
+    "Yalnızca bir dinin korunması ve diğer bütün inançların dışlanması"
    ],
    "answer": 0,
    "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Devletin her türlü din, inanç ve mezhep karşısında tarafsız kalması.",
@@ -3407,7 +3407,7 @@
    "id": "th-278",
    "q": "İnkılapçılık ilkesi neyi esas alır?",
    "choices": [
-    "Eski kurumları aynen sürdürmeyi",
+    "Eski kurumları aynen sürdürmeyi, hiçbir yeniliğe izin vermemeyi",
     "Her değişikliğe kapalı olmayı",
     "Yalnızca batıdan taklidi",
     "Yalnızca ekonomik değişimi",
@@ -3425,7 +3425,7 @@
     "Dinî bütünleşme",
     "Ekonomik kapanma",
     "Çağdaşlaşma ve Batılılaşma",
-    "Sınıf mücadelesi"
+    "Sınıf mücadelesi (sınıf çatışması)"
    ],
    "answer": 3,
    "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Çağdaşlaşma ve Batılılaşma.",
@@ -3495,7 +3495,7 @@
     "Devlet başkanının hanedandan gelmesi",
     "Halkın devlet başkanını ve temsilcilerini seçimle işbaşına getirmesi",
     "Dinî liderlerin seçilmesi",
-    "Yöneticilerin ömür boyu görev yapması"
+    "Yöneticilerin ömür boyu görev yapması ve koltuğu hiç bırakmaması, devretmemesi"
    ],
    "answer": 2,
    "explanation": "MEB Atatürk İlkeleri metnine göre doğru cevap: Halkın devlet başkanını ve temsilcilerini seçimle işbaşına getirmesi.",
@@ -3561,7 +3561,7 @@
    "id": "th-289",
    "q": "1933'te devletin ekonomik hayata doğrudan girmesini sağlayan gelişme hangisidir?",
    "choices": [
-    "İzmir İktisat Kongresi",
+    "İzmir İktisat Kongresi (1923)",
     "I. Beş Yıllık Kalkınma Planı",
     "Kabotaj Kanunu",
     "Aşarın kaldırılması",
@@ -3592,7 +3592,7 @@
     "Hanedan sadakati",
     "Vatan ve millet sevgisi ile birlik ve beraberliği esas alan milliyetçilik",
     "Sınıf mücadelesi",
-    "Ekonomik liberalizm",
+    "Ekonomik liberalizm, serbest ticaret ve devletin ekonomiye hiç karışmaması",
     "Dinî birlik"
    ],
    "answer": 1,
@@ -3830,7 +3830,7 @@
     "Karahanlılar",
     "Gazneliler",
     "Selçuklular",
-    "Harzemşahlar",
+    "Harzemşahlar (1097)",
     "İtil Volga Bulgarları"
    ],
    "answer": 4,
@@ -3869,7 +3869,7 @@
    "id": "th-311",
    "q": "Karahanlı Devleti'nin merkezi neresidir?",
    "choices": [
-    "Nişabur",
+    "Nişabur (İran)",
     "Balasagun",
     "Rey",
     "Gazne",
@@ -3926,7 +3926,7 @@
    "q": "Karahanlılarda Ribat adı verilen yapı hangisidir?",
    "choices": [
     "İlk medrese",
-    "İlk gözlemevi",
+    "İlk gözlemevi (rasathane)",
     "İlk kütüphane",
     "İlk hastane",
     "İlk kervansaray"
@@ -4012,7 +4012,7 @@
     "Melikşah",
     "Alparslan",
     "Gazneli Mahmut",
-    "Sultan Sencer",
+    "Sultan Sencer (1118-1157)",
     "Tuğrul Bey"
    ],
    "answer": 2,
@@ -4068,7 +4068,7 @@
     "Dandanakan Savaşı (1040)",
     "Malazgirt Savaşı",
     "Nesâ Savaşı",
-    "Katvan Savaşı",
+    "Katvan Savaşı (1141, Karahitay yenilgisi)",
     "Talas Savaşı"
    ],
    "answer": 0,
@@ -4152,7 +4152,7 @@
     "Muktedi Billah",
     "Mansur",
     "Me'mun",
-    "Harun Reşit",
+    "Harun Reşit (786-809)",
     "Mütevekkil"
    ],
    "answer": 0,
@@ -4248,7 +4248,7 @@
    "q": "Malazgirt Savaşı'ndan sonra Bizans'ın Avrupa'dan yardım istemesi hangi gelişmeyi başlatmıştır?",
    "choices": [
     "Haçlı Seferleri",
-    "Moğol istilası",
+    "Moğol istilası (1243)",
     "Sanayi Devrimi",
     "Rönesans",
     "Reconquista"
@@ -4277,7 +4277,7 @@
    "choices": [
     "Nesâ Savaşı",
     "Malazgirt Savaşı",
-    "Dandanakan Savaşı",
+    "Dandanakan Savaşı (1040)",
     "Katvan Savaşı (1141)",
     "Talas Savaşı"
    ],
@@ -4387,7 +4387,7 @@
    "id": "th-349",
    "q": "Büyük Selçuklu'da siyasi suçlara sultanın başkanlığında bakan mahkeme hangisidir?",
    "choices": [
-    "Divan-ı İstifa",
+    "Divan-ı İstifa (maliye işleri)",
     "Divan-ı Arz",
     "Divan-ı Mezalim",
     "Divan-ı Berid",
@@ -4443,7 +4443,7 @@
    "id": "th-353",
    "q": "Selçuklu medrese hocalarına ne ad verilirdi?",
    "choices": [
-    "Mübaşir",
+    "Mübaşir (mahkeme görevlisi)",
     "Vezir",
     "Müderris",
     "Muid",
@@ -4755,7 +4755,7 @@
     "Mısır",
     "Kafkasya",
     "Irak",
-    "Balkanlar"
+    "Balkanlar (Rumeli)"
    ],
    "answer": 0,
    "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Fırat'ın batısındaki Anadolu toprakları.",
@@ -4825,7 +4825,7 @@
     "Darüşşifa",
     "Nizamiye Medreseleri",
     "Tetimme Medreseleri",
-    "Süleymaniye Medreseleri"
+    "Süleymaniye Medreseleri (Kanuni)"
    ],
    "answer": 0,
    "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Sahn-ı Seman Medreseleri.",
@@ -4851,7 +4851,7 @@
    "choices": [
     "Düstur",
     "Mecelle",
-    "Kanun-ı Esasi",
+    "Kanun-ı Esasi (1876 anayasası)",
     "Kanunname-i Ali Osman",
     "Ceza Kanunu"
    ],
@@ -4922,7 +4922,7 @@
     "Selim ve Korkut",
     "II. Bayezid ve Cem Sultan",
     "Murat ve Mehmet",
-    "Bayezid ve Selim",
+    "Bayezid ve Selim (kardeş kavgası)",
     "Mustafa ve Cem"
    ],
    "answer": 1,
@@ -4993,7 +4993,7 @@
     "Hicaz su yolları sorunu",
     "Boğazlar sorunu",
     "Kıbrıs'ın fethi",
-    "Rodos kuşatması"
+    "Rodos kuşatması ve adanın fethi"
    ],
    "answer": 1,
    "explanation": "MEB EKPSS Osmanlı Yükselme Dönemi metnine göre doğru cevap: Hicaz su yolları sorunu.",
@@ -5018,7 +5018,7 @@
    "q": "1485-1491 Osmanlı-Memlük savaşı nasıl sonuçlanmıştır?",
    "choices": [
     "Osmanlı Mısır'ı almıştır",
-    "Savaş Cem Sultan'ın ölümüyle bitmiştir",
+    "Savaş Cem Sultan'ın ölümüyle bitmiştir (1495)",
     "Osmanlı yenilgiyi kabul etmiştir",
     "Memlükler İstanbul'u kuşatmıştır",
     "Taraflar birbirine üstünlük sağlayamadığı için barış yapılmıştır"
@@ -5045,7 +5045,7 @@
    "id": "th-396",
    "q": "Yükselme dönemi padişahlarından hangisi 1520-1566 yılları arasında hüküm sürmüştür?",
    "choices": [
-    "Yavuz Sultan Selim",
+    "Yavuz Sultan Selim (1512-1520)",
     "III. Murat",
     "II. Selim",
     "II. Bayezid",
@@ -5231,7 +5231,7 @@
     "Yaş Antlaşması",
     "Prut Antlaşması",
     "Küçük Kaynarca Antlaşması",
-    "Ziştovi Antlaşması"
+    "Ziştovi Antlaşması (1791)"
    ],
    "answer": 3,
    "explanation": "MEB EKPSS XVIII. Yüzyılda Osmanlı Devleti metnine göre doğru cevap: Küçük Kaynarca Antlaşması.",
@@ -5271,7 +5271,7 @@
    "choices": [
     "Mısır'da üs kurma hakkı",
     "Kıbrıs'ı alma hakkı",
-    "İstanbul'da elçilik açmama hakkı",
+    "İstanbul'da elçilik açmama hakkı, elçi bulundurmama",
     "Ortodoks Osmanlı vatandaşlarının haklarını koruma yetkisi",
     "Boğazları kapatma hakkı"
    ],
@@ -5424,7 +5424,7 @@
    "q": "Lale Devri'nin sadrazamı kimdir?",
    "choices": [
     "Sokollu Mehmet Paşa",
-    "Humbaracı Ahmet Paşa",
+    "Humbaracı Ahmet Paşa (Comte de Bonneval)",
     "Cezzar Ahmet Paşa",
     "Nevşehirli Damat İbrahim Paşa",
     "Koca Ragıp Paşa"
@@ -5438,7 +5438,7 @@
    "q": "Lale Devri hangi olayla sona ermiştir?",
    "choices": [
     "Celali İsyanları",
-    "Kabakçı Mustafa İsyanı",
+    "Kabakçı Mustafa İsyanı (1807)",
     "Vaka-i Hayriye",
     "Çeşme Baskını",
     "Patrona Halil İsyanı (1730)"
@@ -5539,7 +5539,7 @@
     "Ahmet Haşim",
     "Namık Kemal",
     "Yahya Kemal Beyatlı",
-    "Mehmet Akif Ersoy"
+    "Mehmet Akif Ersoy (İstiklal Marşı)"
    ],
    "answer": 3,
    "explanation": "MEB EKPSS XVIII. Yüzyılda Osmanlı Devleti metnine göre doğru cevap: Yahya Kemal Beyatlı.",
@@ -5623,7 +5623,7 @@
     "Koca Ragıp Paşa",
     "Napolyon",
     "Humbaracı Ahmet Paşa (Comte de Bonneval)",
-    "Baron de Tott"
+    "Baron de Tott (Macar asıllı)"
    ],
    "answer": 3,
    "explanation": "MEB EKPSS XVIII. Yüzyılda Osmanlı Devleti metnine göre doğru cevap: Humbaracı Ahmet Paşa (Comte de Bonneval).",
@@ -5691,7 +5691,7 @@
    "choices": [
     "Kapitülasyon",
     "Cizye",
-    "Şark Meselesi",
+    "Şark Meselesi (Doğu sorunu)",
     "Hanedan",
     "Düvel-i Muazzama"
    ],
@@ -5704,7 +5704,7 @@
    "q": "Avrupalıların XV. ve XVI. yüzyıllarda yeni kıtalar ve ticaret yolları bulmasına ne ad verilir?",
    "choices": [
     "Aydınlanma",
-    "Sanayi İnkılabı",
+    "Sanayi İnkılabı (18. yüzyıl)",
     "Coğrafi keşifler",
     "Reform",
     "Rönesans"
@@ -5791,7 +5791,7 @@
     "Yeni bir kıta",
     "Hindistan'ın batısı",
     "Çin'in güneyi",
-    "Afrika'nın doğusu"
+    "Afrika'nın doğusu, Ümit Burnu yolu"
    ],
    "answer": 2,
    "explanation": "MEB EKPSS Avrupadaki gelişmeler metnine göre doğru cevap: Hindistan'ın batısı.",
@@ -5859,7 +5859,7 @@
    "choices": [
     "Ümit Burnu",
     "Madagaskar",
-    "Bahama Adaları",
+    "Bahama Adaları (Karayipler)",
     "Filipin Adaları",
     "Zanzibar"
    ],
@@ -6083,7 +6083,7 @@
    "choices": [
     "Mezhep birliği güçlenmiştir",
     "Kilise mülkleri artmıştır",
-    "Okullar kiliseye bağlanmıştır",
+    "Okullar kiliseye bağlanmıştır, eğitim din adamlarında kalmıştır",
     "Papanın gücü artmıştır",
     "Eğitimde laik sisteme geçilmiştir"
    ],
@@ -6098,7 +6098,7 @@
     "II. Selim",
     "Kanuni Sultan Süleyman",
     "Yavuz Sultan Selim",
-    "Fatih Sultan Mehmet",
+    "Fatih Sultan Mehmet (1451-1481)",
     "III. Murat"
    ],
    "answer": 1,
@@ -6306,7 +6306,7 @@
    "q": "Asya Hun Devleti'nde kullanılan ikili sistemin amacı nedir?",
    "choices": [
     "Geniş ülke topraklarını doğu ve batı olarak daha kolay yönetmek",
-    "Orduyu küçültmek",
+    "Orduyu küçültmek, asker sayısını azaltıp ordunun gücünü düşürmek",
     "Dini birliği sağlamak",
     "Çin'e bağlanmak",
     "Vergileri artırmak"
@@ -6350,7 +6350,7 @@
     "Orta Çağ'ın sona ermesi",
     "Çin Seddi'nin yapılması",
     "Roma İmparatorluğu'nun doğu ve batı olarak ikiye ayrılması",
-    "Haçlı Seferleri'nin başlaması",
+    "Haçlı Seferleri'nin başlaması, Avrupa'nın doğuya yürümesi",
     "Roma'nın birleşmesi"
    ],
    "answer": 2,
@@ -6517,7 +6517,7 @@
    "choices": [
     "Kültigin",
     "Tonyukuk",
-    "Bilge Kağan",
+    "Bilge Kağan (716-734)",
     "Teoman",
     "Kardeşi İstemi Yabgu"
    ],
@@ -6543,7 +6543,7 @@
    "id": "th-504",
    "q": "II. Kök Türk Devleti'ni 682'de kuran hükümdar kimdir?",
    "choices": [
-    "Bumin Kağan",
+    "Bumin Kağan (552)",
     "Kutluk Kağan",
     "Bilge Kağan",
     "Kültigin",
@@ -6558,7 +6558,7 @@
    "q": "Kutluk Kağan'ın aldığı İlteriş unvanı ne anlama gelir?",
    "choices": [
     "Ülkeyi yıkan",
-    "Cihan hâkimi",
+    "Cihan hâkimi (dünya hükümdarı)",
     "Devleti derleyip toparlayan",
     "Bilge",
     "Savaşçı"
@@ -6589,7 +6589,7 @@
     "Yolluğ Tigin ve Bumin",
     "Mete Han ve Attila",
     "Kardeşi Kültigin ve vezir Tonyukuk",
-    "İstemi Yabgu ve Teoman"
+    "İstemi Yabgu ve Teoman (batı-kanat)"
    ],
    "answer": 3,
    "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Kardeşi Kültigin ve vezir Tonyukuk.",
@@ -6658,7 +6658,7 @@
     "Uzun süreli hapis yaygındır",
     "Cezalar kısa süreli uygulanmıştır, uzun süreli hapis cezası yoktur",
     "Ceza uygulanmaz",
-    "Cezalar yazılı kanunla düzenlenmiştir",
+    "Cezalar yazılı kanunla düzenlenmiştir, kanunnameye yazılmış ve ilan edilmiştir",
     "Cezalar yıllarca ertelenir"
    ],
    "answer": 1,
@@ -6698,7 +6698,7 @@
    "q": "Türkler hangi şekilde teşkilatlanmıştır?",
    "choices": [
     "Derebeylik",
-    "Şehir devletleri",
+    "Şehir devletleri (site)",
     "Cumhuriyet",
     "Mutlak krallık",
     "Boylar federasyonu"
@@ -6781,7 +6781,7 @@
    "id": "th-521",
    "q": "Uygur Devleti'nin başkenti neresidir?",
    "choices": [
-    "Karakurum",
+    "Karakurum (Moğolistan)",
     "Balasagun",
     "Kaşgar",
     "Karabalgasun",
@@ -6908,7 +6908,7 @@
    "q": "Orta Asya Türk devletlerinde hâkimiyetin kaynağı nedir?",
    "choices": [
     "Ordu",
-    "Kurultay",
+    "Kurultay (danışma)",
     "Gök Tanrı",
     "Halk",
     "Töre"
@@ -7064,7 +7064,7 @@
     "Budun (kavim)",
     "Uluş",
     "Devlet",
-    "Kurultay",
+    "Kurultay (danışma)",
     "Oguş"
    ],
    "answer": 0,
@@ -7302,7 +7302,7 @@
     "Kök Türk Alfabesi",
     "Arap Alfabesi",
     "Latin Alfabesi",
-    "Uygur Alfabesi",
+    "Uygur Alfabesi (soğd kökenli)",
     "Kiril Alfabesi"
    ],
    "answer": 0,
@@ -7373,7 +7373,7 @@
     "Han Kubrat",
     "Boris Han",
     "Attila",
-    "Bayan Han"
+    "Bayan Han (Avar hükümdarı)"
    ],
    "answer": 1,
    "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Han Kubrat.",
@@ -7497,7 +7497,7 @@
    "choices": [
     "Bizans ordusuna",
     "Alp Arslan'ın ordusuna",
-    "Fatımî ordusuna",
+    "Fatımî ordusuna, Mısır kuvvetlerine",
     "Haçlı ordusuna",
     "Kıpçak ordusuna"
    ],
@@ -7526,7 +7526,7 @@
     "Oğuzlar",
     "Karluklar",
     "Uygurlar",
-    "Peçenekler",
+    "Peçenekler (Balkan boyu)",
     "Kuman-Kıpçak Türkleri"
    ],
    "answer": 4,
@@ -7666,7 +7666,7 @@
     "Sultan",
     "Hakan",
     "Yabgu",
-    "İlteriş",
+    "İlteriş (derleyen)",
     "Kara Han"
    ],
    "answer": 4,
@@ -7733,7 +7733,7 @@
    "id": "th-589",
    "q": "Anadolu'ya yapılan Türk göçlerinin en etkili olanı hangisidir?",
    "choices": [
-    "Moğol göçü",
+    "Moğol göçü (XIII. yüzyıl)",
     "Avar göçü",
     "Sabar göçü",
     "Hun göçü",
@@ -7751,7 +7751,7 @@
     "Karahanlılar ve Gazneliler",
     "Emeviler ve Abbasiler",
     "Bizans ve Fatımîler",
-    "Samaniler ve Harzemşahlar"
+    "Samaniler ve Harzemşahlar (X. yüzyıl)"
    ],
    "answer": 1,
    "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Karahanlılar ve Gazneliler.",
@@ -7778,7 +7778,7 @@
     "Anadolu'nun kurak olması",
     "Bizans'ın güçlü olması",
     "Anadolu'nun İpek Yolu üzerinde olması",
-    "Anadolu'da Türk devleti bulunması",
+    "Anadolu'da Türk devleti bulunması, Türklerin zaten orada olması",
     "Anadolu'nun çölle çevrili olması"
    ],
    "answer": 2,
@@ -7789,7 +7789,7 @@
    "id": "th-593",
    "q": "İlk Türk akınlarının XI. yüzyılda amacı nedir?",
    "choices": [
-    "Vergi toplama",
+    "Vergi toplama (haraç)",
     "Ticaret",
     "Yerleşme",
     "Din yayma",
@@ -7845,7 +7845,7 @@
    "id": "th-597",
    "q": "Anadolu'da kurulan ilk Türk beylikleri arasında en güçlü olan hangisidir?",
    "choices": [
-    "Mengücekliler",
+    "Mengücekliler (Erzincan)",
     "Artuklular",
     "Çaka Beyliği",
     "Danişmentliler",
@@ -7904,7 +7904,7 @@
     "Erzurum çevresi",
     "Sivas ve Tokat",
     "İzmir çevresi",
-    "Harput ve Mardin",
+    "Harput ve Mardin (bugünkü Elazığ ve Mardin)",
     "Erzincan, Kemah, Divriği dolayları"
    ],
    "answer": 4,
@@ -7933,7 +7933,7 @@
     "Divriği Ulu Cami ve Darüşşifası",
     "Kayseri Ulu Cami",
     "Malabadi Köprüsü",
-    "Yağıbasan Medresesi"
+    "Yağıbasan Medresesi (Niksar, Tokat)"
    ],
    "answer": 1,
    "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Divriği Ulu Cami ve Darüşşifası.",
@@ -7943,7 +7943,7 @@
    "id": "th-604",
    "q": "Artuklular hangi çevrede kurulmuştur?",
    "choices": [
-    "Erzurum",
+    "Erzurum (Doğu Anadolu)",
     "İzmir",
     "Konya",
     "Harput, Diyarbakır, Mardin",
@@ -8029,7 +8029,7 @@
    "choices": [
     "Melikşah",
     "Tuğrul Bey",
-    "Kılıçarslan",
+    "Kılıçarslan (1092-1107, I. Kılıçarslan)",
     "Kutalmışoğlu Süleyman Şah",
     "Alp Arslan"
    ],
@@ -8113,7 +8113,7 @@
    "choices": [
     "Bizans ve Türkiye Selçukluları",
     "Moğollar ve Selçuklular",
-    "Harzemşahlar ve Selçuklular",
+    "Harzemşahlar ve Selçuklular (1176)",
     "Bizans ve Büyük Selçuklular",
     "Haçlılar ve Selçuklular"
    ],
@@ -8139,7 +8139,7 @@
    "id": "th-618",
    "q": "Miryokefalon sonucunda Bizans'ın hangi umudu sona ermiştir?",
    "choices": [
-    "Haçlı ittifakı kurma umudu",
+    "Haçlı ittifakı kurma umudu, Avrupa'dan yardım beklentisi",
     "Ticaret yapma umudu",
     "Anadolu'yu Türklerden geri alma umudu",
     "İstanbul'u savunma umudu",
@@ -8181,7 +8181,7 @@
    "id": "th-621",
    "q": "Yassıçemen Savaşı'nda hangi hükümdar yenilmiştir?",
    "choices": [
-    "Alâeddin Keykubat",
+    "Alâeddin Keykubat (1220-1237)",
     "Kılıçarslan",
     "Mesut",
     "Celaleddin Harzemşah",
@@ -8198,7 +8198,7 @@
     "Mesut",
     "Alâeddin Keykubat",
     "Melikşah",
-    "II. Kılıçarslan",
+    "II. Kılıçarslan (1156-1192)",
     "I. Kılıçarslan"
    ],
    "answer": 1,
@@ -8352,7 +8352,7 @@
     "Halkın",
     "Hükümdar ailesinin",
     "Vezirin",
-    "Ulemanın",
+    "Ulemanın (din âlimleri)",
     "Ordunun"
    ],
    "answer": 1,
@@ -8423,7 +8423,7 @@
     "Şehirlerdeki esnaf ve zanaatkârların",
     "Köylülerin",
     "Konar-göçerlerin",
-    "Devlet memurlarının"
+    "Devlet memurlarının, kalemiye sınıfının"
    ],
    "answer": 1,
    "explanation": "MEB EKPSS tarih kitabına göre doğru cevap: Şehirlerdeki esnaf ve zanaatkârların.",
@@ -8476,7 +8476,7 @@
    "q": "İkta sisteminin faydalarından biri hangisidir?",
    "choices": [
     "Devlet bütçeden para ayırmadan asker yetiştirmiştir",
-    "Devlet toprağı satmıştır",
+    "Devlet toprağı satmıştır, mülkü elden çıkarmıştır",
     "Vergi kaldırılmıştır",
     "Ticaret yasaklanmıştır",
     "Ordu dağıtılmıştır"
@@ -8534,7 +8534,7 @@
     "Sigortacılık",
     "Vakıf",
     "İktacılık",
-    "Bankacılık",
+    "Bankacılık (kredi işi)",
     "Loncacılık"
    ],
    "answer": 0,
@@ -8548,7 +8548,7 @@
     "Erzurum ve Kars",
     "İzmir ve Aydın",
     "Diyarbakır ve Sivas",
-    "Kütahya ve Bursa",
+    "Kütahya ve Bursa (Batı Anadolu)",
     "Konya ve Kayseri"
    ],
    "answer": 2,
@@ -8576,7 +8576,7 @@
     "Yağıbasan",
     "Süleymaniye",
     "Nizamiye Medreseleri",
-    "Sahn-ı Seman",
+    "Sahn-ı Seman (Fatih medreseleri)",
     "Enderun"
    ],
    "answer": 2,
@@ -8588,7 +8588,7 @@
    "q": "Kayseri'de 1205'te yaptırılan önemli darüşşifa hangisidir?",
    "choices": [
     "Mardin Darüşşifası",
-    "Divriği Darüşşifası",
+    "Divriği Darüşşifası (1228)",
     "Gevher Nesibe Darüşşifası",
     "Edirne Darüşşifası",
     "Zeynep Kamil"
@@ -8630,7 +8630,7 @@
    "q": "Türkiye Selçuklu dönemi tarihçisi İbn-i Bibi hangi konuda bilgi vermiştir?",
    "choices": [
     "Mimari",
-    "Matematik",
+    "Matematik (hesap ve ölçme bilimi)",
     "Hükümdarlar ve devlet yönetimi",
     "Tıp",
     "Astronomi"
@@ -8658,7 +8658,7 @@
    "q": "Kayseri'deki Hunat Hatun Camii ve Külliyesi hangi dönemin eseridir?",
    "choices": [
     "Karahanlılar",
-    "Danişmentliler",
+    "Danişmentliler (1100'ler)",
     "Osmanlı",
     "Türkiye Selçukluları",
     "Artuklular"
@@ -8770,7 +8770,7 @@
    "q": "Türk sözcüğünü \"türemek\" olarak yorumlayan Danimarkalı bilgin kimdir?",
    "choices": [
     "Thomsen",
-    "Kaşgarlı Mahmut",
+    "Kaşgarlı Mahmut (11. yüzyıl)",
     "Ziya Gökalp",
     "Wambery (Vamberi)",
     "Ögel"
@@ -8801,7 +8801,7 @@
     "Karahanlılar",
     "Uygur Devleti",
     "Kök Türk Devleti (552)",
-    "Avrupa Hun Devleti"
+    "Avrupa Hun Devleti (Attila)"
    ],
    "answer": 3,
    "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Kök Türk Devleti (552).",
@@ -8825,7 +8825,7 @@
    "id": "th-667",
    "q": "Anadolu hangi yüzyıldan itibaren Türkiye olarak anılmaya başlamıştır?",
    "choices": [
-    "XV. yüzyıl",
+    "XV. yüzyıl (1400'ler)",
     "XI. yüzyıl",
     "IX. yüzyıl",
     "XII. yüzyıl",
@@ -8882,7 +8882,7 @@
    "q": "Türklere ait en eski kültür merkezi olarak kabul edilen kültür hangisidir?",
    "choices": [
     "Anav",
-    "Andronova",
+    "Andronova (MÖ 2000)",
     "Karasuk",
     "Afanesyova",
     "Tagar"
@@ -8951,7 +8951,7 @@
    "id": "th-676",
    "q": "Karasuk Kültürü adını hangi nehirden almıştır?",
    "choices": [
-    "Seyhun Nehri",
+    "Seyhun Nehri (Orta Asya)",
     "İdil Nehri",
     "Karasuk Nehri (Yenisey'in bir kolu)",
     "Orhun Nehri",
@@ -9081,7 +9081,7 @@
     "Avrupa",
     "Balkanlar",
     "Afganistan ve Kuzey Hindistan",
-    "Güney Rusya"
+    "Güney Rusya (bozkır)"
    ],
    "answer": 3,
    "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Afganistan ve Kuzey Hindistan.",
@@ -9094,7 +9094,7 @@
     "Hazar'dan Anadolu'ya",
     "Orhun'dan Avrupa'ya",
     "Aral'dan Kafkaslara",
-    "Karadeniz'den Balkanlara",
+    "Karadeniz'den Balkanlara, Tuna boyunca",
     "Güneybatı Sibirya'dan Güney Rusya'ya"
    ],
    "answer": 4,
@@ -9107,7 +9107,7 @@
    "choices": [
     "Aral Gölü'nün kuzeyinden",
     "Güney Sibirya'dan",
-    "Karadeniz'in kuzeyinden",
+    "Karadeniz'in kuzeyinden, Don ve Volga boylarından",
     "Orhun bölgesinden",
     "Hazar'ın güneyinden"
    ],
@@ -9204,7 +9204,7 @@
    "q": "Aşağıdakilerden hangisi göçün sonuçlarından biridir?",
    "choices": [
     "Yazılı edebiyat gelişmiştir",
-    "Türk devletleri tek merkezde toplanmıştır",
+    "Türk devletleri tek merkezde toplanmıştır, tek bayrak altında birleşmiştir",
     "Toprak mülkiyeti gelişmiştir",
     "Sosyal sınıflar oluşmuştur",
     "Türk tarihini bütünlük içinde incelemek zorlaşmıştır"
@@ -9220,7 +9220,7 @@
     "Mesnevi",
     "Destan, sav, sagu",
     "Roman",
-    "Hikâye-i Rumî",
+    "Hikâye-i Rumî (aşk hikâyesi)",
     "Kitabe"
    ],
    "answer": 1,
@@ -9274,7 +9274,7 @@
    "q": "Bozkırın kuyumcuları olarak bilinen topluluk hangisidir?",
    "choices": [
     "Avarlar",
-    "Kırgızlar",
+    "Kırgızlar (Yenisey)",
     "Hunlar",
     "Sakalar (İskitler)",
     "Uygurlar"
@@ -9330,7 +9330,7 @@
    "q": "Mete Han kimi tahttan indirerek Hunların başına geçmiştir?",
    "choices": [
     "Oğlu İlek'i",
-    "Amcası Ho-han-yeh'i",
+    "Amcası Ho-han-yeh'i (taht rakibi)",
     "Attila'yı",
     "Kardeşi Çi-çi'yi",
     "Babası Tuman (Teoman)'ı"
@@ -9358,7 +9358,7 @@
    "q": "Mete Han'ın ordu sisteminde en büyük askerî birlik nedir?",
    "choices": [
     "Yüzlük",
-    "Binlik",
+    "Binlik (bin kişi)",
     "Tümen (on bin kişi)",
     "Orta",
     "Onluk"
@@ -9413,7 +9413,7 @@
    "id": "th-709",
    "q": "Çin hâkimiyetine girmek isteyen Hun hükümdarı kimdir?",
    "choices": [
-    "Mete Han",
+    "Mete Han (MÖ 209)",
     "Ho-han-yeh",
     "Çi-çi",
     "Attila",
@@ -9501,7 +9501,7 @@
     "Destan",
     "Şiir",
     "Atasözü",
-    "Bilmece"
+    "Bilmece (bulmaca)"
    ],
    "answer": 0,
    "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Ölenler için söylenen ağıt.",
@@ -9556,7 +9556,7 @@
     "Çin ile ittifakı",
     "Hint seferini",
     "Roma'ya bağlılığı",
-    "Kök Türk ilişkisini",
+    "Kök Türk ilişkisini, Göktürklerle bağı",
     "Hun dış politikasının ana hatlarını"
    ],
    "answer": 4,
@@ -9735,7 +9735,7 @@
    "id": "th-732",
    "q": "Kurultay hangi gruplardan oluşurdu?",
    "choices": [
-    "Yalnızca ordu komutanları",
+    "Yalnızca ordu komutanları ve savaşçılar, başka kimse",
     "Yalnızca tüccarlar",
     "Yalnızca kağan ve hatun",
     "Yalnızca din adamları",
@@ -9792,7 +9792,7 @@
    "q": "Türk töresinin oluşumunda aşağıdakilerden hangisi etkili değildir?",
    "choices": [
     "Kut anlayışı",
-    "Toplumda oluşan gelenekler",
+    "Toplumda oluşan gelenekler ve görenekler",
     "Kağanın iradesi",
     "Kurultay kararları",
     "Yabancı devletlerin emirleri"
@@ -9893,7 +9893,7 @@
     "Halkın refahı, huzuru ve törenin adil uygulanması",
     "Ordunun küçültülmesi",
     "Vergilerin artırılması",
-    "Kurultayın kaldırılması"
+    "Kurultayın kaldırılması, danışmanın son bulması"
    ],
    "answer": 1,
    "explanation": "MEB EKPSS Lisans tarih kitabına göre doğru cevap: Halkın refahı, huzuru ve törenin adil uygulanması.",
@@ -9976,7 +9976,7 @@
     "Verimli topraklar",
     "Bol yağış",
     "Sert karasal iklim ve verimsiz topraklar",
-    "Deniz kıyısı olması",
+    "Deniz kıyısı olması, nemli iklim getirmesi",
     "Sulama imkânı"
    ],
    "answer": 2,
