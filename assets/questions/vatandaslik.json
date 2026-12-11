@@ -2784,7 +2784,7 @@
     "Yüzde üç"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Yüzde beş.",
+   "explanation": "Anayasa m. 101 aday gösterme yetkisini ikiye ayırır: son genel seçimde toplam geçerli oyun en az yüzde beşini almış siyasi partiler ve yüz bin seçmen. Yüzde yedi, on ve yirmi eşiği yükseltir; yüzde üç ise maddenin altında kalır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
   },
   {
@@ -2798,7 +2798,7 @@
     "İlk oylamayı izleyen ikinci pazar günü"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 101 metnine göre doğru cevap: İlk oylamayı izleyen ikinci pazar günü.",
+   "explanation": "Anayasa m. 101: ilk oylamada gerekli çoğunluk sağlanamazsa ikinci oylama \"ilk oylamayı izleyen ikinci pazar günü\" yapılır. Ara seçim değil, takvimi kanunda belirli bir tekrar oylamadır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
   },
   {
@@ -2812,7 +2812,7 @@
     "İlk oylamada en çok oy almış iki aday"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 101 metnine göre doğru cevap: İlk oylamada en çok oy almış iki aday.",
+   "explanation": "Anayasa m. 101 ikinci oylamaya \"ilk oylamada en çok oy almış iki aday\" katılır der. Üçüncü ve sonraki adaylar elenir; bu yüzden ikinci tur iki aday arasında geçer.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
   },
   {
@@ -2826,7 +2826,7 @@
     "Devam eder"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Sona erer.",
+   "explanation": "Anayasa m. 101: \"Cumhurbaşkanı seçilen milletvekilinin Türkiye Büyük Millet Meclisi üyeliği sona erer.\" Üyelik askıya alınmaz, yedeğe devredilmez; koltuk boşalır ve yerine yedek milletvekili gelir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
   },
   {
@@ -2840,7 +2840,7 @@
     "Geçerli oyların yüzde otuzu"
    ],
    "answer": 1,
-   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Geçerli oyların salt çoğunluğu.",
+   "explanation": "Anayasa m. 101 ilk oylamada aranan çoğunluğu \"geçerli oyların salt çoğunluğu\" olarak yazar. Kayıtlı seçmenin değil kullanılan geçerli oyun yarısından fazlası gerekir; üçte iki ve beşte üç eşikleri maddeye eklenmiştir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
   },
   {
@@ -2854,7 +2854,7 @@
     "Mevcut Cumhurbaşkanı"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 101 metnine göre doğru cevap: Mevcut Cumhurbaşkanı.",
+   "explanation": "Anayasa m. 101: \"Seçimlerin tamamlanamaması hâlinde, yenisi göreve başlayıncaya kadar mevcut Cumhurbaşkanının görevi devam eder.\" Devlet başkanlığı boş kalmaz; makam seçim tamamlanana kadar çalışır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 101)"
   },
   {
@@ -2868,7 +2868,7 @@
     "Genelkurmay Başkanı"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "explanation": "Anayasa m. 104: \"Cumhurbaşkanı Devletin başıdır. Bu sıfatla Türkiye Cumhuriyetini ve Türk Milletinin birliğini temsil eder.\" Devletin başı, yargının (Yargıtay) ya da yasamanın (TBMM Başkanı) başı değildir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -2882,7 +2882,7 @@
     "Yargıtaya"
    ],
    "answer": 1,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanına.",
+   "explanation": "Anayasa m. 104 yürütme yetkisini Cumhurbaşkanına verir. 2017 öncesi metinde bu yetki Cumhurbaşkanı ve Bakanlar Kuruluna aitti; Bakanlar Kurulu kaldırıldığı için \"Bakanlar Kurulu\" seçeneği bugünkü metne uymaz.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -2896,7 +2896,7 @@
     "Türkiye Büyük Millet Meclisi adına"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Türkiye Büyük Millet Meclisi adına.",
+   "explanation": "Anayasa m. 104: Cumhurbaşkanı \"Türk Silahlı Kuvvetlerinin Başkomutanlığını temsil eder\" ve bu temsil TBMM adınadır. Silahlı kuvvetlerin millet adına sahibi Meclis olduğu için Başkomutanlık da Meclis adına temsil edilir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -2910,7 +2910,7 @@
     "Cumhurbaşkanı"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "explanation": "Anayasa m. 104: Cumhurbaşkanı yardımcılarını ve bakanları atar, görevlerine son verir. Atama yetkisi Meclise, Başbakana ya da yargıya değil doğrudan Cumhurbaşkanına aittir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -2924,7 +2924,7 @@
     "Milletvekili seçer"
    ],
    "answer": 3,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Kanunları yayımlar.",
+   "explanation": "Anayasa m. 104 Cumhurbaşkanının görevleri arasında \"kanunları yayımlamak\" sayılır. Kanunu çıkarmak Meclisin (m. 87), bütçeyi kabul etmek yine Meclisin işidir; mahkeme kararını bozmak ise hiçbir organın yetkisi değildir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -2938,7 +2938,7 @@
     "Uyuşmazlık Mahkemesinde"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Anayasa Mahkemesinde.",
+   "explanation": "Anayasa m. 104 Cumhurbaşkanına kabul edilen kanunları Anayasa Mahkemesinde iptal davasıyla götürme yetkisi verir; m. 150 de iptal davası açabilecekler arasında Cumhurbaşkanını sayar. Sayıştay ve Danıştay bu davayı göremez.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -2952,7 +2952,7 @@
     "Cumhurbaşkanı"
    ],
    "answer": 4,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "explanation": "Anayasa m. 104: \"Milletlerarası andlaşmaları onaylar ve yayımlar.\" TBMM andlaşmanın onaylanmasını uygun bulur (m. 87), onaylayan ve yayımlayan makam Cumhurbaşkanıdır; iki işlem karıştırılmamalıdır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -2966,7 +2966,7 @@
     "Yalnızca bakanların"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Sürekli hastalık, sakatlık ve kocama sebebiyle kişilerin.",
+   "explanation": "Anayasa m. 104 Cumhurbaşkanının ceza yetkisini dar tutar: yalnızca \"sürekli hastalık, sakatlık ve kocama sebebiyle kişilerin cezalarını hafifletir veya kaldırır\". Genel af Meclisin yetkisidir (m. 87).",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -2980,7 +2980,7 @@
     "Yargı yetkisine ilişkin konularda"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Yürütme yetkisine ilişkin konularda.",
+   "explanation": "Anayasa m. 104: Cumhurbaşkanlığı kararnamesi \"yürütme yetkisine ilişkin konularda\" çıkarılır. Yasama ve yargı konularında kararname çıkarılamaz; bu, kuvvetler ayrılığının m. 104'teki karşılığıdır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -2994,7 +2994,7 @@
     "Milletlerarası andlaşmayla"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanlığı kararnamesiyle.",
+   "explanation": "Anayasa m. 104: \"Temel haklar, kişi hakları ve siyasi haklar Cumhurbaşkanlığı kararnamesiyle düzenlenemez.\" Bu alanlar yalnızca kanunla düzenlenir; kararname yürütmenin kendi iş alanıyla sınırlıdır.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -3008,7 +3008,7 @@
     "Yayımdan 15 gün sonra"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Resmî Gazetede yayımlandıkları gün.",
+   "explanation": "Anayasa m. 104: kararnameler ve yönetmelikler, yayımdan sonraki bir tarih belirlenmemişse \"Resmî Gazetede yayımlandıkları gün\" yürürlüğe girer. Onbeş ya da kırk beş günlük gecikme maddeye eklenmiştir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -3022,7 +3022,7 @@
     "Güvenoyu ister"
    ],
    "answer": 3,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Gerekli gördüğü takdirde açılış konuşması yapar.",
+   "explanation": "Anayasa m. 104: Cumhurbaşkanı \"gerekli gördüğü takdirde\" yasama yılının ilk günü TBMM'de açılış konuşması yapar. Konuşma bir zorunluluk değil takdire bağlıdır; yemin ve bütçe sunumu başka maddelerin işidir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -3036,7 +3036,7 @@
     "Yüksek Seçim Kuruluna"
    ],
    "answer": 1,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Halkoyuna.",
+   "explanation": "Anayasa m. 104: Cumhurbaşkanı Anayasa değişikliklerine ilişkin kanunları gerekli gördüğü takdirde halkoyuna sunabilir. Değişikliği denetlemek Anayasa Mahkemesinin işidir, halkoyuna sunmak ise siyasi bir takdir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -3050,7 +3050,7 @@
     "Millî Savunma Bakanı"
    ],
    "answer": 1,
-   "explanation": "Anayasa m. 104 metnine göre doğru cevap: Cumhurbaşkanı.",
+   "explanation": "Anayasa m. 104: \"Türk Silahlı Kuvvetlerinin kullanılmasına karar vermek\" Cumhurbaşkanının yetkisidir. Genelkurmay Başkanı ve Millî Savunma Bakanı bu kararı uygular; savaş ilânı ise Meclisin yetkisidir (m. 87).",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 104)"
   },
   {
@@ -3064,7 +3064,7 @@
     "Beşte üçünün"
    ],
    "answer": 3,
-   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Salt çoğunluğunun.",
+   "explanation": "Anayasa m. 105: Cumhurbaşkanı hakkında soruşturma açılması, üye tamsayısının \"salt çoğunluğunun vereceği önergeyle\" istenir. Üçte iki ve beşte üç eşikleri soruşturmanın sonraki aşamaları için aranır, önerge için değil.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
   },
   {
@@ -3078,7 +3078,7 @@
     "Bir hafta içinde"
    ],
    "answer": 0,
-   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Bir ay içinde.",
+   "explanation": "Anayasa m. 105: Meclis soruşturma önergesini \"en geç bir ay içinde\" görüşür. Süre kısa tutulmuştur çünkü önerge bekletilirse denetim işlemez; on gün ve bir hafta maddenin süresi değildir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
   },
   {
@@ -3092,7 +3092,7 @@
     "Üçte birinin"
    ],
    "answer": 3,
-   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Beşte üçünün.",
+   "explanation": "Anayasa m. 105: soruşturma açılmasına üye tamsayısının \"beşte üçünün gizli oyuyla\" karar verilir. Gizli oy aranması, kararın siyasi baskıdan uzak verilmesi içindir; salt çoğunluk yalnızca önerge aşamasında yeter.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
   },
   {
@@ -3106,7 +3106,7 @@
     "On bir"
    ],
    "answer": 2,
-   "explanation": "Anayasa m. 105 metnine göre doğru cevap: Onbeş.",
+   "explanation": "Anayasa m. 105 soruşturmayı yapacak komisyonu \"onbeş kişilik\" olarak kurar; üyeler siyasi partilerin güçleri oranında göstereceği adaylar arasından ad çekmeyle belirlenir. Yedi ve on bir kişilik komisyonlar maddenin sayısı değildir.",
    "source": "Resmi kurum sayfası · resmigazete.gov.tr/eskiler/2017/02/20170211-1.htm (6771 sayılı Kanunla değişik Anayasa m. 105)"
   },
   {
