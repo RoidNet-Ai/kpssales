@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../models/question.dart';
+import 'text_direction.dart';
 
 /// The explanation text of a question.
 class ExplanationText extends StatelessWidget {
