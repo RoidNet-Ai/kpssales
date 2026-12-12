@@ -75,12 +75,17 @@ for d in sorted(os.listdir(M)):
         print(f'STATE {code} featureGraphic: DIFFERS max {diff.max():.0f}  {n} px  '
               f'rows {ys.min()}-{ys.max()} cols {xs.min()}-{xs.max()}')
 
-    r = s.get(f'{B}/edits/{eid}/listings/{code}/phoneScreenshots')
-    if r.ok:
-        shots = [i.get('sha256', '') for i in r.json().get('images', [])]
-        agg = hashlib.sha256(''.join(shots).encode()).hexdigest()[:12]
-        print(f'STATE {code} phoneScreenshots: {len(shots)} images sha {agg}')
+    for image_type in ('phoneScreenshots', 'icon', 'sevenInchScreenshots',
+                       'tenInchScreenshots', 'tvBanner', 'wearScreenshots'):
+        r = s.get(f'{B}/edits/{eid}/listings/{code}/{image_type}')
+        if r.ok:
+            shots = [i.get('sha256', '') for i in r.json().get('images', [])]
+            agg = hashlib.sha256(''.join(shots).encode()).hexdigest()[:12]
+            print(f'STATE {code} {image_type}: {len(shots)} images sha {agg}')
+        else:
+            print(f'STATE {code} {image_type}: GET FAIL {r.status_code}')
 
 s.delete(f'{B}/edits/{eid}')
 print(f'SUMMARY: {ok} of {ok + bad} live feature graphics pixel-identical')
 sys.exit(0 if bad == 0 else 1)
+
