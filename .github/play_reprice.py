@@ -80,7 +80,7 @@ for otp in otps:
                        {"updateMask": "purchaseOptions",
                         "regionsVersion.version": "2026/01"},
                        {"updateMask": "purchaseOptions.regionalPricingAndAvailabilityConfigs"}):
-            r = s.patch(B + "/oneTimeProducts/" + pid, params=params, json=otp)
+            r = s.patch(B + "/onetimeproducts/" + pid, params=params, json=otp)
             print("patch otp", pid, params, r.status_code,
                   r.text[:200] if r.status_code >= 300 else "")
             if r.status_code < 300:
