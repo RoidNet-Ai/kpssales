@@ -41,9 +41,15 @@ class BillingConfig {
   static const String weekly = 'pro_weekly';
   static const String monthly = 'pro_monthly';
   static const String yearly = 'pro_yearly';
+  static const String yearlyDiscount = 'pro_yrdisc';
   static const String lifetime = 'pro_lifetime';
 
-  static const List<String> subscriptions = [weekly, monthly, yearly];
+  static const List<String> subscriptions = [
+    weekly,
+    monthly,
+    yearly,
+    yearlyDiscount,
+  ];
 }
 
 class BillingState {

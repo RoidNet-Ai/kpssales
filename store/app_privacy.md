@@ -22,6 +22,5 @@ are entered in App Store Connect (no API); this file and
 | Usage Data → Product Interaction (Firebase Analytics) | Analytics |
 | Diagnostics → Crash Data (Firebase Crashlytics) | App Functionality |
 | Purchases → Purchase History (RevenueCat) | App Functionality |
-| User Content → Other User Content (feedback, only if the user sends it) | App Functionality |
 
 Privacy policy URL: https://roidnet.com/links/app-privacy.html?utm_source=kpssales

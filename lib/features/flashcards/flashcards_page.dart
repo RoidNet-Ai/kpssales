@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/billing/billing.dart';
+import '../../core/config/free_tier.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -38,6 +40,7 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
   bool _ready = false;
   String _category = 'all';
   int _known = 0;
+  Set<String>? _openIds;
 
   @override
   void initState() {
@@ -65,6 +68,7 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
     final today = _today();
     final pool =
         all
+            .where((q) => _openIds == null || _openIds!.contains(q.id))
             .where((q) => !q.generated && !q.sample)
             .where((q) => _category == 'all' || q.categoryId == _category)
             .where((q) => (_state[q.id]?.due ?? 0) <= today)
@@ -100,6 +104,19 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
         loading: () => const Center(child: CircularProgressIndicator()),
         error: (e, _) => Center(child: Text('$e')),
         data: (qs) {
+          // Free users only get the free slice of each bank (35%, max 100,
+          // plus rewarded unlocks), exactly like practice.
+          if (ref.watch(billingProvider).gating && _openIds == null) {
+            openQuestionIds(qs).then((ids) {
+              if (mounted) {
+                setState(() {
+                  _openIds = ids;
+                  _build(qs);
+                });
+              }
+            });
+            return const Center(child: CircularProgressIndicator());
+          }
           if (!_ready) _build(qs);
           return Column(
             children: [

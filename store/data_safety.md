@@ -13,8 +13,9 @@ what to declare so the form, the privacy policy and the code agree.
   interaction data. Any purchase removes all ads.
 - Firebase Analytics + Crashlytics (shared RoidNet project): app interaction
   events, device identifiers, crash logs/diagnostics.
-- Firestore: only user-initiated feedback/suggestion submissions from
-  Settings, plus a read of the remote `config/app_control` update document.
+- Firestore: read-only fetch of the remote `config/app_control` update
+  document. There is no feedback/suggestion UI and no user content is
+  uploaded.
 - RevenueCat: purchase history and an anonymous app user ID for entitlement
   checks.
 - Local notifications only (daily reminder); nothing leaves the device.
@@ -32,11 +33,11 @@ Collected and shared (third parties: Google AdMob, Firebase, RevenueCat):
 | Crash logs / Diagnostics | Yes | Yes | App functionality (stability) |
 | Purchase history | Yes | Yes (RevenueCat) | App functionality |
 | User IDs (RevenueCat anonymous ID) | Yes | Yes | App functionality |
-| Other user-generated content (feedback text, only if the user sends it) | Yes | No | App functionality |
 
 - Data is encrypted in transit: Yes.
-- Users can request deletion: progress is on-device (uninstall / clear data);
-  feedback can be deleted on request via info@roidnet.com.
+- Users can request deletion: progress is on-device (uninstall / clear
+  data); RevenueCat/Firebase identifiers can be deleted on request via
+  info@roidnet.com.
 - No data collected for tracking across apps beyond AdMob advertising as
   declared above; no sale of personal data.
 
