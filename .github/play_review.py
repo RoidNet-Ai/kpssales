@@ -51,7 +51,7 @@ track = show('TRACK_PRODUCTION_BEFORE', tr)
 releases = track.get('releases', [])
 for rel in releases:
     if '18' in [str(v) for v in rel.get('versionCodes', [])]:
-        rel['status'] = 'completed'
+        pass  # keep draft: mandatory for first release on draft app; send via commit flag
         rel.pop('userFraction', None)
         rel.pop('countryTargeting', None)
 track['releases'] = releases
