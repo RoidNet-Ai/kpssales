@@ -355,19 +355,6 @@ def submit_for_review(client, app, ver, dry_run):
                           'attributes': {'releaseType': 'MANUAL'}}})
     say('submit', 'releaseType set to MANUAL')
 
-    # Diagnostics: surface API-visible submission blockers before submitting.
-    for label, path in (
-            ('version-attrs', '/v1/appStoreVersions/%s' % ver),
-            ('review-detail', '/v1/appStoreVersions/%s/appStoreReviewDetail' % ver),
-            ('age-rating', '/v1/apps/%s/appInfos' % app),
-            ('price-schedule', '/v1/apps/%s/appPriceSchedule' % app),
-            ('availability', '/v1/apps/%s/appAvailabilityV2' % app)):
-        try:
-            body = client.call('GET', path)
-            say('diag', '%s: %s' % (label, str(body.get('data'))[:900]))
-        except Exception as e:
-            say('diag', '%s: %s' % (label, str(e)[:900]))
-
     # API-fillable submission requirements: content rights + free pricing.
     app_body = client.call('GET', '/v1/apps/%s' % app)
     if not app_body['data']['attributes'].get('contentRightsDeclaration'):
