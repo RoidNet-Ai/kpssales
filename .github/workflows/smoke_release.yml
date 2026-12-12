@@ -89,6 +89,7 @@ jobs:
             sleep 20
             adb shell pidof com.roidnet.kpssales || { echo "APP NOT RUNNING after launch"; adb shell logcat -d | grep -iE 'FATAL|AndroidRuntime' | tail -30; exit 1; }
             adb shell screencap -p /sdcard/smoke1.png
+            adb shell uiautomator dump /sdcard/ui_dump.xml && adb pull /sdcard/ui_dump.xml ui_dump.xml && grep -o 'text="[^"]*"' ui_dump.xml | sort -u | head -40
             sleep 4
             sleep 15
             sleep 3
@@ -115,4 +116,5 @@ jobs:
             smoke1.png
             smoke2.png
             logcat_full.txt
+            ui_dump.xml
           if-no-files-found: ignore
