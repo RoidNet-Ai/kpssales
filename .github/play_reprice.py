@@ -19,6 +19,18 @@ TARGETS = {
     "com.roidnet.kpssales.pro_lifetime_discount": 34.99,
 }
 MODE = sys.argv[1] if len(sys.argv) > 1 else "inspect"
+# Explicit TR store tiers from competitor study (convertRegionPrices
+# overprices TRY vs local market bands).
+TR_TRY = {"com.roidnet.kpssales.pro_weekly": 99.99,
+          "com.roidnet.kpssales.pro_monthly": 199.99,
+          "com.roidnet.kpssales.pro_yearly": 1499.99,
+          "com.roidnet.kpssales.pro_yrdisc": 999.99,
+          "com.roidnet.kpssales.pro_lifetime": 2499.99,
+          "com.roidnet.kpssales.pro_lifetime_discount": 1749.99}
+
+def tr_money(v):
+    units = int(v); nanos = int(round((v - units) * 1e9))
+    return {"currencyCode": "TRY", "units": str(units), "nanos": nanos}
 c = service_account.Credentials.from_service_account_file(
     "play-sa.json", scopes=["https://www.googleapis.com/auth/androidpublisher"])
 s = AuthorizedSession(c)
@@ -53,7 +65,8 @@ for sub in subs:
         conv, other = converted(TARGETS[pid])
         for bp in sub.get("basePlans", []):
             for rc in bp.get("regionalConfigs", []):
-                p = conv.get(rc["regionCode"]) or other
+                p = (tr_money(TR_TRY[pid]) if rc["regionCode"] == "TR"
+                     else conv.get(rc["regionCode"]) or other)
                 if p: rc["price"] = p
         r = s.patch(B + "/subscriptions/" + pid,
                     params={"updateMask": "basePlans",
@@ -74,11 +87,16 @@ for otp in otps:
         conv, other = converted(TARGETS[pid])
         for po in otp.get("purchaseOptions", []):
             for rc in po.get("regionalPricingAndAvailabilityConfigs", []):
-                p = conv.get(rc["regionCode"]) or other
+                p = (tr_money(TR_TRY[pid]) if rc["regionCode"] == "TR"
+                     else conv.get(rc["regionCode"]) or other)
                 if p: rc["price"] = p
-        r = s.patch(B + "/oneTimeProducts/" + pid,
-                    params={"updateMask": "purchaseOptions",
-                            "regionsVersion.version": "2026/01"},
-                    json=otp)
-        print("patch otp", pid, r.status_code, r.text[:300] if r.status_code >= 300 else "")
+        for params in ({"updateMask": "purchaseOptions"},
+                       {"updateMask": "purchaseOptions",
+                        "regionsVersion.version": "2026/01"},
+                       {"updateMask": "purchaseOptions.regionalPricingAndAvailabilityConfigs"}):
+            r = s.patch(B + "/onetimeproducts/" + pid, params=params, json=otp)
+            print("patch otp", pid, params, r.status_code,
+                  r.text[:200] if r.status_code >= 300 else "")
+            if r.status_code < 300:
+                break
 print("done", MODE)
