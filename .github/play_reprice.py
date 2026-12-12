@@ -76,9 +76,13 @@ for otp in otps:
             for rc in po.get("regionalPricingAndAvailabilityConfigs", []):
                 p = conv.get(rc["regionCode"]) or other
                 if p: rc["price"] = p
-        r = s.patch(B + "/oneTimeProducts/" + pid,
-                    params={"updateMask": "purchaseOptions",
-                            "regionsVersion.version": "2026/01"},
-                    json=otp)
-        print("patch otp", pid, r.status_code, r.text[:300] if r.status_code >= 300 else "")
+        for params in ({"updateMask": "purchaseOptions"},
+                       {"updateMask": "purchaseOptions",
+                        "regionsVersion.version": "2026/01"},
+                       {"updateMask": "purchaseOptions.regionalPricingAndAvailabilityConfigs"}):
+            r = s.patch(B + "/oneTimeProducts/" + pid, params=params, json=otp)
+            print("patch otp", pid, params, r.status_code,
+                  r.text[:200] if r.status_code >= 300 else "")
+            if r.status_code < 300:
+                break
 print("done", MODE)
