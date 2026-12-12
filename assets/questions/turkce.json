@@ -4501,7 +4501,7 @@
    "choices": [
     "\"Gibi\"; bozulma olmazsa benzetmedir",
     "\"Eğer\"; bozulma olmazsa koşuldur",
-    "\"Amacıyla\"; bozulma olmazsa cümle neden-sonuçtur",
+    "\"Amacıyla\"; bozulma olmazsa cümle amaç-sonuçtur",
     "\"Daha\"; bozulma olmazsa karşılaştırmadır",
     "\"Çünkü\"; bozulma olmazsa amaç-sonuçtur"
    ],

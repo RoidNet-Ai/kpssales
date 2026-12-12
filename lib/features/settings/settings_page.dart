@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:in_app_review/in_app_review.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
@@ -146,12 +147,27 @@ class SettingsPage extends ConsumerWidget {
                             ),
                           ),
                 ),
-                if (AppConfig.termsUrl.isNotEmpty)
-                  ListTile(
-                    leading: const Icon(Icons.description_outlined),
-                    title: Text(context.tr('settingsTerms')),
-                    onTap: () => _openUrl(AppConfig.termsUrl),
-                  ),
+                ListTile(
+                  leading: const Icon(Icons.description_outlined),
+                  title: Text(context.tr('settingsTerms')),
+                  onTap: () => _openUrl(AppConfig.termsOfUseUrl),
+                ),
+                FutureBuilder<PrivacyOptionsRequirementStatus>(
+                  future: ConsentInformation.instance
+                      .getPrivacyOptionsRequirementStatus(),
+                  builder: (context, snap) {
+                    if (snap.data !=
+                        PrivacyOptionsRequirementStatus.required) {
+                      return const SizedBox.shrink();
+                    }
+                    return ListTile(
+                      leading: const Icon(Icons.privacy_tip_outlined),
+                      title: Text(context.tr('settingsPrivacyOptions')),
+                      onTap: () =>
+                          ConsentForm.showPrivacyOptionsForm((_) {}),
+                    );
+                  },
+                ),
               ],
             ),
           ),

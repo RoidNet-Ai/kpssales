@@ -41,6 +41,12 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
 
   String? _kind(Package p) {
     final id = p.storeProduct.identifier;
+    // The welcome yearly discount is a yearly plan; it must be matched
+    // before pro_yearly or it is excluded and never shows.
+    if (id.contains(BillingConfig.yearlyDiscount)) {
+      return BillingConfig.yearly;
+    }
+    if (id.contains(BillingConfig.lifetime)) return BillingConfig.lifetime;
     for (final k in _order) {
       if (id.contains(k)) return k;
     }

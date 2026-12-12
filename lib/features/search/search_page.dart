@@ -2,6 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/billing/billing.dart';
+import '../../core/config/free_tier.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -25,8 +27,15 @@ class _SearchPageState extends ConsumerState<SearchPage> {
       _query = q;
       _searching = true;
     });
-    final results =
-        await ref.read(questionRepositoryProvider).search(q);
+    var results = await ref.read(questionRepositoryProvider).search(q);
+    // Search must not bypass the free limit: free users only see the free
+    // slice of each bank (35%, max 100, plus rewarded unlocks).
+    if (ref.read(billingProvider).gating) {
+      final all =
+          await ref.read(questionRepositoryProvider).allQuestions();
+      final open = await openQuestionIds(all);
+      results = results.where((x) => open.contains(x.id)).toList();
+    }
     if (mounted) {
       setState(() {
         _results = results;

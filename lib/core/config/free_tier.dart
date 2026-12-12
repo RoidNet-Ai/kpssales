@@ -1,5 +1,7 @@
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../models/question.dart';
+
 /// Free tier for the question banks: a fixed number of questions per bank, the
 /// same shape dgsprep uses. The rest of a bank needs Pro, and a completed
 /// rewarded video opens 10 more questions in one bank for the rest of the day.
@@ -97,4 +99,23 @@ class BankUnlocks {
     }
     return add;
   }
+}
+
+/// The questions a free user may open across every bank: the same slice
+/// practice uses (35% of each bank, capped at 100, plus today's rewarded
+/// unlocks). Flashcards and search must not bypass the free limit, so they
+/// filter through this instead of reading the whole bank.
+Future<Set<String>> openQuestionIds(List<Question> all) async {
+  final byCategory = <String, List<Question>>{};
+  for (final q in all) {
+    byCategory.putIfAbsent(q.categoryId, () => []).add(q);
+  }
+  final open = <String>{};
+  for (final entry in byCategory.entries) {
+    final unlocked = await BankUnlocks.of(entry.key);
+    open.addAll(entry.value
+        .take(freeCountFor(entry.value.length) + unlocked)
+        .map((q) => q.id));
+  }
+  return open;
 }
