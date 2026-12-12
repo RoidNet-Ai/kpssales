@@ -1,7 +1,8 @@
-name: Upload AAB to Play internal (draft)
+name: Upload AAB to Play internal
 
 # Uploads the AAB from an existing GitHub release (built by android_release.yml)
-# to the Play internal track as a DRAFT release. Never publishes.
+# to the Play internal track. Release status is an input (draft by default;
+# completed = available to internal testers). Never touches production.
 # Secret: FIREBASE_SA_JSON is the roidnet-ci service account (shared Firebase+Play,
 # per-app permission granted in Play Console).
 
@@ -11,6 +12,14 @@ on:
       version_code:
         description: 'Build number of the GitHub release to upload (tag v1.0.0-<code>)'
         required: true
+      release_status:
+        description: 'Internal track release status'
+        required: false
+        default: 'draft'
+        type: choice
+        options:
+          - draft
+          - completed
 
 permissions:
   contents: read
@@ -48,7 +57,7 @@ jobs:
       - name: Install fastlane
         run: gem install fastlane --no-document
 
-      - name: Upload to Play internal track (draft)
+      - name: Upload to Play internal track
         env:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
         run: |
@@ -57,7 +66,7 @@ jobs:
             --aab "$(ls aab/*.aab | head -1)" \
             --package_name com.roidnet.kpssales \
             --track internal \
-            --release_status draft \
+            --release_status ${{ inputs.release_status }} \
             --json_key play-sa.json \
             --skip_upload_metadata false \
             --skip_upload_images true \
