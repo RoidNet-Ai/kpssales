@@ -38,8 +38,12 @@ class AppConfig {
       ? ''
       : '$url${url.contains('?') ? '&' : '?'}utm_source=$packageSuffix';
 
-  /// App Store page; set once the iOS listing exists.
-  static const String appStoreUrl = '';
+  /// App Store Connect app id (verified via asc_publish dry-run 2026-12-12).
+  static const String appStoreId = '6844226315';
+
+  /// App Store page.
+  static const String appStoreUrl =
+      'https://apps.apple.com/app/id$appStoreId?utm_source=$packageSuffix';
 
   static const String playStoreUrl =
       'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
