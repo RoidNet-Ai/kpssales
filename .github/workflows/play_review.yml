@@ -1,0 +1,22 @@
+name: Play review probe/send
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'probe or send'
+        required: true
+        default: 'probe'
+        type: choice
+        options: [probe, send]
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install google-auth requests
+      - name: Play probe/send
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          python3 .github/play_review.py ${{ inputs.mode }}
