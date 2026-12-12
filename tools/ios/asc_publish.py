@@ -76,7 +76,7 @@ class Client:
         r = requests.request(method, API + path, headers=headers, params=params,
                              data=None if body is None else json.dumps(body))
         if r.status_code >= 300:
-            raise RuntimeError('%s %s -> %s %s' % (method, path, r.status_code, r.text[:500]))
+            raise RuntimeError('%s %s -> %s %s' % (method, path, r.status_code, r.text[:6000]))
         return r.json() if r.content else {}
 
     def all(self, path, **params):
@@ -354,6 +354,19 @@ def submit_for_review(client, app, ver, dry_run):
                 {'data': {'type': 'appStoreVersions', 'id': ver,
                           'attributes': {'releaseType': 'MANUAL'}}})
     say('submit', 'releaseType set to MANUAL')
+
+    # Diagnostics: surface API-visible submission blockers before submitting.
+    for label, path in (
+            ('version-attrs', '/v1/appStoreVersions/%s' % ver),
+            ('review-detail', '/v1/appStoreVersions/%s/appStoreReviewDetail' % ver),
+            ('age-rating', '/v1/apps/%s/appInfos' % app),
+            ('price-schedule', '/v1/apps/%s/appPriceSchedule' % app),
+            ('availability', '/v1/apps/%s/appAvailabilityV2' % app)):
+        try:
+            body = client.call('GET', path)
+            say('diag', '%s: %s' % (label, str(body.get('data'))[:900]))
+        except Exception as e:
+            say('diag', '%s: %s' % (label, str(e)[:900]))
     sub = client.call('POST', '/v1/reviewSubmissions', {
         'data': {'type': 'reviewSubmissions',
                  'attributes': {'platform': 'IOS'},
