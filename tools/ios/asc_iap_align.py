@@ -20,8 +20,8 @@ LIFETIME_ID = BUNDLE + '.pro_lifetime'
 LIFEDISC_ID = BUNDLE + '.pro_lifetime_discount'
 # US prices charged on Play (docs/price-table.md US rows); Apple price point
 # nearest to these, equalized to all territories.
-TARGET_USD = {WEEKLY_ID: 1.99, MONTHLY_ID: 4.99, YEARLY_ID: 34.99,
-              YRDISC_ID: 22.99, LIFETIME_ID: 69.99, LIFEDISC_ID: 46.99}
+TARGET_USD = {WEEKLY_ID: 1.99, MONTHLY_ID: 3.99, YEARLY_ID: 29.99,
+              YRDISC_ID: 19.99, LIFETIME_ID: 49.99, LIFEDISC_ID: 34.99}
 PERIODS = {WEEKLY_ID: 'ONE_WEEK', MONTHLY_ID: 'ONE_MONTH',
            YEARLY_ID: 'ONE_YEAR', YRDISC_ID: 'ONE_YEAR'}
 NAMES = {WEEKLY_ID: 'Pro Weekly', MONTHLY_ID: 'Pro Monthly',
