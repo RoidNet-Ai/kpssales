@@ -367,6 +367,44 @@ def submit_for_review(client, app, ver, dry_run):
             say('diag', '%s: %s' % (label, str(body.get('data'))[:900]))
         except Exception as e:
             say('diag', '%s: %s' % (label, str(e)[:900]))
+
+    # API-fillable submission requirements: content rights + free pricing.
+    app_body = client.call('GET', '/v1/apps/%s' % app)
+    if not app_body['data']['attributes'].get('contentRightsDeclaration'):
+        client.call('PATCH', '/v1/apps/%s' % app,
+                    {'data': {'type': 'apps', 'id': app, 'attributes': {
+                        'contentRightsDeclaration':
+                            'DOES_NOT_USE_THIRD_PARTY_CONTENT'}}})
+        say('submit', 'contentRightsDeclaration set')
+    try:
+        sched = client.call('GET', '/v1/apps/%s/appPriceSchedule' % app)
+        prices = client.all('/v1/appPriceSchedules/%s/manualPrices'
+                            % sched['data']['id'])
+    except Exception:
+        prices = []
+    if not prices:
+        points = client.all('/v1/apps/%s/appPricePoints' % app,
+                            **{'filter[territory]': 'USA', 'limit': 200})
+        free = [p for p in points
+                if float(p['attributes'].get('customerPrice') or 1) == 0]
+        say('submit', 'price points USA: %d, free: %d' % (len(points), len(free)))
+        if not free:
+            raise SystemExit('no free app price point found for USA')
+        body = client.call('POST', '/v1/appPriceSchedules', {
+            'data': {'type': 'appPriceSchedules',
+                     'relationships': {
+                         'app': {'data': {'type': 'apps', 'id': app}},
+                         'baseTerritory': {'data': {'type': 'territories',
+                                                    'id': 'USA'}},
+                         'manualPrices': {'data': [
+                             {'type': 'appPrices', 'id': '${price1}'}]}}},
+            'included': [{'type': 'appPrices', 'id': '${price1}',
+                          'attributes': {'startDate': None},
+                          'relationships': {
+                              'appPricePoint': {'data': {
+                                  'type': 'appPricePoints',
+                                  'id': free[0]['id']}}}}]})
+        say('submit', 'free price schedule created: %s' % body['data']['id'])
     sub = client.call('POST', '/v1/reviewSubmissions', {
         'data': {'type': 'reviewSubmissions',
                  'attributes': {'platform': 'IOS'},
