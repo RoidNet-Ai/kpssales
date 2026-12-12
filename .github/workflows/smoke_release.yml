@@ -51,9 +51,12 @@ jobs:
         run: yes | flutter doctor --android-licenses || true
 
       - name: Build release APK (x86_64 for emulator; R8 + same keep rules)
+        env:
+          ADMOB_APP_ID: ${{ secrets.ADMOB_APP_ID_ANDROID }}
+          RC_ANDROID_KEY: ${{ secrets.RC_ANDROID_KEY }}
         run: |
           flutter pub get
-          flutter build apk --release --target-platform android-x64
+          flutter build apk --release --target-platform android-x64 --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY"
 
       - name: Free build intermediates
         run: |
