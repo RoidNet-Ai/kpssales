@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Inspect or align ASC IAP/subscription metadata with Play/RevenueCat.
 
-Modes: inspect (read-only) | apply (idempotent writes). Never submits for review.
+Modes: inspect (read-only) | apply (idempotent writes) | reprice (apply +
+force Apple prices to the Play US targets in TARGET_USD, equalized).
+Never submits for review.
 Auth from env only: ASC_KEY_P8, ASC_KEY_ID, ASC_ISSUER_ID, BUNDLE_ID.
 """
 import json, os, sys, time
@@ -221,7 +223,7 @@ def main():
     print('--- BEFORE ---')
     for pid in ORDER:
         (inspect_sub if pid in SUB_IDS else inspect_iap)(pid)
-    if MODE != 'apply':
+    if MODE not in ('apply', 'reprice'):
         return 0
 
     print('--- APPLY ---')
@@ -291,7 +293,7 @@ def main():
                     include='subscriptionPricePoint,territory', limit=200)
         have_ter = {p.get('relationships', {}).get('territory', {}).get('data', {}).get('id')
                     for p in d.get('data', [])}
-        if len(have_ter) < len(territories):
+        if len(have_ter) < len(territories) or MODE == 'reprice':
             pts = getall(f"/v1/subscriptions/{sub['id']}/pricePoints", **{'filter[territory]': 'USA'})
             best = nearest_price_point(pts, TARGET_USD[pid])
             if best:
@@ -315,7 +317,7 @@ def main():
                 targets = [(pp, 'USA')] + [(e, ter_of(e)) for e in eq if ter_of(e)]
                 ok = 0
                 for epp, ter in targets:
-                    if ter in have_ter:
+                    if ter in have_ter and MODE != 'reprice':
                         continue
                     s2, _ = call('POST', '/v1/subscriptionPrices', {'data': {
                         'type': 'subscriptionPrices',
@@ -346,7 +348,7 @@ def main():
                 'relationships': {'inAppPurchaseV2': {'data': {'type': 'inAppPurchases', 'id': iap['id']}}}}})
             print(' ', pid, 'addloc', locale, s)
         s, d = call('GET', f"/v2/inAppPurchases/{iap['id']}/iapPriceSchedule")
-        if s >= 300 or not d.get('data'):
+        if s >= 300 or not d.get('data') or MODE == 'reprice':
             pts = getall(f"/v2/inAppPurchases/{iap['id']}/pricePoints", **{'filter[territory]': 'USA'})
             best = nearest_price_point(pts, TARGET_USD[pid])
             if best:
