@@ -1,7 +1,7 @@
 name: kpssales
 description: "KPSS ALES Deneme ve Soru: original practice questions and timed mock exams for KPSS and ALES."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.2.2+18
 
 environment:
   sdk: ^3.14.0
