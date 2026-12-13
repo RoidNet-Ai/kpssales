@@ -51,7 +51,7 @@ jobs:
           RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}
         run: |
           flutter pub get
-          flutter build ios --simulator --release --dart-define=RC_IOS_KEY="$RC_IOS_KEY"
+          flutter build ios --simulator --debug --dart-define=DISABLE_ADS=true --dart-define=RC_IOS_KEY="$RC_IOS_KEY"
       - name: Install app (fresh, onboarding state clean)
         run: |
           xcrun simctl uninstall ${{ steps.sim.outputs.udid }} com.roidnet.kpssales || true
