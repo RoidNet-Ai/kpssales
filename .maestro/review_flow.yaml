@@ -48,7 +48,7 @@ appId: com.roidnet.kpssales
     timeout: 3000
 - takeScreenshot: 03-paywall-plans
 - tapOn:
-    point: "7%, 8%"
+    point: "7%, 14%"
 - waitForAnimationToEnd:
     timeout: 4000
 - runFlow:
@@ -101,7 +101,7 @@ appId: com.roidnet.kpssales
           timeout: 4000
 - takeScreenshot: 07-answered
 - tapOn:
-    point: "7%, 9%"
+    point: "7%, 14%"
 - waitForAnimationToEnd:
     timeout: 3000
 - runFlow:
