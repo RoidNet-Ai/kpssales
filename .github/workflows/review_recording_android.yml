@@ -53,8 +53,12 @@ jobs:
           profile: Nexus 6
           script: |
             flutter pub get
+            flutter build apk --debug --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY"
+            adb install -r build/app/outputs/flutter-apk/app-debug.apk
             adb shell screenrecord --time-limit 170 /sdcard/kpssales-review-recording.mp4 &
             sleep 2
+            adb shell monkey -p com.roidnet.kpssales 1
+            sleep 8
             flutter test integration_test/review_flow_test.dart -d emulator-5554 --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY" || echo "flow test ended non-zero (recording kept)"
             sleep 3
             adb shell pkill -INT screenrecord || true
