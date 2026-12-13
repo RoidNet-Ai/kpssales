@@ -40,6 +40,12 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b
           # Clean status bar for a natural recording.
           xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
+      - uses: actions/cache@v4
+        with:
+          path: |
+            build
+            .dart_tool
+          key: ios-sim-build-${{ hashFiles('pubspec.lock') }}
       - name: Build simulator app
         env:
           RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}
@@ -69,6 +75,7 @@ jobs:
           # text at a human pace. No integration-test harness, so no
           # 'Test starting' screen, no cursor, no overlay.
           maestro test --device ${{ steps.sim.outputs.udid }} .maestro/review_flow.yaml || echo "maestro flow ended non-zero (recording kept)"
+          cp ~/.maestro/tests/*/*/takeScreenshot/*.png . 2>/dev/null || true
           sleep 2
           kill -INT $REC || true
           wait $REC || true
@@ -80,5 +87,4 @@ jobs:
           path: |
             kpssales-review-recording.mp4
             *.png
-            ~/.maestro/tests/**/*.png
           if-no-files-found: ignore
