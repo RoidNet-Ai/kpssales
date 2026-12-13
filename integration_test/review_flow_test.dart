@@ -114,7 +114,7 @@ void main() {
     await _pause(tester, 2);
     // Leaving a quiz asks to confirm ending the session.
     await _tap(tester,
-        _anyText(['End session', 'Oturumu bitir', 'إنهاء الجلسة']));
+        _anyText(['End session', 'Oturumu bitir', 'أنهِ الجلسة']));
     await _pause(tester, 3);
 
     // Locked/paid content: Practice tab shows bank rows with lock counts and
