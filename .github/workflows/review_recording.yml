@@ -1,0 +1,55 @@
+name: App Review screen recording (iOS simulator)
+
+# Builds the app for the iOS simulator, records the typical user flow
+# (integration_test/review_flow_test.dart) with simctl recordVideo, and
+# uploads kpssales-review-recording.mp4 as an artifact for Resolution Center.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  record:
+    runs-on: macos-14
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Boot iPhone simulator
+        id: sim
+        run: |
+          UDID=$(xcrun simctl list devices available | grep -E 'iPhone 1[56]' | head -1 | grep -oE '[0-9A-F-]{36}')
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+      - name: Build simulator app
+        env:
+          RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}
+        run: |
+          flutter pub get
+          flutter build ios --simulator --debug --dart-define=RC_IOS_KEY="$RC_IOS_KEY"
+      - name: Install app
+        run: xcrun simctl install ${{ steps.sim.outputs.udid }} build/ios/iphonesimulator/Runner.app
+      - name: Record typical flow
+        env:
+          RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}
+        run: |
+          xcrun simctl io ${{ steps.sim.outputs.udid }} recordVideo --codec=h264 --force kpssales-review-recording.mp4 &
+          REC=$!
+          sleep 2
+          xcrun simctl launch ${{ steps.sim.outputs.udid }} com.roidnet.kpssales || true
+          sleep 6
+          flutter test integration_test/review_flow_test.dart -d ${{ steps.sim.outputs.udid }} --dart-define=RC_IOS_KEY="$RC_IOS_KEY" || echo "flow test ended with non-zero (recording kept)"
+          sleep 2
+          kill -INT $REC || true
+          wait $REC || true
+          ls -lh kpssales-review-recording.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kpssales-review-recording
+          path: kpssales-review-recording.mp4
