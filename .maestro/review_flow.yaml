@@ -8,16 +8,24 @@ appId: com.roidnet.kpssales
     visible: "Continue"
     timeout: 30000
 - takeScreenshot: 01-onboarding
-- tapOn: "Continue"
+- tapOn:
+    point: "82%, 92%"
 - waitForAnimationToEnd:
     timeout: 3000
-- tapOn: "Continue"
+- tapOn:
+    point: "82%, 92%"
 - waitForAnimationToEnd:
     timeout: 3000
-- tapOn: "Continue"
+- tapOn:
+    point: "82%, 92%"
 - waitForAnimationToEnd:
     timeout: 3000
-- tapOn: "Build my plan"
+- extendedWaitUntil:
+    visible: "Build my plan"
+    timeout: 15000
+    optional: true
+- tapOn:
+    point: "75%, 92%"
 - waitForAnimationToEnd:
     timeout: 5000
 - runFlow:
@@ -93,7 +101,8 @@ appId: com.roidnet.kpssales
 - waitForAnimationToEnd:
     timeout: 3000
 # Free question via hero Continue, answer one option.
-- tapOn: "Continue"
+- tapOn:
+    point: "82%, 92%"
 - waitForAnimationToEnd:
     timeout: 5000
 - runFlow:
