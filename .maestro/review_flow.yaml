@@ -1,0 +1,141 @@
+appId: com.roidnet.kpssales
+---
+# Typical user flow for the App Review screen recording, driven by Maestro
+# through accessibility (no test harness, no overlay, no cursor).
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Continue"
+    timeout: 30000
+- takeScreenshot: 01-onboarding
+- tapOn: "Continue"
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn: "Continue"
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn: "Continue"
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn: "Build my plan"
+- waitForAnimationToEnd:
+    timeout: 5000
+- runFlow:
+    when:
+      visible: "I understand"
+    commands:
+      - tapOn: "I understand"
+      - waitForAnimationToEnd:
+          timeout: 3000
+- runFlow:
+    when:
+      visible: "Ask App Not to Track"
+    commands:
+      - tapOn: "Ask App Not to Track"
+      - waitForAnimationToEnd:
+          timeout: 3000
+# First paywall after onboarding: show plans, scroll, close.
+- extendedWaitUntil:
+    visible: "Unlock everything.*"
+    timeout: 20000
+    optional: true
+- takeScreenshot: 02-paywall-welcome
+- swipe:
+    start: "50%, 75%"
+    end: "50%, 35%"
+    duration: 700
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: 03-paywall-plans
+- tapOn:
+    point: "7%, 8%"
+- waitForAnimationToEnd:
+    timeout: 4000
+- runFlow:
+    when:
+      visible: "Ask App Not to Track"
+    commands:
+      - tapOn: "Ask App Not to Track"
+      - waitForAnimationToEnd:
+          timeout: 3000
+# Home / sections with free and locked rows.
+- extendedWaitUntil:
+    visible: "Topics"
+    timeout: 20000
+- takeScreenshot: 04-home
+- swipe:
+    start: "50%, 78%"
+    end: "50%, 30%"
+    duration: 800
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: 05-home-sections
+- swipe:
+    start: "50%, 30%"
+    end: "50%, 78%"
+    duration: 800
+- waitForAnimationToEnd:
+    timeout: 3000
+# Free question via hero Continue, answer one option.
+- tapOn: "Continue"
+- waitForAnimationToEnd:
+    timeout: 5000
+- runFlow:
+    when:
+      visible: "Ask App Not to Track"
+    commands:
+      - tapOn: "Ask App Not to Track"
+      - waitForAnimationToEnd:
+          timeout: 3000
+- takeScreenshot: 06-free-question
+- tapOn:
+    point: "50%, 58%"
+- waitForAnimationToEnd:
+    timeout: 3000
+- runFlow:
+    when:
+      visible: "Check"
+    commands:
+      - tapOn: "Check"
+      - waitForAnimationToEnd:
+          timeout: 4000
+- takeScreenshot: 07-answered
+- tapOn:
+    point: "7%, 9%"
+- waitForAnimationToEnd:
+    timeout: 3000
+- runFlow:
+    when:
+      visible: "End session"
+    commands:
+      - tapOn: "End session"
+      - waitForAnimationToEnd:
+          timeout: 4000
+# Topics tab: locked bank rows and rewarded unlock.
+- tapOn: "Topics"
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: 08-topics-locked
+- swipe:
+    start: "50%, 78%"
+    end: "50%, 35%"
+    duration: 800
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: 09-topics-scroll
+# Settings -> Go Pro paywall.
+- tapOn: "Settings"
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: 10-settings
+- tapOn: "Go Pro"
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: 11-paywall
+- swipe:
+    start: "50%, 75%"
+    end: "50%, 35%"
+    duration: 700
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: 12-paywall-plans
