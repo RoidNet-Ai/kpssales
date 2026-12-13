@@ -1,23 +1,34 @@
-// Drives the typical user flow for the App Review screen recording.
-// Run on an iOS simulator while `xcrun simctl io booted recordVideo` records:
-// launch -> onboarding -> home/sections -> free questions -> locked paid ->
-// paywall -> settings. Tolerant by design: missing optional elements are
-// skipped so the recording always completes at a natural pace.
+// Drives the typical user flow for the App Review screen recording:
+// launch -> onboarding -> disclaimer -> (first paywall) -> home/sections ->
+// free question -> locked/paid rows -> paywall -> settings.
+// Robust by design: every step waits for its target, taps by visible text,
+// and retries the disclaimer/paywall dismissals that previously stalled the
+// recording on the disclaimer screen.
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:kpssales/main.dart' as app;
 
 Future<void> _pause(WidgetTester tester, int seconds) async {
-  await tester.pump(Duration(seconds: seconds));
   await Future<void>.delayed(Duration(seconds: seconds));
+  await tester.pump();
 }
 
-Future<bool> _tapFirst(WidgetTester tester, Finder finder) async {
-  if (finder.evaluate().isEmpty) return false;
+Future<bool> _waitFor(WidgetTester tester, Finder finder,
+    {int seconds = 20}) async {
+  for (var i = 0; i < seconds * 2; i++) {
+    await tester.pump(const Duration(milliseconds: 500));
+    if (finder.evaluate().isNotEmpty) return true;
+    await Future<void>.delayed(const Duration(milliseconds: 500));
+  }
+  return finder.evaluate().isNotEmpty;
+}
+
+Future<bool> _tap(WidgetTester tester, Finder finder) async {
+  if (!await _waitFor(tester, finder, seconds: 10)) return false;
   try {
     await tester.ensureVisible(finder.first);
-    await tester.pump(const Duration(milliseconds: 600));
+    await tester.pump(const Duration(milliseconds: 500));
     await tester.tap(finder.first, warnIfMissed: false);
     await tester.pump(const Duration(milliseconds: 800));
     return true;
@@ -26,48 +37,97 @@ Future<bool> _tapFirst(WidgetTester tester, Finder finder) async {
   }
 }
 
+Finder _anyText(List<String> texts) {
+  return find.byWidgetPredicate((w) =>
+      w is Text && w.data != null && texts.contains(w.data));
+}
+
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
   testWidgets('app review typical flow', (tester) async {
     await app.main();
-    await _pause(tester, 5);
-
-    // Onboarding: advance through the steps with the primary button.
-    for (var i = 0; i < 5; i++) {
-      final done = find.text('Build my plan').evaluate().isNotEmpty ||
-          find.text('Planımı oluştur').evaluate().isNotEmpty ||
-          find.text('أنشئ خطتي').evaluate().isNotEmpty;
-      if (!await _tapFirst(tester, find.byType(FilledButton))) break;
-      await _pause(tester, 2);
-      if (done) break;
-    }
     await _pause(tester, 4);
 
-    // Home/sections: scroll to show the sections.
-    await tester.drag(find.byType(Scrollable).first, const Offset(0, -500));
-    await _pause(tester, 3);
-    await tester.drag(find.byType(Scrollable).first, const Offset(0, 500));
+    // Onboarding: three Continue steps, then Build my plan.
+    for (var i = 0; i < 3; i++) {
+      await _tap(tester, _anyText(['Continue', 'Devam', 'متابعة']));
+      await _pause(tester, 2);
+    }
+    await _tap(
+        tester, _anyText(['Build my plan', 'Planımı oluştur', 'أنشئ خطتي']));
     await _pause(tester, 2);
 
-    // Open practice/topics and answer free questions if reachable.
-    await _tapFirst(tester, find.byIcon(Icons.play_arrow));
-    await _pause(tester, 3);
-
-    // Locked paid content -> paywall.
-    if (!await _tapFirst(tester, find.byIcon(Icons.lock))) {
-      await _tapFirst(tester, find.byIcon(Icons.workspace_premium));
+    // Disclaimer: retry until the accept button is gone (home reached).
+    for (var i = 0; i < 6; i++) {
+      final accept = _anyText(['I understand', 'Anladım', 'فهمت']);
+      if (accept.evaluate().isEmpty) break;
+      await _tap(tester, accept);
+      await _pause(tester, 2);
     }
-    await _pause(tester, 5);
+
+    // First paywall (and its welcome-offer variant) may follow onboarding:
+    // show it, scroll the plans, then close it. Twice at most.
+    for (var i = 0; i < 2; i++) {
+      if (!await _waitFor(tester, find.byIcon(Icons.close), seconds: 6)) {
+        break;
+      }
+      await _pause(tester, 3);
+      if (find.byType(Scrollable).evaluate().isNotEmpty) {
+        await tester.drag(find.byType(Scrollable).first, const Offset(0, -600));
+        await tester.pump(const Duration(milliseconds: 800));
+      }
+      await _pause(tester, 3);
+      await _tap(tester, find.byIcon(Icons.close));
+      await _pause(tester, 2);
+    }
+
+    // Home/sections: scroll through the section banks (free/paid rows with
+    // lock icons are visible here), then back to the top.
+    await _waitFor(tester, find.byIcon(Icons.play_arrow_rounded));
+    await _pause(tester, 2);
     if (find.byType(Scrollable).evaluate().isNotEmpty) {
-      await tester.drag(find.byType(Scrollable).first, const Offset(0, -600));
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -900));
+      await tester.pump(const Duration(milliseconds: 800));
+      await _pause(tester, 3);
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, 900));
+      await tester.pump(const Duration(milliseconds: 800));
+      await _pause(tester, 2);
+    }
+
+    // Free question: hero Continue opens practice; answer one option so the
+    // explanation shows.
+    await _tap(tester, find.byIcon(Icons.play_arrow_rounded));
+    await _pause(tester, 4);
+    if (find.byType(InkWell).evaluate().isNotEmpty) {
+      await _tap(tester, find.byType(InkWell).at(1));
       await _pause(tester, 4);
     }
+    // Back to home.
+    if (find.byIcon(Icons.arrow_back).evaluate().isNotEmpty) {
+      await _tap(tester, find.byIcon(Icons.arrow_back));
+    } else {
+      await tester.pageBack();
+    }
+    await _pause(tester, 3);
 
-    // Back, then settings.
-    await _tapFirst(tester, find.byIcon(Icons.close));
-    await _pause(tester, 2);
-    await _tapFirst(tester, find.byIcon(Icons.settings));
+    // Locked/paid content: Practice tab shows bank rows with lock counts and
+    // the rewarded-unlock row; then Settings -> Go Pro opens the paywall.
+    await _tap(tester, find.byIcon(Icons.school_outlined));
+    await _pause(tester, 3);
+    if (find.byType(Scrollable).evaluate().isNotEmpty) {
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -700));
+      await tester.pump(const Duration(milliseconds: 800));
+      await _pause(tester, 3);
+    }
+    await _tap(tester, find.byIcon(Icons.settings_outlined));
+    await _pause(tester, 3);
+    await _tap(tester, _anyText(['Go Pro', "Pro'ya geç", 'الترقية إلى \u2066Pro\u2069']));
     await _pause(tester, 4);
+    if (find.byType(Scrollable).evaluate().isNotEmpty) {
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -700));
+      await tester.pump(const Duration(milliseconds: 800));
+      await _pause(tester, 4);
+    }
   });
 }
