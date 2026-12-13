@@ -58,6 +58,10 @@ jobs:
         run: |
           # Pre-answer ATT so no system prompt covers the flow.
           xcrun simctl privacy ${{ steps.sim.outputs.udid }} grant tracking com.roidnet.kpssales || true
+          # Warm up Maestro driver install BEFORE recording so the video
+          # does not start with minutes of springboard.
+          printf 'appId: com.roidnet.kpssales\n---\n- launchApp\n- stopApp\n' > /tmp/warmup.yaml
+          maestro test --device ${{ steps.sim.outputs.udid }} /tmp/warmup.yaml || true
           xcrun simctl io ${{ steps.sim.outputs.udid }} recordVideo --codec=h264 --force kpssales-review-recording.mp4 &
           REC=$!
           sleep 1
@@ -76,4 +80,5 @@ jobs:
           path: |
             kpssales-review-recording.mp4
             *.png
+            ~/.maestro/tests/**/*.png
           if-no-files-found: ignore
