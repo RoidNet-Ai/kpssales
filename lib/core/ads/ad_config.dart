@@ -23,10 +23,16 @@ class AdConfig {
 
   static bool get _ios => defaultTargetPlatform == TargetPlatform.iOS;
 
+  /// Build-time kill switch (`--dart-define=DISABLE_ADS=true`), used for
+  /// clean App Review recordings so no test ads appear on screen.
+  static const bool _adsDisabled = bool.fromEnvironment('DISABLE_ADS');
+
   /// Banner unit id for this build, or empty when ads are off.
-  static String get bannerUnitId => kReleaseMode
-      ? (_ios ? _prodBannerIos : _prodBannerAndroid)
-      : (_ios ? _testBannerIos : _testBannerAndroid);
+  static String get bannerUnitId => _adsDisabled
+      ? ''
+      : kReleaseMode
+          ? (_ios ? _prodBannerIos : _prodBannerAndroid)
+          : (_ios ? _testBannerIos : _testBannerAndroid);
 
   static bool get enabled => bannerUnitId.isNotEmpty;
 
@@ -67,21 +73,25 @@ class AdConfig {
   // Release builds never fall back to Google test ids: a missing production
   // id disables the format instead of serving test ads to real users.
   static String get interstitialUnitId {
+    if (_adsDisabled) return '';
     if (kReleaseMode) return _ios ? _prodInterIos : _prodInterAndroid;
     return _ios ? _testInterIos : _testInterAndroid;
   }
 
   static String get appOpenUnitId {
+    if (_adsDisabled) return '';
     if (kReleaseMode) return _ios ? _prodAppopenIos : _prodAppopenAndroid;
     return _ios ? _testAppopenIos : _testAppopenAndroid;
   }
 
   static String get rewardedUnitId {
+    if (_adsDisabled) return '';
     if (kReleaseMode) return _ios ? _prodRewardedIos : _prodRewardedAndroid;
     return _ios ? _testRewardedIos : _testRewardedAndroid;
   }
 
   static String get nativeUnitId {
+    if (_adsDisabled) return '';
     if (kReleaseMode) return _ios ? _prodNativeIos : _prodNativeAndroid;
     return _ios ? _testNativeIos : _testNativeAndroid;
   }
