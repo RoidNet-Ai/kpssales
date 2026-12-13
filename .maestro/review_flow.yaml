@@ -48,9 +48,25 @@ appId: com.roidnet.kpssales
     timeout: 3000
 - takeScreenshot: 03-paywall-plans
 - tapOn:
-    point: "7%, 14%"
+    point: "7%, 13%"
 - waitForAnimationToEnd:
     timeout: 4000
+# A second, full-plans paywall follows the welcome offer: show and close it.
+- runFlow:
+    when:
+      visible: "Unlock everything.*"
+    commands:
+      - takeScreenshot: 03b-paywall-full
+      - swipe:
+          start: "50%, 75%"
+          end: "50%, 35%"
+          duration: 700
+      - waitForAnimationToEnd:
+          timeout: 3000
+      - tapOn:
+          point: "7%, 13%"
+      - waitForAnimationToEnd:
+          timeout: 4000
 - runFlow:
     when:
       visible: "Ask App Not to Track"
