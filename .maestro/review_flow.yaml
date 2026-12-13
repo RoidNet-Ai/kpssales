@@ -76,7 +76,7 @@ appId: com.roidnet.kpssales
           timeout: 3000
 # Home / sections with free and locked rows.
 - extendedWaitUntil:
-    visible: "Topics"
+    visible: "What are you studying today.*"
     timeout: 20000
 - takeScreenshot: 04-home
 - swipe:
@@ -128,7 +128,8 @@ appId: com.roidnet.kpssales
       - waitForAnimationToEnd:
           timeout: 4000
 # Topics tab: locked bank rows and rewarded unlock.
-- tapOn: "Topics"
+- tapOn:
+    point: "30%, 95%"
 - waitForAnimationToEnd:
     timeout: 4000
 - takeScreenshot: 08-topics-locked
@@ -140,7 +141,8 @@ appId: com.roidnet.kpssales
     timeout: 3000
 - takeScreenshot: 09-topics-scroll
 # Settings -> Go Pro paywall.
-- tapOn: "Settings"
+- tapOn:
+    point: "90%, 95%"
 - waitForAnimationToEnd:
     timeout: 4000
 - takeScreenshot: 10-settings
