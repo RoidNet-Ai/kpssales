@@ -99,16 +99,22 @@ void main() {
     // explanation shows.
     await _tap(tester, find.byIcon(Icons.play_arrow_rounded));
     await _pause(tester, 4);
-    if (find.byType(InkWell).evaluate().isNotEmpty) {
-      await _tap(tester, find.byType(InkWell).at(1));
-      await _pause(tester, 4);
-    }
+    // Answer the first option by position (option cards are InkWells whose
+    // index varies with app-bar actions, so index-based taps miss).
+    final size = tester.view.physicalSize / tester.view.devicePixelRatio;
+    await tester.tapAt(Offset(size.width / 2, size.height * 0.58));
+    await tester.pump(const Duration(milliseconds: 800));
+    await _pause(tester, 4);
     // Back to home.
     if (find.byIcon(Icons.arrow_back).evaluate().isNotEmpty) {
       await _tap(tester, find.byIcon(Icons.arrow_back));
     } else {
       await tester.pageBack();
     }
+    await _pause(tester, 2);
+    // Leaving a quiz asks to confirm ending the session.
+    await _tap(tester,
+        _anyText(['End session', 'Oturumu bitir', 'إنهاء الجلسة']));
     await _pause(tester, 3);
 
     // Locked/paid content: Practice tab shows bank rows with lock counts and
