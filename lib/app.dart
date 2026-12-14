@@ -32,20 +32,16 @@ final routerProvider = Provider<GoRouter>((ref) {
   final refresh = ValueNotifier<int>(0);
   ref.listen(progressProvider, (_, _) => refresh.value++);
   ref.onDispose(refresh.dispose);
-  return _buildRouter(
-    refresh,
-    () {
-      final p = ref.read(progressProvider);
-      return (p.onboarded, p.disclaimerAccepted);
-    },
-  );
+  return _buildRouter(refresh, () {
+    final p = ref.read(progressProvider);
+    return (p.onboarded, p.disclaimerAccepted);
+  });
 });
 
 GoRouter _buildRouter(
   Listenable refresh,
   (bool, bool) Function() gate,
-) =>
-    GoRouter(
+) => GoRouter(
   initialLocation: '/home',
   refreshListenable: refresh,
   redirect: (context, state) {
@@ -63,21 +59,27 @@ GoRouter _buildRouter(
     StatefulShellRoute.indexedStack(
       builder: (context, state, shell) => _Shell(shell: shell),
       branches: [
-        StatefulShellBranch(routes: [
-          GoRoute(path: '/home', builder: (_, _) => const HomePage()),
-        ]),
-        StatefulShellBranch(routes: [
-          GoRoute(path: '/practice', builder: (_, _) => const PracticePage()),
-        ]),
-        StatefulShellBranch(routes: [
-          GoRoute(path: '/exam', builder: (_, _) => const ExamPage()),
-        ]),
-        StatefulShellBranch(routes: [
-          GoRoute(path: '/review', builder: (_, _) => const ReviewPage()),
-        ]),
-        StatefulShellBranch(routes: [
-          GoRoute(path: '/settings', builder: (_, _) => const SettingsPage()),
-        ]),
+        StatefulShellBranch(
+          routes: [GoRoute(path: '/home', builder: (_, _) => const HomePage())],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(path: '/practice', builder: (_, _) => const PracticePage()),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [GoRoute(path: '/exam', builder: (_, _) => const ExamPage())],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(path: '/review', builder: (_, _) => const ReviewPage()),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(path: '/settings', builder: (_, _) => const SettingsPage()),
+          ],
+        ),
       ],
     ),
     GoRoute(path: '/plan', builder: (_, _) => const PlanPage()),
@@ -97,35 +99,17 @@ GoRouter _buildRouter(
       redirect: (_, state) => state.extra is QuizOutcome ? null : '/home',
       builder: (_, state) => ResultsPage(outcome: state.extra! as QuizOutcome),
     ),
-    GoRoute(
-      path: '/onboarding',
-      builder: (_, _) => const OnboardingPage(),
-    ),
+    GoRoute(path: '/onboarding', builder: (_, _) => const OnboardingPage()),
     GoRoute(
       path: '/paywall',
-      builder: (_, state) => PaywallPage(
-          args: state.extra as PaywallArgs? ?? const PaywallArgs()),
+      builder: (_, state) =>
+          PaywallPage(args: state.extra as PaywallArgs? ?? const PaywallArgs()),
     ),
-    GoRoute(
-      path: '/disclaimer',
-      builder: (_, _) => const DisclaimerPage(),
-    ),
-    GoRoute(
-      path: '/search',
-      builder: (_, _) => const SearchPage(),
-    ),
-    GoRoute(
-      path: '/flashcards',
-      builder: (_, _) => const FlashcardsPage(),
-    ),
-    GoRoute(
-      path: '/topics',
-      builder: (_, _) => const TopicsPage(),
-    ),
-    GoRoute(
-      path: '/stats',
-      builder: (_, _) => const StatsPage(),
-    ),
+    GoRoute(path: '/disclaimer', builder: (_, _) => const DisclaimerPage()),
+    GoRoute(path: '/search', builder: (_, _) => const SearchPage()),
+    GoRoute(path: '/flashcards', builder: (_, _) => const FlashcardsPage()),
+    GoRoute(path: '/topics', builder: (_, _) => const TopicsPage()),
+    GoRoute(path: '/stats', builder: (_, _) => const StatsPage()),
   ],
 );
 
@@ -148,15 +132,18 @@ class KpssAlesApp extends ConsumerWidget {
       theme: AppTheme.build(Brightness.light),
       darkTheme: AppTheme.build(Brightness.dark),
       themeMode: mode,
-      locale: progress.localeCode == 'system' ? null : Locale(progress.localeCode),
+      locale: progress.localeCode == 'system'
+          ? null
+          : Locale(progress.localeCode),
       supportedLocales: const [Locale('tr'), Locale('ar'), Locale('en')],
       // System language: Arabic and English when the phone asks for them, and
       // Turkish for everything else, which is the language the content is in.
-      localeResolutionCallback: (device, supported) => switch (device?.languageCode) {
-        'ar' => const Locale('ar'),
-        'en' => const Locale('en'),
-        _ => const Locale('tr'),
-      },
+      localeResolutionCallback: (device, supported) =>
+          switch (device?.languageCode) {
+            'ar' => const Locale('ar'),
+            'en' => const Locale('en'),
+            _ => const Locale('tr'),
+          },
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
     );
   }
@@ -201,9 +188,12 @@ class _ShellState extends State<_Shell> {
           return;
         }
         _lastBack = now;
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
             duration: const Duration(seconds: 2),
-            content: Text(context.tr('pressBackAgain'))));
+            content: Text(context.tr('pressBackAgain')),
+          ),
+        );
       },
       child: Scaffold(
         body: shell,
@@ -213,25 +203,30 @@ class _ShellState extends State<_Shell> {
               shell.goBranch(i, initialLocation: i == shell.currentIndex),
           destinations: [
             NavigationDestination(
-                icon: const Icon(Icons.home_outlined),
-                selectedIcon: const Icon(Icons.home),
-                label: context.tr('tabHome')),
+              icon: const Icon(Icons.home_outlined),
+              selectedIcon: const Icon(Icons.home),
+              label: context.tr('tabHome'),
+            ),
             NavigationDestination(
-                icon: const Icon(Icons.school_outlined),
-                selectedIcon: const Icon(Icons.school),
-                label: context.tr('tabPractice')),
+              icon: const Icon(Icons.school_outlined),
+              selectedIcon: const Icon(Icons.school),
+              label: context.tr('tabPractice'),
+            ),
             NavigationDestination(
-                icon: const Icon(Icons.timer_outlined),
-                selectedIcon: const Icon(Icons.timer),
-                label: context.tr('tabExam')),
+              icon: const Icon(Icons.timer_outlined),
+              selectedIcon: const Icon(Icons.timer),
+              label: context.tr('tabExam'),
+            ),
             NavigationDestination(
-                icon: const Icon(Icons.replay_outlined),
-                selectedIcon: const Icon(Icons.replay),
-                label: context.tr('tabReview')),
+              icon: const Icon(Icons.replay_outlined),
+              selectedIcon: const Icon(Icons.replay),
+              label: context.tr('tabReview'),
+            ),
             NavigationDestination(
-                icon: const Icon(Icons.settings_outlined),
-                selectedIcon: const Icon(Icons.settings),
-                label: context.tr('tabSettings')),
+              icon: const Icon(Icons.settings_outlined),
+              selectedIcon: const Icon(Icons.settings),
+              label: context.tr('tabSettings'),
+            ),
           ],
         ),
       ),

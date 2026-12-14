@@ -18,8 +18,7 @@ void main() {
     expect(freeCountFor(0), 0);
   });
 
-  test('a rewarded video grants 10 unlocks, three videos a day, 40% is the ceiling',
-      () async {
+  test('a rewarded video grants 10 unlocks, three videos a day, 40% is the ceiling', () async {
     SharedPreferences.setMockInitialValues({});
     expect(await BankUnlocks.of('c'), 0);
     expect(await BankUnlocks.grant('c', 10, 39), 10);

@@ -15,10 +15,8 @@ class ResultsPage extends ConsumerWidget {
   const ResultsPage({super.key, required this.outcome});
   final QuizOutcome outcome;
 
-  String _fmt(BuildContext context, int sec) => context.tr('resultsDuration', {
-        'm': '${sec ~/ 60}',
-        's': '${sec % 60}',
-      });
+  String _fmt(BuildContext context, int sec) =>
+      context.tr('resultsDuration', {'m': '${sec ~/ 60}', 's': '${sec % 60}'});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -31,8 +29,10 @@ class ResultsPage extends ConsumerWidget {
     final net = correct - wrong / 4;
     // A comma was being written unconditionally here, so an English reader
     // saw "13,00" in an app that writes points everywhere else.
-    final netText =
-        formatNet(Localizations.localeOf(context).languageCode, net);
+    final netText = formatNet(
+      Localizations.localeOf(context).languageCode,
+      net,
+    );
     final isExam = outcome.config.mode == QuizMode.exam;
 
     return Scaffold(
@@ -52,15 +52,20 @@ class ResultsPage extends ConsumerWidget {
                   Icon(
                     passed ? Icons.emoji_events : Icons.refresh,
                     size: 56,
-                    color: passed ? AppColors.correct(context) : AppColors.warning(context),
+                    color: passed
+                        ? AppColors.correct(context)
+                        : AppColors.warning(context),
                   ),
                   const SizedBox(height: 8),
                   Text(
                     isExam
                         ? context.tr(
-                            passed ? 'resultsGoalMet' : 'resultsGoalMissed')
-                        : context.tr('resultsScore',
-                            {'correct': '$correct', 'total': '$total'}),
+                            passed ? 'resultsGoalMet' : 'resultsGoalMissed',
+                          )
+                        : context.tr('resultsScore', {
+                            'correct': '$correct',
+                            'total': '$total',
+                          }),
                     style: Theme.of(context).textTheme.headlineSmall,
                   ),
                   const SizedBox(height: 8),
@@ -70,21 +75,31 @@ class ResultsPage extends ConsumerWidget {
                   ),
                   const SizedBox(height: 4),
                   if (isExam) ...[
-                    Text(context.tr('resultsNet', {'net': netText}),
-                        style: Theme.of(context).textTheme.titleMedium),
-                    Text(context.tr('resultsBreakdown', {
-                      'c': '$correct',
-                      'w': '$wrong',
-                      'b': '$blank'
-                    })),
+                    Text(
+                      context.tr('resultsNet', {'net': netText}),
+                      style: Theme.of(context).textTheme.titleMedium,
+                    ),
+                    Text(
+                      context.tr('resultsBreakdown', {
+                        'c': '$correct',
+                        'w': '$wrong',
+                        'b': '$blank',
+                      }),
+                    ),
                   ],
-                  Text(context.tr('resultsTime', {'time': _fmt(context, outcome.secondsUsed)})),
+                  Text(
+                    context.tr('resultsTime', {
+                      'time': _fmt(context, outcome.secondsUsed),
+                    }),
+                  ),
                   const SizedBox(height: 12),
                   LinearProgressIndicator(
                     value: total == 0 ? 0 : correct / total,
                     minHeight: 10,
                     borderRadius: BorderRadius.circular(5),
-                    color: passed ? AppColors.correct(context) : AppColors.wrong(context),
+                    color: passed
+                        ? AppColors.correct(context)
+                        : AppColors.wrong(context),
                   ),
                 ],
               ),
@@ -92,8 +107,10 @@ class ResultsPage extends ConsumerWidget {
           ),
           const SizedBox(height: 16),
           if (outcome.missedIndexes.isNotEmpty) ...[
-            Text(context.tr('resultsReview'),
-                style: Theme.of(context).textTheme.titleMedium),
+            Text(
+              context.tr('resultsReview'),
+              style: Theme.of(context).textTheme.titleMedium,
+            ),
             const SizedBox(height: 8),
             for (final i in outcome.missedIndexes)
               Card(
@@ -103,30 +120,38 @@ class ResultsPage extends ConsumerWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                          isolateRun(outcome.config.questions[i].question,
-                              Directionality.of(context)),
-                          style: Theme.of(context).textTheme.titleSmall),
+                        isolateRun(
+                          outcome.config.questions[i].question,
+                          Directionality.of(context),
+                        ),
+                        style: Theme.of(context).textTheme.titleSmall,
+                      ),
                       const SizedBox(height: 8),
                       Text(
                         isolateRun(
-                            '✗ ${outcome.config.questions[i].choices[outcome.answers[i] ?? 0]}',
-                            Directionality.of(context)),
+                          '✗ ${outcome.config.questions[i].choices[outcome.answers[i] ?? 0]}',
+                          Directionality.of(context),
+                        ),
                         style: TextStyle(color: AppColors.wrong(context)),
                       ),
                       Text(
                         isolateRun(
-                            '✓ ${outcome.config.questions[i].choices[outcome.config.questions[i].answerIndex]}',
-                            Directionality.of(context)),
+                          '✓ ${outcome.config.questions[i].choices[outcome.config.questions[i].answerIndex]}',
+                          Directionality.of(context),
+                        ),
                         style: TextStyle(color: AppColors.correct(context)),
                       ),
                       const SizedBox(height: 6),
-                      ExplanationText(outcome.config.questions[i],
-                          style: Theme.of(context).textTheme.bodySmall),
+                      ExplanationText(
+                        outcome.config.questions[i],
+                        style: Theme.of(context).textTheme.bodySmall,
+                      ),
                       const SizedBox(height: 6),
                       Text(
                         isolateRun(
-                            '${context.tr('sourceLabel')}: ${outcome.config.questions[i].source}',
-                            Directionality.of(context)),
+                          '${context.tr('sourceLabel')}: ${outcome.config.questions[i].source}',
+                          Directionality.of(context),
+                        ),
                         style: Theme.of(context).textTheme.labelSmall,
                       ),
                     ],
@@ -140,15 +165,17 @@ class ResultsPage extends ConsumerWidget {
               onPressed: () {
                 final missed = [
                   for (final i in outcome.missedIndexes)
-                    outcome.config.questions[i]
+                    outcome.config.questions[i],
                 ];
-                context.pushReplacement('/quiz',
-                    extra: QuizConfig(
-                      title: outcome.config.title,
-                      questions: missed..shuffle(),
-                      mode: QuizMode.practice,
-                      categoryId: outcome.config.categoryId,
-                    ));
+                context.pushReplacement(
+                  '/quiz',
+                  extra: QuizConfig(
+                    title: outcome.config.title,
+                    questions: missed..shuffle(),
+                    mode: QuizMode.practice,
+                    categoryId: outcome.config.categoryId,
+                  ),
+                );
               },
             ),
           ],

@@ -49,48 +49,50 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
         return true;
       },
       child: Scaffold(
-      body: SafeArea(
-        child: Column(
-          children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
-              child: LinearProgressIndicator(value: (_step + 1) / _steps),
-            ),
-            Expanded(
-              child: ListView(
-                padding: const EdgeInsets.all(20),
-                children: [body],
+        body: SafeArea(
+          child: Column(
+            children: [
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
+                child: LinearProgressIndicator(value: (_step + 1) / _steps),
               ),
-            ),
-            Padding(
-              padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
-              child: Row(
-                children: [
-                  if (_step > 0)
-                    TextButton(
-                      onPressed: () => setState(() => _step--),
-                      child: Text(context.tr('back')),
+              Expanded(
+                child: ListView(
+                  padding: const EdgeInsets.all(20),
+                  children: [body],
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
+                child: Row(
+                  children: [
+                    if (_step > 0)
+                      TextButton(
+                        onPressed: () => setState(() => _step--),
+                        child: Text(context.tr('back')),
+                      ),
+                    const Spacer(),
+                    FilledButton(
+                      onPressed: () {
+                        if (_step < _steps - 1) {
+                          setState(() => _step++);
+                        } else {
+                          _finish();
+                        }
+                      },
+                      child: Text(
+                        _step < _steps - 1
+                            ? context.tr('continue')
+                            : context.tr('onboardingDone'),
+                      ),
                     ),
-                  const Spacer(),
-                  FilledButton(
-                    onPressed: () {
-                      if (_step < _steps - 1) {
-                        setState(() => _step++);
-                      } else {
-                        _finish();
-                      }
-                    },
-                    child: Text(_step < _steps - 1
-                        ? context.tr('continue')
-                        : context.tr('onboardingDone')),
-                  ),
-                ],
+                  ],
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
-    ),
     );
   }
 
@@ -109,12 +111,17 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
         for (final k in ['welcomeB1', 'welcomeB2', 'welcomeB3'])
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 4),
-            child: Row(children: [
-              Icon(Icons.check_circle,
-                  size: 20, color: theme.colorScheme.primary),
-              const SizedBox(width: 10),
-              Expanded(child: Text(context.tr(k))),
-            ]),
+            child: Row(
+              children: [
+                Icon(
+                  Icons.check_circle,
+                  size: 20,
+                  color: theme.colorScheme.primary,
+                ),
+                const SizedBox(width: 10),
+                Expanded(child: Text(context.tr(k))),
+              ],
+            ),
           ),
       ],
     );
@@ -125,10 +132,15 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(context.tr('onboardingTitle'), style: theme.textTheme.headlineSmall),
+        Text(
+          context.tr('onboardingTitle'),
+          style: theme.textTheme.headlineSmall,
+        ),
         const SizedBox(height: 8),
-        Text(context.tr('onboardingSubtitle'),
-            style: theme.textTheme.bodyMedium),
+        Text(
+          context.tr('onboardingSubtitle'),
+          style: theme.textTheme.bodyMedium,
+        ),
         const SizedBox(height: 20),
         RadioGroup<String>(
           groupValue: _exam,
@@ -205,8 +217,11 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
           child: Padding(
             padding: const EdgeInsets.all(16),
             child: Text(
-              context.tr('goalPlan',
-                  {'n': '$_goal', 'total': '$total', 'days': '$days'}),
+              context.tr('goalPlan', {
+                'n': '$_goal',
+                'total': '$total',
+                'days': '$days',
+              }),
               style: theme.textTheme.titleMedium,
             ),
           ),

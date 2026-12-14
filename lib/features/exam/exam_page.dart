@@ -51,14 +51,16 @@ class ExamPage extends ConsumerWidget {
               icon: Icons.shuffle,
               onTap: () {
                 final n = all.length < 50 ? all.length : 50;
-                context.push('/quiz',
-                    extra: QuizConfig(
-                      title: context.tr('examAllMixed'),
-                      questions: _pick(all, n),
-                      mode: QuizMode.exam,
-                      categoryId: 'mixed',
-                      timeLimitSec: _timeFor(n),
-                    ));
+                context.push(
+                  '/quiz',
+                  extra: QuizConfig(
+                    title: context.tr('examAllMixed'),
+                    questions: _pick(all, n),
+                    mode: QuizMode.exam,
+                    categoryId: 'mixed',
+                    timeLimitSec: _timeFor(n),
+                  ),
+                );
               },
             ),
           for (final g in const [
@@ -66,7 +68,12 @@ class ExamPage extends ConsumerWidget {
             ('examGK', ['tarih', 'cografya', 'vatandaslik']),
             ('examALES', ['ales_sayisal', 'ales_sozel']),
           ])
-            _GroupExamTile(titleKey: g.$1, ids: g.$2, pick: _pick, timeFor: _timeFor),
+            _GroupExamTile(
+              titleKey: g.$1,
+              ids: g.$2,
+              pick: _pick,
+              timeFor: _timeFor,
+            ),
           for (final c in cats)
             _CategoryExamTile(category: c, pick: _pick, timeFor: _timeFor),
         ],
@@ -76,11 +83,12 @@ class ExamPage extends ConsumerWidget {
 }
 
 class _GroupExamTile extends ConsumerWidget {
-  const _GroupExamTile(
-      {required this.titleKey,
-      required this.ids,
-      required this.pick,
-      required this.timeFor});
+  const _GroupExamTile({
+    required this.titleKey,
+    required this.ids,
+    required this.pick,
+    required this.timeFor,
+  });
   final String titleKey;
   final List<String> ids;
   final List<Question> Function(List<Question>, int) pick;
@@ -89,7 +97,9 @@ class _GroupExamTile extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final pool = <Question>[
-      for (final id in ids) ...(ref.watch(categoryQuestionsProvider(id)).value ?? const <Question>[]),
+      for (final id in ids)
+        ...(ref.watch(categoryQuestionsProvider(id)).value ??
+            const <Question>[]),
     ];
     if (pool.isEmpty) return const SizedBox.shrink();
     final n = pool.length < 40 ? pool.length : 40;
@@ -98,21 +108,26 @@ class _GroupExamTile extends ConsumerWidget {
       count: n,
       timeSec: timeFor(n),
       icon: Icons.assignment_turned_in_outlined,
-      onTap: () => context.push('/quiz',
-          extra: QuizConfig(
-            title: context.tr(titleKey),
-            questions: pick(pool, n),
-            mode: QuizMode.exam,
-            categoryId: 'mixed',
-            timeLimitSec: timeFor(n),
-          )),
+      onTap: () => context.push(
+        '/quiz',
+        extra: QuizConfig(
+          title: context.tr(titleKey),
+          questions: pick(pool, n),
+          mode: QuizMode.exam,
+          categoryId: 'mixed',
+          timeLimitSec: timeFor(n),
+        ),
+      ),
     );
   }
 }
 
 class _CategoryExamTile extends ConsumerWidget {
-  const _CategoryExamTile(
-      {required this.category, required this.pick, required this.timeFor});
+  const _CategoryExamTile({
+    required this.category,
+    required this.pick,
+    required this.timeFor,
+  });
   final QuizCategory category;
   final List<Question> Function(List<Question>, int) pick;
   final int Function(int) timeFor;
@@ -128,14 +143,17 @@ class _CategoryExamTile extends ConsumerWidget {
       count: n,
       timeSec: timeFor(n),
       icon: Icons.assignment_outlined,
-      onTap: () => context.push('/quiz',
-          extra: QuizConfig(
-            title: '${context.cat(category.id, context.cat(category.id, category.title))} ${context.tr('examSuffix')}',
-            questions: pick(questions, n),
-            mode: QuizMode.exam,
-            categoryId: category.id,
-            timeLimitSec: timeFor(n),
-          )),
+      onTap: () => context.push(
+        '/quiz',
+        extra: QuizConfig(
+          title:
+              '${context.cat(category.id, context.cat(category.id, category.title))} ${context.tr('examSuffix')}',
+          questions: pick(questions, n),
+          mode: QuizMode.exam,
+          categoryId: category.id,
+          timeLimitSec: timeFor(n),
+        ),
+      ),
     );
   }
 }
@@ -157,12 +175,12 @@ class _ExamTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final countStr = context.tr('examQuestions', {'n': '$count'});
-    final minStr =
-        context.tr('examMinutes', {'n': '${(timeSec / 60).round()}'});
+    final minStr = context.tr('examMinutes', {
+      'n': '${(timeSec / 60).round()}',
+    });
     return Card(
       child: ListTile(
-        leading:
-            Icon(icon, color: Theme.of(context).colorScheme.primary),
+        leading: Icon(icon, color: Theme.of(context).colorScheme.primary),
         title: Text(title),
         subtitle: Text('$countStr  ·  $minStr'),
         trailing: const Icon(Icons.chevron_right),
@@ -197,15 +215,17 @@ class _ResumeCardState extends ConsumerState<_ResumeCard> {
       qs.add(q);
     }
     if (!mounted) return;
-    await context.push('/quiz',
-        extra: QuizConfig(
-          title: snap.title,
-          questions: qs,
-          mode: QuizMode.exam,
-          categoryId: snap.categoryId,
-          timeLimitSec: snap.limitSec,
-          resume: snap,
-        ));
+    await context.push(
+      '/quiz',
+      extra: QuizConfig(
+        title: snap.title,
+        questions: qs,
+        mode: QuizMode.exam,
+        categoryId: snap.categoryId,
+        timeLimitSec: snap.limitSec,
+        resume: snap,
+      ),
+    );
     if (mounted) setState(() {});
   }
 
@@ -219,7 +239,7 @@ class _ResumeCardState extends ConsumerState<_ResumeCard> {
         : context.tr('examResumeBody', {
             'done': '${snap.answers.length}',
             'total': '${snap.questionIds.length}',
-            'min': '${(left / 60).ceil()}'
+            'min': '${(left / 60).ceil()}',
           });
     return Card(
       color: Theme.of(context).colorScheme.secondaryContainer,
@@ -227,19 +247,22 @@ class _ResumeCardState extends ConsumerState<_ResumeCard> {
         leading: const Icon(Icons.restore),
         title: Text(context.tr('examResumeTitle')),
         subtitle: Text(body),
-        trailing: Wrap(spacing: 4, children: [
-          TextButton(
-            onPressed: () async {
-              await ref.read(resumeStoreProvider).clear();
-              if (mounted) setState(() {});
-            },
-            child: Text(context.tr('examResumeDiscard')),
-          ),
-          FilledButton(
-            onPressed: () => _resume(snap),
-            child: Text(context.tr('examResumeBtn')),
-          ),
-        ]),
+        trailing: Wrap(
+          spacing: 4,
+          children: [
+            TextButton(
+              onPressed: () async {
+                await ref.read(resumeStoreProvider).clear();
+                if (mounted) setState(() {});
+              },
+              child: Text(context.tr('examResumeDiscard')),
+            ),
+            FilledButton(
+              onPressed: () => _resume(snap),
+              child: Text(context.tr('examResumeBtn')),
+            ),
+          ],
+        ),
       ),
     );
   }

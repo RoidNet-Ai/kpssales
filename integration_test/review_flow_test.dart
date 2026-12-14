@@ -14,8 +14,11 @@ Future<void> _pause(WidgetTester tester, int seconds) async {
   await tester.pump();
 }
 
-Future<bool> _waitFor(WidgetTester tester, Finder finder,
-    {int seconds = 20}) async {
+Future<bool> _waitFor(
+  WidgetTester tester,
+  Finder finder, {
+  int seconds = 20,
+}) async {
   for (var i = 0; i < seconds * 2; i++) {
     await tester.pump(const Duration(milliseconds: 500));
     if (finder.evaluate().isNotEmpty) return true;
@@ -38,8 +41,9 @@ Future<bool> _tap(WidgetTester tester, Finder finder) async {
 }
 
 Finder _anyText(List<String> texts) {
-  return find.byWidgetPredicate((w) =>
-      w is Text && w.data != null && texts.contains(w.data));
+  return find.byWidgetPredicate(
+    (w) => w is Text && w.data != null && texts.contains(w.data),
+  );
 }
 
 void main() {
@@ -55,7 +59,9 @@ void main() {
       await _pause(tester, 2);
     }
     await _tap(
-        tester, _anyText(['Build my plan', 'Planımı oluştur', 'أنشئ خطتي']));
+      tester,
+      _anyText(['Build my plan', 'Planımı oluştur', 'أنشئ خطتي']),
+    );
     await _pause(tester, 2);
 
     // Disclaimer: retry until the accept button is gone (home reached).
@@ -113,8 +119,10 @@ void main() {
     }
     await _pause(tester, 2);
     // Leaving a quiz asks to confirm ending the session.
-    await _tap(tester,
-        _anyText(['End session', 'Oturumu bitir', 'أنهِ الجلسة']));
+    await _tap(
+      tester,
+      _anyText(['End session', 'Oturumu bitir', 'أنهِ الجلسة']),
+    );
     await _pause(tester, 3);
 
     // Locked/paid content: Practice tab shows bank rows with lock counts and
@@ -128,7 +136,10 @@ void main() {
     }
     await _tap(tester, find.byIcon(Icons.settings_outlined));
     await _pause(tester, 3);
-    await _tap(tester, _anyText(['Go Pro', "Pro'ya geç", 'الترقية إلى \u2066Pro\u2069']));
+    await _tap(
+      tester,
+      _anyText(['Go Pro', "Pro'ya geç", 'الترقية إلى \u2066Pro\u2069']),
+    );
     await _pause(tester, 4);
     if (find.byType(Scrollable).evaluate().isNotEmpty) {
       await tester.drag(find.byType(Scrollable).first, const Offset(0, -700));

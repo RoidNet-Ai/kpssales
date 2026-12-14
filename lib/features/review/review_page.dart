@@ -17,48 +17,57 @@ class ReviewPage extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
     final all = ref.watch(allQuestionsProvider).value ?? const <Question>[];
-    final due =
-        all.where((q) => progress.dueToday.contains(q.id)).toList();
-    final missed =
-        all.where((q) => progress.missed.contains(q.id)).toList();
-    final bookmarked =
-        all.where((q) => progress.bookmarks.contains(q.id)).toList();
+    final due = all.where((q) => progress.dueToday.contains(q.id)).toList();
+    final missed = all.where((q) => progress.missed.contains(q.id)).toList();
+    final bookmarked = all
+        .where((q) => progress.bookmarks.contains(q.id))
+        .toList();
 
     return DefaultTabController(
       length: 3,
       child: Scaffold(
         appBar: AppBar(
           title: Text(context.tr('tabReview')),
-          bottom: TabBar(isScrollable: true, tabs: [
-            Tab(text: '${context.tr('reviewDue')} (${due.length})'),
-            Tab(text: '${context.tr('reviewMissed')} (${missed.length})'),
-            Tab(text: '${context.tr('reviewBookmarks')} (${bookmarked.length})'),
-          ]),
+          bottom: TabBar(
+            isScrollable: true,
+            tabs: [
+              Tab(text: '${context.tr('reviewDue')} (${due.length})'),
+              Tab(text: '${context.tr('reviewMissed')} (${missed.length})'),
+              Tab(
+                text: '${context.tr('reviewBookmarks')} (${bookmarked.length})',
+              ),
+            ],
+          ),
         ),
-        body: TabBarView(children: [
-          _QuestionList(
-            questions: due,
-            emptyText: context.tr('reviewEmptyDue'),
-            footnote: context.tr('reviewDueNote'),
-          ),
-          _QuestionList(
-            questions: missed,
-            emptyText: context.tr('reviewEmptyMissed'),
-            footnote: context.tr('reviewCleared'),
-          ),
-          _QuestionList(
-            questions: bookmarked,
-            emptyText: context.tr('reviewEmptyBookmarks'),
-          ),
-        ]),
+        body: TabBarView(
+          children: [
+            _QuestionList(
+              questions: due,
+              emptyText: context.tr('reviewEmptyDue'),
+              footnote: context.tr('reviewDueNote'),
+            ),
+            _QuestionList(
+              questions: missed,
+              emptyText: context.tr('reviewEmptyMissed'),
+              footnote: context.tr('reviewCleared'),
+            ),
+            _QuestionList(
+              questions: bookmarked,
+              emptyText: context.tr('reviewEmptyBookmarks'),
+            ),
+          ],
+        ),
       ),
     );
   }
 }
 
 class _QuestionList extends ConsumerWidget {
-  const _QuestionList(
-      {required this.questions, required this.emptyText, this.footnote});
+  const _QuestionList({
+    required this.questions,
+    required this.emptyText,
+    this.footnote,
+  });
   final List<Question> questions;
   final String emptyText;
   final String? footnote;
@@ -79,22 +88,29 @@ class _QuestionList extends ConsumerWidget {
         FilledButton.icon(
           icon: const Icon(Icons.play_arrow),
           label: Text(context.tr('practiceStart')),
-          onPressed: () => context.push('/quiz',
-              extra: QuizConfig(
-                title: context.tr('tabReview'),
-                questions: List.of(questions)..shuffle(),
-                mode: QuizMode.practice,
-                categoryId: 'review',
-              )),
+          onPressed: () => context.push(
+            '/quiz',
+            extra: QuizConfig(
+              title: context.tr('tabReview'),
+              questions: List.of(questions)..shuffle(),
+              mode: QuizMode.practice,
+              categoryId: 'review',
+            ),
+          ),
         ),
         const SizedBox(height: 12),
         for (final q in questions)
           Card(
             child: ListTile(
-              title: Text(isolateRun(q.question, Directionality.of(context)),
-                  maxLines: 2, overflow: TextOverflow.ellipsis),
-              subtitle: Text(isolateRun(q.source, Directionality.of(context)),
-                  style: Theme.of(context).textTheme.labelSmall),
+              title: Text(
+                isolateRun(q.question, Directionality.of(context)),
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+              ),
+              subtitle: Text(
+                isolateRun(q.source, Directionality.of(context)),
+                style: Theme.of(context).textTheme.labelSmall,
+              ),
               trailing: IconButton(
                 icon: const Icon(Icons.bookmark_remove_outlined),
                 onPressed: () =>
@@ -104,9 +120,11 @@ class _QuestionList extends ConsumerWidget {
           ),
         if (footnote != null) ...[
           const SizedBox(height: 12),
-          Text(footnote!,
-              style: Theme.of(context).textTheme.bodySmall,
-              textAlign: TextAlign.center),
+          Text(
+            footnote!,
+            style: Theme.of(context).textTheme.bodySmall,
+            textAlign: TextAlign.center,
+          ),
         ],
       ],
     );

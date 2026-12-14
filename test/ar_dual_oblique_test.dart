@@ -10,8 +10,11 @@ void main() {
     expect(due.contains('سؤالين'), isTrue, reason: due);
     final goal = ar.t('goalPlan', {'n': '5', 'total': '100', 'days': '2'});
     expect(goal.contains('يومين'), isTrue, reason: goal);
-    final res =
-        ar.t('examResumeBody', {'done': '3', 'total': '10', 'min': '2'});
+    final res = ar.t('examResumeBody', {
+      'done': '3',
+      'total': '10',
+      'min': '2',
+    });
     expect(res.contains('دقيقتين'), isTrue, reason: res);
   });
 }

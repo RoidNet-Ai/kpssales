@@ -367,7 +367,9 @@ class _CategoryTileState extends ConsumerState<_CategoryTile> {
   /// explicit button tap. The reward is granted only when the SDK confirms it.
   Future<void> _watchForTen(BuildContext context, int paid) async {
     var earned = false;
-    final shown = await FullScreenAds.showRewarded(onEarned: () => earned = true);
+    final shown = await FullScreenAds.showRewarded(
+      onEarned: () => earned = true,
+    );
     if (!shown || !earned) return;
     final granted = await BankUnlocks.grant(widget.category.id, 10, paid);
     await _loadVideos();
@@ -380,7 +382,8 @@ class _CategoryTileState extends ConsumerState<_CategoryTile> {
   @override
   Widget build(BuildContext context) {
     final questions =
-        ref.watch(categoryQuestionsProvider(widget.category.id)).value ?? const [];
+        ref.watch(categoryQuestionsProvider(widget.category.id)).value ??
+        const [];
     final progress = ref.watch(progressProvider);
     final answered = questions
         .where((q) => progress.attempts.containsKey(q.id))
@@ -416,7 +419,11 @@ class _CategoryTileState extends ConsumerState<_CategoryTile> {
         ),
         title: Row(
           children: [
-            Flexible(child: Text(context.cat(widget.category.id, widget.category.title))),
+            Flexible(
+              child: Text(
+                context.cat(widget.category.id, widget.category.title),
+              ),
+            ),
           ],
         ),
         subtitle: Column(
@@ -425,9 +432,7 @@ class _CategoryTileState extends ConsumerState<_CategoryTile> {
             Text(
               empty
                   ? context.tr('comingSoon')
-                  : context.tr('questionsCount', {
-                          'n': '${questions.length}',
-                        }) +
+                  : context.tr('questionsCount', {'n': '${questions.length}'}) +
                         (answered > 0
                             ? '  ·  ${context.tr('doneSuffix', {'n': '$answered'})}'
                             : ''),
@@ -447,10 +452,10 @@ class _CategoryTileState extends ConsumerState<_CategoryTile> {
                       paid <= 0
                           ? context.tr('bankFreePart', {'n': '$free'})
                           : '${context.tr('bankFreePart', {'n': '$free'})} · '
-                              '${context.tr('bankPaidPart', {'n': '$paid'})}',
+                                '${context.tr('bankPaidPart', {'n': '$paid'})}',
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                            color: Theme.of(context).colorScheme.onSurfaceVariant,
-                          ),
+                        color: Theme.of(context).colorScheme.onSurfaceVariant,
+                      ),
                     ),
                   ),
                 ],
@@ -476,8 +481,8 @@ class _CategoryTileState extends ConsumerState<_CategoryTile> {
                   child: Text(
                     context.tr('bankUnlockSpent'),
                     style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                          color: Theme.of(context).colorScheme.onSurfaceVariant,
-                        ),
+                      color: Theme.of(context).colorScheme.onSurfaceVariant,
+                    ),
                   ),
                 ),
             ],
@@ -497,7 +502,10 @@ class _CategoryTileState extends ConsumerState<_CategoryTile> {
                 context.push(
                   '/quiz',
                   extra: QuizConfig(
-                    title: context.cat(widget.category.id, widget.category.title),
+                    title: context.cat(
+                      widget.category.id,
+                      widget.category.title,
+                    ),
                     questions: List.of(questions)..shuffle(),
                     mode: QuizMode.practice,
                     categoryId: widget.category.id,

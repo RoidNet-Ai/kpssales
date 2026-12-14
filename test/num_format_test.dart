@@ -17,13 +17,13 @@ void main() {
     expect(formatDecimal('en', 149.9), '149.90');
   });
 
-  testWidgets('the formatted score reaches the screen in every language',
-      (tester) async {
+  testWidgets('the formatted score reaches the screen in every language', (
+    tester,
+  ) async {
     for (final c in {'tr': '12,75', 'ar': '12,75', 'en': '12.75'}.entries) {
-      await tester.pumpWidget(MaterialApp(
-        locale: Locale(c.key),
-        home: Text(formatNet(c.key, 12.75)),
-      ));
+      await tester.pumpWidget(
+        MaterialApp(locale: Locale(c.key), home: Text(formatNet(c.key, 12.75))),
+      );
       expect(find.text(c.value), findsOneWidget, reason: 'locale ${c.key}');
     }
   });

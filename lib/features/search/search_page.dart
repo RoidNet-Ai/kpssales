@@ -31,8 +31,7 @@ class _SearchPageState extends ConsumerState<SearchPage> {
     // Search must not bypass the free limit: free users only see the free
     // slice of each bank (35%, max 100, plus rewarded unlocks).
     if (ref.read(billingProvider).gating) {
-      final all =
-          await ref.read(questionRepositoryProvider).allQuestions();
+      final all = await ref.read(questionRepositoryProvider).allQuestions();
       final open = await openQuestionIds(all);
       results = results.where((x) => open.contains(x.id)).toList();
     }
@@ -60,36 +59,44 @@ class _SearchPageState extends ConsumerState<SearchPage> {
       body: _searching
           ? const Center(child: CircularProgressIndicator())
           : _results.isEmpty
-              ? Center(
-                  child: Text(_query.length < 2 ? '' : context.tr('searchEmpty')),
-                )
-              : ListView(
-                  padding: const EdgeInsets.all(16),
-                  children: [
-                    FilledButton.icon(
-                      icon: const Icon(Icons.play_arrow),
-                      label: Text(
-                          '${context.tr('practiceStart')} (${_results.length})'),
-                      onPressed: () => context.push('/quiz',
-                          extra: QuizConfig(
-                            title: '"$_query"',
-                            questions: List.of(_results)..shuffle(),
-                            mode: QuizMode.practice,
-                            categoryId: 'search',
-                          )),
+          ? Center(
+              child: Text(_query.length < 2 ? '' : context.tr('searchEmpty')),
+            )
+          : ListView(
+              padding: const EdgeInsets.all(16),
+              children: [
+                FilledButton.icon(
+                  icon: const Icon(Icons.play_arrow),
+                  label: Text(
+                    '${context.tr('practiceStart')} (${_results.length})',
+                  ),
+                  onPressed: () => context.push(
+                    '/quiz',
+                    extra: QuizConfig(
+                      title: '"$_query"',
+                      questions: List.of(_results)..shuffle(),
+                      mode: QuizMode.practice,
+                      categoryId: 'search',
                     ),
-                    const SizedBox(height: 12),
-                    for (final q in _results)
-                      Card(
-                        child: ListTile(
-                          title: Text(isolateRun(q.question, Directionality.of(context)),
-                              maxLines: 2, overflow: TextOverflow.ellipsis),
-                          subtitle: Text(isolateRun(q.source, Directionality.of(context)),
-                              style: Theme.of(context).textTheme.labelSmall),
-                        ),
-                      ),
-                  ],
+                  ),
                 ),
+                const SizedBox(height: 12),
+                for (final q in _results)
+                  Card(
+                    child: ListTile(
+                      title: Text(
+                        isolateRun(q.question, Directionality.of(context)),
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                      subtitle: Text(
+                        isolateRun(q.source, Directionality.of(context)),
+                        style: Theme.of(context).textTheme.labelSmall,
+                      ),
+                    ),
+                  ),
+              ],
+            ),
     );
   }
 }

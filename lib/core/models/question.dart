@@ -40,8 +40,9 @@ class Question {
   /// "both", "none of these") keep their authored order.
   Question shuffled(Random rnd) {
     final linked = RegExp(
-        r'(yukarıdaki|hiçbiri|hepsi|ikisi de|hem de|^[IVX]+(,| ve ) ?[IVX]*$|^Yalnız [IVX]+)',
-        caseSensitive: false);
+      r'(yukarıdaki|hiçbiri|hepsi|ikisi de|hem de|^[IVX]+(,| ve ) ?[IVX]*$|^Yalnız [IVX]+)',
+      caseSensitive: false,
+    );
     if (fixed || choices.any((c) => linked.hasMatch(c))) return this;
     final order = List<int>.generate(choices.length, (i) => i)..shuffle(rnd);
     return Question(
@@ -104,9 +105,12 @@ class QuizCategory {
       subtitle: json['subtitle'] as String,
       icon: json['icon'] as String? ?? 'school',
       notes: ((json['notes'] as List<dynamic>?) ?? const [])
-          .map((e) => StudyNote(
+          .map(
+            (e) => StudyNote(
               title: (e as Map<String, dynamic>)['title'] as String,
-              body: e['body'] as String))
+              body: e['body'] as String,
+            ),
+          )
           .toList(),
       weight: (json['weight'] as num?)?.toDouble() ?? 0,
     );

@@ -54,10 +54,12 @@ Future<void> main() async {
   // the first frames of the stack instead, so a report comes with the cause.
   ErrorWidget.builder = (details) => _BuildErrorCard(details);
 
-  runApp(ProviderScope(
-    overrides: [prefsProvider.overrideWithValue(prefs)],
-    child: const KpssAlesApp(),
-  ));
+  runApp(
+    ProviderScope(
+      overrides: [prefsProvider.overrideWithValue(prefs)],
+      child: const KpssAlesApp(),
+    ),
+  );
 }
 
 /// iOS only: ask for tracking permission at least 1.2 seconds after launch,
@@ -145,7 +147,8 @@ class _BuildErrorCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final stack = details.stack?.toString().split('\n').take(6).join('\n') ?? '';
+    final stack =
+        details.stack?.toString().split('\n').take(6).join('\n') ?? '';
     return Directionality(
       textDirection: TextDirection.ltr,
       child: Container(

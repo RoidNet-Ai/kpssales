@@ -40,8 +40,9 @@ void main() {
     return container;
   }
 
-  testWidgets('/quiz with no extra lands on home instead of throwing',
-      (tester) async {
+  testWidgets('/quiz with no extra lands on home instead of throwing', (
+    tester,
+  ) async {
     final container = await boot();
     addTearDown(container.dispose);
     await tester.pumpWidget(
@@ -61,8 +62,9 @@ void main() {
     expect(find.byType(Text).evaluate(), isNotEmpty, reason: 'frame paints');
   });
 
-  testWidgets('/results with no extra lands on home instead of throwing',
-      (tester) async {
+  testWidgets('/results with no extra lands on home instead of throwing', (
+    tester,
+  ) async {
     final container = await boot();
     addTearDown(container.dispose);
     await tester.pumpWidget(

@@ -13,8 +13,9 @@ import 'package:kpssales/features/quiz/session.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('quiz with an empty question list shows a message, no crash',
-      (tester) async {
+  testWidgets('quiz with an empty question list shows a message, no crash', (
+    tester,
+  ) async {
     SharedPreferences.setMockInitialValues({
       'progress_v1': jsonEncode({
         'attempts': <String, int>{},

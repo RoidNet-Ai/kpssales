@@ -17,14 +17,14 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   Question q(int i) => Question(
-        id: 'q$i',
-        categoryId: 'turkce',
-        question: 'Soru $i?',
-        choices: const ['A', 'B', 'C', 'D', 'E'],
-        answerIndex: 2,
-        explanation: 'Açıklama $i.',
-        source: 'ÖSYM',
-      );
+    id: 'q$i',
+    categoryId: 'turkce',
+    question: 'Soru $i?',
+    choices: const ['A', 'B', 'C', 'D', 'E'],
+    answerIndex: 2,
+    explanation: 'Açıklama $i.',
+    source: 'ÖSYM',
+  );
 
   testWidgets('Kontrol et paints the explanation in Turkish', (tester) async {
     SharedPreferences.setMockInitialValues({
@@ -44,23 +44,25 @@ void main() {
       }),
     });
     final prefs = await SharedPreferences.getInstance();
-    await tester.pumpWidget(ProviderScope(
-      overrides: [prefsProvider.overrideWithValue(prefs)],
-      child: MaterialApp(
-        theme: AppTheme.build(Brightness.light),
-        locale: const Locale('tr'),
-        supportedLocales: const [Locale('tr'), Locale('ar')],
-        localizationsDelegates: GlobalMaterialLocalizations.delegates,
-        home: QuizPage(
-          config: QuizConfig(
-            title: 'Türkçe',
-            questions: [for (var i = 0; i < 5; i++) q(i)],
-            mode: QuizMode.practice,
-            categoryId: 'turkce',
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [prefsProvider.overrideWithValue(prefs)],
+        child: MaterialApp(
+          theme: AppTheme.build(Brightness.light),
+          locale: const Locale('tr'),
+          supportedLocales: const [Locale('tr'), Locale('ar')],
+          localizationsDelegates: GlobalMaterialLocalizations.delegates,
+          home: QuizPage(
+            config: QuizConfig(
+              title: 'Türkçe',
+              questions: [for (var i = 0; i < 5; i++) q(i)],
+              mode: QuizMode.practice,
+              categoryId: 'turkce',
+            ),
           ),
         ),
       ),
-    ));
+    );
     await tester.pump(const Duration(milliseconds: 300));
     expect(tester.takeException(), isNull, reason: 'quiz opened');
 
@@ -75,8 +77,11 @@ void main() {
     expect(tester.takeException(), isNull, reason: 'after Kontrol et');
     await tester.pumpAndSettle(const Duration(milliseconds: 600));
     expect(tester.takeException(), isNull, reason: 'settled');
-    expect(find.text('Açıklama 0.'), findsOneWidget,
-        reason: 'explanation visible');
+    expect(
+      find.text('Açıklama 0.'),
+      findsOneWidget,
+      reason: 'explanation visible',
+    );
     expect(find.byType(Text).evaluate(), isNotEmpty);
   });
 }

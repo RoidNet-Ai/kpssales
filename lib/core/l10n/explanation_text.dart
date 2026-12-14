@@ -10,7 +10,8 @@ class ExplanationText extends StatelessWidget {
   final TextStyle? style;
 
   @override
-  Widget build(BuildContext context) =>
-      Text(isolateRun(question.explanation, Directionality.of(context)),
-          style: style);
+  Widget build(BuildContext context) => Text(
+    isolateRun(question.explanation, Directionality.of(context)),
+    style: style,
+  );
 }

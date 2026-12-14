@@ -39,25 +39,34 @@ class SettingsPage extends ConsumerWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(context.tr('settingsLanguage'),
-                      style: Theme.of(context).textTheme.titleSmall),
+                  Text(
+                    context.tr('settingsLanguage'),
+                    style: Theme.of(context).textTheme.titleSmall,
+                  ),
                   const SizedBox(height: 8),
                   SegmentedButton<String>(
                     showSelectedIcon: false,
                     segments: [
                       ButtonSegment(
-                          value: 'system', label: Text(context.tr('langSystem'))),
+                        value: 'system',
+                        label: Text(context.tr('langSystem')),
+                      ),
                       ButtonSegment(
-                          value: 'tr', label: Text(context.tr('langTr'))),
+                        value: 'tr',
+                        label: Text(context.tr('langTr')),
+                      ),
                       ButtonSegment(
-                          value: 'ar', label: Text(context.tr('langAr'))),
+                        value: 'ar',
+                        label: Text(context.tr('langAr')),
+                      ),
                       ButtonSegment(
-                          value: 'en', label: Text(context.tr('langEn'))),
+                        value: 'en',
+                        label: Text(context.tr('langEn')),
+                      ),
                     ],
                     selected: {ref.watch(progressProvider).localeCode},
-                    onSelectionChanged: (v) => ref
-                        .read(progressProvider.notifier)
-                        .setLocale(v.first),
+                    onSelectionChanged: (v) =>
+                        ref.read(progressProvider.notifier).setLocale(v.first),
                   ),
                 ],
               ),
@@ -76,10 +85,12 @@ class SettingsPage extends ConsumerWidget {
                     final origin = box == null
                         ? null
                         : box.localToGlobal(Offset.zero) & box.size;
-                    SharePlus.instance.share(ShareParams(
-                      text: AppConfig.playStoreUrl,
-                      sharePositionOrigin: origin,
-                    ));
+                    SharePlus.instance.share(
+                      ShareParams(
+                        text: AppConfig.playStoreUrl,
+                        sharePositionOrigin: origin,
+                      ),
+                    );
                   },
                 ),
                 if (ReminderService.instance.supported) const _ReminderTile(),
@@ -93,7 +104,9 @@ class SettingsPage extends ConsumerWidget {
                         await r.requestReview();
                       } else {
                         await r.openStoreListing(
-                            appStoreId: '', microsoftStoreId: '');
+                          appStoreId: '',
+                          microsoftStoreId: '',
+                        );
                       }
                     } catch (_) {
                       // Store not available yet.
@@ -103,24 +116,33 @@ class SettingsPage extends ConsumerWidget {
                 if (ref.watch(billingProvider).configured) ...[
                   ListTile(
                     leading: const Icon(Icons.workspace_premium_outlined),
-                    title: Text(ref.watch(billingProvider).pro
-                        ? context.tr('proActive')
-                        : context.tr('proUpgrade')),
+                    title: Text(
+                      ref.watch(billingProvider).pro
+                          ? context.tr('proActive')
+                          : context.tr('proUpgrade'),
+                    ),
                     onTap: ref.watch(billingProvider).pro
                         ? null
-                        : () => context.push('/paywall',
-                            extra: const PaywallArgs()),
+                        : () => context.push(
+                            '/paywall',
+                            extra: const PaywallArgs(),
+                          ),
                   ),
                   ListTile(
                     leading: const Icon(Icons.restore),
                     title: Text(context.tr('restorePurchases')),
                     onTap: () async {
-                      final ok =
-                          await ref.read(billingProvider.notifier).restore();
+                      final ok = await ref
+                          .read(billingProvider.notifier)
+                          .restore();
                       if (!context.mounted) return;
-                      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-                          content: Text(context.tr(
-                              ok ? 'restoreOk' : 'restoreNone'))));
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        SnackBar(
+                          content: Text(
+                            context.tr(ok ? 'restoreOk' : 'restoreNone'),
+                          ),
+                        ),
+                      );
                     },
                   ),
                 ],
@@ -135,17 +157,18 @@ class SettingsPage extends ConsumerWidget {
                   onTap: AppConfig.privacyUrl.isNotEmpty
                       ? () => _openUrl(AppConfig.privacyUrl)
                       : () => showDialog<void>(
-                            context: context,
-                            builder: (ctx) => AlertDialog(
-                              title: Text(ctx.tr('settingsPrivacy')),
-                              content: Text(ctx.tr('settingsPrivacyBody')),
-                              actions: [
-                                TextButton(
-                                    onPressed: () => Navigator.pop(ctx),
-                                    child: Text(ctx.tr('ok'))),
-                              ],
-                            ),
+                          context: context,
+                          builder: (ctx) => AlertDialog(
+                            title: Text(ctx.tr('settingsPrivacy')),
+                            content: Text(ctx.tr('settingsPrivacyBody')),
+                            actions: [
+                              TextButton(
+                                onPressed: () => Navigator.pop(ctx),
+                                child: Text(ctx.tr('ok')),
+                              ),
+                            ],
                           ),
+                        ),
                 ),
                 ListTile(
                   leading: const Icon(Icons.description_outlined),
@@ -156,15 +179,13 @@ class SettingsPage extends ConsumerWidget {
                   future: ConsentInformation.instance
                       .getPrivacyOptionsRequirementStatus(),
                   builder: (context, snap) {
-                    if (snap.data !=
-                        PrivacyOptionsRequirementStatus.required) {
+                    if (snap.data != PrivacyOptionsRequirementStatus.required) {
                       return const SizedBox.shrink();
                     }
                     return ListTile(
                       leading: const Icon(Icons.privacy_tip_outlined),
                       title: Text(context.tr('settingsPrivacyOptions')),
-                      onTap: () =>
-                          ConsentForm.showPrivacyOptionsForm((_) {}),
+                      onTap: () => ConsentForm.showPrivacyOptionsForm((_) {}),
                     );
                   },
                 ),
@@ -202,8 +223,10 @@ class SettingsPage extends ConsumerWidget {
           const SizedBox(height: 12),
           Card(
             child: ListTile(
-              leading: Icon(Icons.delete_forever,
-                  color: Theme.of(context).colorScheme.error),
+              leading: Icon(
+                Icons.delete_forever,
+                color: Theme.of(context).colorScheme.error,
+              ),
               title: Text(context.tr('settingsReset')),
               onTap: () async {
                 final sure = await showDialog<bool>(
@@ -213,11 +236,13 @@ class SettingsPage extends ConsumerWidget {
                     content: Text(ctx.tr('settingsResetConfirm')),
                     actions: [
                       TextButton(
-                          onPressed: () => Navigator.pop(ctx, false),
-                          child: Text(ctx.tr('cancel'))),
+                        onPressed: () => Navigator.pop(ctx, false),
+                        child: Text(ctx.tr('cancel')),
+                      ),
                       FilledButton(
-                          onPressed: () => Navigator.pop(ctx, true),
-                          child: Text(ctx.tr('settingsResetYes'))),
+                        onPressed: () => Navigator.pop(ctx, true),
+                        child: Text(ctx.tr('settingsResetYes')),
+                      ),
                     ],
                   ),
                 );
@@ -265,7 +290,9 @@ class _ReminderTileState extends ConsumerState<_ReminderTile> {
     final p = ref.read(prefsProvider);
     _on = p.getBool(_kOn) ?? false;
     _time = TimeOfDay(
-        hour: p.getInt(_kHour) ?? 20, minute: p.getInt(_kMinute) ?? 0);
+      hour: p.getInt(_kHour) ?? 20,
+      minute: p.getInt(_kMinute) ?? 0,
+    );
   }
 
   Future<void> _apply() async {
@@ -310,9 +337,11 @@ class _ReminderTileState extends ConsumerState<_ReminderTile> {
     return ListTile(
       leading: const Icon(Icons.notifications_active_outlined),
       title: Text(context.tr('reminderTitle')),
-      subtitle: Text(_on
-          ? context.tr('reminderSub', {'t': label})
-          : context.tr('reminderOff')),
+      subtitle: Text(
+        _on
+            ? context.tr('reminderSub', {'t': label})
+            : context.tr('reminderOff'),
+      ),
       onTap: _pickTime,
       trailing: Switch(
         value: _on,

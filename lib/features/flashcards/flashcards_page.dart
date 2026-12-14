@@ -168,8 +168,10 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
               Text(
                 _queue.isEmpty
                     ? context.tr('flashcardsEmpty')
-                    : context.tr('flashcardsRoundDone',
-                        {'known': '$_known', 'total': '${_queue.length}'}),
+                    : context.tr('flashcardsRoundDone', {
+                        'known': '$_known',
+                        'total': '${_queue.length}',
+                      }),
                 style: Theme.of(context).textTheme.titleMedium,
                 textAlign: TextAlign.center,
               ),
@@ -203,22 +205,38 @@ class _FlashcardsPageState extends ConsumerState<FlashcardsPage> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
-                                isolateRun(q.choices[q.answerIndex],
-                                    Directionality.of(context)),
+                                isolateRun(
+                                  q.choices[q.answerIndex],
+                                  Directionality.of(context),
+                                ),
                                 style: t.titleLarge,
                               ),
                               const SizedBox(height: 12),
-                              Text(isolateRun(q.explanation,
-                                  Directionality.of(context))),
+                              Text(
+                                isolateRun(
+                                  q.explanation,
+                                  Directionality.of(context),
+                                ),
+                              ),
                               const SizedBox(height: 12),
-                              Text(isolateRun(q.source, Directionality.of(context)),
-                                  style: t.bodySmall),
+                              Text(
+                                isolateRun(
+                                  q.source,
+                                  Directionality.of(context),
+                                ),
+                                style: t.bodySmall,
+                              ),
                             ],
                           )
                         : Column(
                             children: [
-                              Text(isolateRun(q.question, Directionality.of(context)),
-                                  style: t.titleMedium),
+                              Text(
+                                isolateRun(
+                                  q.question,
+                                  Directionality.of(context),
+                                ),
+                                style: t.titleMedium,
+                              ),
                               const SizedBox(height: 24),
                               Text(
                                 context.tr('flashcardsTap'),

@@ -24,11 +24,11 @@ class _FakeBilling extends BillingNotifier {
 }
 
 Package _pkg(String id, double price, String ps) => Package(
-      id,
-      PackageType.custom,
-      StoreProduct(id, 'd', id, price, ps, 'TRY'),
-      PresentedOfferingContext('default', null, null),
-    );
+  id,
+  PackageType.custom,
+  StoreProduct(id, 'd', id, price, ps, 'TRY'),
+  PresentedOfferingContext('default', null, null),
+);
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -44,8 +44,7 @@ void main() {
               .asByteData();
       Future<ByteData> f(String p) async =>
           File(p).readAsBytesSync().buffer.asByteData();
-      final inter = FontLoader('Inter')
-        ..addFont(f('assets/fonts/Inter.ttf'));
+      final inter = FontLoader('Inter')..addFont(f('assets/fonts/Inter.ttf'));
       await inter.load();
       final pts = FontLoader('PT Serif')
         ..addFont(f('assets/fonts/ptserif/PTSerif-Regular.ttf'))
@@ -55,7 +54,8 @@ void main() {
         ..addFont(f('assets/fonts/almarai/Almarai-Regular.ttf'))
         ..addFont(f('assets/fonts/almarai/Almarai-Bold.ttf'));
       await alm.load();
-      final icons = FontLoader('MaterialIcons')..addFont(bytes('MaterialIcons-Regular.otf'));
+      final icons = FontLoader('MaterialIcons')
+        ..addFont(bytes('MaterialIcons-Regular.otf'));
       await icons.load();
 
       tester.view.physicalSize = const Size(1170, 3600);
@@ -64,12 +64,17 @@ void main() {
       SharedPreferences.setMockInitialValues({'locale': 'tr'});
       final prefs = await SharedPreferences.getInstance();
 
-      final offering = Offering('default', 'default', const <String, Object>{}, [
-        _pkg('pro_weekly', 99.99, 'TRY 99.99'),
-        _pkg('pro_monthly', 199.99, 'TRY 199.99'),
-        _pkg('pro_yearly', 1499.99, 'TRY 1,499.99'),
-        _pkg('pro_lifetime', 2999.99, 'TRY 2,999.99'),
-      ]);
+      final offering = Offering(
+        'default',
+        'default',
+        const <String, Object>{},
+        [
+          _pkg('pro_weekly', 99.99, 'TRY 99.99'),
+          _pkg('pro_monthly', 199.99, 'TRY 199.99'),
+          _pkg('pro_yearly', 1499.99, 'TRY 1,499.99'),
+          _pkg('pro_lifetime', 2999.99, 'TRY 2,999.99'),
+        ],
+      );
       final state = BillingState(configured: true, current: offering);
 
       final key = GlobalKey();
@@ -85,7 +90,8 @@ void main() {
               debugShowCheckedModeBanner: false,
               theme: AppTheme.build(Brightness.light),
               home: const PaywallPage(
-                  args: PaywallArgs(source: PaywallSource.settings)),
+                args: PaywallArgs(source: PaywallSource.settings),
+              ),
             ),
           ),
         ),

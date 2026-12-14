@@ -10,7 +10,8 @@ class Strings {
       Strings(Localizations.localeOf(context).languageCode);
 
   String t(String key, [Map<String, String> args = const {}]) {
-    var value = (_table[code] ?? _table['tr']!)[key] ?? _table['tr']![key] ?? key;
+    var value =
+        (_table[code] ?? _table['tr']!)[key] ?? _table['tr']![key] ?? key;
     args.forEach((k, v) {
       final formMap = code == 'ar' ? _arCountForms[key] : null;
       final forms = formMap == null ? null : formMap[k];
@@ -19,13 +20,11 @@ class Strings {
         var f = n == 1
             ? forms[0]
             : n == 2
-                ? forms[1]
-                : (n >= 3 && n <= 10)
-                    ? forms[2]
-                    : forms[3];
-        if (n == 2 &&
-            forms.length > 4 &&
-            _arObliqueContext(value, '{$k}')) {
+            ? forms[1]
+            : (n >= 3 && n <= 10)
+            ? forms[2]
+            : forms[3];
+        if (n == 2 && forms.length > 4 && _arObliqueContext(value, '{$k}')) {
           f = forms[4];
         }
         value = value.replaceAll('{$k}', f.replaceAll('N', '$n'));
@@ -83,9 +82,27 @@ class Strings {
     'settingsDailyGoalSub': {'n': question},
     'homeOfBank': {'done': question, 'total': question},
   };
-  static const List<String> day = ['يوم واحد', 'يومان', 'N أيام', 'N يومًا', 'يومين'];
-  static const List<String> question = ['سؤال واحد', 'سؤالان', 'N أسئلة', 'N سؤالًا', 'سؤالين'];
-  static const List<String> minute = ['دقيقة واحدة', 'دقيقتان', 'N دقائق', 'N دقيقة', 'دقيقتين'];
+  static const List<String> day = [
+    'يوم واحد',
+    'يومان',
+    'N أيام',
+    'N يومًا',
+    'يومين',
+  ];
+  static const List<String> question = [
+    'سؤال واحد',
+    'سؤالان',
+    'N أسئلة',
+    'N سؤالًا',
+    'سؤالين',
+  ];
+  static const List<String> minute = [
+    'دقيقة واحدة',
+    'دقيقتان',
+    'N دقائق',
+    'N دقيقة',
+    'دقيقتين',
+  ];
 
   /// Keys of the Turkish table, for the full-table test.
   static Set<String> get trKeys => _table['tr']!.keys.toSet();
@@ -115,7 +132,8 @@ class Strings {
       'planUseGoal': 'Kullan',
       'planReminder': 'Günlük hatırlatma',
       'planReminderNote': 'Günde bir bildirim. İstediğin zaman kapatabilirsin.',
-      'planReminderDenied': 'Bildirimlere izin verilmedi, bu yüzden hatırlatma kurulmadı.',
+      'planReminderDenied':
+          'Bildirimlere izin verilmedi, bu yüzden hatırlatma kurulmadı.',
       'planReminderBody': 'Çalışma zamanı. Bugünkü hedef: {n} soru.',
       'planReminderChannel': 'Çalışma hatırlatması',
       'planChangeTime': 'Saati değiştir',
@@ -143,14 +161,12 @@ class Strings {
 
       // Onboarding
       'welcomeTitle': 'KPSS ve ALES için düzenli çalışma',
-      'welcomeSub':
-          'Konu konu soru bankası, süreli denemeler, hata defteri ve aralıklı tekrar. Her sorunun açıklaması var.',
+      'welcomeSub': 'Konu konu soru bankası, süreli denemeler, hata defteri ve aralıklı tekrar. Her sorunun açıklaması var.',
       'welcomeB1': 'Sorular, her biri açıklamalı ve kaynaklı',
       'welcomeB2': 'Süreli denemeler ve net hesabı',
       'welcomeB3': 'Hata defteri ve aralıklı tekrar ile eksik konuları kapat',
       'onboardingTitle': 'Hangi sınava hazırlanıyorsun?',
-      'onboardingSubtitle':
-          'Çalışma planını buna göre sıralarız. İstediğin zaman tüm konulara girebilirsin.',
+      'onboardingSubtitle': 'Çalışma planını buna göre sıralarız. İstediğin zaman tüm konulara girebilirsin.',
       'onboardingDone': 'Planımı oluştur',
       'exam_lisans': 'KPSS Lisans',
       'exam_lisansDesc': 'Genel yetenek ve genel kültür',
@@ -175,7 +191,8 @@ class Strings {
       // Home
       'homeGreeting': 'Bugün hangi konuyu çalışıyorsun?',
       'homeReadiness': 'Banka ilerlemesi',
-      'homeBankSplit': 'El yazımı {hand} soru, şablonla üretilen {gen} sayısal soru',
+      'homeBankSplit':
+          'El yazımı {hand} soru, şablonla üretilen {gen} sayısal soru',
       'homeOfBank': '{total} sorudan {done} tanesi çözüldü',
       'homeContinue': 'Devam et',
       'homeDailyProgress': 'Bugün {done} / {goal}',
@@ -243,8 +260,7 @@ class Strings {
 
       // Exam
       'examTitle': 'Deneme sınavı',
-      'examSubtitle':
-          'Süreli, sonuçlar en sonda. Sorular ÖSYM\'den alınmamıştır; gerçek sınavın soru sayısı ve süresiyle birebir aynı değildir. Net = doğru − yanlış / 4.',
+      'examSubtitle': 'Süreli, sonuçlar en sonda. Sorular ÖSYM\'den alınmamıştır; gerçek sınavın soru sayısı ve süresiyle birebir aynı değildir. Net = doğru − yanlış / 4.',
       'examQuestions': '{n} soru',
       'examMinutes': '~{n} dk',
       'examAllMixed': 'Tüm konular karışık',
@@ -271,9 +287,11 @@ class Strings {
       'reviewBookmarks': 'Kaydedilenler',
       'reviewEmptyDue': 'Bugün tekrar zamanı gelen soru yok. Soru çözdükçe tekrar takvimin oluşur.',
       'reviewEmptyMissed': 'Hata defterin boş. Güzel.',
-      'reviewEmptyBookmarks': 'Henüz yer imi yok. Sorunun üstündeki yer imi simgesine dokun.',
+      'reviewEmptyBookmarks':
+          'Henüz yer imi yok. Sorunun üstündeki yer imi simgesine dokun.',
       'reviewDueNote': 'Doğru bildikçe tekrar aralığı uzar: 1, 3, 7, 14, 30 gün. Yanlışta başa döner.',
-      'reviewCleared': 'Üst üste iki doğru cevaptan sonra hata defterinden çıkar',
+      'reviewCleared':
+          'Üst üste iki doğru cevaptan sonra hata defterinden çıkar',
 
       // Search
       'searchHint': 'Soru, konu veya kavram ara...',
@@ -304,7 +322,8 @@ class Strings {
       'settingsDailyGoal': 'Günlük hedef',
       'settingsDailyGoalSub': 'Günde {n} soru',
       'settingsReset': 'Tüm ilerlemeyi sıfırla',
-      'settingsResetConfirm': 'Tüm cevapların, serin ve deneme sonuçların silinir. Emin misin?',
+      'settingsResetConfirm':
+          'Tüm cevapların, serin ve deneme sonuçların silinir. Emin misin?',
       'settingsResetYes': 'Hepsini sıfırla',
       'cancel': 'Vazgeç',
       'settingsShare': 'Uygulamayı paylaş',
@@ -312,21 +331,23 @@ class Strings {
       'reminderTitle': 'Günlük hatırlatma',
       'reminderSub': 'Her gün {t} saatinde çalışma hatırlatması',
       'reminderOff': 'Kapalı',
-      'reminderDenied': 'Bildirim izni verilmedi. Telefon ayarlarından izin verebilirsin.',
+      'reminderDenied':
+          'Bildirim izni verilmedi. Telefon ayarlarından izin verebilirsin.',
       'reminderNotifTitle': 'Çalışma zamanı',
-      'reminderNotifBody': 'Bugünkü sorularını ve tekrar listeni çözmeye ne dersin?',
+      'reminderNotifBody':
+          'Bugünkü sorularını ve tekrar listeni çözmeye ne dersin?',
       'reminderChannel': 'Günlük hatırlatma',
       'settingsTerms': 'Kullanım koşulları',
       'settingsPrivacyOptions': 'Reklam gizlilik seçenekleri',
       'updateTitle': 'Yeni sürüm var',
-      'updateMsg': 'Yeni bir sürüm ({v}) yayınlandı. Güncellemek için mağazayı aç.',
+      'updateMsg':
+          'Yeni bir sürüm ({v}) yayınlandı. Güncellemek için mağazayı aç.',
       'updateLatest': 'Uygulamanın son sürümünü kullanıyorsun.',
       'updateLater': 'Sonra',
       'updateNow': 'Güncelle',
       'settingsAbout': 'Hakkında ve uyarı',
       'settingsPrivacy': 'Gizlilik',
-      'settingsPrivacyBody':
-          'Sorular, cevaplar ve ilerleme telefonunda saklanır, sunucuya yüklenmez. Hesap gerekmez. Uygulama Google AdMob ile reklam gösterebilir; AdMob cihaz tanımlayıcıları kullanabilir ve izin verirsen kişiselleştirilmiş reklam gösterebilir. İlgili bölgelerde reklam tercihlerini sorulduğunda değiştirebilirsin. Satın almalar mağaza ve RevenueCat üzerinden yapılır; ödeme bilgilerini görmeyiz.',
+      'settingsPrivacyBody': 'Sorular, cevaplar ve ilerleme telefonunda saklanır, sunucuya yüklenmez. Hesap gerekmez. Uygulama Google AdMob ile reklam gösterebilir; AdMob cihaz tanımlayıcıları kullanabilir ve izin verirsen kişiselleştirilmiş reklam gösterebilir. İlgili bölgelerde reklam tercihlerini sorulduğunda değiştirebilirsin. Satın almalar mağaza ve RevenueCat üzerinden yapılır; ödeme bilgilerini görmeyiz.',
       'developedBy': 'RoidNet tarafından geliştirildi',
       'customAppPitch': 'İşletmeniz için özel mobil uygulama isteyin',
       'contactWhatsapp': 'WhatsApp',
@@ -348,7 +369,8 @@ class Strings {
       'ok': 'Tamam',
       'close': 'Kapat',
       'retry': 'Tekrar dene',
-      'emptyCategoryBody': 'Bu konunun soruları hazırlanıyor, bir güncellemeyle gelecek.',
+      'emptyCategoryBody':
+          'Bu konunun soruları hazırlanıyor, bir güncellemeyle gelecek.',
 
       // Billing
       'paywallTitle': 'Sınav hazırlığın için her şeyin kilidini aç',
@@ -370,11 +392,13 @@ class Strings {
       'pwRowAds': 'Reklamlar',
       'pwAFree': 'Gösterilir',
       'pwAPro': 'Tamamen kaldırılır',
-      'paywallPracticeLimitTitle': 'Bugünkü ücretsiz çalışma sorularını kullandın',
+      'paywallPracticeLimitTitle':
+          'Bugünkü ücretsiz çalışma sorularını kullandın',
       'paywallB2': 'Hatalarından oluşan eksik konu çalışması',
       'paywallB3': 'Geliştirmeye destek olur',
       'paywallB4': 'Her şey çevrimdışı çalışır',
-      'plansUnavailable': 'Planlar yüklenemedi. Bağlantını kontrol edip tekrar dene.',
+      'plansUnavailable':
+          'Planlar yüklenemedi. Bağlantını kontrol edip tekrar dene.',
       'perWeek': 'Haftada {price}',
       'perMonth': 'Ayda {price}',
       'plan_pro_weekly': 'Haftalık',
@@ -390,8 +414,7 @@ class Strings {
       'restorePurchases': 'Satın alımları geri yükle',
       'restoreOk': 'Satın alımlar geri yüklendi',
       'restoreNone': 'Geri yüklenecek satın alım bulunamadı',
-      'legalSub':
-          'Haftalık, aylık ve yıllık planlar, sen iptal edene kadar gösterilen fiyatla otomatik yenilenir. Ücretsiz deneme içeriyorsa, deneme bitmeden iptal etmezsen deneme sonunda ücret alınır. Deneme süresi ve ücret tarihi onaydan önce mağazada gösterilir. İstediğin zaman mağaza hesap ayarlarından yönetebilir veya iptal edebilirsin.',
+      'legalSub': 'Haftalık, aylık ve yıllık planlar, sen iptal edene kadar gösterilen fiyatla otomatik yenilenir. Ücretsiz deneme içeriyorsa, deneme bitmeden iptal etmezsen deneme sonunda ücret alınır. Deneme süresi ve ücret tarihi onaydan önce mağazada gösterilir. İstediğin zaman mağaza hesap ayarlarından yönetebilir veya iptal edebilirsin.',
       'legalOneOff': 'Ömür boyu plan tek seferlik ödemedir, mağaza hesabından alınır ve yenilenmez.',
       'welcomeOffer': 'Tek seferlik karşılama teklifi',
       'proUpgrade': "Pro'ya geç",
@@ -447,13 +470,15 @@ class Strings {
       'tabReview': 'مراجعة',
       'tabSettings': 'الإعدادات',
       'pressBackAgain': 'اضغط رجوع مرة أخرى للخروج',
-      'welcomeTitle': 'دراسة منتظمة لاختباري \u2066KPSS\u2069 و\u2066ALES\u2069',
+      'welcomeTitle':
+          'دراسة منتظمة لاختباري \u2066KPSS\u2069 و\u2066ALES\u2069',
       'welcomeSub': 'بنك أسئلة حسب الموضوع، واختبارات تجريبية موقوتة، ودفتر أخطاء، ومراجعة متباعدة. لكل سؤال شرح.',
       'welcomeB1': 'أسئلة لكل منها شرح ومصدر',
       'welcomeB2': 'اختبارات تجريبية موقوتة وحساب الصافي',
       'welcomeB3': 'سدّ الثغرات بدفتر الأخطاء والمراجعة المتباعدة',
       'onboardingTitle': 'لأي اختبار تستعد؟',
-      'onboardingSubtitle': 'نرتّب خطة دراستك بناءً على ذلك. يمكنك فتح كل المواضيع في أي وقت.',
+      'onboardingSubtitle':
+          'نرتّب خطة دراستك بناءً على ذلك. يمكنك فتح كل المواضيع في أي وقت.',
       'onboardingDone': 'أنشئ خطتي',
       'exam_lisans': '\u2066KPSS\u2069 ليسانس',
       'exam_lisansDesc': 'القدرة العامة والثقافة العامة',
@@ -476,7 +501,8 @@ class Strings {
       'continue': 'متابعة',
       'homeGreeting': 'أي موضوع تدرس اليوم؟',
       'homeReadiness': 'تقدّم البنك',
-      'homeBankSplit': '{hand} سؤالًا مكتوبًا يدويًا، و{gen} سؤالًا عدديًا مولّدًا بالقوالب',
+      'homeBankSplit':
+          '{hand} سؤالًا مكتوبًا يدويًا، و{gen} سؤالًا عدديًا مولّدًا بالقوالب',
       'homeOfBank': 'تم حل {done} من أصل {total}',
       'homeContinue': 'تابع',
       'homeDailyProgress': 'اليوم {done} / {goal}',
@@ -561,16 +587,19 @@ class Strings {
       'reviewBookmarks': 'المحفوظات',
       'reviewEmptyDue': 'لا توجد أسئلة حان موعد مراجعتها اليوم. كلما حللت أسئلة تكوّن جدول المراجعة.',
       'reviewEmptyMissed': 'دفتر أخطائك فارغ. أحسنت.',
-      'reviewEmptyBookmarks': 'لا توجد علامات بعد. المس أيقونة العلامة أعلى السؤال.',
+      'reviewEmptyBookmarks':
+          'لا توجد علامات بعد. المس أيقونة العلامة أعلى السؤال.',
       'reviewDueNote': 'كلما أجبت صحيحًا طالت فترة المراجعة: ١ و٣ و٧ و١٤ و٣٠ يومًا. عند الخطأ تبدأ من جديد.',
-      'reviewCleared': 'يخرج السؤال من دفتر الأخطاء بعد إجابتين صحيحتين متتاليتين',
+      'reviewCleared':
+          'يخرج السؤال من دفتر الأخطاء بعد إجابتين صحيحتين متتاليتين',
       'searchHint': 'ابحث عن سؤال أو موضوع أو مفهوم...',
       'searchEmpty': 'لا نتائج. جرّب كلمة أخرى.',
       'statsTitle': 'الإحصائيات',
       'statsAnswered': 'المحلولة',
       'statsAccuracy': 'الدقة',
       'topicsTitle': 'متابعة المواضيع',
-      'topicsHint': 'المواضيع الضعيفة في الأعلى. المس موضوعًا لبدء دراسة من ٢٠ سؤالًا.',
+      'topicsHint':
+          'المواضيع الضعيفة في الأعلى. المس موضوعًا لبدء دراسة من ٢٠ سؤالًا.',
       'topicsCovered': 'تم حل {a}/{t} سؤال',
       'topicsLink': 'متابعة المواضيع',
       'statsByCategory': 'الدقة حسب الموضوع',
@@ -588,7 +617,8 @@ class Strings {
       'settingsDailyGoal': 'الهدف اليومي',
       'settingsDailyGoalSub': '{n} يوميًا',
       'settingsReset': 'مسح كل التقدّم',
-      'settingsResetConfirm': 'سيتم حذف كل إجاباتك وسلسلتك ونتائج الاختبارات. هل أنت متأكد؟',
+      'settingsResetConfirm':
+          'سيتم حذف كل إجاباتك وسلسلتك ونتائج الاختبارات. هل أنت متأكد؟',
       'settingsResetYes': 'امسح الكل',
       'cancel': 'إلغاء',
       'settingsShare': 'شارك التطبيق',
@@ -596,7 +626,8 @@ class Strings {
       'reminderTitle': 'تذكير يومي',
       'reminderSub': 'تذكير بالدراسة كل يوم الساعة {t}',
       'reminderOff': 'متوقف',
-      'reminderDenied': 'لم يتم منح إذن الإشعارات. يمكنك السماح به من إعدادات الهاتف.',
+      'reminderDenied':
+          'لم يتم منح إذن الإشعارات. يمكنك السماح به من إعدادات الهاتف.',
       'reminderNotifTitle': 'وقت الدراسة',
       'reminderNotifBody': 'ما رأيك بحل أسئلة اليوم وقائمة المراجعة؟',
       'reminderChannel': 'تذكير يومي',
@@ -662,7 +693,8 @@ class Strings {
       'restoreOk': 'تمت استعادة المشتريات',
       'restoreNone': 'لم يتم العثور على مشتريات لاستعادتها',
       'legalSub': 'تتجدد الخطط الأسبوعية والشهرية والسنوية تلقائيًا بالسعر المعروض حتى تلغيها. إذا تضمنت تجربة مجانية، فسيتم الخصم عند انتهائها ما لم تلغِ قبل ذلك. تُعرض مدة التجربة وتاريخ الخصم في المتجر قبل التأكيد. يمكنك إدارتها أو إلغاؤها في أي وقت من إعدادات حساب المتجر.',
-      'legalOneOff': 'خطة مدى الحياة دفعة واحدة تُخصم من حساب المتجر ولا تتجدد.',
+      'legalOneOff':
+          'خطة مدى الحياة دفعة واحدة تُخصم من حساب المتجر ولا تتجدد.',
       'welcomeOffer': 'عرض ترحيب لمرة واحدة',
       'proUpgrade': 'الترقية إلى \u2066Pro\u2069',
       'proActive': '\u2066Pro\u2069 مفعّل',
@@ -691,8 +723,10 @@ class Strings {
       'planSuggestedNote': 'Current goal: {goal}',
       'planUseGoal': 'Use',
       'planReminder': 'Daily reminder',
-      'planReminderNote': 'One notification a day. You can turn it off any time.',
-      'planReminderDenied': 'Notifications were not allowed, so no reminder was set.',
+      'planReminderNote':
+          'One notification a day. You can turn it off any time.',
+      'planReminderDenied':
+          'Notifications were not allowed, so no reminder was set.',
       'planReminderBody': 'Study time. Today\'s goal: {n} questions.',
       'planReminderChannel': 'Study reminder',
       'planChangeTime': 'Change time',
@@ -721,7 +755,8 @@ class Strings {
       'welcomeSub': 'A question bank by topic, timed mock exams, an error notebook and spaced repetition. Every question has an explanation.',
       'welcomeB1': 'Questions, each explained and sourced',
       'welcomeB2': 'Timed mock exams with net scoring',
-      'welcomeB3': 'Close your gaps with the error notebook and spaced repetition',
+      'welcomeB3':
+          'Close your gaps with the error notebook and spaced repetition',
       'onboardingTitle': 'Which exam are you preparing for?',
       'onboardingSubtitle': 'We order your study plan around it. You can open every topic any time.',
       'onboardingDone': 'Build my plan',
@@ -740,13 +775,16 @@ class Strings {
       'date_later': '1 to 3 months',
       'date_none': 'No date yet',
       'goalTitle': 'Choose your daily goal',
-      'goalSub': 'A little study every day beats piling it all into the last week.',
-      'goalPlan': 'At {n} questions a day you finish all {total} in about {days} days.',
+      'goalSub':
+          'A little study every day beats piling it all into the last week.',
+      'goalPlan':
+          'At {n} questions a day you finish all {total} in about {days} days.',
       'back': 'Back',
       'continue': 'Continue',
       'homeGreeting': 'What are you studying today?',
       'homeReadiness': 'Bank progress',
-      'homeBankSplit': '{hand} hand-written questions, {gen} generated numerical questions',
+      'homeBankSplit':
+          '{hand} hand-written questions, {gen} generated numerical questions',
       'homeOfBank': '{done} of {total} questions answered',
       'homeContinue': 'Continue',
       'homeDailyProgress': 'Today {done} / {goal}',
@@ -776,7 +814,8 @@ class Strings {
       'flashcardsTap': 'Tap to see the answer',
       'bankUnlockAd': 'Watch an ad · unlock 10 questions',
       'bankUnlockDone': '{n} more questions unlocked',
-      'bankUnlockSpent': "Today's extra questions are used up · resets tomorrow",
+      'bankUnlockSpent':
+          "Today's extra questions are used up · resets tomorrow",
       'smartModes': 'Quick practice',
       'smartRandom': '20 mixed questions',
       'smartRandomSub': 'Mixed questions from every topic',
@@ -791,7 +830,8 @@ class Strings {
       'practiceAll': 'All questions',
       'practiceUnseen': 'Not answered yet',
       'practiceMissed': 'My mistakes',
-      'practiceProgress': '{total} questions  ·  {done} done  ·  {missed} wrong',
+      'practiceProgress':
+          '{total} questions  ·  {done} done  ·  {missed} wrong',
       'suffixNew': 'new',
       'suffixMissed': 'mistakes',
       'examSuffix': 'mock exam',
@@ -831,16 +871,19 @@ class Strings {
       'reviewBookmarks': 'Saved',
       'reviewEmptyDue': 'Nothing is due today. Your review schedule builds as you answer questions.',
       'reviewEmptyMissed': 'Your error notebook is empty. Good.',
-      'reviewEmptyBookmarks': 'No bookmarks yet. Tap the bookmark icon on a question.',
+      'reviewEmptyBookmarks':
+          'No bookmarks yet. Tap the bookmark icon on a question.',
       'reviewDueNote': 'Each correct answer stretches the gap: 1, 3, 7, 14, 30 days. A wrong answer starts it over.',
-      'reviewCleared': 'Leaves the error notebook after two correct answers in a row',
+      'reviewCleared':
+          'Leaves the error notebook after two correct answers in a row',
       'searchHint': 'Search a question, topic or term...',
       'searchEmpty': 'No results. Try another word.',
       'statsTitle': 'Statistics',
       'statsAnswered': 'Answered',
       'statsAccuracy': 'Accuracy',
       'topicsTitle': 'Topic tracking',
-      'topicsHint': 'Weak topics on top. Tap a topic to start a 20-question practice.',
+      'topicsHint':
+          'Weak topics on top. Tap a topic to start a 20-question practice.',
       'topicsCovered': '{a}/{t} questions answered',
       'topicsLink': 'Topic tracking',
       'statsByCategory': 'Accuracy by topic',
@@ -911,11 +954,13 @@ class Strings {
       'pwRowAds': 'Ads',
       'pwAFree': 'Shown',
       'pwAPro': 'Removed completely',
-      'paywallPracticeLimitTitle': 'You have used today\'s free practice questions',
+      'paywallPracticeLimitTitle':
+          'You have used today\'s free practice questions',
       'paywallB2': 'Gap practice built from your mistakes',
       'paywallB3': 'Supports development',
       'paywallB4': 'Everything works offline',
-      'plansUnavailable': 'Plans could not load. Check your connection and try again.',
+      'plansUnavailable':
+          'Plans could not load. Check your connection and try again.',
       'perWeek': '{price} a week',
       'perMonth': '{price} a month',
       'plan_pro_weekly': 'Weekly',

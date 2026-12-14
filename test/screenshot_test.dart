@@ -34,12 +34,16 @@ final _dir = _lang == 'tr' ? 'screenshots' : 'screenshots/$_lang';
 
 Future<void> _loadFonts() async {
   // Fonts bundled with the Flutter SDK, so renders are valid offline.
-  final dir = '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts';
+  final dir =
+      '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts';
   Future<ByteData> bytes(String n) async =>
       File('$dir/$n').readAsBytesSync().buffer.asByteData();
   final inter = FontLoader('Inter')
-    ..addFont(Future.value(
-        File('assets/fonts/Inter.ttf').readAsBytesSync().buffer.asByteData()));
+    ..addFont(
+      Future.value(
+        File('assets/fonts/Inter.ttf').readAsBytesSync().buffer.asByteData(),
+      ),
+    );
   await inter.load();
   Future<ByteData> f(String p) async =>
       File(p).readAsBytesSync().buffer.asByteData();
@@ -112,14 +116,16 @@ void main() {
     // Seed realistic progress so the home screenshot shows a live app.
     final today = DateTime.now().toIso8601String().substring(0, 10);
     final demoAttempts = <String, int>{
-      for (var i = 1; i <= 22; i++)
-        'mt-${i.toString().padLeft(3, '0')}': 1,
-      'th-001': 1, 'th-002': 1, 'th-003': 1, 'th-004': 1,
+      for (var i = 1; i <= 22; i++) 'mt-${i.toString().padLeft(3, '0')}': 1,
+      'th-001': 1,
+      'th-002': 1,
+      'th-003': 1,
+      'th-004': 1,
     };
     final demoCorrect = <String, int>{
-      for (var i = 1; i <= 18; i++)
-        'mt-${i.toString().padLeft(3, '0')}': 1,
-      'th-001': 1, 'th-002': 1,
+      for (var i = 1; i <= 18; i++) 'mt-${i.toString().padLeft(3, '0')}': 1,
+      'th-001': 1,
+      'th-002': 1,
     };
     SharedPreferences.setMockInitialValues({
       'progress_v1': jsonEncode({
@@ -185,7 +191,9 @@ void main() {
     await _pumpScreen(tester, QuizPage(config: tquiz), prefs);
     // The session skips already-attempted ids, so answer the question that
     // is actually on screen.
-    final shown = tq.firstWhere((x) => find.text(x.question).evaluate().isNotEmpty);
+    final shown = tq.firstWhere(
+      (x) => find.text(x.question).evaluate().isNotEmpty,
+    );
     await tester.tap(find.text(shown.choices[(shown.answerIndex + 1) % 5]));
     await tester.pumpAndSettle();
     await tester.tap(find.byType(FilledButton));
@@ -211,14 +219,21 @@ void main() {
     await _pumpScreen(tester, const SearchPage(), prefs);
     await tester.enterText(find.byType(TextField), 'Anayasa');
     await tester.pumpAndSettle();
-    await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 1)));
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(seconds: 1)),
+    );
     await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
       matchesGoldenFile('$_dir/09_search.png'),
     );
 
-    await _snap(tester, const HomePage(), prefs, '10_home_dark',
-        brightness: Brightness.dark);
+    await _snap(
+      tester,
+      const HomePage(),
+      prefs,
+      '10_home_dark',
+      brightness: Brightness.dark,
+    );
   });
 }

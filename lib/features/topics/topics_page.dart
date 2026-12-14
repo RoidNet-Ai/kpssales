@@ -40,27 +40,36 @@ class TopicsPage extends ConsumerWidget {
                 for (final c in cats) ...[
                   Padding(
                     padding: const EdgeInsets.only(top: 12, bottom: 6),
-                    child: Text(catTitle(c.id),
-                        style: Theme.of(context).textTheme.titleMedium),
+                    child: Text(
+                      catTitle(c.id),
+                      style: Theme.of(context).textTheme.titleMedium,
+                    ),
                   ),
-                  for (final s in _sorted(stats.where((s) => s.categoryId == c.id)))
+                  for (final s in _sorted(
+                    stats.where((s) => s.categoryId == c.id),
+                  ))
                     _TopicTile(
                       stat: s,
                       locale: progress.localeCode,
                       onDrill: () {
-                        final pool = all
-                            .where((q) =>
-                                q.categoryId == s.categoryId &&
-                                topicOf(q) == s.topic)
-                            .toList()
-                          ..shuffle();
-                        context.push('/quiz',
-                            extra: QuizConfig(
-                              title: topicLabel(s.topic, progress.localeCode),
-                              questions: pool.take(20).toList(),
-                              mode: QuizMode.practice,
-                              categoryId: s.categoryId,
-                            ));
+                        final pool =
+                            all
+                                .where(
+                                  (q) =>
+                                      q.categoryId == s.categoryId &&
+                                      topicOf(q) == s.topic,
+                                )
+                                .toList()
+                              ..shuffle();
+                        context.push(
+                          '/quiz',
+                          extra: QuizConfig(
+                            title: topicLabel(s.topic, progress.localeCode),
+                            questions: pool.take(20).toList(),
+                            mode: QuizMode.practice,
+                            categoryId: s.categoryId,
+                          ),
+                        );
                       },
                     ),
                 ],
@@ -104,12 +113,14 @@ class _TopicTile extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(children: [
-                Expanded(child: Text(topicLabel(stat.topic, locale))),
-                Text(pct),
-                const SizedBox(width: 4),
-                const Icon(Icons.play_arrow, size: 18),
-              ]),
+              Row(
+                children: [
+                  Expanded(child: Text(topicLabel(stat.topic, locale))),
+                  Text(pct),
+                  const SizedBox(width: 4),
+                  const Icon(Icons.play_arrow, size: 18),
+                ],
+              ),
               const SizedBox(height: 4),
               Text(
                 context.tr('topicsCovered', {

@@ -10,8 +10,9 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test('question JSON assets are valid and complete', () async {
-    final manifestRaw =
-        await rootBundle.loadString('assets/questions/manifest.json');
+    final manifestRaw = await rootBundle.loadString(
+      'assets/questions/manifest.json',
+    );
     final manifest = jsonDecode(manifestRaw) as Map<String, dynamic>;
     final cats = manifest['categories'] as List<dynamic>;
     expect(cats, isNotEmpty);
@@ -35,8 +36,11 @@ void main() {
       }
       total += qs.length;
     }
-    expect(total, greaterThanOrEqualTo(100),
-        reason: 'bank should be rich, got $total');
+    expect(
+      total,
+      greaterThanOrEqualTo(100),
+      reason: 'bank should be rich, got $total',
+    );
   });
 
   test('repository search finds known questions', () async {

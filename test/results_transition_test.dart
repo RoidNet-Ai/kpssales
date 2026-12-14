@@ -18,14 +18,14 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   Question q(int i) => Question(
-        id: 'q$i',
-        categoryId: 'c',
-        question: 'Soru $i?',
-        choices: const ['A', 'B', 'C', 'D'],
-        answerIndex: 0,
-        explanation: 'Because.',
-        source: 'test',
-      );
+    id: 'q$i',
+    categoryId: 'c',
+    question: 'Soru $i?',
+    choices: const ['A', 'B', 'C', 'D'],
+    answerIndex: 0,
+    explanation: 'Because.',
+    source: 'test',
+  );
 
   testWidgets('results and the result paywall paint in Arabic', (tester) async {
     SharedPreferences.setMockInitialValues({

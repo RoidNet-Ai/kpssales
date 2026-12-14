@@ -9,10 +9,11 @@ void main() {
     final keys = Strings.trKeys;
     final used = <String>{};
     final re = RegExp(r"""\.tr\(\s*['"]([A-Za-z0-9_]+)['"]""");
-    for (final f in Directory('lib')
-        .listSync(recursive: true)
-        .whereType<File>()
-        .where((f) => f.path.endsWith('.dart'))) {
+    for (final f
+        in Directory('lib')
+            .listSync(recursive: true)
+            .whereType<File>()
+            .where((f) => f.path.endsWith('.dart'))) {
       for (final m in re.allMatches(f.readAsStringSync())) {
         used.add(m.group(1)!);
       }
@@ -31,16 +32,24 @@ void localeFallbackTest() {
   test('Arabic table covers every Turkish key with the same placeholders', () {
     final ar = Strings('ar');
     final tr = Strings('tr');
-    const sameInBoth = {'resultsPct', 'exam_ales', 'langTr', 'langAr', 'pwColPro'}; // pwColPro: 'Pro' is a brand token, identical in every locale
+    const sameInBoth = {
+      'resultsPct',
+      'exam_ales',
+      'langTr',
+      'langAr',
+      'pwColPro',
+    }; // pwColPro: 'Pro' is a brand token, identical in every locale
     final ph = RegExp(r'\{[a-z]+\}');
     for (final k in Strings.trKeys) {
       expect(ar.t(k).trim(), isNotEmpty, reason: k);
       if (!sameInBoth.contains(k)) {
         expect(ar.t(k), isNot(tr.t(k)), reason: 'ar still Turkish: $k');
       }
-      expect(ph.allMatches(ar.t(k)).map((m) => m.group(0)).toSet(),
-          ph.allMatches(tr.t(k)).map((m) => m.group(0)).toSet(),
-          reason: 'placeholders differ: $k');
+      expect(
+        ph.allMatches(ar.t(k)).map((m) => m.group(0)).toSet(),
+        ph.allMatches(tr.t(k)).map((m) => m.group(0)).toSet(),
+        reason: 'placeholders differ: $k',
+      );
     }
   });
 
@@ -51,7 +60,11 @@ void localeFallbackTest() {
     // else being identical would mean English was never written.
     const sameInBoth = {
       // Names and brand tokens, the same words in every language.
-      'appName', 'exam_lisans', 'exam_onlisans', 'exam_ortaogretim', 'exam_ales',
+      'appName',
+      'exam_lisans',
+      'exam_onlisans',
+      'exam_ortaogretim',
+      'exam_ales',
       'contactWhatsapp', 'pwColPro', 'langTr', 'langAr', 'resultsNet',
     };
     final ph = RegExp(r'\{[a-z]+\}');
@@ -60,9 +73,11 @@ void localeFallbackTest() {
       if (!sameInBoth.contains(k)) {
         expect(en.t(k), isNot(tr.t(k)), reason: 'en still Turkish: $k');
       }
-      expect(ph.allMatches(en.t(k)).map((m) => m.group(0)).toSet(),
-          ph.allMatches(tr.t(k)).map((m) => m.group(0)).toSet(),
-          reason: 'placeholders differ: $k');
+      expect(
+        ph.allMatches(en.t(k)).map((m) => m.group(0)).toSet(),
+        ph.allMatches(tr.t(k)).map((m) => m.group(0)).toSet(),
+        reason: 'placeholders differ: $k',
+      );
     }
   });
 

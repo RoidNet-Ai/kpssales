@@ -8,7 +8,14 @@ import '../../core/l10n/strings.dart';
 import '../../core/l10n/text_direction.dart';
 
 class GlossaryTerm {
-  const GlossaryTerm(this.term, this.def, this.termAr, this.defAr, this.termEn, this.defEn);
+  const GlossaryTerm(
+    this.term,
+    this.def,
+    this.termAr,
+    this.defAr,
+    this.termEn,
+    this.defEn,
+  );
   final String term;
   final String def;
   final String termAr;
@@ -81,36 +88,42 @@ class _GlossaryPageState extends ConsumerState<GlossaryPage> {
     }).toList();
     return Scaffold(
       appBar: AppBar(title: Text(context.tr('glossaryTitle'))),
-      body: Column(children: [
-        Padding(
-          padding: const EdgeInsets.all(12),
-          child: TextField(
-            key: const Key('glossary_search'),
-            decoration: InputDecoration(
-              prefixIcon: const Icon(Icons.search),
-              hintText: context.tr('glossarySearch'),
-              border: const OutlineInputBorder(),
+      body: Column(
+        children: [
+          Padding(
+            padding: const EdgeInsets.all(12),
+            child: TextField(
+              key: const Key('glossary_search'),
+              decoration: InputDecoration(
+                prefixIcon: const Icon(Icons.search),
+                hintText: context.tr('glossarySearch'),
+                border: const OutlineInputBorder(),
+              ),
+              onChanged: (v) => setState(() => _q = v),
             ),
-            onChanged: (v) => setState(() => _q = v),
           ),
-        ),
-        Expanded(
-          child: shown.isEmpty
-              ? Center(child: Text(context.tr('glossaryEmpty')))
-              : ListView.builder(
-                  itemCount: shown.length,
-                  itemBuilder: (_, i) {
-                    final t = shown[i];
-                    final title = t.termFor(code);
-                    final def = t.defFor(code);
-                    return ListTile(
-                        title: Text(isolateRun(title, Directionality.of(context))),
-                        subtitle:
-                            Text(isolateRun(def, Directionality.of(context))));
-                  },
-                ),
-        ),
-      ]),
+          Expanded(
+            child: shown.isEmpty
+                ? Center(child: Text(context.tr('glossaryEmpty')))
+                : ListView.builder(
+                    itemCount: shown.length,
+                    itemBuilder: (_, i) {
+                      final t = shown[i];
+                      final title = t.termFor(code);
+                      final def = t.defFor(code);
+                      return ListTile(
+                        title: Text(
+                          isolateRun(title, Directionality.of(context)),
+                        ),
+                        subtitle: Text(
+                          isolateRun(def, Directionality.of(context)),
+                        ),
+                      );
+                    },
+                  ),
+          ),
+        ],
+      ),
     );
   }
 }

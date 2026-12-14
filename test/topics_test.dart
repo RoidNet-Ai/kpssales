@@ -7,15 +7,15 @@ import 'package:kpssales/core/models/question.dart';
 
 void main() {
   test('topic rules place most questions in a named topic', () {
-    for (final f in Directory('assets/questions')
-        .listSync()
-        .whereType<File>()
-        .where((f) => f.path.endsWith('.json') && !f.path.contains('manifest'))) {
+    for (final f
+        in Directory('assets/questions').listSync().whereType<File>().where(
+          (f) => f.path.endsWith('.json') && !f.path.contains('manifest'),
+        )) {
       final j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
       final id = j['category'] as String;
       final qs = [
         for (final q in j['questions'] as List)
-          Question.fromJson(id, q as Map<String, dynamic>)
+          Question.fromJson(id, q as Map<String, dynamic>),
       ];
       final general = qs.where((q) => topicOf(q) == 'Genel').length;
       // ignore: avoid_print

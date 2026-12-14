@@ -13,10 +13,12 @@ class AdConfig {
       'ca-app-pub-3940256099942544/6300978111';
   static const String _testBannerIos = 'ca-app-pub-3940256099942544/2934735716';
 
-  static const String _prodBannerAndroid =
-      String.fromEnvironment('ADMOB_BANNER_ANDROID');
-  static const String _prodBannerIos =
-      String.fromEnvironment('ADMOB_BANNER_IOS');
+  static const String _prodBannerAndroid = String.fromEnvironment(
+    'ADMOB_BANNER_ANDROID',
+  );
+  static const String _prodBannerIos = String.fromEnvironment(
+    'ADMOB_BANNER_IOS',
+  );
 
   /// Set once the consent flow allows ads and the SDK is initialised.
   static final ValueNotifier<bool> adsReady = ValueNotifier<bool>(false);
@@ -31,29 +33,37 @@ class AdConfig {
   static String get bannerUnitId => _adsDisabled
       ? ''
       : kReleaseMode
-          ? (_ios ? _prodBannerIos : _prodBannerAndroid)
-          : (_ios ? _testBannerIos : _testBannerAndroid);
+      ? (_ios ? _prodBannerIos : _prodBannerAndroid)
+      : (_ios ? _testBannerIos : _testBannerAndroid);
 
   static bool get enabled => bannerUnitId.isNotEmpty;
 
   // Interstitial, app open, rewarded, native: real ids from CI secrets via
   // dart-define; debug builds use Google's test units; empty = format off.
-  static const String _prodInterAndroid =
-      String.fromEnvironment('ADMOB_INTERSTITIAL_ANDROID');
-  static const String _prodInterIos =
-      String.fromEnvironment('ADMOB_INTERSTITIAL_IOS');
-  static const String _prodAppopenAndroid =
-      String.fromEnvironment('ADMOB_APPOPEN_ANDROID');
-  static const String _prodAppopenIos =
-      String.fromEnvironment('ADMOB_APPOPEN_IOS');
-  static const String _prodRewardedAndroid =
-      String.fromEnvironment('ADMOB_REWARDED_ANDROID');
-  static const String _prodRewardedIos =
-      String.fromEnvironment('ADMOB_REWARDED_IOS');
-  static const String _prodNativeAndroid =
-      String.fromEnvironment('ADMOB_NATIVE_ANDROID');
-  static const String _prodNativeIos =
-      String.fromEnvironment('ADMOB_NATIVE_IOS');
+  static const String _prodInterAndroid = String.fromEnvironment(
+    'ADMOB_INTERSTITIAL_ANDROID',
+  );
+  static const String _prodInterIos = String.fromEnvironment(
+    'ADMOB_INTERSTITIAL_IOS',
+  );
+  static const String _prodAppopenAndroid = String.fromEnvironment(
+    'ADMOB_APPOPEN_ANDROID',
+  );
+  static const String _prodAppopenIos = String.fromEnvironment(
+    'ADMOB_APPOPEN_IOS',
+  );
+  static const String _prodRewardedAndroid = String.fromEnvironment(
+    'ADMOB_REWARDED_ANDROID',
+  );
+  static const String _prodRewardedIos = String.fromEnvironment(
+    'ADMOB_REWARDED_IOS',
+  );
+  static const String _prodNativeAndroid = String.fromEnvironment(
+    'ADMOB_NATIVE_ANDROID',
+  );
+  static const String _prodNativeIos = String.fromEnvironment(
+    'ADMOB_NATIVE_IOS',
+  );
 
   static const String _testInterAndroid =
       'ca-app-pub-3940256099942544/1033173712';

@@ -47,11 +47,16 @@ class _PracticeTile extends ConsumerWidget {
   const _PracticeTile({required this.category});
   final QuizCategory category;
 
-  Future<void> _start(BuildContext context, WidgetRef ref, List<Question> pool,
-      String suffix) async {
+  Future<void> _start(
+    BuildContext context,
+    WidgetRef ref,
+    List<Question> pool,
+    String suffix,
+  ) async {
     if (pool.isEmpty) {
-      ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(context.tr('emptyCategoryBody'))));
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text(context.tr('emptyCategoryBody'))));
       return;
     }
     // A free user opens the first 100 questions of a bank plus whatever a
@@ -77,7 +82,8 @@ class _PracticeTile extends ConsumerWidget {
     context.push(
       '/quiz',
       extra: QuizConfig(
-        title: '${context.cat(category.id, context.cat(category.id, category.title))}$suffix',
+        title:
+            '${context.cat(category.id, context.cat(category.id, category.title))}$suffix',
         questions: List.of(open)..shuffle(),
         mode: QuizMode.practice,
         categoryId: category.id,
@@ -98,8 +104,10 @@ class _PracticeTile extends ConsumerWidget {
           controller: controller,
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
           children: [
-            Text('${category.title}: ${ctx.tr('notesTitle')}',
-                style: Theme.of(ctx).textTheme.titleLarge),
+            Text(
+              '${category.title}: ${ctx.tr('notesTitle')}',
+              style: Theme.of(ctx).textTheme.titleLarge,
+            ),
             const SizedBox(height: 12),
             for (final n in category.notes) ...[
               Text(n.title, style: Theme.of(ctx).textTheme.titleSmall),
@@ -130,8 +138,9 @@ class _PracticeTile extends ConsumerWidget {
     final unseen = questions
         .where((q) => !progress.attempts.containsKey(q.id))
         .toList();
-    final missed =
-        questions.where((q) => progress.missed.contains(q.id)).toList();
+    final missed = questions
+        .where((q) => progress.missed.contains(q.id))
+        .toList();
     final answered = questions.length - unseen.length;
 
     return Card(
@@ -140,19 +149,20 @@ class _PracticeTile extends ConsumerWidget {
         subtitle: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(context.tr('practiceProgress', {
-              'total': '${questions.length}',
-              'done': '$answered',
-              'missed': '${missed.length}'
-            })),
+            Text(
+              context.tr('practiceProgress', {
+                'total': '${questions.length}',
+                'done': '$answered',
+                'missed': '${missed.length}',
+              }),
+            ),
             if (ref.watch(billingProvider).gating) ...[
               const SizedBox(height: 4),
               _BankUnlockRow(bankId: category.id, count: questions.length),
             ],
           ],
         ),
-        childrenPadding:
-            const EdgeInsets.only(left: 16, right: 16, bottom: 12),
+        childrenPadding: const EdgeInsets.only(left: 16, right: 16, bottom: 12),
         children: [
           Row(
             children: [
@@ -183,16 +193,28 @@ class _PracticeTile extends ConsumerWidget {
               OutlinedButton(
                 onPressed: unseen.isEmpty
                     ? null
-                    : () => _start(context, ref, unseen, ' · ${context.tr('suffixNew')}'),
+                    : () => _start(
+                        context,
+                        ref,
+                        unseen,
+                        ' · ${context.tr('suffixNew')}',
+                      ),
                 child: Text(
-                    '${context.tr('practiceUnseen')} (${unseen.length})'),
+                  '${context.tr('practiceUnseen')} (${unseen.length})',
+                ),
               ),
               OutlinedButton(
                 onPressed: missed.isEmpty
                     ? null
-                    : () => _start(context, ref, missed, ' · ${context.tr('suffixMissed')}'),
+                    : () => _start(
+                        context,
+                        ref,
+                        missed,
+                        ' · ${context.tr('suffixMissed')}',
+                      ),
                 child: Text(
-                    '${context.tr('practiceMissed')} (${missed.length})'),
+                  '${context.tr('practiceMissed')} (${missed.length})',
+                ),
               ),
             ],
           ),
@@ -202,15 +224,18 @@ class _PracticeTile extends ConsumerWidget {
   }
 }
 
-
 /// Cross-category study modes: random, hard, saved, diagnostic.
 class _SmartModes extends ConsumerWidget {
   const _SmartModes();
 
-  void _go(BuildContext context, String title, List<Question> pool,
-      {QuizMode mode = QuizMode.practice,
-      int? timeLimitSec,
-      bool proOnly = false}) {
+  void _go(
+    BuildContext context,
+    String title,
+    List<Question> pool, {
+    QuizMode mode = QuizMode.practice,
+    int? timeLimitSec,
+    bool proOnly = false,
+  }) {
     if (pool.isEmpty) {
       ScaffoldMessenger.of(context)
           .showSnackBar(SnackBar(content: Text(context.tr('smartEmpty'))));
@@ -269,35 +294,49 @@ class _SmartModes extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(context.tr('smartModes'),
-            style: Theme.of(context).textTheme.titleMedium),
-        const SizedBox(height: 8),
-        tile(Icons.shuffle, context.tr('smartRandom'),
-            context.tr('smartRandomSub'),
-            () => _go(context, context.tr('smartRandom'), _take(all, 20))),
-        const SizedBox(height: 8),
-        tile(Icons.whatshot_outlined, context.tr('smartHard'),
-            context.tr('smartHardSub'),
-            () => _go(context, context.tr('smartHard'), hard(),
-                proOnly: true)),
+        Text(
+          context.tr('smartModes'),
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
         const SizedBox(height: 8),
         tile(
-            Icons.bookmark_outline,
+          Icons.shuffle,
+          context.tr('smartRandom'),
+          context.tr('smartRandomSub'),
+          () => _go(context, context.tr('smartRandom'), _take(all, 20)),
+        ),
+        const SizedBox(height: 8),
+        tile(
+          Icons.whatshot_outlined,
+          context.tr('smartHard'),
+          context.tr('smartHardSub'),
+          () => _go(context, context.tr('smartHard'), hard(), proOnly: true),
+        ),
+        const SizedBox(height: 8),
+        tile(
+          Icons.bookmark_outline,
+          context.tr('smartSaved'),
+          context.tr('smartSavedSub'),
+          () => _go(
+            context,
             context.tr('smartSaved'),
-            context.tr('smartSavedSub'),
-            () => _go(
-                context,
-                context.tr('smartSaved'),
-                (all.where((q) => progress.bookmarks.contains(q.id)).toList()
-                  ..shuffle()))),
+            (all.where((q) => progress.bookmarks.contains(q.id)).toList()
+              ..shuffle()),
+          ),
+        ),
         const SizedBox(height: 8),
         tile(
-            Icons.fact_check_outlined,
+          Icons.fact_check_outlined,
+          context.tr('smartDiagnostic'),
+          context.tr('smartDiagnosticSub'),
+          () => _go(
+            context,
             context.tr('smartDiagnostic'),
-            context.tr('smartDiagnosticSub'),
-            () => _go(context, context.tr('smartDiagnostic'), _take(all, 30),
-                mode: QuizMode.exam,
-                timeLimitSec: 30 * AppConfig.examTimePerQuestionSec)),
+            _take(all, 30),
+            mode: QuizMode.exam,
+            timeLimitSec: 30 * AppConfig.examTimePerQuestionSec,
+          ),
+        ),
         const SizedBox(height: 16),
       ],
     );
@@ -339,10 +378,16 @@ class _BankUnlockRowState extends ConsumerState<_BankUnlockRow> {
 
   Future<void> _watch() async {
     var earned = false;
-    final shown = await FullScreenAds.showRewarded(onEarned: () => earned = true);
+    final shown = await FullScreenAds.showRewarded(
+      onEarned: () => earned = true,
+    );
     if (!shown || !earned) return;
     final free = freeCountFor(widget.count);
-    final granted = await BankUnlocks.grant(widget.bankId, 10, widget.count - free);
+    final granted = await BankUnlocks.grant(
+      widget.bankId,
+      10,
+      widget.count - free,
+    );
     if (!mounted) return;
     await _load();
     if (!mounted || granted <= 0) return;
@@ -361,17 +406,19 @@ class _BankUnlockRowState extends ConsumerState<_BankUnlockRow> {
       children: [
         Row(
           children: [
-            Icon(Icons.lock_outline_rounded, size: 14, color: cs.onSurfaceVariant),
+            Icon(
+              Icons.lock_outline_rounded,
+              size: 14,
+              color: cs.onSurfaceVariant,
+            ),
             const SizedBox(width: 4),
             Expanded(
               child: Text(
                 paid <= 0
                     ? context.tr('bankFreePart', {'n': '$free'})
                     : '${context.tr('bankFreePart', {'n': '$free'})} · '
-                        '${context.tr('bankPaidPart', {'n': '$paid'})}',
-                style: Theme.of(context)
-                    .textTheme
-                    .bodySmall
+                          '${context.tr('bankPaidPart', {'n': '$paid'})}',
+                style: Theme.of(context).textTheme.bodySmall
                     ?.copyWith(color: cs.onSurfaceVariant),
               ),
             ),
@@ -379,8 +426,10 @@ class _BankUnlockRowState extends ConsumerState<_BankUnlockRow> {
         ),
         if (paid > 0 &&
             _videosLeft > 0 &&
-            BankUnlocks.roomFor(widget.count - freeCountFor(widget.count),
-                    _unlocked) >
+            BankUnlocks.roomFor(
+                  widget.count - freeCountFor(widget.count),
+                  _unlocked,
+                ) >
                 0)
           TextButton.icon(
             onPressed: _watch,
@@ -420,10 +469,11 @@ class _FreeSummary extends ConsumerWidget {
           const SizedBox(width: 6),
           Expanded(
             child: Text(
-              context.tr('practiceFreeLine', {'free': '$free', 'paid': '$paid'}),
-              style: Theme.of(context)
-                  .textTheme
-                  .bodySmall
+              context.tr('practiceFreeLine', {
+                'free': '$free',
+                'paid': '$paid',
+              }),
+              style: Theme.of(context).textTheme.bodySmall
                   ?.copyWith(color: cs.onSurfaceVariant),
             ),
           ),

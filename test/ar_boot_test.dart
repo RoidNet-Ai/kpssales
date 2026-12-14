@@ -14,23 +14,27 @@ void main() {
   testWidgets('app boots to a real frame in Arabic', (tester) async {
     SharedPreferences.setMockInitialValues({});
     final prefs = await SharedPreferences.getInstance();
-    await tester.pumpWidget(ProviderScope(
-      overrides: [prefsProvider.overrideWithValue(prefs)],
-      child: const MaterialApp(
-        locale: Locale('ar'),
-        supportedLocales: [Locale('ar'), Locale('en')],
-        localizationsDelegates: GlobalMaterialLocalizations.delegates,
-        home: KpssAlesApp(),
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [prefsProvider.overrideWithValue(prefs)],
+        child: const MaterialApp(
+          locale: Locale('ar'),
+          supportedLocales: [Locale('ar'), Locale('en')],
+          localizationsDelegates: GlobalMaterialLocalizations.delegates,
+          home: KpssAlesApp(),
+        ),
       ),
-    ));
+    );
     await tester.pump(const Duration(milliseconds: 200));
     expect(tester.takeException(), isNull);
     await tester.pumpAndSettle(const Duration(milliseconds: 800));
     expect(tester.takeException(), isNull);
     // A cold install lands on onboarding through the router redirect; the point
     // is that it renders text, not an empty frame.
-    debugPrint('widgets: ${tester.allWidgets.length} '
-        'texts: ${find.byType(Text).evaluate().length}');
+    debugPrint(
+      'widgets: ${tester.allWidgets.length} '
+      'texts: ${find.byType(Text).evaluate().length}',
+    );
     expect(tester.allWidgets.length, greaterThan(5));
     expect(find.byType(Text).evaluate(), isNotEmpty);
   });

@@ -1,5 +1,7 @@
 import '../../core/ads/fullscreen_ads.dart';
+
 import 'package:shared_preferences/shared_preferences.dart';
+
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -86,8 +88,10 @@ class _QuizPageState extends ConsumerState<QuizPage> {
     );
     if (!mounted || choice == null || choice == 'later') return;
     if (choice == 'pro') {
-      context.push('/paywall',
-          extra: const PaywallArgs(source: PaywallSource.practiceLimit));
+      context.push(
+        '/paywall',
+        extra: const PaywallArgs(source: PaywallSource.practiceLimit),
+      );
       return;
     }
     // Strictly opt-in rewarded ad: +10 answers granted only on the SDK
@@ -95,8 +99,10 @@ class _QuizPageState extends ConsumerState<QuizPage> {
     final shown = await FullScreenAds.showRewarded(onEarned: _grantBonus);
     if (!mounted) return;
     if (!shown) {
-      context.push('/paywall',
-          extra: const PaywallArgs(source: PaywallSource.practiceLimit));
+      context.push(
+        '/paywall',
+        extra: const PaywallArgs(source: PaywallSource.practiceLimit),
+      );
       return;
     }
     final b = await _bonus();
@@ -259,8 +265,11 @@ class _QuizPageState extends ConsumerState<QuizPage> {
       final notifier = ref.read(progressProvider.notifier);
       for (final e in _answers.entries) {
         final q = config.questions[e.key];
-        await notifier.recordAnswer(q.id, e.value == q.answerIndex,
-            practice: false);
+        await notifier.recordAnswer(
+          q.id,
+          e.value == q.answerIndex,
+          practice: false,
+        );
       }
       await notifier.recordExam(
         ExamResult(
@@ -598,8 +607,9 @@ class _ExplanationCard extends StatelessWidget {
                   Expanded(
                     child: Text(
                       isolateRun(
-                          '${context.tr('sourceLabel')}: ${question.source}',
-                          Directionality.of(context)),
+                        '${context.tr('sourceLabel')}: ${question.source}',
+                        Directionality.of(context),
+                      ),
                       style: Theme.of(context).textTheme.labelSmall,
                     ),
                   ),

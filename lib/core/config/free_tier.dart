@@ -113,9 +113,11 @@ Future<Set<String>> openQuestionIds(List<Question> all) async {
   final open = <String>{};
   for (final entry in byCategory.entries) {
     final unlocked = await BankUnlocks.of(entry.key);
-    open.addAll(entry.value
-        .take(freeCountFor(entry.value.length) + unlocked)
-        .map((q) => q.id));
+    open.addAll(
+      entry.value
+          .take(freeCountFor(entry.value.length) + unlocked)
+          .map((q) => q.id),
+    );
   }
   return open;
 }

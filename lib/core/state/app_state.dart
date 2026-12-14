@@ -28,22 +28,22 @@ class ExamResult {
   final String dateIso;
 
   Map<String, dynamic> toJson() => {
-        'categoryId': categoryId,
-        'correct': correct,
-        'total': total,
-        'passed': passed,
-        'secondsUsed': secondsUsed,
-        'dateIso': dateIso,
-      };
+    'categoryId': categoryId,
+    'correct': correct,
+    'total': total,
+    'passed': passed,
+    'secondsUsed': secondsUsed,
+    'dateIso': dateIso,
+  };
 
   factory ExamResult.fromJson(Map<String, dynamic> j) => ExamResult(
-        categoryId: j['categoryId'] as String,
-        correct: j['correct'] as int,
-        total: j['total'] as int,
-        passed: j['passed'] as bool,
-        secondsUsed: j['secondsUsed'] as int,
-        dateIso: j['dateIso'] as String,
-      );
+    categoryId: j['categoryId'] as String,
+    correct: j['correct'] as int,
+    total: j['total'] as int,
+    passed: j['passed'] as bool,
+    secondsUsed: j['secondsUsed'] as int,
+    dateIso: j['dateIso'] as String,
+  );
 }
 
 class ProgressData {
@@ -91,6 +91,7 @@ class ProgressData {
   final String themeCode;
   final int dailyGoal;
   final bool onboarded;
+
   /// 'lisans', 'onlisans', 'ortaogretim' or 'ales'.
   final String targetExam;
 
@@ -147,8 +148,7 @@ class ProgressData {
     return n;
   }
 
-  double get accuracy =>
-      totalAttempts == 0 ? 0 : totalCorrect / totalAttempts;
+  double get accuracy => totalAttempts == 0 ? 0 : totalCorrect / totalAttempts;
 
   static String _today() {
     final d = DateTime.now();
@@ -174,7 +174,8 @@ class ProgressData {
       day = day.subtract(const Duration(days: 1));
     }
     while (true) {
-      final key = '${day.year.toString().padLeft(4, '0')}-'
+      final key =
+          '${day.year.toString().padLeft(4, '0')}-'
           '${day.month.toString().padLeft(2, '0')}-'
           '${day.day.toString().padLeft(2, '0')}';
       if ((daily[key] ?? 0) > 0) {
@@ -252,8 +253,9 @@ class ProgressNotifier extends Notifier<ProgressData> {
         attempts: mapOf('attempts'),
         correct: mapOf('correct'),
         missedStreak: mapOf('missedStreak'),
-        bookmarks:
-            ((j['bookmarks'] as List<dynamic>?) ?? []).cast<String>().toSet(),
+        bookmarks: ((j['bookmarks'] as List<dynamic>?) ?? [])
+            .cast<String>()
+            .toSet(),
         exams: ((j['exams'] as List<dynamic>?) ?? [])
             .map((e) => ExamResult.fromJson(e as Map<String, dynamic>))
             .toList(),
@@ -310,8 +312,11 @@ class ProgressNotifier extends Notifier<ProgressData> {
 
   /// Record one answered question: updates stats, the missed queue,
   /// the spaced-repetition schedule and daily activity.
-  Future<void> recordAnswer(String questionId, bool isCorrect,
-      {bool practice = true}) async {
+  Future<void> recordAnswer(
+    String questionId,
+    bool isCorrect, {
+    bool practice = true,
+  }) async {
     final s = state;
     final attempts = Map<String, int>.from(s.attempts)
       ..[questionId] = (s.attempts[questionId] ?? 0) + 1;
@@ -332,8 +337,7 @@ class ProgressNotifier extends Notifier<ProgressData> {
     }
     final boxes = Map<String, int>.from(s.box);
     final due = Map<String, int>.from(s.dueDay);
-    final newBox =
-        isCorrect ? ((s.box[questionId] ?? -1) + 1).clamp(0, 4) : 0;
+    final newBox = isCorrect ? ((s.box[questionId] ?? -1) + 1).clamp(0, 4) : 0;
     boxes[questionId] = newBox;
     due[questionId] =
         ProgressData.dayNumber() + AppConfig.reviewIntervalsDays[newBox];
@@ -418,5 +422,6 @@ class ProgressNotifier extends Notifier<ProgressData> {
   }
 }
 
-final progressProvider =
-    NotifierProvider<ProgressNotifier, ProgressData>(ProgressNotifier.new);
+final progressProvider = NotifierProvider<ProgressNotifier, ProgressData>(
+  ProgressNotifier.new,
+);

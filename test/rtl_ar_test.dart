@@ -15,16 +15,24 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<void> _fonts() async {
-  final dir = '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts';
+  final dir =
+      '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts';
   final inter = FontLoader('Inter')
-    ..addFont(Future.value(
-        File('assets/fonts/Inter.ttf').readAsBytesSync().buffer.asByteData()));
+    ..addFont(
+      Future.value(
+        File('assets/fonts/Inter.ttf').readAsBytesSync().buffer.asByteData(),
+      ),
+    );
   await inter.load();
   final icons = FontLoader('MaterialIcons')
-    ..addFont(Future.value(File('$dir/MaterialIcons-Regular.otf')
-        .readAsBytesSync()
-        .buffer
-        .asByteData()));
+    ..addFont(
+      Future.value(
+        File('$dir/MaterialIcons-Regular.otf')
+            .readAsBytesSync()
+            .buffer
+            .asByteData(),
+      ),
+    );
   await icons.load();
   final noto = Platform.environment['NOTO_DIR'];
   if (noto != null) {
@@ -49,25 +57,30 @@ void main() {
       tester.view.physicalSize = const Size(1170, 2532);
       tester.view.devicePixelRatio = 3.0;
       addTearDown(tester.view.reset);
-      await tester.pumpWidget(ProviderScope(
-        overrides: [prefsProvider.overrideWithValue(prefs)],
-        child: MaterialApp(
-          debugShowCheckedModeBanner: false,
-          theme: AppTheme.build(Brightness.light),
-          locale: const Locale('ar'),
-          supportedLocales: const [Locale('tr'), Locale('ar')],
-          localizationsDelegates: GlobalMaterialLocalizations.delegates,
-          home: page == 'settings' ? const SettingsPage() : const HomePage(),
+      await tester.pumpWidget(
+        ProviderScope(
+          overrides: [prefsProvider.overrideWithValue(prefs)],
+          child: MaterialApp(
+            debugShowCheckedModeBanner: false,
+            theme: AppTheme.build(Brightness.light),
+            locale: const Locale('ar'),
+            supportedLocales: const [Locale('tr'), Locale('ar')],
+            localizationsDelegates: GlobalMaterialLocalizations.delegates,
+            home: page == 'settings' ? const SettingsPage() : const HomePage(),
+          ),
         ),
-      ));
+      );
       await tester.runAsync(
-          () => Future<void>.delayed(const Duration(seconds: 2)));
+        () => Future<void>.delayed(const Duration(seconds: 2)),
+      );
       await tester.pumpAndSettle();
       final ctx = tester.element(find.byType(Scaffold).first);
       expect(Directionality.of(ctx), TextDirection.rtl);
       if (Platform.environment['NOTO_DIR'] != null) {
-        await expectLater(find.byType(MaterialApp),
-            matchesGoldenFile('screenshots/ar_$page.png'));
+        await expectLater(
+          find.byType(MaterialApp),
+          matchesGoldenFile('screenshots/ar_$page.png'),
+        );
       }
     });
   }

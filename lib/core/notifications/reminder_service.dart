@@ -44,13 +44,17 @@ class ReminderService {
   }
 
   Future<bool> _askPermission() async {
-    final android = _plugin.resolvePlatformSpecificImplementation<
-        AndroidFlutterLocalNotificationsPlugin>();
+    final android = _plugin
+        .resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin
+        >();
     if (android != null) {
       return await android.requestNotificationsPermission() ?? false;
     }
-    final ios = _plugin.resolvePlatformSpecificImplementation<
-        IOSFlutterLocalNotificationsPlugin>();
+    final ios = _plugin
+        .resolvePlatformSpecificImplementation<
+          IOSFlutterLocalNotificationsPlugin
+        >();
     return await ios?.requestPermissions(alert: true, sound: true) ?? false;
   }
 
@@ -66,8 +70,14 @@ class ReminderService {
     if (!_ready) return false;
     if (!await _askPermission()) return false;
     final now = tz.TZDateTime.now(tz.local);
-    var next =
-        tz.TZDateTime(tz.local, now.year, now.month, now.day, hour, minute);
+    var next = tz.TZDateTime(
+      tz.local,
+      now.year,
+      now.month,
+      now.day,
+      hour,
+      minute,
+    );
     if (!next.isAfter(now)) next = next.add(const Duration(days: 1));
     await _plugin.zonedSchedule(
       id: _id,
@@ -75,8 +85,11 @@ class ReminderService {
       body: body,
       scheduledDate: next,
       notificationDetails: NotificationDetails(
-        android: AndroidNotificationDetails(_channelId, channelName,
-            importance: Importance.defaultImportance),
+        android: AndroidNotificationDetails(
+          _channelId,
+          channelName,
+          importance: Importance.defaultImportance,
+        ),
         iOS: const DarwinNotificationDetails(),
       ),
       androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
