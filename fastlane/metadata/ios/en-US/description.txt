@@ -16,3 +16,7 @@ Contains ads (Google AdMob), which may use your device advertising ID. Any purch
 Pro subscriptions (weekly, monthly or yearly) renew automatically unless cancelled at least 24 hours before renewal, and can be managed or cancelled in your App Store account settings. A one-time lifetime Pro purchase is also available.
 
 Questions are original, not past ÖSYM questions. Not affiliated with ÖSYM.
+
+For support: info@roidnet.com
+Privacy Policy: https://roidnet.com/links/app-privacy.html
+Terms of Use (EULA): https://roidnet.com/links/app-terms.html
