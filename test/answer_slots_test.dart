@@ -27,12 +27,15 @@ void main() {
 
 void longestAnswerGuard() {
   test('no bank carries a length cue outside the fleet band', () {
-    final files = Directory('assets/questions')
-        .listSync()
-        .whereType<File>()
-        .where((f) => f.path.endsWith('.json') && !f.path.contains('manifest'))
-        .toList()
-      ..sort((a, b) => a.path.compareTo(b.path));
+    final files =
+        Directory('assets/questions')
+            .listSync()
+            .whereType<File>()
+            .where(
+              (f) => f.path.endsWith('.json') && !f.path.contains('manifest'),
+            )
+            .toList()
+          ..sort((a, b) => a.path.compareTo(b.path));
     final reds = <String>[];
     for (final f in files) {
       final qs = (jsonDecode(f.readAsStringSync())['questions'] as List);
@@ -126,7 +129,8 @@ String judgeLengthCue(
   final floor = math.min(0.5 * chance, chance - 3 * sd);
   final obs = longest / n;
   final mult = obs / chance;
-  final line = '$label n=$n uniq=$uniq slots=$slots '
+  final line =
+      '$label n=$n uniq=$uniq slots=$slots '
       'chance=${(chance * 100).toStringAsFixed(1)}% '
       'ceiling=${(ceiling * 100).toStringAsFixed(1)}% '
       'floor=${(floor * 100).toStringAsFixed(1)}% '
@@ -142,14 +146,22 @@ String judgeLengthCue(
 /// it just judged. These two synthetic banks go through the same function.
 void bandControls() {
   final hot = [
-    for (var i = 0; i < 60; i++) {'choices': ['a', 'b', 'c', 'dddddddd'], 'answer': 3},
+    for (var i = 0; i < 60; i++)
+      {
+        'choices': ['a', 'b', 'c', 'dddddddd'],
+        'answer': 3,
+      },
   ];
   expect(
     judgeLengthCue('planted-longest', hot, 'choices', 'answer'),
     startsWith('RED '),
   );
   final cold = [
-    for (var i = 0; i < 60; i++) {'choices': ['dddddddd', 'b', 'c', 'd'], 'answer': 3},
+    for (var i = 0; i < 60; i++)
+      {
+        'choices': ['dddddddd', 'b', 'c', 'd'],
+        'answer': 3,
+      },
   ];
   expect(
     judgeLengthCue('planted-shortest', cold, 'choices', 'answer'),
