@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Inspect/submit kpssales product versions without touching app version.
-Modes: inspect | apply
+Modes: inspect | apply | resubmit
 apply: fix product availability to all territories (never prices), try adding
 product version items to the existing WAITING_FOR_REVIEW submission; if Apple
 rejects that, create a separate products-only review submission and submit it.
@@ -157,8 +157,52 @@ def snapshot(label):
     return app, ver, subs, sub_items, products
 
 app, ver, subs, sub_items, products = snapshot('BEFORE')
-if MODE != 'apply':
+if MODE == 'inspect':
     print('DONE inspect'); sys.exit(0)
+
+def add_items(rs_id, items):
+    ok, failed = [], []
+    for pid, state, rel, typ, vid, *_ in items:
+        st, d = call('POST', '/v1/reviewSubmissionItems', {'data': {
+            'type': 'reviewSubmissionItems',
+            'relationships': {
+                'reviewSubmission': {'data': {'type': 'reviewSubmissions', 'id': rs_id}},
+                rel: {'data': {'type': typ, 'id': vid}}}}})
+        print('ADD_ITEM', rs_id, rel, pid, st, flush=True)
+        (ok if st < 300 else failed).append(pid)
+    return ok, failed
+
+if MODE == 'resubmit':
+    # Muhammad chose: cancel current submission, combine version+products+group, resubmit MANUAL.
+    for rs in subs:
+        state = rs['attributes'].get('state')
+        if state in ('WAITING_FOR_REVIEW', 'READY_FOR_REVIEW', 'IN_REVIEW'):
+            st, d = call('PATCH', f"/v1/reviewSubmissions/{rs['id']}", {'data': {
+                'type': 'reviewSubmissions', 'id': rs['id'],
+                'attributes': {'canceled': True}}})
+            print('CANCEL_SUBMISSION', rs['id'], state, st,
+                  (d.get('data') or {}).get('attributes'), flush=True)
+            if st >= 300:
+                print('BLOCKER cancel failed'); snapshot('AFTER'); sys.exit(1)
+    time.sleep(5)
+    app, ver, subs, sub_items, products = snapshot('AFTER_CANCEL')
+    st, d = call('POST', '/v1/reviewSubmissions', {'data': {
+        'type': 'reviewSubmissions', 'attributes': {'platform': 'IOS'},
+        'relationships': {'app': {'data': {'type': 'apps', 'id': app}}}}})
+    if st >= 300:
+        print('BLOCKER cannot create combined submission'); snapshot('AFTER'); sys.exit(1)
+    draft = d['data']['id']
+    print('CREATED_COMBINED', draft, flush=True)
+    items = [('app-version', None, 'appStoreVersion', 'appStoreVersions', ver['id'], None, None, None)] + products
+    ok, failed = add_items(draft, items)
+    print('COMBINED_ADD_RESULT ok=', ok, 'failed=', failed, flush=True)
+    if failed:
+        print('BLOCKER some combined items rejected'); snapshot('AFTER'); sys.exit(1)
+    st, d = call('PATCH', f'/v1/reviewSubmissions/{draft}', {'data': {
+        'type': 'reviewSubmissions', 'id': draft, 'attributes': {'submitted': True}}})
+    print('SUBMIT_COMBINED', st, (d.get('data') or {}).get('attributes'), flush=True)
+    snapshot('AFTER')
+    sys.exit(0 if st < 300 else 1)
 
 # 1) Availability only: all territories for products short of full count. No prices.
 territories = [t['id'] for t in getall('/v1/territories')]
@@ -177,18 +221,6 @@ todo = [p for p in products if p[4] not in in_submission]
 print('TODO_ITEMS', [(p[0], p[2]) for p in todo], flush=True)
 if not todo:
     print('ALL_PRODUCTS_ALREADY_IN_SUBMISSION'); snapshot('AFTER'); sys.exit(0)
-
-def add_items(rs_id, items):
-    ok, failed = [], []
-    for pid, state, rel, typ, vid, *_ in items:
-        st, d = call('POST', '/v1/reviewSubmissionItems', {'data': {
-            'type': 'reviewSubmissionItems',
-            'relationships': {
-                'reviewSubmission': {'data': {'type': 'reviewSubmissions', 'id': rs_id}},
-                rel: {'data': {'type': typ, 'id': vid}}}}})
-        print('ADD_ITEM', rs_id, rel, pid, st, flush=True)
-        (ok if st < 300 else failed).append(pid)
-    return ok, failed
 
 # 2) Try the existing WAITING_FOR_REVIEW submission first (no withdrawal).
 waiting = [rs for rs in subs if rs['attributes'].get('state') == 'WAITING_FOR_REVIEW']
