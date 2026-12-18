@@ -77,7 +77,7 @@ def snapshot(label):
     subs = getall(f'/v1/apps/{app}/reviewSubmissions', **{'filter[platform]': 'IOS'})
     sub_items = {}
     for rs in subs:
-        items = getall(f"/v1/reviewSubmissions/{rs['id']}/items")
+        items = getall(f"/v1/reviewSubmissions/{rs['id']}/items", include='appStoreVersion,inAppPurchaseVersion,subscriptionVersion,subscriptionGroupVersion')
         rels = []
         for it in items:
             for rel, rv in (it.get('relationships') or {}).items():
