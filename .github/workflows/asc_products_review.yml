@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'inspect or apply (submit product versions, never withdraws version)'
+        description: 'inspect, apply, or resubmit (cancel current, combined version+products)'
         type: choice
-        options: [inspect, apply]
+        options: [inspect, apply, resubmit]
         default: inspect
 permissions:
   contents: read
