@@ -176,7 +176,7 @@ if MODE == 'resubmit':
     # Muhammad chose: cancel current submission, combine version+products+group, resubmit MANUAL.
     for rs in subs:
         state = rs['attributes'].get('state')
-        if state in ('WAITING_FOR_REVIEW', 'READY_FOR_REVIEW', 'IN_REVIEW'):
+        if state in ('WAITING_FOR_REVIEW', 'IN_REVIEW'):
             st, d = call('PATCH', f"/v1/reviewSubmissions/{rs['id']}", {'data': {
                 'type': 'reviewSubmissions', 'id': rs['id'],
                 'attributes': {'canceled': True}}})
@@ -186,14 +186,22 @@ if MODE == 'resubmit':
                 print('BLOCKER cancel failed'); snapshot('AFTER'); sys.exit(1)
     time.sleep(5)
     app, ver, subs, sub_items, products = snapshot('AFTER_CANCEL')
-    st, d = call('POST', '/v1/reviewSubmissions', {'data': {
-        'type': 'reviewSubmissions', 'attributes': {'platform': 'IOS'},
-        'relationships': {'app': {'data': {'type': 'apps', 'id': app}}}}})
-    if st >= 300:
-        print('BLOCKER cannot create combined submission'); snapshot('AFTER'); sys.exit(1)
-    draft = d['data']['id']
-    print('CREATED_COMBINED', draft, flush=True)
+    draft = None
+    for rs in subs:
+        if rs['attributes'].get('state') == 'READY_FOR_REVIEW':
+            draft = rs['id']; print('REUSE_READY_DRAFT', draft, flush=True); break
+    if not draft:
+        st, d = call('POST', '/v1/reviewSubmissions', {'data': {
+            'type': 'reviewSubmissions', 'attributes': {'platform': 'IOS'},
+            'relationships': {'app': {'data': {'type': 'apps', 'id': app}}}}})
+        if st >= 300:
+            print('BLOCKER cannot create combined submission'); snapshot('AFTER'); sys.exit(1)
+        draft = d['data']['id']
+        print('CREATED_COMBINED', draft, flush=True)
+    present = {rid for _, _, rid in sub_items.get(draft, [])}
     items = [('app-version', None, 'appStoreVersion', 'appStoreVersions', ver['id'], None, None, None)] + products
+    items = [it for it in items if it[4] not in present]
+    print('COMBINED_TODO', [it[0] for it in items], flush=True)
     ok, failed = add_items(draft, items)
     print('COMBINED_ADD_RESULT ok=', ok, 'failed=', failed, flush=True)
     if failed:
