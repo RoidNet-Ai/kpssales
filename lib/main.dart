@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:app_tracking_transparency/app_tracking_transparency.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
@@ -66,15 +65,7 @@ Future<void> main() async {
 /// once the app is active, before any ad request.
 Future<void> _askTrackingPermission() async {
   if (defaultTargetPlatform != TargetPlatform.iOS) return;
-  try {
-    await Future<void>.delayed(const Duration(milliseconds: 1500));
-    if (await AppTrackingTransparency.trackingAuthorizationStatus ==
-        TrackingStatus.notDetermined) {
-      await AppTrackingTransparency.requestTrackingAuthorization();
-    }
-  } catch (_) {
-    // Ads continue without tracking consent.
-  }
+
 }
 
 Future<void> _startAds() async {
