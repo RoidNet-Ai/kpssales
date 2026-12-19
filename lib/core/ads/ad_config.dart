@@ -27,9 +27,7 @@ class AdConfig {
   /// Banner unit id for this build, or empty when ads are off.
   static String get bannerUnitId => _adsDisabled
       ? ''
-      : kReleaseMode
-      ? (_ios ? _prodBannerIos : _prodBannerAndroid)
-      : (_testBannerIos);
+      : _ios ? _prodBannerIos : _prodBannerAndroid;
 
   static bool get enabled => bannerUnitId.isNotEmpty;
 
@@ -65,25 +63,25 @@ class AdConfig {
   static String get interstitialUnitId {
     if (_adsDisabled) return '';
     if (kReleaseMode) return _ios ? _prodInterIos : _prodInterAndroid;
-    return _testInterIos;
+    return '';
   }
 
   static String get appOpenUnitId {
     if (_adsDisabled) return '';
     if (kReleaseMode) return _ios ? _prodAppopenIos : _prodAppopenAndroid;
-    return _testAppopenIos;
+    return '';
   }
 
   static String get rewardedUnitId {
     if (_adsDisabled) return '';
     if (kReleaseMode) return _ios ? _prodRewardedIos : _prodRewardedAndroid;
-    return _testRewardedIos;
+    return '';
   }
 
   static String get nativeUnitId {
     if (_adsDisabled) return '';
     if (kReleaseMode) return _ios ? _prodNativeIos : _prodNativeAndroid;
-    return _testNativeIos;
+    return '';
   }
 
   static bool get hasInterstitial => interstitialUnitId.isNotEmpty;
