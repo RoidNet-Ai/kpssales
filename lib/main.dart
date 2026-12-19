@@ -65,7 +65,6 @@ Future<void> main() async {
 /// once the app is active, before any ad request.
 Future<void> _askTrackingPermission() async {
   if (defaultTargetPlatform != TargetPlatform.iOS) return;
-
 }
 
 Future<void> _startAds() async {

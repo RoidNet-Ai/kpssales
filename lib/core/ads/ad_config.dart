@@ -27,7 +27,9 @@ class AdConfig {
   /// Banner unit id for this build, or empty when ads are off.
   static String get bannerUnitId => _adsDisabled
       ? ''
-      : _ios ? _prodBannerIos : _prodBannerAndroid;
+      : _ios
+      ? _prodBannerIos
+      : _prodBannerAndroid;
 
   static bool get enabled => bannerUnitId.isNotEmpty;
 
