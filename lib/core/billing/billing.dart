@@ -3,6 +3,8 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../config/capture.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
 
 import '../state/app_state.dart';
@@ -107,7 +109,9 @@ class BillingNotifier extends Notifier<BillingState> {
 
   Future<void> _init() async {
     final key = BillingConfig.apiKey;
-    if (key.isEmpty) return;
+    // A capture build talks to no store: Purchases.configure waits on a network
+    // call that has no store to answer it, which hangs the widget test.
+    if (key.isEmpty || captureMode) return;
     try {
       await Purchases.configure(PurchasesConfiguration(key));
       state = state.copyWith(configured: true);

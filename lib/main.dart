@@ -12,6 +12,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'app.dart';
 import 'core/ads/fullscreen_ads.dart';
 import 'core/ads/ad_config.dart';
+import 'core/config/capture.dart';
 import 'core/state/app_state.dart';
 
 class _AdLifecycle extends WidgetsBindingObserver {
@@ -41,7 +42,10 @@ Future<void> main() async {
     });
   }
 
-  if (AdConfig.enabled && !kIsWeb) {
+  if (captureMode) {
+    // No ads, no consent form, no ad SDK in a capture build. See capture.dart.
+    debugPrint('capture: third-party SDKs not started');
+  } else if (AdConfig.enabled && !kIsWeb) {
     // Tracking prompt, then consent (EEA/UK), then the ads SDK. Never block
     // app start on it.
     unawaited(_startAds());
@@ -117,7 +121,7 @@ Future<void> _startAds() async {
 /// Firebase (shared RoidNet project): Analytics is automatic, Crashlytics
 /// gets Flutter and platform errors. Never blocks or crashes app start.
 Future<void> _initFirebase() async {
-  if (kIsWeb) return;
+  if (kIsWeb || captureMode) return;
   try {
     await Firebase.initializeApp();
     FlutterError.onError = FirebaseCrashlytics.instance.recordFlutterError;

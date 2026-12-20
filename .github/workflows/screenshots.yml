@@ -20,7 +20,15 @@ jobs:
           cache: true
       - run: flutter pub get
       - name: Render screenshots
-        run: flutter test test/screenshot_test.dart --update-goldens
+        # CAPTURE_MODE stops main() starting Firebase, the ad SDK or RevenueCat:
+        # a widget test on a runner with a network and no store hangs inside one
+        # of them, which is exactly what happened on 20 December (25 minutes, no
+        # frame). SHOTS_UNLOCKED opens the gated content the frames are meant to
+        # show.
+        run: >
+          flutter test test/screenshot_test.dart --update-goldens
+          --dart-define=CAPTURE_MODE=true
+          --dart-define=SHOTS_UNLOCKED=true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
