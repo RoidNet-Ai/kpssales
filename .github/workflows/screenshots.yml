@@ -22,6 +22,7 @@ jobs:
       - name: Render screenshots
         run: flutter test test/screenshot_test.dart --update-goldens
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: kpssales-screenshots
           path: test/screenshots/
