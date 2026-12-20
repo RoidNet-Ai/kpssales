@@ -126,7 +126,11 @@ void main() {
     // answered and 42 are right, spread across every section with the misses
     // where a learner would have them rather than in one block.
     final repo = QuestionRepository(debugShuffleSeed: 42);
-    final bank = await repo.allQuestions();
+    // runAsync, or the bank never loads: rootBundle reads real async, and a
+    // widget test's own clock does not advance it, so the await below never
+    // returns and the test hangs before the first frame. That is what killed
+    // three CI dispatches at 25 minutes apiece with zero frames written.
+    final bank = (await tester.runAsync(() => repo.allQuestions()))!;
     const attemptsPerSection = [8, 8, 8, 7, 7, 6, 6];
     const rightPerSection = [7, 8, 7, 6, 6, 5, 3];
     final demoAttempts = <String, int>{};
