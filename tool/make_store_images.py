@@ -18,6 +18,13 @@ files=[files[i] for i in order]
 for k in caps: caps[k]=[caps[k][i] for i in order]
 for loc in ('tr-TR','en-US','ar'):
     rtl=loc=='ar'; raw={'tr-TR':'tr','en-US':'en','ar':'ar'}[loc]; src=S if raw=='tr' else f'{S}/{raw}'; od=f'{R}/fastlane/metadata/android/{loc}/images'; os.makedirs(od+'/phoneScreenshots',exist_ok=True)
-    for i,(f,(t,s)) in enumerate(zip(files,caps[loc]),1):
+    f_list, c_list = files, caps[loc]
+    if loc == 'ar':
+        # The Arabic set has no explanation frame: the harness does not capture
+        # it, because the explanation under an Arabic chrome is Turkish prose.
+        keep = [i for i, f in enumerate(f_list) if f != '03_explanation']
+        f_list = [f_list[i] for i in keep]
+        c_list = [c_list[i] for i in keep]
+    for i,(f,(t,s)) in enumerate(zip(f_list,c_list),1):
         frame(f'{src}/{f}.png',t,s,f'{od}/phoneScreenshots/{i:02d}.png',pal,ARB if rtl else LAT,ARR if rtl else LATR,rtl=rtl,lang='ar' if rtl else None,crop_top=0)
     feature(f'{R}/assets/icon/icon.png',ft[loc][0],ft[loc][1],[f'{src}/01_home.png',f'{src}/02_quiz_answered.png'],f'{od}/featureGraphic.png',pal,ARB if rtl else LAT,ARR if rtl else LATR,rtl=rtl,lang='ar' if rtl else None)

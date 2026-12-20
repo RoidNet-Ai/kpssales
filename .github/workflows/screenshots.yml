@@ -36,8 +36,15 @@ jobs:
               --dart-define=CAPTURE_MODE=true \
               --dart-define=SHOTS_UNLOCKED=true \
               --dart-define=SHOT_LANG=$LANG 2>&1 | tee /tmp/shots_$LANG.log
-            grep -q "store shots: lang=$LANG frames=9" /tmp/shots_$LANG.log || {
-              echo "::error::the $LANG capture did not report nine frames for lang=$LANG"
+            # The count is per language: Arabic does not capture its explanation
+            # frame, so it writes eight. A single number here would either fail
+            # the Arabic run or let a short run through.
+            case "$LANG" in
+              ar) EXPECT=8 ;;
+              *) EXPECT=9 ;;
+            esac
+            grep -q "store shots: lang=$LANG frames=$EXPECT" /tmp/shots_$LANG.log || {
+              echo "::error::the $LANG capture did not report $EXPECT frames for lang=$LANG"
               exit 1
             }
             echo "::endgroup::"

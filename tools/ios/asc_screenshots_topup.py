@@ -249,8 +249,13 @@ def main():
                     make_hero(lang, W, H, out)
                 else:
                     render, heads = FRAMES[n]
-                    make_frame(os.path.join(render_dir, render + '.png'),
-                               heads[lang], lang, W, H, out)
+                    src = os.path.join(render_dir, render + '.png')
+                    if not os.path.exists(src):
+                        # Arabic does not capture its explanation frame, so a
+                        # candidate pointing at one has nothing to draw from.
+                        print('SKIP', locale, dtype, n, 'no render at', src)
+                        continue
+                    make_frame(src, heads[lang], lang, W, H, out)
                 # Rename to plain NN.png so set ordering/naming stays uniform.
                 final = '/tmp/topup/%s.png' % n
                 os.replace(out, final)

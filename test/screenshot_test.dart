@@ -226,6 +226,15 @@ void main() {
       _frames++;
 
       // Second quiz: a Tarih question answered wrong (explanation + source).
+      //
+      // The Arabic set does not carry this frame. The chrome is Arabic and the
+      // explanation underneath is Turkish, because the question bank is Turkish:
+      // an Arabic listing that leads with a Turkish paragraph reads as a
+      // half-translated app, while a question screen with Arabic chrome reads as
+      // an exam app for a Turkish exam, which is what this is. The gap it hides -
+      // an Arabic reader gets Arabic navigation and Turkish explanations - is
+      // recorded rather than papered over.
+      if (_lang != 'ar') {
       final tq = (await repo.questionsFor('tarih')).take(5).toList();
       final tquiz = QuizConfig(
         title: 'Tarih',
@@ -249,6 +258,7 @@ void main() {
         matchesGoldenFile('$_dir/03_explanation.png'),
       );
       _frames++;
+      }
 
       await _snap(tester, const ExamPage(), prefs, '04_exam');
       await _snap(tester, const StatsPage(), prefs, '05_stats');
@@ -287,11 +297,13 @@ void main() {
 
       print('store shots: lang=$_lang frames=$_frames dir=$_dir');
       // Nine frames a language is the set this app ships: the store listing
-      // takes eight and the harness draws the extra dark home. A run that
-      // writes fewer has stopped early and must not read as complete.
-      expect(_frames, 9,
-          reason: 'the capture wrote $_frames frames for lang=$_lang, not 9: '
-              'a short run must not read as a complete set');
+      // takes eight and the harness draws the extra dark home. Arabic writes
+      // eight, because its explanation frame is deliberately not captured.
+      // A run that writes fewer has stopped early and must not read as complete.
+      final expected = _lang == 'ar' ? 8 : 9;
+      expect(_frames, expected,
+          reason: 'the capture wrote $_frames frames for lang=$_lang, not '
+              '$expected: a short run must not read as a complete set');
     },
   );
 }
