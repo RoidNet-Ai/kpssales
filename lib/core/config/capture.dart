@@ -10,5 +10,4 @@ import 'package:flutter/foundation.dart';
 ///
 /// Only the screenshots workflow passes this define; a release build never sets
 /// it, so shipped users get the SDKs exactly as before.
-const bool captureMode =
-    bool.fromEnvironment('CAPTURE_MODE') && !kReleaseMode;
+const bool captureMode = bool.fromEnvironment('CAPTURE_MODE') && !kReleaseMode;

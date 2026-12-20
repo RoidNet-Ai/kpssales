@@ -1,10 +1,34 @@
 /// Dates the app shows a person. The model stores ISO strings for keys and
 /// storage; a row someone scrolls reads the day, the month name, the year.
 const _monthsShort = {
-  'en': ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-         'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
-  'ar': ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو',
-         'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'],
+  'en': [
+    'Jan',
+    'Feb',
+    'Mar',
+    'Apr',
+    'May',
+    'Jun',
+    'Jul',
+    'Aug',
+    'Sep',
+    'Oct',
+    'Nov',
+    'Dec',
+  ],
+  'ar': [
+    'يناير',
+    'فبراير',
+    'مارس',
+    'أبريل',
+    'مايو',
+    'يونيو',
+    'يوليو',
+    'أغسطس',
+    'سبتمبر',
+    'أكتوبر',
+    'نوفمبر',
+    'ديسمبر',
+  ],
 };
 
 /// A readable date from an ISO string, in the language's own month names. An

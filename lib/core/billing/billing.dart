@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../config/capture.dart';
+
 import 'package:purchases_flutter/purchases_flutter.dart';
 
 import '../state/app_state.dart';
