@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/question_repository.dart';
+import '../../core/l10n/dates.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
@@ -52,7 +53,7 @@ class StatsPage extends ConsumerWidget {
                   label: context.tr('statsAccuracy'),
                   value: progress.totalAttempts == 0
                       ? '-'
-                      : '${(progress.accuracy * 100).round()}%',
+                      : '${(progress.accuracyOverAnswered * 100).round()}%',
                 ),
               ),
             ],
@@ -86,7 +87,8 @@ class StatsPage extends ConsumerWidget {
                       ? context.tr('examAllMixed')
                       : catTitle(e.categoryId),
                 ),
-                subtitle: Text(e.dateIso.substring(0, 10)),
+                subtitle: Text(readableIsoDate(
+                    e.dateIso, Localizations.localeOf(context).languageCode)),
                 trailing: Text(
                   '${e.correct}/${e.total}  ·  ${context.tr(e.passed ? 'statsPassed' : 'statsFailed')}',
                 ),

@@ -115,23 +115,41 @@ void main() {
     await _loadFonts();
     // Seed realistic progress so the home screenshot shows a live app.
     final today = DateTime.now().toIso8601String().substring(0, 10);
-    final demoAttempts = <String, int>{
-      for (var i = 1; i <= 22; i++) 'mt-${i.toString().padLeft(3, '0')}': 1,
-      'th-001': 1,
-      'th-002': 1,
-      'th-003': 1,
-      'th-004': 1,
-    };
-    final demoCorrect = <String, int>{
-      for (var i = 1; i <= 18; i++) 'mt-${i.toString().padLeft(3, '0')}': 1,
-      'th-001': 1,
-      'th-002': 1,
-    };
+    // The exam in the history row was taken on a past date, so it carries one.
+    const examTaken = '2026-12-18';
+    // The exam below says 42 of 50, and the app writes an attempt for every
+    // question an exam asked before it writes the result. So 50 questions are
+    // answered and 42 are right, spread across every section with the misses
+    // where a learner would have them rather than in one block.
+    final repo = QuestionRepository(debugShuffleSeed: 42);
+    final bank = await repo.allQuestions();
+    const attemptsPerSection = [8, 8, 8, 7, 7, 6, 6];
+    const rightPerSection = [7, 8, 7, 6, 6, 5, 3];
+    final demoAttempts = <String, int>{};
+    final demoCorrect = <String, int>{};
+    final demoMissed = <String, int>{};
+    final catIds = <String>[];
+    for (final q in bank) {
+      if (!catIds.contains(q.categoryId)) catIds.add(q.categoryId);
+    }
+    for (var c = 0; c < catIds.length; c++) {
+      final qs = bank.where((q) => q.categoryId == catIds[c]).toList();
+      final take = c < attemptsPerSection.length ? attemptsPerSection[c] : 6;
+      final right = c < rightPerSection.length ? rightPerSection[c] : 4;
+      for (var i = 0; i < take && i < qs.length; i++) {
+        demoAttempts[qs[i].id] = 1;
+        if (i < right) {
+          demoCorrect[qs[i].id] = 1;
+        } else {
+          demoMissed[qs[i].id] = 0;
+        }
+      }
+    }
     SharedPreferences.setMockInitialValues({
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
-        'missedStreak': {'mt-020': 0, 'mt-021': 0},
+        'missedStreak': demoMissed,
         'bookmarks': <String>[],
         'exams': <dynamic>[
           {
@@ -140,7 +158,7 @@ void main() {
             'total': 50,
             'passed': true,
             'secondsUsed': 1500,
-            'dateIso': today,
+            'dateIso': examTaken,
           },
         ],
         'daily': {today: 14},
@@ -156,7 +174,6 @@ void main() {
 
     await _snap(tester, const HomePage(), prefs, '01_home');
 
-    final repo = QuestionRepository(debugShuffleSeed: 42);
     final general = await repo.questionsFor('matematik');
     final qs = general.take(5).toList();
     final quiz = QuizConfig(

@@ -150,6 +150,16 @@ class ProgressData {
 
   double get accuracy => totalAttempts == 0 ? 0 : totalCorrect / totalAttempts;
 
+  /// Accuracy over the questions the card beside it counts.
+  ///
+  /// `accuracy` is correct answers over attempts, which answers "are my retries
+  /// improving". Printed next to a count of unique questions it answers a
+  /// different question from the one the pair appears to ask: 26 answered at
+  /// 71% is 22 of 31 attempts, not 18 of 26 questions. This one is over the
+  /// same set as the count.
+  double get accuracyOverAnswered =>
+      answeredCount == 0 ? 0 : correct.length / answeredCount;
+
   static String _today() {
     final d = DateTime.now();
     return '${d.year.toString().padLeft(4, '0')}-'
