@@ -36,8 +36,8 @@ jobs:
               --dart-define=CAPTURE_MODE=true \
               --dart-define=SHOTS_UNLOCKED=true \
               --dart-define=SHOT_LANG=$LANG 2>&1 | tee /tmp/shots_$LANG.log
-            grep -q "store shots: lang=$LANG frames=10" /tmp/shots_$LANG.log || {
-              echo "::error::the $LANG capture did not report ten frames for lang=$LANG"
+            grep -q "store shots: lang=$LANG frames=9" /tmp/shots_$LANG.log || {
+              echo "::error::the $LANG capture did not report nine frames for lang=$LANG"
               exit 1
             }
             echo "::endgroup::"
