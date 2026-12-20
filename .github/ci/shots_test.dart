@@ -455,6 +455,11 @@ void main() {
     // The language comes from the app's own setting, not the simulator locale,
     // so an Arabic pass really renders the Arabic UI.
     const shotLang = String.fromEnvironment('SHOT_LANG', defaultValue: 'en');
+    // Which device kind this set was drawn on. The verifier matches a set to a
+    // table row by this line, and without it the whole set is unmeasurable -
+    // which is what happened on the first dispatch: a complete capture that
+    // nothing could compare.
+    const shotKind = String.fromEnvironment('SHOT_KIND', defaultValue: 'phone');
     Directory(dirPath).createSync(recursive: true);
     // flutter_test checks that the test left ErrorWidget.builder alone, and the
     // app sets it in main(). Save it here and put it back when the test ends.
@@ -462,7 +467,7 @@ void main() {
     addTearDown(() => ErrorWidget.builder = savedErrorBuilder);
     // A retried run writes into the same directory; start from an empty manifest
     // so no screen id is recorded twice.
-    File('$dirPath/manifest.txt').writeAsStringSync('');
+    File('$dirPath/manifest.txt').writeAsStringSync('# kind: $shotKind\n');
     var n = 0;
     // Frames already captured in this pass, by their bytes. Two shots that
     // produce the same image are the same screen however the widget tree got
