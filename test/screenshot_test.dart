@@ -32,6 +32,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 const _lang = String.fromEnvironment('SHOT_LANG', defaultValue: 'tr');
 final _dir = _lang == 'tr' ? 'screenshots' : 'screenshots/$_lang';
 
+/// Frames this run wrote. Printed at the end, so a run that drew one
+/// language or stopped halfway cannot read as a complete set.
+var _frames = 0;
+
 Future<void> _loadFonts() async {
   // Fonts bundled with the Flutter SDK, so renders are valid offline.
   final dir =
@@ -106,7 +110,21 @@ Future<void> _snap(
     find.byType(MaterialApp),
     matchesGoldenFile('$_dir/$name.png'),
   );
+  _frames++;
 }
+
+/// What a string looks like once the app has rendered it. A Latin run inside an
+/// RTL paragraph is wrapped in U+2066..U+2069 by the app's isolateRun, so the
+/// rendered string is not the bank string and find.text cannot match it. Strip
+/// the isolates and compare the words; an index tap would pass today and take
+/// the wrong tile the first time the list reorders.
+String _stripIsolates(String s) =>
+    s.replaceAll(RegExp('[\u2066-\u2069\u200e\u200f]'), '');
+
+Finder _text(String text) => find.byWidgetPredicate(
+      (w) => w is Text && _stripIsolates(w.data ?? '') == text,
+      description: 'text "$text"',
+    );
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -197,7 +215,7 @@ void main() {
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
       final q = qs.first;
       final wrong = (q.answerIndex + 1) % q.choices.length;
-      await tester.tap(find.text(q.choices[wrong]));
+      await tester.tap(_text(q.choices[wrong]));
       await tester.pumpAndSettle();
       await tester.tap(find.byType(FilledButton));
       await tester.pumpAndSettle();
@@ -205,6 +223,7 @@ void main() {
         find.byType(MaterialApp),
         matchesGoldenFile('$_dir/02_quiz_answered.png'),
       );
+      _frames++;
 
       // Second quiz: a Tarih question answered wrong (explanation + source).
       final tq = (await repo.questionsFor('tarih')).take(5).toList();
@@ -219,9 +238,9 @@ void main() {
       // The session skips already-attempted ids, so answer the question that
       // is actually on screen.
       final shown = tq.firstWhere(
-        (x) => find.text(x.question).evaluate().isNotEmpty,
+        (x) => _text(x.question).evaluate().isNotEmpty,
       );
-      await tester.tap(find.text(shown.choices[(shown.answerIndex + 1) % 5]));
+      await tester.tap(_text(shown.choices[(shown.answerIndex + 1) % 5]));
       await tester.pumpAndSettle();
       await tester.tap(find.byType(FilledButton));
       await tester.pumpAndSettle();
@@ -229,6 +248,7 @@ void main() {
         find.byType(MaterialApp),
         matchesGoldenFile('$_dir/03_explanation.png'),
       );
+      _frames++;
 
       await _snap(tester, const ExamPage(), prefs, '04_exam');
       await _snap(tester, const StatsPage(), prefs, '05_stats');
@@ -241,6 +261,7 @@ void main() {
         find.byType(MaterialApp),
         matchesGoldenFile('$_dir/07_review.png'),
       );
+      _frames++;
 
       // Search with a real query so results lead the frame.
       await _pumpScreen(tester, const SearchPage(), prefs);
@@ -254,6 +275,7 @@ void main() {
         find.byType(MaterialApp),
         matchesGoldenFile('$_dir/09_search.png'),
       );
+      _frames++;
 
       await _snap(
         tester,
@@ -262,6 +284,14 @@ void main() {
         '10_home_dark',
         brightness: Brightness.dark,
       );
+
+      print('store shots: lang=$_lang frames=$_frames dir=$_dir');
+      // Nine frames a language is the set this app ships: the store listing
+      // takes eight and the harness draws the extra dark home. A run that
+      // writes fewer has stopped early and must not read as complete.
+      expect(_frames, 9,
+          reason: 'the capture wrote $_frames frames for lang=$_lang, not 9: '
+              'a short run must not read as a complete set');
     },
   );
 }

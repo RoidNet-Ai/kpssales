@@ -25,10 +25,23 @@ jobs:
         # of them, which is exactly what happened on 20 December (25 minutes, no
         # frame). SHOTS_UNLOCKED opens the gated content the frames are meant to
         # show.
-        run: >
-          flutter test test/screenshot_test.dart --update-goldens
-          --dart-define=CAPTURE_MODE=true
-          --dart-define=SHOTS_UNLOCKED=true
+        # Every language the app declares. SHOT_LANG is a dart-define that
+        # defaults to tr, so without this loop the job rewrote the Turkish set
+        # and left Arabic and English untouched, and looked complete doing it.
+        run: |
+          set -e
+          for LANG in tr ar en; do
+            echo "::group::capture $LANG"
+            flutter test test/screenshot_test.dart --update-goldens \
+              --dart-define=CAPTURE_MODE=true \
+              --dart-define=SHOTS_UNLOCKED=true \
+              --dart-define=SHOT_LANG=$LANG 2>&1 | tee /tmp/shots_$LANG.log
+            grep -q "store shots: lang=$LANG frames=10" /tmp/shots_$LANG.log || {
+              echo "::error::the $LANG capture did not report ten frames for lang=$LANG"
+              exit 1
+            }
+            echo "::endgroup::"
+          done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
