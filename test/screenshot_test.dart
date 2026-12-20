@@ -114,150 +114,147 @@ void main() {
   // Eleven frames at software-renderer speed do not fit the ten-minute default:
   // the CI run was killed at exactly 10:00 with the first frame still not
   // written, while the harness's own sleeps account for only 55 seconds of it.
-  testWidgets(
-    'generate store screenshots',
-    timeout: const Timeout(Duration(minutes: 25)),
-    (tester) async {
-      await _loadFonts();
-      // Seed realistic progress so the home screenshot shows a live app.
-      final today = DateTime.now().toIso8601String().substring(0, 10);
-      // The exam in the history row was taken on a past date, so it carries one.
-      const examTaken = '2026-12-18';
-      // The exam below says 42 of 50, and the app writes an attempt for every
-      // question an exam asked before it writes the result. So 50 questions are
-      // answered and 42 are right, spread across every section with the misses
-      // where a learner would have them rather than in one block.
-      final repo = QuestionRepository(debugShuffleSeed: 42);
-      final bank = await repo.allQuestions();
-      const attemptsPerSection = [8, 8, 8, 7, 7, 6, 6];
-      const rightPerSection = [7, 8, 7, 6, 6, 5, 3];
-      final demoAttempts = <String, int>{};
-      final demoCorrect = <String, int>{};
-      final demoMissed = <String, int>{};
-      final catIds = <String>[];
-      for (final q in bank) {
-        if (!catIds.contains(q.categoryId)) catIds.add(q.categoryId);
-      }
-      for (var c = 0; c < catIds.length; c++) {
-        final qs = bank.where((q) => q.categoryId == catIds[c]).toList();
-        final take = c < attemptsPerSection.length ? attemptsPerSection[c] : 6;
-        final right = c < rightPerSection.length ? rightPerSection[c] : 4;
-        for (var i = 0; i < take && i < qs.length; i++) {
-          demoAttempts[qs[i].id] = 1;
-          if (i < right) {
-            demoCorrect[qs[i].id] = 1;
-          } else {
-            demoMissed[qs[i].id] = 0;
-          }
+  testWidgets('generate store screenshots',
+      timeout: const Timeout(Duration(minutes: 25)), (tester) async {
+    await _loadFonts();
+    // Seed realistic progress so the home screenshot shows a live app.
+    final today = DateTime.now().toIso8601String().substring(0, 10);
+    // The exam in the history row was taken on a past date, so it carries one.
+    const examTaken = '2026-12-18';
+    // The exam below says 42 of 50, and the app writes an attempt for every
+    // question an exam asked before it writes the result. So 50 questions are
+    // answered and 42 are right, spread across every section with the misses
+    // where a learner would have them rather than in one block.
+    final repo = QuestionRepository(debugShuffleSeed: 42);
+    final bank = await repo.allQuestions();
+    const attemptsPerSection = [8, 8, 8, 7, 7, 6, 6];
+    const rightPerSection = [7, 8, 7, 6, 6, 5, 3];
+    final demoAttempts = <String, int>{};
+    final demoCorrect = <String, int>{};
+    final demoMissed = <String, int>{};
+    final catIds = <String>[];
+    for (final q in bank) {
+      if (!catIds.contains(q.categoryId)) catIds.add(q.categoryId);
+    }
+    for (var c = 0; c < catIds.length; c++) {
+      final qs = bank.where((q) => q.categoryId == catIds[c]).toList();
+      final take = c < attemptsPerSection.length ? attemptsPerSection[c] : 6;
+      final right = c < rightPerSection.length ? rightPerSection[c] : 4;
+      for (var i = 0; i < take && i < qs.length; i++) {
+        demoAttempts[qs[i].id] = 1;
+        if (i < right) {
+          demoCorrect[qs[i].id] = 1;
+        } else {
+          demoMissed[qs[i].id] = 0;
         }
       }
-      SharedPreferences.setMockInitialValues({
-        'progress_v1': jsonEncode({
-          'attempts': demoAttempts,
-          'correct': demoCorrect,
-          'missedStreak': demoMissed,
-          'bookmarks': <String>[],
-          'exams': <dynamic>[
-            {
-              'categoryId': 'mixed',
-              'correct': 42,
-              'total': 50,
-              'passed': true,
-              'secondsUsed': 1500,
-              'dateIso': examTaken,
-            },
-          ],
-          'daily': {today: 14},
-          'themeCode': 'system',
-          'dailyGoal': 20,
-          'onboarded': true,
-          'targetExam': 'lisans',
-          'disclaimerAccepted': true,
-          'lastCategory': 'matematik',
-        }),
-      });
-      final prefs = await SharedPreferences.getInstance();
+    }
+    SharedPreferences.setMockInitialValues({
+      'progress_v1': jsonEncode({
+        'attempts': demoAttempts,
+        'correct': demoCorrect,
+        'missedStreak': demoMissed,
+        'bookmarks': <String>[],
+        'exams': <dynamic>[
+          {
+            'categoryId': 'mixed',
+            'correct': 42,
+            'total': 50,
+            'passed': true,
+            'secondsUsed': 1500,
+            'dateIso': examTaken,
+          },
+        ],
+        'daily': {today: 14},
+        'themeCode': 'system',
+        'dailyGoal': 20,
+        'onboarded': true,
+        'targetExam': 'lisans',
+        'disclaimerAccepted': true,
+        'lastCategory': 'matematik',
+      }),
+    });
+    final prefs = await SharedPreferences.getInstance();
 
-      await _snap(tester, const HomePage(), prefs, '01_home');
+    await _snap(tester, const HomePage(), prefs, '01_home');
 
-      final general = await repo.questionsFor('matematik');
-      final qs = general.take(5).toList();
-      final quiz = QuizConfig(
-        title: 'Matematik',
-        questions: qs,
-        mode: QuizMode.practice,
-        categoryId: 'matematik',
-      );
+    final general = await repo.questionsFor('matematik');
+    final qs = general.take(5).toList();
+    final quiz = QuizConfig(
+      title: 'Matematik',
+      questions: qs,
+      mode: QuizMode.practice,
+      categoryId: 'matematik',
+    );
 
-      // Answered state: pick a wrong choice, check, green/red + explanation.
-      await _pumpScreen(tester, QuizPage(config: quiz), prefs);
-      final q = qs.first;
-      final wrong = (q.answerIndex + 1) % q.choices.length;
-      await tester.tap(find.text(q.choices[wrong]));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byType(FilledButton));
-      await tester.pumpAndSettle();
-      await expectLater(
-        find.byType(MaterialApp),
-        matchesGoldenFile('$_dir/02_quiz_answered.png'),
-      );
+    // Answered state: pick a wrong choice, check, green/red + explanation.
+    await _pumpScreen(tester, QuizPage(config: quiz), prefs);
+    final q = qs.first;
+    final wrong = (q.answerIndex + 1) % q.choices.length;
+    await tester.tap(find.text(q.choices[wrong]));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(FilledButton));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('$_dir/02_quiz_answered.png'),
+    );
 
-      // Second quiz: a Tarih question answered wrong (explanation + source).
-      final tq = (await repo.questionsFor('tarih')).take(5).toList();
-      final tquiz = QuizConfig(
-        title: 'Tarih',
-        questions: tq,
-        mode: QuizMode.practice,
-        categoryId: 'tarih',
-      );
-      await tester.pumpWidget(const SizedBox());
-      await _pumpScreen(tester, QuizPage(config: tquiz), prefs);
-      // The session skips already-attempted ids, so answer the question that
-      // is actually on screen.
-      final shown = tq.firstWhere(
-        (x) => find.text(x.question).evaluate().isNotEmpty,
-      );
-      await tester.tap(find.text(shown.choices[(shown.answerIndex + 1) % 5]));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byType(FilledButton));
-      await tester.pumpAndSettle();
-      await expectLater(
-        find.byType(MaterialApp),
-        matchesGoldenFile('$_dir/03_explanation.png'),
-      );
+    // Second quiz: a Tarih question answered wrong (explanation + source).
+    final tq = (await repo.questionsFor('tarih')).take(5).toList();
+    final tquiz = QuizConfig(
+      title: 'Tarih',
+      questions: tq,
+      mode: QuizMode.practice,
+      categoryId: 'tarih',
+    );
+    await tester.pumpWidget(const SizedBox());
+    await _pumpScreen(tester, QuizPage(config: tquiz), prefs);
+    // The session skips already-attempted ids, so answer the question that
+    // is actually on screen.
+    final shown = tq.firstWhere(
+      (x) => find.text(x.question).evaluate().isNotEmpty,
+    );
+    await tester.tap(find.text(shown.choices[(shown.answerIndex + 1) % 5]));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(FilledButton));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('$_dir/03_explanation.png'),
+    );
 
-      await _snap(tester, const ExamPage(), prefs, '04_exam');
-      await _snap(tester, const StatsPage(), prefs, '05_stats');
-      await _snap(tester, const PracticePage(), prefs, '06_practice');
-      // Review tab: show the populated error notebook, not the empty today tab.
-      await _pumpScreen(tester, const ReviewPage(), prefs);
-      await tester.tap(find.textContaining(Strings(_lang).t('reviewMissed')));
-      await tester.pumpAndSettle();
-      await expectLater(
-        find.byType(MaterialApp),
-        matchesGoldenFile('$_dir/07_review.png'),
-      );
+    await _snap(tester, const ExamPage(), prefs, '04_exam');
+    await _snap(tester, const StatsPage(), prefs, '05_stats');
+    await _snap(tester, const PracticePage(), prefs, '06_practice');
+    // Review tab: show the populated error notebook, not the empty today tab.
+    await _pumpScreen(tester, const ReviewPage(), prefs);
+    await tester.tap(find.textContaining(Strings(_lang).t('reviewMissed')));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('$_dir/07_review.png'),
+    );
 
-      // Search with a real query so results lead the frame.
-      await _pumpScreen(tester, const SearchPage(), prefs);
-      await tester.enterText(find.byType(TextField), 'Anayasa');
-      await tester.pumpAndSettle();
-      await tester.runAsync(
-        () => Future<void>.delayed(const Duration(seconds: 1)),
-      );
-      await tester.pumpAndSettle();
-      await expectLater(
-        find.byType(MaterialApp),
-        matchesGoldenFile('$_dir/09_search.png'),
-      );
+    // Search with a real query so results lead the frame.
+    await _pumpScreen(tester, const SearchPage(), prefs);
+    await tester.enterText(find.byType(TextField), 'Anayasa');
+    await tester.pumpAndSettle();
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(seconds: 1)),
+    );
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('$_dir/09_search.png'),
+    );
 
-      await _snap(
-        tester,
-        const HomePage(),
-        prefs,
-        '10_home_dark',
-        brightness: Brightness.dark,
-      );
-    },
-  );
+    await _snap(
+      tester,
+      const HomePage(),
+      prefs,
+      '10_home_dark',
+      brightness: Brightness.dark,
+    );
+  });
 }
