@@ -1,5 +1,17 @@
 name: ASC release sweep (manual / pending developer release)
+
+# Weekly read-only sweep, plus a manual switch for the one case that needs a
+# write.
+#
+# The schedule below always inspects. A schedule event carries no
+# workflow_dispatch inputs, so MODE falls back to inspect and the sweep only
+# reads. 'apply' runs only when a person dispatches it by hand: it releases a
+# version that is already PENDING_DEVELOPER_RELEASE, or converts an in-review
+# MANUAL version to AFTER_APPROVAL. It never submits anything for review.
+
 on:
+  schedule:
+    - cron: '17 6 * * 1'
   workflow_dispatch:
     inputs:
       mode:
@@ -16,10 +28,12 @@ jobs:
     env:
       ASC_KEY_ID: XNCL6YSP92
       ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+      MODE: ${{ inputs.mode || 'inspect' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install --quiet pyjwt cryptography requests
-      - env: {ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}"}
-        run: python3 tools/ios/asc_release_sweep.py ${{ inputs.mode }}
+      - name: Sweep (${{ inputs.mode || 'inspect' }})
+        env: {ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}"}
+        run: python3 tools/ios/asc_release_sweep.py "$MODE"
