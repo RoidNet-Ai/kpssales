@@ -1,0 +1,31 @@
+name: ASC release type gate (read-only probe)
+# Runs the submit-time gate on demand so its verdict can be seen without
+# submitting anything. The same script runs as a step in every asc_submit.yml
+# and fails the run when releaseType is not AFTER_APPROVAL.
+on:
+  workflow_dispatch:
+    inputs:
+      bundle_id:
+        description: 'Bundle id, e.g. com.roidnet.kpssales'
+        required: true
+      version:
+        description: "Version string, or * for every unshipped version"
+        required: true
+        default: '*'
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install --quiet pyjwt cryptography requests
+      - name: Gate
+        env: {ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}"}
+        run: python3 tools/ios/asc_release_type_gate.py "${{ inputs.bundle_id }}" "${{ inputs.version }}"
