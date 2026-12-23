@@ -30,6 +30,7 @@ jobs:
         # and left Arabic and English untouched, and looked complete doing it.
         run: |
           set -e
+          set -o pipefail
           for LANG in $(bash tool/app_langs.sh); do
             echo "::group::capture $LANG"
             flutter test test/screenshot_test.dart --update-goldens \
