@@ -53,7 +53,10 @@ class AppTheme {
       // Large, clear type for long study sessions: question text 22,
       // choices and body 17, minimum label size 13.
       textTheme: base
-          .apply(fontFamily: 'PT Serif', fontFamilyFallback: const ['Almarai', 'AppGlyphs'])
+          .apply(
+            fontFamily: 'PT Serif',
+            fontFamilyFallback: const ['Almarai', 'AppGlyphs'],
+          )
           .copyWith(
             titleLarge: const TextStyle(
               fontSize: 22,
