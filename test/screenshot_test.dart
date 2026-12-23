@@ -152,10 +152,11 @@ void main() {
       // three CI dispatches at 25 minutes apiece with zero frames written.
       final bank = (await tester.runAsync(() => repo.allQuestions()))!;
       const attemptsPerSection = [8, 8, 8, 7, 7, 6, 6];
-      // 34 of 50 correct: a weighted 68%, which is where a returning learner a few
-      // days in actually sits. The previous [7, 8, 7, 6, 6, 5, 3] scored 84%, and a
-      // demo that reads as near-perfect is a claim about the app that the app does
-      // not make. Keep this in the sixties or seventies; do not tune it upward.
+      // 34 of 50 correct: a weighted 68%, where a returning learner a
+      // few days in actually sits. The previous [7, 8, 7, 6, 6, 5, 3]
+      // scored 84%, and a demo that reads as near-perfect is a claim
+      // about the app that the app does not make. Keep it in the
+      // sixties or seventies; do not tune it upward.
       const rightPerSection = [6, 6, 5, 5, 5, 4, 3];
       final demoAttempts = <String, int>{};
       final demoCorrect = <String, int>{};
