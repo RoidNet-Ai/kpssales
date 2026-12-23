@@ -49,11 +49,11 @@ class AppTheme {
       useMaterial3: true,
       colorScheme: scheme,
       fontFamily: 'PT Serif',
-      fontFamilyFallback: const ['Almarai'],
+      fontFamilyFallback: const ['Almarai', 'AppGlyphs'],
       // Large, clear type for long study sessions: question text 22,
       // choices and body 17, minimum label size 13.
       textTheme: base
-          .apply(fontFamily: 'PT Serif', fontFamilyFallback: const ['Almarai'])
+          .apply(fontFamily: 'PT Serif', fontFamilyFallback: const ['Almarai', 'AppGlyphs'])
           .copyWith(
             titleLarge: const TextStyle(
               fontSize: 22,

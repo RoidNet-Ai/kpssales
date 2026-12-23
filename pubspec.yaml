@@ -53,6 +53,9 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   fonts:
+    - family: AppGlyphs
+      fonts:
+        - asset: assets/fonts/app_glyphs.ttf
     - family: Almarai
       fonts:
         - asset: assets/fonts/almarai/Almarai-Light.ttf
