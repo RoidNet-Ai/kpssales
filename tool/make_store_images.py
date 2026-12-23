@@ -8,14 +8,34 @@ LAT=f'{R}/assets/fonts/ptserif/PTSerif-Bold.ttf'; LATR=f'{R}/assets/fonts/ptseri
 ARB=f'{R}/assets/fonts/almarai/Almarai-ExtraBold.ttf'; ARR=f'{R}/assets/fonts/almarai/Almarai-Regular.ttf'
 S=f'{R}/test/screenshots'
 files=['02_quiz_answered','03_explanation','04_exam','07_review','09_search','06_practice','01_home','10_home_dark']
-caps={
-'tr-TR':[('Doğru cevabı gör, nedenini öğren','Her soruda açıklama'),('Açıklamalı sorular','Kaynak bilgisiyle birlikte'),('Süreli deneme sınavı','Gerçek sınav gibi çalış'),('Hata defterin','Yanlışlarını yeniden çöz'),('Konu ve kelime ara','Aradığın soruya hızlı ulaş'),('Konuya göre çalış','Türkçe, matematik, tarih ve daha fazlası'),('Günlük hedef ve ilerleme','Her gün biraz çalış'),('Koyu tema','Gece çalışmak için rahat')],
-'en-US':[('See the answer, learn why','An explanation on every question'),('Explained questions','With source notes'),('Timed mock exams','Practice like the real test'),('Your mistake notebook','Redo the questions you missed'),('Search topics and terms','Find a question fast'),('Study by topic','Turkish, math, history and more'),('Daily goal and progress','A little every day'),('Dark theme','Comfortable for night study')],
-'ar':[('اعرف الإجابة وافهم السبب','شرح لكل سؤال'),('أسئلة مع الشرح','مع ذكر المصدر'),('اختبارات تجريبية موقوتة','تدرب كأنه الامتحان الحقيقي'),('دفتر أخطائك','أعد حل الأسئلة التي أخطأت فيها'),('ابحث في المواضيع والمصطلحات','صل إلى السؤال بسرعة'),('ادرس حسب الموضوع','التركية والرياضيات والتاريخ وغيرها'),('هدف يومي وتقدم','قليل كل يوم'),('الوضع الداكن','مريح للدراسة ليلاً')]}
-ft={'tr-TR':('KPSS ALES Deneme','Açıklamalı sorular ve süreli denemeler'),'en-US':('KPSS ALES Practice','Explained questions and timed mock exams'),'ar':('تدريب KPSS وALES','أسئلة بالشرح واختبارات تجريبية موقوتة')}
+import importlib.util as _ilu
+_cfgp=os.path.join(R,'store','screenshots','tools','set_config.py')
+_spec=_ilu.spec_from_file_location('set_config',_cfgp)
+_cfg=_ilu.module_from_spec(_spec); _spec.loader.exec_module(_cfg)
+caps={k:list(v) for k,v in _cfg.CAPTIONS.items()}
+
+def refuse_claims():
+    """Run the fleet's copy gates before drawing anything.
+
+    Refuses rather than skipping when the sheet is not importable: a gate that
+    silently skips is how a free claim shipped in another app's art.
+    """
+    sheet=os.environ.get('SHEET_DIR') or os.path.abspath(os.path.join(R,'..','roidnet-workflows','store-sheet'))
+    if os.path.isdir(os.path.join(sheet,'store-sheet')): sheet=os.path.join(sheet,'store-sheet')
+    if not os.path.isdir(os.path.join(sheet,'sheet')):
+        raise SystemExit('copy gates not importable: set SHEET_DIR to a roidnet-workflows checkout (looked in %s)'%sheet)
+    sys.path.insert(0,sheet)
+    from sheet import gates
+    bad=gates.no_price_claims(_cfg.as_frames()) or []
+    if bad:
+        for x in (bad if isinstance(bad,(list,tuple)) else [bad]): print('REFUSED:',x)
+        raise SystemExit(1)
+    print('copy gates: clean')
+ft=_cfg.FEATURE
 order=[6,0,1,2,3,4,5,7]
 files=[files[i] for i in order]
 for k in caps: caps[k]=[caps[k][i] for i in order]
+refuse_claims()
 for loc in ('tr-TR','en-US','ar'):
     rtl=loc=='ar'; raw={'tr-TR':'tr','en-US':'en','ar':'ar'}[loc]; src=S if raw=='tr' else f'{S}/{raw}'; od=f'{R}/fastlane/metadata/android/{loc}/images'; os.makedirs(od+'/phoneScreenshots',exist_ok=True)
     f_list, c_list = files, caps[loc]
