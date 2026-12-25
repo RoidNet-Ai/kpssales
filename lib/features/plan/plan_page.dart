@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/question_repository.dart';
+import '../../core/l10n/num_format.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/plan/plan_state.dart';
@@ -187,10 +188,12 @@ class PlanPage extends ConsumerWidget {
                   ListTile(
                     leading: const Icon(Icons.schedule),
                     title: Text(
-                      MaterialLocalizations.of(context).formatTimeOfDay(
-                        TimeOfDay(
-                          hour: plan.reminderHour,
-                          minute: plan.reminderMinute,
+                      latinDigits(
+                        MaterialLocalizations.of(context).formatTimeOfDay(
+                          TimeOfDay(
+                            hour: plan.reminderHour,
+                            minute: plan.reminderMinute,
+                          ),
                         ),
                       ),
                     ),

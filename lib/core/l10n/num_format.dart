@@ -17,3 +17,18 @@ String formatDecimal(String lang, num value, {int decimals = 2}) =>
 String formatNet(String lang, num net) => net == net.roundToDouble()
     ? formatDecimal(lang, net, decimals: 0)
     : formatDecimal(lang, net);
+
+/// Latin digits (0-9) in every language (owner rule).
+///
+/// MaterialLocalizations.formatTimeOfDay formats with the Material locale, and
+/// Material's Arabic localization writes 7:30 as ٧:٣٠. Nothing of ours sees
+/// that string before it reaches the screen - there is no wrapper to put in the
+/// way - so the call site has to put the digits back.
+String latinDigits(String text) => text.replaceAllMapped(
+      RegExp(r'[\u0660-\u0669\u06F0-\u06F9]'),
+      (m) {
+        final c = m[0]!.codeUnitAt(0);
+        final d = c >= 0x6F0 ? c - 0x6F0 : c - 0x660;
+        return String.fromCharCode(d + 0x30);
+      },
+    );
