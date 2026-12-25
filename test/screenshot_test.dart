@@ -122,9 +122,9 @@ String _stripIsolates(String s) =>
     s.replaceAll(RegExp('[\u2066-\u2069\u200e\u200f]'), '');
 
 Finder _text(String text) => find.byWidgetPredicate(
-      (w) => w is Text && _stripIsolates(w.data ?? '') == text,
-      description: 'text "$text"',
-    );
+  (w) => w is Text && _stripIsolates(w.data ?? '') == text,
+  description: 'text "$text"',
+);
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -240,29 +240,29 @@ void main() {
       // an Arabic reader gets Arabic navigation and Turkish explanations - is
       // recorded rather than papered over.
       if (_lang != 'ar') {
-      final tq = (await repo.questionsFor('tarih')).take(5).toList();
-      final tquiz = QuizConfig(
-        title: 'Tarih',
-        questions: tq,
-        mode: QuizMode.practice,
-        categoryId: 'tarih',
-      );
-      await tester.pumpWidget(const SizedBox());
-      await _pumpScreen(tester, QuizPage(config: tquiz), prefs);
-      // The session skips already-attempted ids, so answer the question that
-      // is actually on screen.
-      final shown = tq.firstWhere(
-        (x) => _text(x.question).evaluate().isNotEmpty,
-      );
-      await tester.tap(_text(shown.choices[(shown.answerIndex + 1) % 5]));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byType(FilledButton));
-      await tester.pumpAndSettle();
-      await expectLater(
-        find.byType(MaterialApp),
-        matchesGoldenFile('$_dir/03_explanation.png'),
-      );
-      _frames++;
+        final tq = (await repo.questionsFor('tarih')).take(5).toList();
+        final tquiz = QuizConfig(
+          title: 'Tarih',
+          questions: tq,
+          mode: QuizMode.practice,
+          categoryId: 'tarih',
+        );
+        await tester.pumpWidget(const SizedBox());
+        await _pumpScreen(tester, QuizPage(config: tquiz), prefs);
+        // The session skips already-attempted ids, so answer the question that
+        // is actually on screen.
+        final shown = tq.firstWhere(
+          (x) => _text(x.question).evaluate().isNotEmpty,
+        );
+        await tester.tap(_text(shown.choices[(shown.answerIndex + 1) % 5]));
+        await tester.pumpAndSettle();
+        await tester.tap(find.byType(FilledButton));
+        await tester.pumpAndSettle();
+        await expectLater(
+          find.byType(MaterialApp),
+          matchesGoldenFile('$_dir/03_explanation.png'),
+        );
+        _frames++;
       }
 
       await _snap(tester, const ExamPage(), prefs, '04_exam');
@@ -306,9 +306,13 @@ void main() {
       // eight, because its explanation frame is deliberately not captured.
       // A run that writes fewer has stopped early and must not read as complete.
       final expected = _lang == 'ar' ? 8 : 9;
-      expect(_frames, expected,
-          reason: 'the capture wrote $_frames frames for lang=$_lang, not '
-              '$expected: a short run must not read as a complete set');
+      expect(
+        _frames,
+        expected,
+        reason:
+            'the capture wrote $_frames frames for lang=$_lang, not '
+            '$expected: a short run must not read as a complete set',
+      );
     },
   );
 }
