@@ -137,7 +137,7 @@ void main() {
     timeout: const Timeout(Duration(minutes: 25)),
     (tester) async {
       await _loadFonts();
-    await _loadDeclaredFonts();
+      await _loadDeclaredFonts();
       // Seed realistic progress so the home screenshot shows a live app.
       final today = DateTime.now().toIso8601String().substring(0, 10);
       // The exam in the history row was taken on a past date, so it carries one.
@@ -335,8 +335,11 @@ Future<void> _loadDeclaredFonts() async {
     final asset = RegExp(r'^\s*-\s*asset:\s*(\S+)').firstMatch(line);
     if (asset != null && family != null) {
       final loader = FontLoader(family);
-      loader.addFont(Future.value(
-          File(asset.group(1)!).readAsBytesSync().buffer.asByteData()));
+      loader.addFont(
+        Future.value(
+          File(asset.group(1)!).readAsBytesSync().buffer.asByteData(),
+        ),
+      );
       await loader.load();
     }
   }
