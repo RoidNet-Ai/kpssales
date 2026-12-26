@@ -137,6 +137,7 @@ void main() {
     timeout: const Timeout(Duration(minutes: 25)),
     (tester) async {
       await _loadFonts();
+      await _loadDeclaredFonts();
       // Seed realistic progress so the home screenshot shows a live app.
       final today = DateTime.now().toIso8601String().substring(0, 10);
       // The exam in the history row was taken on a past date, so it carries one.
@@ -315,4 +316,31 @@ void main() {
       );
     },
   );
+}
+
+/// Register every family the app declares in pubspec.yaml.
+///
+/// The loader above lists families by hand, so a family the theme names but that
+/// list never mentions renders as Ahem in a headless capture: a solid block where
+/// the text should be, with nothing failing. This walks pubspec instead.
+Future<void> _loadDeclaredFonts() async {
+  final lines = File('pubspec.yaml').readAsLinesSync();
+  String? family;
+  for (final line in lines) {
+    final fam = RegExp(r'^\s*-\s*family:\s*(\S+)').firstMatch(line);
+    if (fam != null) {
+      family = fam.group(1);
+      continue;
+    }
+    final asset = RegExp(r'^\s*-\s*asset:\s*(\S+)').firstMatch(line);
+    if (asset != null && family != null) {
+      final loader = FontLoader(family);
+      loader.addFont(
+        Future.value(
+          File(asset.group(1)!).readAsBytesSync().buffer.asByteData(),
+        ),
+      );
+      await loader.load();
+    }
+  }
 }
