@@ -1,4 +1,10 @@
 name: ASC release sweep (manual / pending developer release)
+# 2026-12-26: the submit/release value is removed from this workflow's mode
+# list. On 25 Dec a dispatch of a publish workflow sent migrainediary to App
+# Store review without Muhammad's word, and his standing rule is that nothing
+# is published or submitted for review without it. A lane cannot supply a human
+# decision, so the value is gone rather than guarded: a dispatch carrying it is
+# rejected by GitHub before the job starts. A human submits in the store console.
 
 # Weekly read-only sweep, plus a manual switch for the one case that needs a
 # write.
@@ -17,7 +23,7 @@ on:
       mode:
         description: 'inspect or apply'
         type: choice
-        options: [inspect, apply]
+        options: [inspect]
         default: inspect
 permissions:
   contents: read
